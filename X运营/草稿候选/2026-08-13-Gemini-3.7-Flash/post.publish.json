@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T22:35:42.281Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-Gemini-3.7-Flash/post.md",
+    "sha256": "40911a91784ab1071e8f5932d2be72e04e8f6ce3210b0a0e5127c14b54801229"
+  },
+  "content": {
+    "kind": "quote-post",
+    "title": "Gemini 3.7 Flash 发布",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "8ce9486314f0861ec88ae15364bbd04b90ff17806f28694b39ffe746951589a1",
+    "body_start_sentinel": "Google 把 Gemini 3.7 Flash 接到了 API、Antigravity 和 Gemini Spark，重点放在编程与 Agent。",
+    "body_end_sentinel": "官方价格页写明优惠到 2026 年 12 月 31 日，明年恢复到输入 1.50 美元、输出 7.50 美元。官方基准只是厂商测试，工程团队的成本和工具调用效果还得拿自己的任务核验。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/GoogleAI/status/2087949042961514983",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-13T22:41:10.803Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

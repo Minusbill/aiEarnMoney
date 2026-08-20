@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0",
+  "status": "machine_aligned_pending_human_review",
+  "method": "whisper.cpp small zh sentence groups on the first 27.500 seconds of the xiaohe2 -12 full-track candidate, then prepend exact 0.800 seconds of PCM silence; authoritative captions use the approved narration rather than ASR text.",
+  "source": {
+    "voice": "xiaohe2",
+    "speedRatio": -12,
+    "fullCandidateFile": "audio/auditions/xiaohe-full-rate-minus12-boundary-v2.mp3",
+    "fullCandidateSha256": "06d0a6e3abfaf86d79d118810b6b56cc432be41076a252025212bb6521378694",
+    "masterAudioFile": "audio/auditions/v29/pilot-v29-source-xiaohe-minus12.wav",
+    "masterAudioSha256": "d5834075c28e6b7a4f14721982d935413bc0ea29a646a9d1609d775ff01f7f1c",
+    "masterDurationSec": 27.5,
+    "referenceAudioFile": "audio/auditions/v29/pilot-v29-xiaohe-minus12-timeline.wav",
+    "referenceAudioSha256": "70a58224aef86696fefac59d971b00aab291f749de12ab12fbf6947f353945fe",
+    "referenceDurationSec": 28.3,
+    "openingSilenceSec": 0.8,
+    "asrArtifact": "production-docs/alignment/pilot-v29-whisper-small.json",
+    "asrArtifactSha256": "ca7306ab8d70c296705fb44316da2a386f7b7ca1ab54ae853769d706b1175744",
+    "asrModel": "/Users/bill/.cache/chunchunai-video/whisper/ggml-small.bin",
+    "asrModelSha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b"
+  },
+  "audioProcessing": {
+    "operation": "Decode the already generated full-track MP3 opening to mono 48 kHz PCM, retain its timing and pauses, then prepend exactly 0.800 seconds of mono PCM silence.",
+    "forbiddenOperationsApplied": [],
+    "timeStretch": false,
+    "pitchShift": false,
+    "pauseEdit": false,
+    "limiter": false
+  },
+  "asrSentenceGroups": [
+    { "rawStartSec": 0, "rawEndSec": 4.3, "timelineStartSec": 0.8, "timelineEndSec": 5.1, "use": "s1" },
+    { "rawStartSec": 4.3, "rawEndSec": 6.7, "timelineStartSec": 5.1, "timelineEndSec": 7.5, "use": "s2" },
+    { "rawStartSec": 6.7, "rawEndSec": 10.5, "timelineStartSec": 7.5, "timelineEndSec": 11.3, "use": "s3" },
+    { "rawStartSec": 10.5, "rawEndSec": 12.5, "timelineStartSec": 11.3, "timelineEndSec": 13.3, "use": "s4" },
+    { "rawStartSec": 12.5, "rawEndSec": 15.3, "timelineStartSec": 13.3, "timelineEndSec": 16.1, "use": "s5" },
+    { "rawStartSec": 15.3, "rawEndSec": 17.3, "timelineStartSec": 16.1, "timelineEndSec": 18.1, "use": "s6" },
+    { "rawStartSec": 17.3, "rawEndSec": 19.9, "timelineStartSec": 18.1, "timelineEndSec": 20.7, "use": "s7" },
+    { "rawStartSec": 19.9, "rawEndSec": 23.3, "timelineStartSec": 20.7, "timelineEndSec": 24.1, "use": "s8" },
+    { "rawStartSec": 23.3, "rawEndSec": 27.1, "timelineStartSec": 24.1, "timelineEndSec": 27.9, "use": "s9; 27.9–28.3 holds the established Go2 end state under the natural spoken tail" }
+  ],
+  "captions": [
+    { "id": "s1", "authoritativeText": "2025 年春晚，把宇树推到了全国观众面前。", "timelineStartSec": 0.8, "timelineEndSec": 5.1 },
+    { "id": "s2", "authoritativeText": "可它真的只会跳秧歌吗？", "timelineStartSec": 5.1, "timelineEndSec": 7.5 },
+    { "id": "s3", "authoritativeText": "那一夜，机器人跳舞成了最醒目的画面。", "timelineStartSec": 7.5, "timelineEndSec": 11.3 },
+    { "id": "s4", "authoritativeText": "跳舞这个标签太亮。", "timelineStartSec": 11.3, "timelineEndSec": 13.3 },
+    { "id": "s5", "authoritativeText": "公司本身反而更容易看不清。", "timelineStartSec": 13.3, "timelineEndSec": 16.1 },
+    { "id": "s6", "authoritativeText": "今天先按下暂停。", "timelineStartSec": 16.1, "timelineEndSec": 18.1 },
+    { "id": "s7", "authoritativeText": "宇树究竟是一家什么公司？", "timelineStartSec": 18.1, "timelineEndSec": 20.7 },
+    { "id": "s8", "authoritativeText": "答案先从两种真实产品形态开始看。", "timelineStartSec": 20.7, "timelineEndSec": 24.1 },
+    { "id": "s9", "authoritativeText": "G1 人形机器人，和 Go2 四足机器人。", "timelineStartSec": 24.1, "timelineEndSec": 28.3 }
+  ],
+  "knownAsrLimit": "Whisper misrecognizes 宇树, 秧歌, G1 and Go2. Its text never enters the captions; it only supplies the measured sentence-group boundaries.",
+  "humanChecksRequired": [
+    "确认 00:00.00–00:00.80 先让封面无声呼吸，第一句不是第一帧立即发声。",
+    "确认 00:05.10、00:07.50、00:11.30、00:13.30、00:16.10、00:18.10、00:20.70、00:24.10 的字幕切换均不抢读、不滞后。",
+    "确认 00:24.10 后 G1 与 Go2 型号标签不重叠；00:27.90–00:28.30 的 Go2 终态、相机、字幕共同稳定，不出现半屏、漂移或抖动。"
+  ]
+}

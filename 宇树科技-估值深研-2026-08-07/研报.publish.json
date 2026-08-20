@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-07T12:48:30+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/研报.md",
+    "sha256": "34684763e79f1f2c18ce1fc4ecaac567b94346c2cb7cff7d59f5ce6ca758ca96"
+  },
+  "content": {
+    "kind": "report",
+    "title": "从人民币610亿元到3000亿元：宇树这条新赛道该怎么定价？",
+    "summary": "宇树IPO估值人民币609.93亿元，Hyperliquid合约却映射出人民币2291亿元至2378亿元。结合Figure约人民币2652亿元的私募估值，这篇文章拆解宇树在新赛道上的三层定价。",
+    "body_heading": "公众号正文",
+    "body_sha256": "3aa4b13549d6c252086d7f196fbe00750c0a933e5ef2de494ff97867ed65c727",
+    "body_start_sentinel": "8月7日，宇树科技把发行价定在每股人民币150.80元。按发行后4.0446亿股计算，发行后市值为 人民币609.93亿元 。",
+    "body_end_sentinel": "风险提示：本文为公开资料研究和估值情景分析，不构成投资建议。机器人商业化与发行交易存在不确定性，海外监管和研发投入也可能改变市场估值。",
+    "sections": [
+      "一、先看赛道：2030年市场有多大",
+      "二、经营数据不是估值答案，却决定赛道溢价",
+      "三、客户看起来分散，收入质量仍缺一块证据",
+      "四、和同行比较，宇树强在哪里",
+      "五、Hyperliquid上的“宇树价格”能不能参考",
+      "六、宇树没有一个估值，只有三种未来",
+      "来源与口径",
+      "A级：监管与交易所文件",
+      "B级：公司与平台官方材料",
+      "D级：具名媒体"
+    ],
+    "expected_image_count": 11,
+    "images": [
+      {
+        "index": 1,
+        "alt": "宇树估值深研封面",
+        "source": "images/00-封面-宇树到底值多少钱.png",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/00-封面-宇树到底值多少钱.png",
+        "exists": true,
+        "sha256": "e1a13e5fdbf5a5d2f526b64ba5da597b28ef8fb4afae46ec0d4ab593f250d8e5"
+      },
+      {
+        "index": 2,
+        "alt": "宇树四种估值锚点",
+        "source": "images/01-估值锚点对比.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/01-估值锚点对比.png",
+        "exists": true,
+        "sha256": "7ab6b5e8b3fa7fd6703c91953ab4937438a0eb2c9c62f7a7eec5dcbcf0be8769"
+      },
+      {
+        "index": 3,
+        "alt": "宇树2030赛道空间与估值反推",
+        "source": "images/08-2030赛道空间与反推.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/08-2030赛道空间与反推.png",
+        "exists": true,
+        "sha256": "84f4f1e7fc9eddbdb859c336d841aba4fe65a8ab50da0b7799a0b7bfe5fe9433"
+      },
+      {
+        "index": 4,
+        "alt": "宇树三年营收与扣非利润",
+        "source": "images/02-三年营收与扣非利润.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/02-三年营收与扣非利润.png",
+        "exists": true,
+        "sha256": "9eee3b476acc06f8d22670cb8cfa6a297a63b585b15c2e93e7c65b502d352165"
+      },
+      {
+        "index": 5,
+        "alt": "宇树机器人销量与均价",
+        "source": "images/03-销量与均价.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/03-销量与均价.png",
+        "exists": true,
+        "sha256": "ed02889d292d7eaf19b0b143028ab7f4c573506678034bf0efb11771d5f624f9"
+      },
+      {
+        "index": 6,
+        "alt": "宇树G1官方产品画面",
+        "source": "images/官方图-G1户外.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/官方图-G1户外.jpg",
+        "exists": true,
+        "sha256": "e4e206d6a3fafa7f34f3c6772a08e06b5d97f1c1b1295936b4d53e9df57b7280"
+      },
+      {
+        "index": 7,
+        "alt": "宇树客户与渠道结构",
+        "source": "images/04-客户结构份额.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/04-客户结构份额.png",
+        "exists": true,
+        "sha256": "389b52534d0fc19f603b5a9862347991489796d89d8a401ac132f3b6d2e4a514"
+      },
+      {
+        "index": 8,
+        "alt": "宇树Go2四足机器人官方产品图",
+        "source": "images/官方图-Go2四足.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/官方图-Go2四足.png",
+        "exists": true,
+        "sha256": "49bc8760c6eb721f8adc0ee90a18e1c8fc8a060c5acceb74554bbc762ae7331d"
+      },
+      {
+        "index": 9,
+        "alt": "宇树与同行经营对比",
+        "source": "images/05-同行经营对比.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/05-同行经营对比.png",
+        "exists": true,
+        "sha256": "9551533be5ebdd3d2d8e5ae7d778f73d9a15441fa23260a7dc98678d8aee6b4b"
+      },
+      {
+        "index": 10,
+        "alt": "宇树估值情景区间",
+        "source": "images/06-估值区间对比.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/06-估值区间对比.png",
+        "exists": true,
+        "sha256": "7aab3f7ffb4677fad748d7f0fb3ae062f77533659599948fee42e74ddc107382"
+      },
+      {
+        "index": 11,
+        "alt": "3000亿元估值需要的业绩",
+        "source": "images/07-3000亿要求对比.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/宇树科技-估值深研-2026-08-07/images/07-3000亿要求对比.png",
+        "exists": true,
+        "sha256": "028e2ec016d86d716d6b0ae29e932c3ffdd038ceffb08a0dde4963187101201a"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "wechat",
+      "mode": "publish",
+      "account": "纯纯AI"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

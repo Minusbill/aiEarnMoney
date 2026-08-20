@@ -1,0 +1,39 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-05T17:34:25.000Z",
+  "public_url": "https://x.com/memegoai/status/2085056848999379020",
+  "official_source_urls": [
+    "https://status.openai.com/incidents/01KZ9E7QD8WFJD5DMF73QGVYH8",
+    "https://status.openai.com/incidents/01KZ9DMQD2GJ8JJWDN7572RH78"
+  ],
+  "image_count": 0,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "corrections": [
+    {
+      "type": "fact_status_update",
+      "corrected_at": "2026-08-05T18:53:26.000Z",
+      "correction_url": "https://x.com/memegoai/status/2085076730780537246",
+      "detail": "Custom GPT Actions 已由官方从 investigating 更新为 identified，仍在实施缓解。"
+    }
+  ],
+  "verification": {
+    "visible_account": "@memegoai",
+    "body_matches_post_md": true,
+    "visible_self_uploaded_media_count": 0,
+    "apidance_endpoint": "UserTweets",
+    "apidance_captured_at": "2026-08-05T18:40:34.000Z",
+    "apidance_metrics": {
+      "views": 108,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "bookmarks": null,
+      "follows": null
+    },
+    "note": "已完成 1 小时复盘；书签和关注数据未由该接口提供。"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v7_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v7-pilot-worldssp",
+    "delivery": "赛果必须准确、清楚，有力量但不播报。车手、车型、车队与两场胜利分别落在自己的位置，最后一句自然扣回二十年前的愿望，再让赛场原声接管。",
+    "emphasisPhrases": [
+      "瓦伦丁·德比斯",
+      "Race 1",
+      "Race 2 获胜",
+      "首胜"
+    ],
+    "pausePolicy": "日期、Race 1、首胜和第二天分句；最后一句说完后留出原声进入空间。",
+    "contextTexts": [
+      "赛果必须准确、清楚，有力量但不播报。车手、车型、车队与两场胜利分别落在自己的位置，最后一句自然扣回二十年前的愿望，再让赛场原声接管。",
+      "需要自然强调的词语：瓦伦丁·德比斯、Race 1、Race 2 获胜、首胜。",
+      "停顿策略：日期、Race 1、首胜和第二天分句；最后一句说完后留出原声进入空间。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v7-voice-e.txt",
+  "sourceTextSha256": "1278cfc70d4d22f4ebdee1526770d723ebc44368447edeab509d60b4b3ee0ff7",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "2311e337b2cfcf2a9eb7e4400f14509d2c4f1946a3d61023acbd7a76d4de9db4",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v7-voice-e.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "e7b435253eb8025551407eaec8a9ef21b504f8f3e62db9cd0e69d55126ca0ebf"
+  },
+  "measured": {
+    "durationSec": 22.224,
+    "sha256": "a756c9f5e7c796d2f9d449276f3f47f0daeda77dd0428d796babf7d232f12a4b",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T16:50:00.671Z",
+  "ttsChars": 155,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "1278cfc70d4d22f4ebdee1526770d723ebc44368447edeab509d60b4b3ee0ff7",
+    "reconstructedTextSha256": "1278cfc70d4d22f4ebdee1526770d723ebc44368447edeab509d60b4b3ee0ff7",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 155,
+      "sourceSegmentSha256": "1278cfc70d4d22f4ebdee1526770d723ebc44368447edeab509d60b4b3ee0ff7",
+      "requestChars": 155,
+      "requestText": "2026 年 3 月 28 日，法国车手瓦伦丁·德比斯驾驶 820RR，为 ZXMOTO Factory Evan Bros Racing 赢下葡萄牙站 Race 1。这是中国摩托车厂商在 WorldSSP 的首胜。第二天，德比斯又在 Race 2 获胜。二十年前想进车队的人，终于把自己做的车送上了世界赛场。",
+      "requestTextSha256": "1278cfc70d4d22f4ebdee1526770d723ebc44368447edeab509d60b4b3ee0ff7",
+      "ttsChars": 155,
+      "sectionId": "zhangxue-v7-pilot-worldssp"
+    }
+  ]
+}

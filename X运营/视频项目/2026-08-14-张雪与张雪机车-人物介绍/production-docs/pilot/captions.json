@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "pilot-caption-map@1",
+  "scope": "pilot_opening_only",
+  "sourceRole": "reviewed_narration",
+  "authoritativeText": "production-docs/narration.txt",
+  "authoritativeTextSha256": "d528b91f6fd7579bb67127614027f5cf5030e00a926fc5f906d6717d9c383361",
+  "timingAuthority": "production-docs/pilot/timeline.json",
+  "timingMethod": "当前逐字稿前三句的单轨临时旁白实测时长；不使用 ASR 文本，也不替代完整片的正式 captions.json。",
+  "segments": [
+    {
+      "beatId": "pilot-cover-question",
+      "startSec": 0,
+      "endSec": 4.173,
+      "text": "一个修车少年，怎么把热爱造进世界赛场？",
+      "sourceTextStart": 0,
+      "sourceTextEnd": 19,
+      "displayLines": ["一个修车少年，怎么把热爱造进世界赛场"],
+      "displayMode": "cover_headline",
+      "displayBoundary": "封面主标题已完整承载开场问题；不叠加重复的底部字幕。"
+    },
+    {
+      "beatId": "pilot-2006-interview",
+      "startSec": 4.173,
+      "endSec": 8.273,
+      "text": "2006 年，张雪只想争取一次进入车队的机会。",
+      "sourceTextStart": 21,
+      "sourceTextEnd": 44,
+      "displayLines": ["2006 年，张雪只想", "争取一次进入车队的机会"],
+      "displayPosition": { "mode": "top", "topPx": 520, "centerXPx": 1600 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "右侧原有黑边的中下部；源采访的顶部标题、右上说明与底部字幕均不进入。"
+    },
+    {
+      "beatId": "pilot-2026-worldssp",
+      "startSec": 8.273,
+      "endSec": 16.273,
+      "text": "二十年后，法国车手德比斯驾驶 ZXMOTO 820RR，在 WorldSSP 葡萄牙站连赢两场。",
+      "sourceTextStart": 46,
+      "sourceTextEnd": 94,
+      "displayLines": ["二十年后，法国车手德比斯驾驶 ", "ZXMOTO 820RR，在 WorldSSP 葡萄牙站连赢两场"],
+      "displayPosition": { "mode": "top", "topPx": 130, "centerXPx": 1245 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "让开左侧实时排名和底部转播字幕；不添加顶部标题栏或上下黑边。"
+    }
+  ]
+}

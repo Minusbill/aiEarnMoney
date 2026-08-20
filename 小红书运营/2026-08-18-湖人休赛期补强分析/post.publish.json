@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "纯纯AI",
+  "mode": "publish",
+  "state": "editor_images_uploaded_pending_copy_confirmation",
+  "title": "詹姆斯离队后，湖人反而更强了吗？",
+  "body_file": "publish-copy.md",
+  "scheduled_for": null,
+  "images": [
+    {"path": "images/01-cover.png", "origin": "original_layout_with_licensed_fact_assets_and_generated_concept", "label": "2024 湖人詹姆斯照片、2026 湖人东契奇照片与 Image2 无字阵容天平概念层上的原创中文封面"},
+    {"path": "images/02-baseline.png", "origin": "original", "label": "纯纯AI原创制图：上赛季战绩与 SRS 基线"},
+    {"path": "images/03-moves.png", "origin": "original", "label": "纯纯AI原创制图：休赛期旧新阵容对照"},
+    {"path": "images/04-depth-chart.png", "origin": "original", "label": "纯纯AI原创制图：位置深度与四号位问题"},
+    {"path": "images/05-kessler.png", "origin": "original_layout_with_generated_concept", "label": "Image2 无字护筐概念层上的纯纯AI原创数据排版"},
+    {"path": "images/06-lineups.png", "origin": "original", "label": "纯纯AI原创制图：常规、追分与守成三套分析阵容"},
+    {"path": "images/07-west-tier.png", "origin": "original", "label": "纯纯AI原创制图：西部梯队与编辑预测区间"},
+    {"path": "images/08-x-factors.png", "origin": "original", "label": "纯纯AI原创制图：五个观察因素与最终判断"}
+  ],
+  "sources": [
+    "https://www.nba.com/news/nba-offseason-deals-2026",
+    "https://www.nba.com/lakers/team/roster-coaches",
+    "https://www.basketball-reference.com/leagues/NBA_2026_standings.html",
+    "https://www.nba.com/news/walker-kessler-trade-los-angeles-lakers",
+    "https://lakers.com/news/lakers-acquire-center-walker-kessler",
+    "https://www.nba.com/news/austin-reaves-lakers-free-agency-2026"
+  ],
+  "claim_boundary": "第四到第七、中心判断第五或第六、三套阵容和化学反应属于编辑分析。人物照片用于识别球员，Image2 生成图只承担无字视觉隐喻，不证明球队操作、数据或官方态度。",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_in_body": false,
+  "editor_check": {
+    "checked_at": "2026-08-18T23:00:00+08:00",
+    "result": "images_uploaded_pending_copy",
+    "reason": "账号已核对为纯纯AI；编辑器实际显示 8 张 1080x1440 图片，顺序为 1/8 至 8/8；待用户确认后写入标题和正文并提交发布。"
+  },
+  "published_at_observed": null,
+  "public_url": null,
+  "unpublished_reason": "等待浏览器对外发布操作的动作时确认。"
+}

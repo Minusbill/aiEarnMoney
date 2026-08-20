@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>周星驰作品生涯</title>
+  <style>
+    :root {
+      --ink: #181817;
+      --paper: #f4efe5;
+      --panel: #fffdf7;
+      --red: #cb4038;
+      --jade: #2f8377;
+      --gold: #d3a33c;
+      --muted: #68635d;
+      --line: #cfc5b5;
+      --night: #191918;
+    }
+    * { box-sizing: border-box; }
+    html, body { width: 1080px; height: 1440px; margin: 0; overflow: hidden; }
+    body { background: var(--paper); color: var(--ink); font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; letter-spacing: 0; }
+    h1, h2, h3, p, blockquote { margin: 0; }
+    .card { position: relative; width: 1080px; height: 1440px; overflow: hidden; background: var(--paper); }
+    .card[hidden] { display: none; }
+    .grain { position: absolute; inset: 0; opacity: .10; pointer-events: none; background-image: repeating-linear-gradient(0deg, transparent 0 31px, rgba(23,23,22,.08) 32px 33px), repeating-linear-gradient(90deg, transparent 0 47px, rgba(23,23,22,.035) 48px 49px); }
+    .top { position: relative; z-index: 6; display: flex; align-items: center; justify-content: space-between; padding: 52px 62px 0; color: var(--muted); font-size: 18px; font-weight: 760; }
+    .brand { position: relative; padding-left: 39px; color: var(--ink); font-size: 25px; font-weight: 900; }
+    .brand::before { content: ""; position: absolute; left: 0; top: 9px; width: 14px; height: 14px; background: var(--red); box-shadow: 19px 0 0 var(--gold), 38px 0 0 var(--jade); }
+    .copy { position: relative; z-index: 5; padding: 52px 62px 0; }
+    .kicker { display: inline-flex; align-items: center; min-height: 37px; padding: 0 12px; border: 2px solid var(--red); color: var(--red); background: rgba(255,253,248,.92); font: 850 17px/1 Arial, sans-serif; }
+    h1 { margin-top: 22px; max-width: 940px; font-size: 91px; line-height: 1.01; font-weight: 950; }
+    h2 { margin-top: 20px; max-width: 940px; font-size: 59px; line-height: 1.08; font-weight: 930; }
+    .lead { margin-top: 17px; max-width: 900px; color: #5f5a54; font-size: 25px; line-height: 1.42; font-weight: 650; }
+    .source, .page { position: absolute; z-index: 9; bottom: 34px; color: #716c65; font-size: 14px; line-height: 1.3; font-weight: 650; }
+    .source { left: 62px; max-width: 850px; }
+    .page { right: 62px; font-weight: 850; }
+    .red { color: var(--red); }
+    .note { padding: 21px 25px; border-left: 10px solid var(--jade); background: #e2ece7; color: #58534d; font-size: 21px; line-height: 1.42; font-weight: 680; }
+    .rights { color: #716c65; font-size: 14px; line-height: 1.35; font-weight: 650; }
+    img { display: block; }
+
+    .cover { background: #e9e0d2; }
+    .cover-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+    .cover::before { content: ""; position: absolute; z-index: 1; inset: 0; background: linear-gradient(180deg, rgba(249,245,236,.98) 0 35%, rgba(249,245,236,.48) 58%, rgba(23,23,22,.74) 100%); }
+    .cover .top, .cover .copy, .cover .cover-strip, .cover .source, .cover .page { z-index: 3; }
+    .cover .copy { padding-top: 53px; }
+    .cover h1 { font-size: 99px; line-height: .98; }
+    .cover h1 span { display: block; color: var(--red); }
+    .cover-strip { position: absolute; left: 62px; right: 62px; bottom: 108px; display: grid; grid-template-columns: repeat(3, 1fr); min-height: 132px; border: 3px solid rgba(255,255,255,.9); background: rgba(20,20,19,.92); color: white; }
+    .cover-strip div { display: grid; align-content: center; padding: 18px 22px; }
+    .cover-strip div + div { border-left: 2px solid rgba(255,255,255,.28); }
+    .cover-strip b { color: #f1c65d; font: 900 38px/1 Arial, sans-serif; }
+    .cover-strip span { margin-top: 8px; color: rgba(255,255,255,.75); font-size: 17px; font-weight: 720; }
+    .cover .source, .cover .page { color: rgba(255,255,255,.78); }
+
+    .turns { margin: 44px 62px 0; border-top: 3px solid var(--ink); }
+    .turn { display: grid; grid-template-columns: 150px 230px 1fr; align-items: center; min-height: 137px; border-bottom: 2px solid var(--line); }
+    .turn time { color: var(--red); font: 900 43px/1 Arial, sans-serif; }
+    .turn b { font-size: 25px; }
+    .turn p { color: var(--muted); font-size: 20px; line-height: 1.35; font-weight: 650; }
+    .turns-note { margin: 34px 62px 0; }
+
+    .visual-split { position: relative; z-index: 3; display: grid; grid-template-columns: 420px 1fr; gap: 32px; margin: 42px 62px 0; }
+    .photo-frame, .poster-frame { position: relative; overflow: hidden; height: 610px; border: 3px solid var(--ink); background: #ddd5c8; box-shadow: 10px 10px 0 var(--red); }
+    .photo-frame img, .poster-frame img { width: 100%; height: 100%; object-fit: cover; }
+    .poster-frame img { object-fit: contain; background: #171716; }
+    .visual-copy { align-self: stretch; display: grid; align-content: start; }
+    .visual-copy .year { color: var(--red); font: 900 66px/1 Arial, sans-serif; }
+    .visual-copy h3 { margin-top: 18px; font-size: 38px; line-height: 1.15; }
+    .visual-copy p { margin-top: 18px; color: var(--muted); font-size: 21px; line-height: 1.47; font-weight: 630; }
+    .fact-stack { margin-top: 28px; border-top: 3px solid var(--ink); }
+    .fact-stack div { padding: 18px 0; border-bottom: 2px solid var(--line); }
+    .fact-stack b { display: block; color: var(--jade); font-size: 22px; }
+    .fact-stack span { display: block; margin-top: 6px; color: var(--muted); font-size: 18px; line-height: 1.35; font-weight: 650; }
+
+    .record-strip { position: relative; z-index: 3; display: grid; grid-template-columns: 330px 1fr; gap: 28px; margin: 38px 62px 0; }
+    .poster-short { height: 500px; border: 3px solid var(--ink); background: var(--night); box-shadow: 9px 9px 0 var(--gold); }
+    .poster-short img { width: 100%; height: 100%; object-fit: contain; }
+    .record-list { border-top: 3px solid var(--ink); }
+    .record-line { display: grid; grid-template-columns: 92px 190px 1fr; align-items: center; min-height: 116px; border-bottom: 2px solid var(--line); }
+    .record-line time { color: var(--red); font: 900 34px/1 Arial, sans-serif; }
+    .record-line strong { font-size: 22px; }
+    .record-line span { color: var(--muted); font-size: 18px; line-height: 1.3; font-weight: 650; }
+    .formula { position: relative; z-index: 3; display: grid; grid-template-columns: repeat(3, 1fr); margin: 34px 62px 0; background: var(--night); color: white; }
+    .formula div { min-height: 120px; padding: 21px; text-align: center; }
+    .formula div + div { border-left: 2px solid rgba(255,255,255,.25); }
+    .formula b { display: block; color: #f1c65d; font-size: 24px; }
+    .formula span { display: block; margin-top: 8px; color: rgba(255,255,255,.72); font-size: 17px; line-height: 1.3; font-weight: 650; }
+
+    .people-grid { position: relative; z-index: 3; display: grid; grid-template-columns: 1fr 1fr; gap: 20px 28px; margin: 38px 62px 0; }
+    .person { display: grid; grid-template-columns: 150px 1fr; min-height: 242px; padding-top: 18px; border-top: 4px solid var(--ink); }
+    .person img { width: 132px; height: 202px; object-fit: cover; border: 2px solid var(--ink); }
+    .person.poster-person img { object-fit: contain; background: var(--night); }
+    .person b { color: var(--red); font-size: 27px; }
+    .person h3 { margin-top: 5px; font-size: 21px; }
+    .person p { margin-top: 10px; color: var(--muted); font-size: 17px; line-height: 1.38; font-weight: 630; }
+    .people-boundary { margin: 31px 62px 0; }
+
+    .poster-pair { position: relative; z-index: 3; display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin: 37px 62px 0; }
+    .poster-item { display: grid; grid-template-columns: 205px 1fr; min-height: 455px; border-top: 4px solid var(--ink); padding-top: 18px; }
+    .poster-item img { width: 188px; height: 365px; object-fit: contain; background: var(--night); border: 2px solid var(--ink); }
+    .poster-item h3 { font-size: 26px; line-height: 1.2; }
+    .poster-item p { margin-top: 12px; color: var(--muted); font-size: 18px; line-height: 1.42; font-weight: 630; }
+    .poster-item b { display: block; margin-top: 17px; color: var(--jade); font-size: 19px; line-height: 1.3; }
+    .wide-note { position: relative; z-index: 3; margin: 30px 62px 0; }
+    .poster-trio { position: relative; z-index: 3; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 38px 62px 0; }
+    .trio-item { border-top: 5px solid var(--red); padding-top: 15px; }
+    .trio-item:nth-child(2) { border-color: var(--jade); }
+    .trio-item:nth-child(3) { border-color: var(--gold); }
+    .trio-item img { width: 100%; height: 430px; object-fit: contain; background: var(--night); border: 2px solid var(--ink); }
+    .trio-item h3 { margin-top: 16px; font-size: 25px; }
+    .trio-item p { margin-top: 9px; color: var(--muted); font-size: 17px; line-height: 1.38; font-weight: 630; }
+    .trio-item b { display: block; margin-top: 10px; color: var(--jade); font-size: 17px; line-height: 1.3; }
+
+    .control { position: relative; z-index: 3; display: grid; grid-template-columns: 370px 1fr; gap: 32px; margin: 39px 62px 0; }
+    .control-photo { height: 560px; overflow: hidden; border: 3px solid var(--ink); box-shadow: 10px 10px 0 var(--jade); }
+    .control-photo img { width: 100%; height: 100%; object-fit: contain; background: var(--night); }
+    .control-steps { border-top: 3px solid var(--ink); }
+    .control-step { display: grid; grid-template-columns: 86px 1fr; padding: 22px 0; border-bottom: 2px solid var(--line); }
+    .control-step b { color: var(--red); font: 900 46px/1 Arial, sans-serif; }
+    .control-step h3 { font-size: 25px; }
+    .control-step p { margin-top: 7px; color: var(--muted); font-size: 18px; line-height: 1.38; font-weight: 630; }
+
+    .rating-band { position: relative; z-index: 3; display: grid; grid-template-columns: 1fr 1fr 1.3fr; margin: 29px 62px 0; border: 3px solid var(--ink); background: var(--night); color: white; }
+    .rating-band div { padding: 20px 22px; }
+    .rating-band div + div { border-left: 2px solid rgba(255,255,255,.28); }
+    .rating-band b { color: #f1c65d; font: 900 30px/1 Arial, sans-serif; }
+    .rating-band span { display: block; margin-top: 8px; color: rgba(255,255,255,.72); font-size: 16px; line-height: 1.25; font-weight: 650; }
+
+    .spotlight { background: var(--night); color: white; }
+    .spotlight .grain { opacity: .07; }
+    .spotlight .top { color: rgba(255,255,255,.67); }
+    .spotlight .brand { color: white; }
+    .spotlight .kicker { color: #f1c65d; border-color: #f1c65d; background: var(--night); }
+    .spotlight .lead { color: rgba(255,255,255,.72); }
+    .spotlight .source, .spotlight .page { color: rgba(255,255,255,.68); }
+    .spotlight-layout { position: relative; z-index: 3; display: grid; grid-template-columns: 410px 1fr; gap: 34px; margin: 40px 62px 0; }
+    .spotlight-layout img { width: 100%; height: 590px; object-fit: contain; background: #060606; border: 2px solid rgba(255,255,255,.75); }
+    .spotlight-copy { border-top: 4px solid #f1c65d; padding-top: 24px; }
+    .spotlight-copy h3 { font-size: 34px; }
+    .spotlight-copy p { margin-top: 16px; color: rgba(255,255,255,.72); font-size: 20px; line-height: 1.47; font-weight: 630; }
+    .award { margin-top: 25px; padding: 18px 20px; border-left: 8px solid var(--red); background: rgba(255,255,255,.08); }
+    .award b { color: #f1c65d; font-size: 22px; }
+    .award span { display: block; margin-top: 8px; color: rgba(255,255,255,.76); font-size: 18px; line-height: 1.38; font-weight: 650; }
+    .transition-layout { position: relative; z-index: 3; display: grid; grid-template-columns: 330px 300px 1fr; gap: 24px; margin: 38px 62px 0; }
+    .transition-layout img { width: 100%; height: 510px; object-fit: cover; border: 3px solid var(--ink); }
+    .transition-layout img:nth-child(2) { object-fit: contain; background: var(--night); }
+    .transition-copy { padding-top: 14px; border-top: 4px solid var(--red); }
+    .transition-copy b { color: var(--red); font: 900 50px/1 Arial, sans-serif; }
+    .transition-copy h3 { margin-top: 16px; font-size: 28px; line-height: 1.18; }
+    .transition-copy p { margin-top: 14px; color: var(--muted); font-size: 18px; line-height: 1.43; font-weight: 630; }
+
+    .relationship-grid { position: relative; z-index: 3; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 34px 62px 0; }
+    .relationship { display: grid; grid-template-columns: 150px 1fr; min-height: 268px; padding-top: 17px; border-top: 4px solid var(--ink); }
+    .relationship img { width: 132px; height: 210px; object-fit: cover; border: 2px solid var(--ink); }
+    .relationship b { color: var(--red); font-size: 25px; }
+    .relationship span { display: inline-block; margin-top: 7px; padding: 5px 8px; border: 1.5px solid var(--jade); color: var(--jade); font-size: 14px; font-weight: 800; }
+    .relationship p { margin-top: 10px; color: var(--muted); font-size: 17px; line-height: 1.38; font-weight: 630; }
+    .relationship.text-only { display: block; padding: 19px 20px; background: #eee6d8; border-left: 6px solid var(--gold); }
+    .romance-boundary { position: relative; z-index: 3; margin: 25px 62px 0; padding: 18px 22px; background: var(--night); color: rgba(255,255,255,.78); font-size: 18px; line-height: 1.38; font-weight: 650; }
+    .romance-boundary b { color: #f1c65d; }
+
+    .map .copy { padding-top: 43px; }
+    .map h2 { font-size: 52px; }
+    .work-map { position: relative; z-index: 3; margin: 30px 50px 0; border-top: 3px solid var(--ink); }
+    .map-row { display: grid; grid-template-columns: 155px 1fr; min-height: 119px; border-bottom: 2px solid var(--line); }
+    .map-label { display: grid; align-content: center; padding: 10px 18px; border-right: 3px solid var(--ink); }
+    .map-label time { color: var(--red); font: 900 25px/1 Arial, sans-serif; }
+    .map-label b { margin-top: 7px; font-size: 18px; }
+    .titles { display: flex; flex-wrap: wrap; align-content: center; gap: 7px; padding: 12px 17px; }
+    .titles span { padding: 7px 9px; border: 1.5px solid #817a70; background: rgba(255,253,248,.8); font-size: 15px; line-height: 1.15; font-weight: 730; }
+    .map-note { position: relative; z-index: 3; margin: 24px 50px 0; color: var(--muted); font-size: 17px; line-height: 1.36; font-weight: 650; }
+
+    .metric-note { position: relative; z-index: 3; margin: 31px 62px 0; display: flex; justify-content: space-between; gap: 20px; padding: 17px 20px; background: var(--night); color: white; font-size: 17px; font-weight: 650; }
+    .bars { position: relative; z-index: 3; margin: 26px 62px 0; }
+    .pop-row { display: grid; grid-template-columns: 282px 1fr 116px; align-items: center; min-height: 107px; border-bottom: 2px solid var(--line); }
+    .pop-row strong { font-size: 22px; }
+    .pop-row small { display: block; margin-top: 6px; color: var(--red); font: 850 17px/1 Arial, sans-serif; }
+    .bar-track { height: 31px; background: #ddd5c8; }
+    .bar-track i { display: block; height: 100%; background: var(--red); box-shadow: inset -7px 0 0 var(--gold); }
+    .pop-row:nth-child(3) .bar-track i, .pop-row:nth-child(5) .bar-track i { background: var(--jade); }
+    .pop-row b { text-align: right; font: 900 24px/1 Arial, sans-serif; }
+    .pop-boundary { position: relative; z-index: 3; margin: 31px 62px 0; padding: 20px 24px; border: 3px solid var(--ink); background: var(--panel); color: var(--muted); font-size: 19px; line-height: 1.4; font-weight: 650; }
+
+    .own { background: #e9eee8; }
+    .quotes { position: relative; z-index: 3; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 36px 62px 0; }
+    .quotes blockquote { min-height: 338px; padding: 27px; border: 3px solid var(--ink); background: var(--panel); }
+    .quotes blockquote:first-child { box-shadow: 9px 9px 0 var(--red); }
+    .quotes blockquote:last-child { box-shadow: 9px 9px 0 var(--jade); }
+    .quotes b { color: var(--red); font-size: 31px; }
+    .quotes blockquote:last-child b { color: var(--jade); }
+    .quotes p { margin-top: 20px; font-size: 26px; line-height: 1.36; font-weight: 820; }
+    .quotes cite { display: block; margin-top: 18px; color: var(--muted); font-size: 16px; line-height: 1.38; font-style: normal; font-weight: 650; }
+    .boundary-box { position: relative; z-index: 3; margin: 37px 62px 0; padding: 22px 26px; background: var(--night); color: white; }
+    .boundary-box b { color: #f1c65d; font-size: 23px; }
+    .boundary-box p { margin-top: 9px; color: rgba(255,255,255,.75); font-size: 18px; line-height: 1.4; font-weight: 630; }
+    .closing { position: relative; z-index: 3; margin: 37px 62px 0; color: var(--red); font-size: 36px; line-height: 1.22; font-weight: 900; }
+  </style>
+</head>
+<body>
+  <section class="card cover" data-frame="01">
+    <img class="cover-art" src="assets/cover-film-journey-image2.png" alt="Image2生成的无字电影生涯概念底图">
+    <div class="grain"></div>
+    <div class="top"><span class="brand">纯纯AI</span><span>作品生涯｜电影文化</span></div>
+    <main class="copy"><span class="kicker">STEPHEN CHOW · FILM JOURNEY</span><h1>周星驰<span>从配角到一种电影类型</span></h1><p class="lead">18 张图，梳理五次转折和二十五部作品。</p></main>
+    <section class="cover-strip"><div><b>1988</b><span>严肃角色打开电影入口</span></div><div><b>1994</b><span>开始执导自己的电影</span></div><div><b>2001</b><span>票房与奖项同时到达高点</span></div></section>
+    <span class="source">概念底图：Image2｜文字与数据：纯纯AI 原创制图</span><span class="page">01 / 18</span>
+  </section>
+
+  <section class="card" data-frame="02">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>先看全局</span></div>
+    <main class="copy"><span class="kicker">FIVE CAREER SHIFTS</span><h2>四十多年里，<br>他真正换了五次位置。</h2><p class="lead">他先从配角变成票房主角，后来又拿起导演筒，把银幕中心交给新演员。</p></main>
+    <section class="turns">
+      <div class="turn"><time>1988</time><b>电影入口</b><p>《霹雳先锋》让电影圈先看到他演严肃角色的能力。</p></div>
+      <div class="turn"><time>1990</time><b>票房主角</b><p>《赌圣》打破香港票房纪录，电影开始围着他来拍。</p></div>
+      <div class="turn"><time>1994</time><b>创作主导</b><p>《国产凌凌漆》开启导演路线，他能决定的事情越来越多。</p></div>
+      <div class="turn"><time>2001</time><b>工业高峰</b><p>《少林足球》让动作、特效和喜剧按同一套规则运转。</p></div>
+      <div class="turn"><time>2013</time><b>镜头后移</b><p>《西游降魔篇》以后，他留在导演席，把主角交给新人。</p></div>
+    </section>
+    <p class="turns-note note"><b>只说“无厘头”，会看漏一半。</b>更清楚的主线是：从表演到整部电影，周星驰能决定的东西越来越多。</p>
+    <span class="source">来源：香港电影导演大全｜阶段划分为编辑分析</span><span class="page">02 / 18</span>
+  </section>
+
+  <section class="card" data-frame="03">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>第一次转折｜1982-1989</span></div>
+    <main class="copy"><span class="kicker">TV TO FILM</span><h2>他的电影起点，<br>居然是个严肃角色。</h2><p class="lead">电视练出节奏，《霹雳先锋》证明他不只会搞笑。</p></main>
+    <section class="visual-split">
+      <div class="poster-frame"><img src="assets/poster-pili-1988.jpg" alt="霹雳先锋公开条目海报"></div>
+      <div class="visual-copy"><span class="year">1988</span><h3>一部动作片，<br>让电影圈记住了这个配角。</h3><p>1982 年，他进入无线电视艺员训练班，毕业后主持《430穿梭机》。六年后，他凭《霹雳先锋》拿到第 25 届金马奖最佳男配角。</p><div class="fact-stack"><div><b>电视练出来的本事</b><span>反应快、动作利落，也知道什么时候该停一下。</span></div><div><b>电影圈看到的能力</b><span>除了搞笑，他也能演紧张、暴烈和受压的人物。</span></div></div></div>
+    </section>
+    <p class="wide-note rights">海报缩略图：豆瓣公开条目，仅作作品识别与评论｜电影事实：香港电影导演大全</p>
+    <span class="source">本页使用 1988 年对应作品海报，不用后期人物照代替早年形象</span><span class="page">03 / 18</span>
+  </section>
+
+  <section class="card" data-frame="04">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>第二次转折｜1990</span></div>
+    <main class="copy"><span class="kicker">THE BREAKOUT</span><h2>《赌圣》之后，<br>电影开始围着他转。</h2><p class="lead">它打破香港票房纪录，也让周星驰从配角变成核心卖点。</p></main>
+    <section class="visual-split">
+      <div class="poster-frame"><img src="assets/poster-dusheng-1990.jpg" alt="电影赌圣公开条目海报"></div>
+      <div class="visual-copy"><span class="year">1990</span><h3>一部《赌圣》，<br>改写了他的演员位置。</h3><p>香港电影导演大全记载，《赌圣》打破香港票房纪录。从这部片开始，周星驰成了观众买票的重要理由。</p><div class="fact-stack"><div><b>主角够普通</b><span>身份低、愿望具体，观众很容易站到他这一边。</span></div><div><b>节奏够快</b><span>台词、动作和误会一起加速，庄重的赌片规则被彻底打乱。</span></div><div><b>搭档接得住</b><span>吴孟达一收一放，让夸张表演始终有落点。</span></div></div></div>
+    </section>
+    <span class="source">海报缩略图：豆瓣公开条目，仅作作品识别与评论｜票房：香港电影导演大全</span><span class="page">04 / 18</span>
+  </section>
+
+  <section class="card" data-frame="05">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>1991-1992｜连续兑现</span></div>
+    <main class="copy"><span class="kicker">THE BOX-OFFICE RUN</span><h2>红一次可能靠运气，<br>连续三年就不是了。</h2><p class="lead">从《赌圣》到《审死官》，观众开始认“周星驰电影”这块招牌。</p></main>
+    <section class="record-strip">
+      <div class="poster-short"><img src="assets/poster-taoxue-1991.jpg" alt="电影逃学威龙公开条目海报"></div>
+      <div class="record-list">
+        <div class="record-line"><time>1991</time><strong>《逃学威龙》</strong><span>再度刷新香港票房纪录</span></div>
+        <div class="record-line"><time>1992</time><strong>《家有喜事》</strong><span>群像喜剧仍保持核心吸引力</span></div>
+        <div class="record-line"><time>1992</time><strong>《审死官》</strong><span>继续刷新香港票房纪录</span></div>
+      </div>
+    </section>
+    <section class="formula"><div><b>先让人认得</b><span>学生、店员，都是身边常见的小人物</span></div><div><b>再把节奏拉快</b><span>台词和动作不断改变局面</span></div><div><b>最后拆掉类型</b><span>赌片、校园片和古装片都能被重新组合</span></div></section>
+    <p class="wide-note rights">电影海报：豆瓣公开条目缩略图，仅用于作品识别与评论；不作海报版权主张。</p>
+    <span class="source">票房口径：香港电影导演大全｜不把不同年份票房做通胀比较</span><span class="page">05 / 18</span>
+  </section>
+
+  <section class="card" data-frame="06">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>谁改变了他的路线？</span></div>
+    <main class="copy"><span class="kicker">FOUR KINDS OF INFLUENCE</span><h2>四个人，<br>把他推向了不同方向。</h2><p class="lead">李小龙影响审美，李修贤给了机会。吴孟达托住表演，刘镇伟推动突破。</p></main>
+    <section class="people-grid">
+      <article class="person"><img src="assets/person-bruce-lee-1973.jpg" alt="李小龙公共领域照片"><div><b>李小龙</b><h3>功夫偶像</h3><p>周星驰公开谈过自己对李小龙的喜爱。后来拍《少林足球》和《功夫》，这份崇拜也进入了电影。</p></div></article>
+      <article class="person"><img src="assets/person-danny-lee-1984.jpg" alt="李修贤公共领域照片"><div><b>李修贤</b><h3>电影入口</h3><p>《霹雳先锋》的机会来自李修贤。这次合作让周星驰拿到关键角色，也拿到金马奖最佳男配角。</p></div></article>
+      <article class="person poster-person"><img src="assets/poster-duxia-1990.jpg" alt="赌侠海报代表吴孟达合作期"><div><b>吴孟达</b><h3>表演搭档</h3><p>两人从电视合作到电影。吴孟达的真实反应，让周星驰再夸张也有落点。图为合作作品《赌侠》。</p></div></article>
+      <article class="person poster-person"><img src="assets/poster-huihunye-1995.jpg" alt="回魂夜海报代表刘镇伟合作期"><div><b>刘镇伟</b><h3>突破与后劲</h3><p>《赌圣》带来票房突破，《大话西游》留下长期回声。图为两人另一部合作作品《回魂夜》。</p></div></article>
+    </section>
+    <p class="people-boundary note"><b>怎么理解“影响”：</b>这里看的是职业节点，不给私人关系排座次。</p>
+    <span class="source">李小龙、李修贤图：Wikimedia Commons（公有领域）｜作品海报：豆瓣公开条目</span><span class="page">06 / 18</span>
+  </section>
+
+  <section class="card" data-frame="07">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>1993-1995｜风格变深</span></div>
+    <main class="copy"><span class="kicker">LAUGHTER WITH A COST</span><h2>1993 年以后，<br>他的笑开始带一点疼。</h2><p class="lead">角色还在胡闹，却越来越要为身份、欲望和错过买单。</p></main>
+    <section class="poster-pair">
+      <article class="poster-item"><img src="assets/poster-tangbohu-1993.jpg" alt="唐伯虎点秋香公开条目海报"><div><h3>《唐伯虎点秋香》</h3><p>台词、误会和身份反差都快到极致，古装礼法被他拆成一套新的喜剧节奏。</p><b>台词开始变成共同语言</b></div></article>
+      <article class="poster-item"><img src="assets/poster-gcd007-1994.jpg" alt="国产凌凌漆公开条目海报"><div><h3>《国产凌凌漆》</h3><p>荒诞特工片里多了孤独、背叛和牺牲，也成为他走上导演路线的重要一步。</p><b>笑声开始带着人物代价</b></div></article>
+    </section>
+    <p class="wide-note note">同一阶段还有《九品芝麻官》《破坏之王》和《回魂夜》。《大话西游》则把笑声里的伤感留得更久。</p>
+    <span class="source">海报缩略图：豆瓣公开条目，仅作作品识别与评论｜阶段特征为编辑分析</span><span class="page">07 / 18</span>
+  </section>
+
+  <section class="card" data-frame="08">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>第三次转折｜1994-1999</span></div>
+    <main class="copy"><span class="kicker">TAKING CREATIVE CONTROL</span><h2>他不只演主角，<br>也开始决定整部电影。</h2><p class="lead">1994 年起，他逐步参与编剧和导演，创作主导权明显扩大。</p></main>
+    <section class="control">
+      <div class="control-photo"><img src="assets/poster-daneimita-1996.jpg" alt="大内密探零零发公开条目海报"></div>
+      <div class="control-steps">
+        <article class="control-step"><b>演</b><div><h3>演员还是入口</h3><p>身体节奏、对白停顿和小人物的自尊，仍然一眼就能认出来。</p></div></article>
+        <article class="control-step"><b>编</b><div><h3>笑料跟着人物走</h3><p>包袱不再是单独的段子，而是从人物选择里自然长出来。</p></div></article>
+        <article class="control-step"><b>导</b><div><h3>开始管整部片</h3><p>从《国产凌凌漆》开始，他逐步把角色、镜头和电影气质握在一起。</p></div></article>
+      </div>
+    </section>
+    <p class="wide-note note">《国产凌凌漆》打开导演路线，《大内密探零零发》继续向前。《食神》和《喜剧之王》又把失败与自尊放到故事中央。</p>
+    <span class="source">海报：豆瓣公开条目缩略图，仅作作品识别与评论｜职业节点：香港电影导演大全</span><span class="page">08 / 18</span>
+  </section>
+
+  <section class="card" data-frame="09">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>《大话西游》的长期回声</span></div>
+    <main class="copy"><span class="kicker">THE AFTERLIFE OF A FILM</span><h2>《大话西游》的影响，<br>是后来一点点长出来的。</h2><p class="lead">今天，两部电影的豆瓣评分人数都超过 130 万。</p></main>
+    <section class="poster-pair">
+      <article class="poster-item"><img src="assets/poster-moonbox-1995.jpg" alt="月光宝盒公开条目海报"><div><h3>《月光宝盒》</h3><p>它把西游人物拉回普通人：想逃、会后悔，也舍不得眼前的生活。</p><b>豆瓣 9.0 分｜138.1 万人评分</b></div></article>
+      <article class="poster-item"><img src="assets/poster-cinderella-1995.jpg" alt="大圣娶亲公开条目海报"><div><h3>《大圣娶亲》</h3><p>至尊宝最后接受新的身份，也接受有些生活再也留不住。</p><b>豆瓣 9.2 分｜172.6 万人评分</b></div></article>
+    </section>
+    <section class="rating-band"><div><b>2 部</b><span>上下部共同构成完整转折</span></div><div><b>1995</b><span>上映年份</span></div><div><b>2026-08-19</b><span>豆瓣数据核对日期，人数会继续变化</span></div></section>
+    <span class="source">海报与评分：豆瓣公开电影数据｜“长期回声”为编辑分析</span><span class="page">09 / 18</span>
+  </section>
+
+  <section class="card" data-frame="10">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>1996-1999｜失败者的尊严</span></div>
+    <main class="copy"><span class="kicker">THE EMOTIONAL CENTER</span><h2>这一次，输得很狼狈的人，<br>也有自己的尊严。</h2><p class="lead">《食神》和《喜剧之王》都在讲跌到底以后，怎么重新站起来。</p></main>
+    <section class="poster-pair">
+      <article class="poster-item"><img src="assets/poster-foodgod-1996.jpg" alt="食神公开条目海报"><div><h3>《食神》</h3><p>从权力顶端跌到底层，再重新理解手艺、关系和自尊。</p><b>商业类型里加入自我清算</b></div></article>
+      <article class="poster-item"><img src="assets/poster-kingofcomedy-1999.jpg" alt="喜剧之王公开条目海报"><div><h3>《喜剧之王》</h3><p>尹天仇的认真与屡败，把“演员”从职业变成一种自我证明。</p><b>豆瓣 8.8 分｜111.2 万人评分</b></div></article>
+    </section>
+    <p class="wide-note note">笑料没有变少，只是人物被嘲笑以后，仍然要守住自己相信的东西。</p>
+    <span class="source">海报与评分：豆瓣公开电影数据｜作品解读为编辑分析</span><span class="page">10 / 18</span>
+  </section>
+
+  <section class="card spotlight" data-frame="11">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>第四次转折｜2001</span></div>
+    <main class="copy"><span class="kicker">SHAOLIN SOCCER</span><h2>《少林足球》把大场面，<br>也变成了周星驰喜剧。</h2><p class="lead">动作、特效和笑料开始按同一套规则运转。</p></main>
+    <section class="spotlight-layout">
+      <img src="assets/poster-shaolin-2001.jpg" alt="少林足球公开条目海报">
+      <div class="spotlight-copy"><h3>表演与导演同时登顶</h3><p>香港电影导演大全记载，该片香港票房超过六千万港元，并打破本地片纪录。场面更大，故事核心仍是一群失败者组队翻身。</p><div class="award"><b>第 21 届香港电影金像奖</b><span>最佳电影<br>周星驰：最佳导演、最佳男主角</span></div><div class="award"><b>为什么是转折</b><span>他开始同时调动角色、动作和特效，整部电影的规模变了。</span></div></div>
+    </section>
+    <span class="source">海报：豆瓣公开条目｜票房：香港电影导演大全｜奖项：香港电影金像奖</span><span class="page">11 / 18</span>
+  </section>
+
+  <section class="card spotlight" data-frame="12">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>2004｜工业化高峰</span></div>
+    <main class="copy"><span class="kicker">KUNG FU HUSTLE</span><h2>到了《功夫》，<br>这个电影世界终于完整了。</h2><p class="lead">猪笼城寨和功夫高手先站住，漫画感与特效自然跟上。</p></main>
+    <section class="spotlight-layout">
+      <img src="assets/poster-kungfu-2004.jpg" alt="功夫公开条目海报">
+      <div class="spotlight-copy"><h3>先让世界可信，再让笑料发生</h3><p>猪笼城寨先像一个真实街区，里面的人也各有规矩。笑料于是从人物和空间里自己长出来。</p><div class="award"><b>香港电影金像奖</b><span>《功夫》获最佳电影；周星驰入围最佳导演和最佳男主角，但这两项没有获奖。</span></div><div class="award"><b>长期大众触达</b><span>截至 2026-08-19，豆瓣 8.9 分，136.1 万人评分。</span></div></div>
+    </section>
+    <span class="source">海报与评分：豆瓣｜奖项：第 24 届香港电影金像奖官方名单</span><span class="page">12 / 18</span>
+  </section>
+
+  <section class="card" data-frame="13">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>2008｜镜头位置开始变化</span></div>
+    <main class="copy"><span class="kicker">CJ7 AND THE TURN</span><h2>他的主演阶段，<br>停在了《长江7号》。</h2><p class="lead">科幻故事落在一对穷父子的日常里，镜头位置也开始变化。</p></main>
+    <section class="transition-layout">
+      <img src="assets/person-stephen-chow-2008.jpg" alt="2008年的周星驰授权照片">
+      <img src="assets/poster-cj7-2008.jpg" alt="长江七号公开条目海报">
+      <div class="transition-copy"><b>2008</b><h3>到 2026 年，这仍是他最近一次主演的真人电影。</h3><p>《长江7号》把特效放进穷父子的日常，没有继续追求更大的动作场面。</p><p>2013 年以后，他继续导演和编剧，主角则交给了新演员。</p></div>
+    </section>
+    <p class="wide-note rights">人物图：Kit Liew / Wikimedia Commons，CC BY 2.0｜海报：豆瓣公开条目缩略图</p>
+    <span class="source">“最近一次担纲主演的真人电影”截至 2026-08-19</span><span class="page">13 / 18</span>
+  </section>
+
+  <section class="card" data-frame="14">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>第五次转折｜2013-2019</span></div>
+    <main class="copy"><span class="kicker">THE DIRECTOR ERA</span><h2>他不再主演，<br>还是在拍那些小人物。</h2><p class="lead">换了演员，也换到更大的内地市场，熟悉的关注却没有消失。</p></main>
+    <section class="poster-trio">
+      <article class="trio-item"><img src="assets/poster-journey-2013.jpg" alt="西游降魔篇公开条目海报"><h3>《西游降魔篇》</h3><p>以导演、编剧身份组织新演员。</p><b>内地票房 12.44 亿元</b></article>
+      <article class="trio-item"><img src="assets/poster-mermaid-2016.jpg" alt="美人鱼公开条目海报"><h3>《美人鱼》</h3><p>环保、童话与爱情进入春节档喜剧。</p><b>33.9 亿元，刷新当时内地纪录</b></article>
+      <article class="trio-item"><img src="assets/poster-newking-2019.jpg" alt="新喜剧之王公开条目海报"><h3>《新喜剧之王》</h3><p>再次回到“无人看见的演员”。</p><b>导演阶段的自我回望</b></article>
+    </section>
+    <p class="wide-note note">从这里开始，观众看的不再是周星驰怎么演，而是新演员能不能撑起“周星驰电影”。</p>
+    <span class="source">海报：豆瓣公开条目｜票房：香港电影导演大全、清华大学哲学系文章</span><span class="page">14 / 18</span>
+  </section>
+
+  <section class="card" data-frame="15">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>公开关系｜证据到哪里，就写到哪里</span></div>
+    <main class="copy"><span class="kicker">PUBLIC, REPORTED, VERIFIED</span><h2>能确认的关系有限，<br>网络故事却很多。</h2><p class="lead">公开采访、司法材料和回顾报道，可信度不是一个等级。</p></main>
+    <section class="relationship-grid">
+      <article class="relationship"><img src="assets/person-athena-chu-2018.png" alt="朱茵授权照片"><div><b>朱茵</b><br><span>公开回忆 / 媒体对应</span><p>她公开回忆过一段旧关系，媒体普遍把对象对应为周星驰。具体时间和分手细节说法不一。</p></div></article>
+      <article class="relationship"><img src="assets/person-karen-mok-2009.jpg" alt="莫文蔚授权照片"><div><b>莫文蔚</b><br><span>公开采访可追溯</span><p>2002 年接受新浪采访时，她回应了周星驰此前承认恋情一事，也没有否认两人的关系。</p></div></article>
+      <article class="relationship text-only"><b>于文凤</b><br><span>司法材料与庭审报道</span><p>香港高院案件把两人写作前伴侣，并记录了投资合作争议。2020 年，法院判于文凤败诉。</p></article>
+      <article class="relationship text-only"><b>罗慧娟</b><br><span>回顾报道较多，强证据较少</span><p>相关报道很多，但精确起止、求婚对白和“影响某部电影”等细节，都缺少足够强的来源。</p></article>
+    </section>
+    <p class="romance-boundary"><b>最重要的一条：</b>能确认一段关系，不等于能把电影剧情倒推成真人故事。</p>
+    <span class="source">朱茵图：am730 / CC BY 3.0｜莫文蔚图：大杨 / CC BY 2.0｜文字来源见台账</span><span class="page">15 / 18</span>
+  </section>
+
+  <section class="card map" data-frame="16">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>25 部核心作品地图</span></div>
+    <main class="copy"><span class="kicker">WHERE TO START</span><h2>想补周星驰，<br>按这六段看最快。</h2><p class="lead">这 25 部能看见他每次换位置时，电影怎么跟着变。</p></main>
+    <section class="work-map">
+      <div class="map-row"><div class="map-label"><time>1988</time><b>电影入口</b></div><div class="titles"><span>霹雳先锋</span></div></div>
+      <div class="map-row"><div class="map-label"><time>1990-92</time><b>票房爆发</b></div><div class="titles"><span>赌圣</span><span>赌侠</span><span>整蛊专家</span><span>逃学威龙</span><span>鹿鼎记</span><span>家有喜事</span><span>审死官</span><span>武状元苏乞儿</span></div></div>
+      <div class="map-row"><div class="map-label"><time>1993-95</time><b>语言成熟</b></div><div class="titles"><span>唐伯虎点秋香</span><span>九品芝麻官</span><span>破坏之王</span><span>国产凌凌漆</span><span>月光宝盒</span><span>大圣娶亲</span><span>回魂夜</span></div></div>
+      <div class="map-row"><div class="map-label"><time>1996-99</time><b>创作主导</b></div><div class="titles"><span>大内密探零零发</span><span>食神</span><span>喜剧之王</span></div></div>
+      <div class="map-row"><div class="map-label"><time>2001-08</time><b>工业高峰</b></div><div class="titles"><span>少林足球</span><span>功夫</span><span>长江7号</span></div></div>
+      <div class="map-row"><div class="map-label"><time>2013-19</time><b>导演阶段</b></div><div class="titles"><span>西游降魔篇</span><span>美人鱼</span><span>新喜剧之王</span></div></div>
+    </section>
+    <p class="map-note">他的完整片目更长。这 25 部负责串起职业转折、风格变化和长期大众记忆。</p>
+    <span class="source">片目核对：香港电影导演大全、豆瓣公开电影资料｜纯纯AI 原创制图</span><span class="page">16 / 18</span>
+  </section>
+
+  <section class="card" data-frame="17">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>今天，哪几部最受欢迎？</span></div>
+    <main class="copy"><span class="kicker">ONE METRIC AT A TIME</span><h2>按评分人数，<br>这 5 部参与度最高。</h2><p class="lead">排名只看豆瓣评分人数，分数单独列出，不混成一个总分。</p></main>
+    <div class="metric-note"><span>豆瓣评分人数｜四舍五入到 0.1 万</span><span>核对：2026-08-19</span></div>
+    <section class="bars">
+      <div class="pop-row"><strong>大圣娶亲<small>9.2 分</small></strong><span class="bar-track"><i style="width:100%"></i></span><b>172.6 万</b></div>
+      <div class="pop-row"><strong>月光宝盒<small>9.0 分</small></strong><span class="bar-track"><i style="width:80%"></i></span><b>138.1 万</b></div>
+      <div class="pop-row"><strong>功夫<small>8.9 分</small></strong><span class="bar-track"><i style="width:79%"></i></span><b>136.1 万</b></div>
+      <div class="pop-row"><strong>唐伯虎点秋香<small>8.8 分</small></strong><span class="bar-track"><i style="width:72%"></i></span><b>124.1 万</b></div>
+      <div class="pop-row"><strong>喜剧之王<small>8.8 分</small></strong><span class="bar-track"><i style="width:64%"></i></span><b>111.2 万</b></div>
+    </section>
+    <p class="pop-boundary"><b class="red">这份榜覆盖本稿核对的 10 部核心作品。</b>它看的是豆瓣评分参与，不代表历史票房、全网播放量或全部观众的选择。</p>
+    <span class="source">来源：豆瓣公开电影数据｜评分人数会持续变化</span><span class="page">17 / 18</span>
+  </section>
+
+  <section class="card own" data-frame="18">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>他自己最满意哪部？</span></div>
+    <main class="copy"><span class="kicker">WHAT HE ACTUALLY SAID</span><h2>他点名过《食神》，<br>也点名过《少林足球》。</h2><p class="lead">但原话谈的是题材，不是一份生涯总榜。</p></main>
+    <section class="quotes">
+      <blockquote><b>《食神》</b><p>“我觉得《食神》很不错，它的题材非常好，很有共通性。”</p><cite>问：除了《少林足球》外最满意的是哪一部？</cite></blockquote>
+      <blockquote><b>《少林足球》</b><p>“《少林足球》是我一直以来觉得最满意的题材。”</p><cite>同一组 2002 年采访整理</cite></blockquote>
+    </section>
+    <section class="boundary-box"><b>这些原话怎么理解</b><p>“最满意的题材”和“生涯最满意成片”不是一回事。几个月后，他还反问：“大奖和票房可以说明所有问题吗？”</p></section>
+    <p class="closing">与其硬排第一，<br>不如看他怎样一步步拿回创作主导权。</p>
+    <span class="source">来源：新浪娱乐 2002-06-12、2002-08-26 采访</span><span class="page">18 / 18</span>
+  </section>
+
+  <script>
+    const frame = new URLSearchParams(location.search).get("frame") || "01";
+    document.querySelectorAll(".card").forEach((card) => {
+      card.hidden = card.dataset.frame !== frame;
+    });
+  </script>
+</body>
+</html>

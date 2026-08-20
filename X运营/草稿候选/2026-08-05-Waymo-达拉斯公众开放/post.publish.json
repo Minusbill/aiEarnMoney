@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T01:19:23+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-Waymo-达拉斯公众开放/post.md",
+    "sha256": "c7a27ac2540a4aa1320b5c854399259014ed0498bbde00fa4c7f4fec892acb97"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Waymo 达拉斯向公众开放",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "fc7dc104e1dfd811d5346f1a6a59edc2124c5b2e473b2e6923c4fcf83453ea11",
+    "body_start_sentinel": "Waymo 把达拉斯从“候补名单”开到了“谁都能叫”。",
+    "body_end_sentinel": "但别把城市开放理解成全场景已通关：Love Field 机场和高速路段还在全无人测试。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.936Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2087339660100223077",
+  "body_text": "提高发射频率，卡住的不只是一枚火箭。\n\n据日经报道，H3 火箭近期成功发射后，三菱电机正为提高大型卫星产出做准备。报道把背景放在日本希望提升发射频率的下一阶段。\n\n具体产量、时间表和订单都还没有公开。这不是一款新卫星发布，但卫星能不能持续造出来，决定了更频繁的发射能否变成持续的在轨能力。",
+  "verifiedAt": "2026-08-12T00:45:59.653Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

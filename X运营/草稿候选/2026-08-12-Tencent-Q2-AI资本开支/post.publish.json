@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T18:28:50+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Tencent-Q2-AI资本开支/post.md",
+    "sha256": "8f00da6bddb3ff58c0627608262a7e204a933d06efe4b671d3d4f18c4430a0f0"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "腾讯 Q2：AI 投入先反映在现金流里",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "1aa722c7d7fc07d89c44439a96322bbf90d80d101924f0eaf2ee0927afd928ed",
+    "body_start_sentinel": "腾讯 Q2 的 AI 投入，先反映在现金流里。",
+    "body_end_sentinel": "https://x.com/NBDPress/status/2087472041012396329",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "quoted_post_url": "https://x.com/Reuters/status/2087476777992032456",
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-12T10:38:29.938Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

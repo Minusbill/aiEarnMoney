@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.3",
+  "id": "zhangxue-story-documentary-v6",
+  "scope": "internal_candidate_only",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 142.8,
+  "timingAuthority": "已重新生成的 V6 临时五段 TTS 实测时长、三段原声资料时长和片头封面停留；不替代正式母版时轴。",
+  "beats": [
+    {"id": "v6-cover", "startSec": 0, "endSec": 2.1, "mode": "editorial_cover", "asset": "assets/cover-video-1920x1080.png"},
+    {"id": "v6-2006-original-voice", "startSec": 2.1, "endSec": 6.2, "mode": "source_audio_only", "text": "2006 年采访原话：我就想进摩托车队"},
+    {"id": "v6-early-years", "startSec": 6.7, "endSec": 27.604, "mode": "temporary_tts", "audio": "audio/pilot/v6-voice-a.mp3"},
+    {"id": "v6-skill-route", "startSec": 28.067, "endSec": 49.211, "mode": "temporary_tts", "audio": "audio/pilot/v6-voice-b.mp3"},
+    {"id": "v6-kove", "startSec": 49.7, "endSec": 68.54, "mode": "temporary_tts", "audio": "audio/pilot/v6-voice-c.mp3"},
+    {"id": "v6-zxmoto", "startSec": 69.033, "endSec": 87.633, "mode": "temporary_tts", "audio": "audio/pilot/v6-voice-d.mp3"},
+    {"id": "v6-worldssp-setup", "startSec": 88.133, "endSec": 112.205, "mode": "temporary_tts", "audio": "audio/pilot/v6-voice-e.mp3"},
+    {"id": "v6-worldssp-race2-original", "startSec": 112.7, "endSec": 125.9, "mode": "source_audio_only", "text": "WorldSBK Race 2 官方精华原声"},
+    {"id": "v6-worldssp-celebration-original", "startSec": 126.4, "endSec": 136.6, "mode": "source_audio_only", "text": "WorldSBK 官方庆祝原声"},
+    {"id": "v6-2006-closing-theme", "startSec": 137.1, "endSec": 142.8, "mode": "source_audio_only", "text": "2006 节目片尾配乐 / 收束文字：有梦想就去追；不得归为张雪本人语录"}
+  ]
+}

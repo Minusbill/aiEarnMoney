@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "narration.txt",
+  "sourceScript": "script.md",
+  "sourceDerivation": "narration-from-script@1",
+  "audioFile": "auditions-final/narration-fast-continuous.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": 4,
+  "audioSampleRate": 24000,
+  "performance": {
+    "delivery": "整条使用同一成年女性中文讲解声纹，声音统一、清楚、有力量。整体语速偏快，短句之间有连续推进感，逗号轻停，句号短停，不拖腔，不突然变慢，不使用新闻播音腔。开场迅速建立冲突，人物经历保持向前，2023 年稍微收住但不降速，DeepSeek 时刻抬高，结尾坚定并在“只是开始”前留下余韵。不要添加原稿没有的嗯、啊、呃等口头填充词。",
+    "emphasisPhrases": [
+      "5930 亿美元",
+      "登顶",
+      "R1",
+      "做研究，做探索",
+      "首先是敢",
+      "AI 的 Sputnik moment",
+      "DeepSeek 时刻",
+      "中国 AI 的崛起",
+      "只是开始"
+    ],
+    "pausePolicy": "整体保持偏快而稳定的口播速度；逗号只留短气口，句号自然短停；年份和关键判断后轻停；“做研究，做探索”“首先是敢”“DeepSeek 时刻”前后各留半拍；“只是开始”前留一拍，最后一句不拖长。",
+    "pitchRatio": 0,
+    "contextTexts": [
+      "整条使用同一成年女性中文讲解声纹，声音统一、清楚、有力量。整体语速偏快，短句之间有连续推进感，逗号轻停，句号短停，不拖腔，不突然变慢，不使用新闻播音腔。开场迅速建立冲突，人物经历保持向前，2023 年稍微收住但不降速，DeepSeek 时刻抬高，结尾坚定并在“只是开始”前留下余韵。不要添加原稿没有的嗯、啊、呃等口头填充词。",
+      "需要自然强调的词语：5930 亿美元、登顶、R1、做研究，做探索、首先是敢、AI 的 Sputnik moment、DeepSeek 时刻、中国 AI 的崛起、只是开始。",
+      "停顿策略：整体保持偏快而稳定的口播速度；逗号只留短气口，句号自然短停；年份和关键判断后轻停；“做研究，做探索”“首先是敢”“DeepSeek 时刻”前后各留半拍；“只是开始”前留一拍，最后一句不拖长。"
+    ],
+    "sectionId": ""
+  },
+  "status": "generated_unreviewed",
+  "sourceTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "a8310e007c98ca9ef4921253cc7fca3bfd2624414bea8477bc8b760bf0761be0",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "79279e214fe126f4aee1280a5bb2d37f83e7fa9f0fb2b703034b2df90a5c3691"
+  },
+  "measured": {
+    "durationSec": 170.712,
+    "sha256": "7f9ea3a5cd6cb7c3f7a4b86935b7330f5a5ed92cda760a5198df4a93998faa29",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-20T02:43:05.077Z",
+  "ttsChars": 1140,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
+    "reconstructedTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 1140,
+      "sourceSegmentSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
+      "requestChars": 1140,
+      "requestText": "2025 年 1 月 27 日，英伟达单日市值蒸发 5930 亿美元，创下华尔街纪录。\n\n震源是一家杭州公司：它的 App 刚在美国苹果应用商店登顶，下载量超过 ChatGPT。\n\n一周前，这家公司刚发布推理模型 R1。很多人第一次听到梁文锋，就是这一周。\n\n做出 DeepSeek 的人，是谁？\n\n1985 年，梁文锋出生在广东湛江，父亲是小学老师。四十年后，这个名字上了华尔街的头条。\n\n十七岁进入浙江大学，研究机器视觉，2010 年硕士毕业。毕业后，他进入股票量化交易。没有金融履历，就从数据、模型和程序一点点试。\n\n2015 年，梁文锋和浙大校友共同创立幻方量化。此后几年，量化策略几乎全部换成 AI 模型，算力从一张卡走到万卡规模。\n\n2019 年，幻方 AI 成立，萤火集群随后投入运行。别人看它是一家量化基金。它内部却藏着一支 AI 团队、一套训练系统、一座计算集群。\n\n2023 年，梁文锋决定再往前走一步。7 月，团队独立成立深度求索，幻方是出资方之一。\n\n新公司没有先做容易变现的应用。目标很直接：“做研究，做探索。”\n\n梁文锋说，创新首先是一个信念问题：“为什么硅谷那么有创新精神？首先是敢。”\n\n量化本可以让他继续闷声赚钱。他把这张券，押在了研究上。\n\n他定方向、找人、调资源，把难题交给一支年轻的本土团队。梁文锋说，做出 V2 的团队没有海外归国成员，都是应届生、没毕业的博士，还有工作才几年的年轻人。\n\n他招人只看热爱和好奇心。一个想法出现，有人愿意做就先聚起来；显示出潜力，公司再集中算力和人员。\n\n论文、代码和模型权重，他全部公开。别人把代码当护城河。他选择拆掉护城河，把地基亮给所有人。\n\n2024 年，V2、V3 相继发布。\n\n2025 年 1 月 20 日，R1 发布。硅谷投资人 Marc Andreessen 把这一刻比作“AI 的 Sputnik moment”。\n\n人们把这一周叫作：DeepSeek 时刻。\n\n从一张卡，到万卡集群，再到这一刻。\n\n2025 年 9 月，R1 的训练方法论文登上《Nature》，进入正式同行讨论。\n\n2026 年 4 月，V4 发布。Artificial Analysis 的综合智能榜把它排进全球第 10，Vals AI 的代码榜排开源第 1。离最顶尖的模型，已经很近了。\n\n同年，DeepSeek 完成首轮外部融资，媒体称投后估值约 4500 亿元人民币；第二轮仍在推进，寻求接近 5000 亿元。\n\n梁文锋在 2024 年的采访里说：“中国 AI 不可能永远处在跟随的位置。”\n\n今天，DeepSeek 让世界看到了中国 AI 的崛起，和更多可能性。\n\n而 DeepSeek 时刻，只是开始。",
+      "requestTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
+      "ttsChars": 1140,
+      "sectionId": "",
+      "speedRatio": 4
+    }
+  ]
+}

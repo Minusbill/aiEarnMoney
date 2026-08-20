@@ -1,0 +1,16 @@
+{
+  "platform": "x",
+  "content_kind": "quote-post",
+  "mode": "draft",
+  "account": "@memegoai",
+  "title": "波兰救援人员引导鲸鱼返回深水",
+  "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-波兰救援人员引导鲸鱼返回深水/post.md",
+  "source_urls": [
+    "https://x.com/Reuters/status/2086897874122502417"
+  ],
+  "body_start_sentinel": "一头鲸鱼在波兰米兹德罗耶附近的浅水区遇险。",
+  "body_end_sentinel": "来源：https://x.com/Reuters/status/2086897874122502417",
+  "media": [],
+  "publish_gate": "DRAFT_REVIEW_REQUIRED",
+  "reason": "低风险具名媒体现场视频，但北京时间 00:00-06:00 不具备必须立即发布的时效性；留待白天复检。"
+}

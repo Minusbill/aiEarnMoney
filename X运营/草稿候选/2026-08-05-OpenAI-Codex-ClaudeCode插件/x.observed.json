@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "OpenAI 官方仓库刚更新了一个 Claude Code 插件：可以在 Claude Code 里调用 Codex 做代码审查，或把任务委托到后台。\n\nhttps://github.com/openai/codex-plugin-cc\n\nREADME 写明了前置条件：ChatGPT 订阅或 OpenAI API Key、Node.js 18.18+，用量会计入 Codex 限额。插件命令和流程我还没实际跑过，先把它看成一个新的工作流入口。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

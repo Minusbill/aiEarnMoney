@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.3",
+  "title": "张雪人物片开场代表段",
+  "audioFile": "audio/pilot/current-script-opening-xiaohe2.mp3",
+  "audioBoundary": "仅使用当前逐字稿前三句的临时旁白承载代表段，不构成正式选声、正式旁白或盲听候选。旁白实测 16.464 秒；时间线止于 16.273 秒，未使用末尾 0.191 秒无声尾部。",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "captionMapFile": "production-docs/pilot/captions.json",
+  "captionBoundary": "本代表段的后两句显示为烧录字幕。开场问句已由封面主标题承载，不再重复叠一行字幕。caption 保留审核原文与句末标点；captionLines 只为画面按词组分为至多两行，并且只移除每句最后一个句末标点。采访与赛事源片自带文字均声明为禁区，渲染器在烧录前检查本片字幕边界不得相交。",
+  "transition": { "type": "cut", "durationSec": 0 },
+  "beats": [
+    {
+      "id": "pilot-cover-question",
+      "startSec": 0,
+      "endSec": 4.173,
+      "sourceStatus": "用户确认的 V3 标题概念封面；标题与概念画面已合成为首帧，不承载张雪、820RR 或赛事事实",
+      "visual": {
+        "kind": "image",
+        "src": "assets/cover-video-1920x1080.png",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pilot-2006-interview",
+      "startSec": 4.173,
+      "endSec": 8.273,
+      "caption": "2006 年，张雪只想争取一次进入车队的机会。",
+      "captionLines": ["2006 年，张雪只想", "争取一次进入车队的机会"],
+      "captionTheme": "dark",
+      "captionStyle": "outline",
+      "captionTop": 520,
+      "captionCenterX": 1600,
+      "captionPointSize": 48,
+      "sourceStatus": "湖南卫视 2006 年采访公开页的必要短派生；源片保留可读字幕与左侧说明区。本片字幕放在右侧原有黑边的中下部，避开源片文字禁区。",
+      "sourceTextExclusionZones": [
+        {
+          "x": 0,
+          "y": 0.14,
+          "width": 0.24,
+          "height": 0.28,
+          "reason": "左侧年份、姓名与地点信息；不得被本片字幕覆盖。"
+        },
+        {
+          "x": 0.28,
+          "y": 0.1,
+          "width": 0.46,
+          "height": 0.19,
+          "reason": "采访片内顶部标题；不得被本片字幕覆盖。"
+        },
+        {
+          "x": 0.72,
+          "y": 0.2,
+          "width": 0.28,
+          "height": 0.18,
+          "reason": "右上采访目标与来源说明；不得被本片字幕覆盖。"
+        },
+        {
+          "x": 0,
+          "y": 0.66,
+          "width": 1,
+          "height": 0.34,
+          "reason": "原采访字幕与片内信息位；不得放置本片字幕或下三分之一。"
+        }
+      ],
+      "visual": {
+        "kind": "video",
+        "src": "assets/safe/interview-2006-29.3-33.4-landscape.mp4",
+        "fit": "contain",
+        "sourceStartSec": 0
+      }
+    },
+    {
+      "id": "pilot-2026-worldssp",
+      "startSec": 8.273,
+      "endSec": 16.273,
+      "caption": "二十年后，法国车手德比斯驾驶 ZXMOTO 820RR，在 WorldSSP 葡萄牙站连赢两场。",
+      "captionLines": ["二十年后，法国车手德比斯驾驶 ", "ZXMOTO 820RR，在 WorldSSP 葡萄牙站连赢两场"],
+      "captionTheme": "dark",
+      "captionStyle": "outline",
+      "captionTop": 130,
+      "captionCenterX": 1245,
+      "captionPointSize": 50,
+      "sourceStatus": "公开 WorldSSP Race 2 赛事左锚定 16:9 短派生；纵向不裁，保留原始 Race 2、左侧实时排名和底部中文字幕。本片字幕在右上方按两行显示，不加黑色信息栏，并避开左侧排名和底部源字幕；末帧已在同文件内稳定停留。",
+      "sourceTextExclusionZones": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0.28,
+          "height": 0.8,
+          "reason": "左侧实时排名与 Race 2 转播信息；不得被本片字幕覆盖。"
+        },
+        {
+          "x": 0,
+          "y": 0.66,
+          "width": 1,
+          "height": 0.34,
+          "reason": "转播字幕与赛道图文信息区；不得放置本片字幕或下三分之一。"
+        }
+      ],
+      "visual": {
+        "kind": "video",
+        "src": "assets/safe/worldssp-race2-8.0-15.4-left-anchor-safe-hold.mp4",
+        "fit": "contain",
+        "sourceStartSec": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.3",
+  "verdict": "passed",
+  "humanReviewed": true,
+  "reviewer": "用户",
+  "reviewedAt": "2026-08-17T21:01:47+08:00",
+  "video": "final/pilot-v7/pilot.mp4",
+  "qaFile": "final/pilot-v7/qa.json",
+  "videoSha256": "8fa22f43fbae8966ed24321f3e651a3520bdcd68ab41a4b820e85ce650496a18",
+  "visualFlashReview": {
+    "reportFile": "final/pilot-v7/visual-flash-scan.json",
+    "reportSha256": "234949758512c2db52d663fc97bb7626df64351a8bed3827c91aaec15edb6fa1",
+    "videoSha256": "8fa22f43fbae8966ed24321f3e651a3520bdcd68ab41a4b820e85ce650496a18",
+    "sustainedChanges": [],
+    "sustainedChangeTemplate": {
+      "startFrame": 0,
+      "endFrame": 0,
+      "midpointFrame": 0,
+      "status": "pending",
+      "narrativeReason": "",
+      "handoffMechanism": "",
+      "reviewer": "",
+      "reviewedAt": ""
+    }
+  },
+  "checks": {
+    "hook_question_plus_visible_object": { "status": "pass", "timecode": "00:00-00:04", "note": "用户确认开场真实首页 Hero、中心令牌与模型环绕完整可见，字幕未遮挡核心对象。" },
+    "at_least_two_non_entrance_state_changes": { "status": "pass", "timecode": "00:04、00:08、00:13", "note": "用户确认 Hero 到任务卡、任务卡到模型生态、模型生态到成本底座均完成可读的状态变化。" },
+    "one_main_motion_per_shot": { "status": "pass", "timecode": "00:00-00:18", "note": "用户确认各段维持一个主运动，没有同时堆叠多个抢读动作。" },
+    "readable_type_and_no_english_midword_break": { "status": "pass", "timecode": "00:00-00:18", "note": "用户确认字幕、任务卡与供应商英文标识均可读，无裁字。" },
+    "human_voice_not_obvious_reading": { "status": "pass", "timecode": "00:00-00:18", "note": "用户确认小何 2.0、speedRatio -5 的代表段口播通过。" },
+    "evidence_sourced_in_pilot": { "status": "pass", "timecode": "00:00-00:18", "note": "用户确认首页 Hero、供应商标识与编辑解释的事实边界符合当前方案。" }
+  },
+  "supersedes": {
+    "video": "final/pilot/pilot.mp4",
+    "videoSha256": "02e28220df74e3622cf599253fdb5f9f3b7835688333436e1571e2be7e61ee72",
+    "reason": "旧候选围绕产品海报、Key 与 Token 汇聚，不是当前产品定义和脚本的证据。"
+  }
+}

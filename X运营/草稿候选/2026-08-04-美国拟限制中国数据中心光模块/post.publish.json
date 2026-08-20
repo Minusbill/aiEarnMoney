@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T21:26:22+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-美国拟限制中国数据中心光模块/post.md",
+    "sha256": "a7e19ffe1791fb9211190734a943da3cfc43576c4cc79cd73477ce57c59593cd"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "美国拟限制中国数据中心光模块",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "9819ae905a295935f3788196885f4e138f7ba85f5bc70e579012295d6bc8575a",
+    "body_start_sentinel": "美国 AI 数据中心，可能先少掉一条“中国光模块”供应线。⚙️",
+    "body_end_sentinel": "这是拟议规则，型号、豁免和落地时间都还没公开。AI 供应链的瓶颈，不一定总在 GPU。",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "美国拟限制中国光模块的供应链关系图，SuperToken 原创制图",
+        "source": "images/optical-transceiver-supply-chain.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-美国拟限制中国数据中心光模块/images/optical-transceiver-supply-chain.png",
+        "exists": true,
+        "sha256": "62c9d2f2ee7f36160e7bffb41367355b2a0c034016b8333f9ad043e26471028e"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json exists but body_text is missing"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:55.618Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

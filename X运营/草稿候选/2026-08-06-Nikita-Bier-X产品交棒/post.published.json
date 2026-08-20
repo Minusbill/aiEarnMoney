@@ -1,0 +1,20 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085197843942519223",
+  "verifiedAt": "2026-08-06T02:58:59.342Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "account": "@memegoai",
+  "quotedPostUrl": "https://x.com/nikitabier/status/2085105586966827343",
+  "quotedNativeMediaCount": 1,
+  "metricsAtVerification": {
+    "views": 11,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0
+  },
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v8r3_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v8r3-worldssp",
+    "delivery": "赛果准确，情绪随两场胜利上扬，但不喊口号。最后一段让车手、车队和 820RR 的角色自然落位，再回扣开场。",
+    "emphasisPhrases": [
+      "WorldSSP",
+      "Race 1",
+      "Race 2",
+      "中国摩托车厂商",
+      "二十年前最想去的地方"
+    ],
+    "pausePolicy": "日期、车手、车队和赛果逐句说清；末两句稍慢，给冲线原声留下空间。",
+    "contextTexts": [
+      "赛果准确，情绪随两场胜利上扬，但不喊口号。最后一段让车手、车队和 820RR 的角色自然落位，再回扣开场。",
+      "需要自然强调的词语：WorldSSP、Race 1、Race 2、中国摩托车厂商、二十年前最想去的地方。",
+      "停顿策略：日期、车手、车队和赛果逐句说清；末两句稍慢，给冲线原声留下空间。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v8r3-voice-e.txt",
+  "sourceTextSha256": "ddfb7b248140f922f30d56aea8e5f923fa49568756ef06e29a0ef1e68f8a9a59",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "0d62de7bd97b34fe6668aab0c0c86c7fab0bdc3cbb72e4ad92a5a44d0e928128",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v8r3-voice-e.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "f61495ea5a88a65e74f4aa22cd5122c54393d4329e4fa481dc0ae7e889ce1e57"
+  },
+  "measured": {
+    "durationSec": 33.384,
+    "sha256": "3cace078e345cb3530a7e56a1a0b100b54fb0a8afab1769376b976f4aab0e1d2",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T18:02:32.574Z",
+  "ttsChars": 218,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "ddfb7b248140f922f30d56aea8e5f923fa49568756ef06e29a0ef1e68f8a9a59",
+    "reconstructedTextSha256": "ddfb7b248140f922f30d56aea8e5f923fa49568756ef06e29a0ef1e68f8a9a59",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 218,
+      "sourceSegmentSha256": "ddfb7b248140f922f30d56aea8e5f923fa49568756ef06e29a0ef1e68f8a9a59",
+      "requestChars": 218,
+      "requestText": "不到两年，820RR 真正到了 WorldSSP。2026 年 3 月 28 日，法国车手瓦伦丁·德比斯驾驶它，为 ZXMOTO Factory Evan Bros Racing 拿下葡萄牙站 Race 1。第二天，德比斯、820RR 和 Evan Bros 又拿下 Race 2。中国摩博会赛后把第一场称为中国摩托车厂商在 WorldSSP 的首胜。两场比赛里，车手在骑，车队在参赛，张雪做的那台车，终于站到了他二十年前最想去的地方。",
+      "requestTextSha256": "ddfb7b248140f922f30d56aea8e5f923fa49568756ef06e29a0ef1e68f8a9a59",
+      "ttsChars": 218,
+      "sectionId": "zhangxue-v8r3-worldssp"
+    }
+  ]
+}

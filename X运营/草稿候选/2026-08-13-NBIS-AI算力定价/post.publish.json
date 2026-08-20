@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T01:13:59+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-NBIS-AI算力定价/post.md",
+    "sha256": "5975e68f97e0111462a81dfb0ee2fa4c680983515e675903212755faf0726a0c"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "NBIS：AI算力按“紧急程度”分层定价",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "2c17d60f33c3f5ecac16b48a953c413182f2c868582ffcb5060ddae28304f597",
+    "body_start_sentinel": "AI 算力真正稀缺的，反而是“现在就能上线”的容量。",
+    "body_end_sentinel": "信息截止：2026 年 8 月 13 日。",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "NBIS ACV 定价梯度",
+        "source": "../../../output/nbis-q2-2026/nbis-acv-card-cn.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/output/nbis-q2-2026/nbis-acv-card-cn.png",
+        "exists": true,
+        "sha256": "f09a9adb4118029b1c56bae696ad61d2c224eeec0cc21c50f71d84832a31348a"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

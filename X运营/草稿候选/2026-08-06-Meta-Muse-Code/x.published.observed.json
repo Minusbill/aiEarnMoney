@@ -1,0 +1,25 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "public_url": "https://x.com/memegoai/status/2085127613614534929",
+  "published_at": "2026-08-05T22:15:37.000Z",
+  "body_text": "Meta 发布了 Muse Code beta：一个在终端里处理长任务的软件工程 Agent，官方描述是能规划、实现并验证大型仓库的多文件改动。\n\n同一轮，Muse Spark 1.2 进入 Muse Code 和 Meta Model API，并扩大“全球可用”范围。\n\n这更像是在把“会写一段代码”推向“接住一整个工程任务”。但我还没安装或调用过；官方没有在这组帖子里给出价格、额度、完整地区表或仓库权限边界，先别把 beta 宣传当成生产环境结论。\n\n来源：https://t.co/c87fulfzK9",
+  "observed_body_text": "Meta 发布了 Muse Code beta：一个在终端里处理长任务的软件工程 Agent，官方描述是能规划、实现并验证大型仓库的多文件改动。\n\n同一轮，Muse Spark 1.2 进入 Muse Code 和 Meta Model API，并扩大“全球可用”范围。\n\n这更像是在把“会写一段代码”推向“接住一整个工程任务”。但我还没安装或调用过；官方没有在这组帖子里给出价格、额度、完整地区表或仓库权限边界，先别把 beta 宣传当成生产环境结论。\n\n来源：https://t.co/c87fulfzK9",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "published",
+  "publish_gate": "PASS",
+  "public_verification": {
+    "account": "@memegoai",
+    "metrics": {"views": 32, "likes": 0, "replies": 0, "reposts": 0, "bookmarks": null, "follows": null},
+    "captured_at": "2026-08-05T22:19:14.300Z",
+    "provider": "apidance-twitter-posts",
+    "endpoint": "UserTweets",
+    "note": "发布约 4 分钟后的初始观测；未到 1 小时。"
+  }
+}

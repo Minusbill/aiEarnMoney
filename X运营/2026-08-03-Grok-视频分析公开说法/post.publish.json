@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T23:58:18+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-Grok-视频分析公开说法/post.md",
+    "sha256": "c9ea87371216b01e938ffb78038d0bbca1d1d3697bd4928d9684ad7f294d654c"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Grok 视频分析公开说法：纯纯AI X帖",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "2d7d68c6fcdbf6f6fe911a8eb8b11df9602f721750f526347059694704bbeef7",
+    "body_start_sentinel": "以后看长视频，可能不用先截几十张图了。",
+    "body_end_sentinel": "聊天机器人，现在也想看视频了。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

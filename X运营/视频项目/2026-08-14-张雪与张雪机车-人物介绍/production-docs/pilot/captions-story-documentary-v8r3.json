@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v8r3_story_documentary_pilot",
+  "authoritativeText": "production-docs/pilot/narration-v8r3-voice-*.txt",
+  "timingAuthority": "production-docs/pilot/timeline-story-documentary-v8r3.json",
+  "policy": "只在临时旁白段显示本片白色字幕；2006、达喀尔、WorldSBK 与片尾原声资料不叠本片字幕。显示层最多两行，保持在照片下方安全带。",
+  "segments": [
+    {"startSec": 8.6, "endSec": 12.9, "displayLines": ["张雪那年的愿望很直接", "进车队，拿一次真正的比赛机会"]},
+    {"startSec": 12.9, "endSec": 16.8, "displayLines": ["为了靠近它，他在修车行里干活", "江边的沙洲练车"]},
+    {"startSec": 16.8, "endSec": 21.0, "displayLines": ["十六岁修车，十七岁开车行"]},
+    {"startSec": 21.0, "endSec": 25.333, "displayLines": ["那时候，他所能做的", "就是把一辆辆摩托车弄明白"]},
+    {"startSec": 25.333, "endSec": 29.8, "displayLines": ["后来进了职业车队，他不只在车上", "也站到车旁"]},
+    {"startSec": 29.8, "endSec": 33.9, "displayLines": ["做特技车手，也做机械师"]},
+    {"startSec": 33.9, "endSec": 37.8, "displayLines": ["去了浙江的摩托车工厂", "又到重庆造车"]},
+    {"startSec": 37.8, "endSec": 40.2, "displayLines": ["想上赛场，光会骑还不够"]},
+    {"startSec": 40.2, "endSec": 42.633, "displayLines": ["一辆车得先被做出来", "才有机会跑到发车线"]},
+    {"startSec": 42.633, "endSec": 47.2, "displayLines": ["2017 年，他和合伙人共同创立凯越机车"]},
+    {"startSec": 47.2, "endSec": 52.4, "displayLines": ["六年后，凯越第一次参加达喀尔", "三辆赛车全部抵达终点"]},
+    {"startSec": 52.4, "endSec": 57.833, "displayLines": ["能把车送过沙漠", "才算把它真正带进了一场比赛"]},
+    {"startSec": 57.833, "endSec": 62.1, "displayLines": ["达喀尔之后，张雪又把目标", "放到铺装赛道"]},
+    {"startSec": 62.1, "endSec": 67.5, "displayLines": ["2024 年 4 月，他在重庆成立张雪机车", "品牌叫 ZXMOTO"]},
+    {"startSec": 67.5, "endSec": 71.1, "displayLines": ["820RR 是一台三缸运动型摩托车"]},
+    {"startSec": 71.1, "endSec": 76.233, "displayLines": ["年轻时想进车队，如今", "他要把自己做的车送进车队"]},
+    {"startSec": 76.233, "endSec": 80.3, "displayLines": ["不到两年，820RR 真正到了 WorldSSP"]},
+    {"startSec": 80.3, "endSec": 87.1, "displayLines": ["2026 年 3 月 28 日，瓦伦丁·德比斯驾驶它", "为 Evan Bros 拿下葡萄牙站 Race 1"]},
+    {"startSec": 87.1, "endSec": 93.6, "displayLines": ["第二天，德比斯、820RR 和 Evan Bros", "又拿下 Race 2"]},
+    {"startSec": 93.6, "endSec": 100.4, "displayLines": ["中国摩博会赛后把第一场称为", "中国摩托车厂商在 WorldSSP 的首胜"]},
+    {"startSec": 100.4, "endSec": 109.633, "displayLines": ["车手在骑，车队在参赛", "张雪做的车站到了他最想去的地方"]}
+  ]
+}

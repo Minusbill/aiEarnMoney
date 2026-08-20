@@ -1,0 +1,1112 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T10:29:13.330Z",
+  "handle": "memegoai",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 30,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084217252409426213",
+          "url": "https://x.com/memegoai/status/2084217252409426213",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "8 月夜空可以先存个提醒 🌙\n\nNASA 列了四件事：月食、日食、英仙座流星雨，还有金星达到最亮。日食能不能在国内看到，要看地点和时间；英仙座和金星，可以先写进日历。\n\n这种天象，错过一晚的云，就得等下一年。",
+          "createdAt": "2026-08-03T09:58:10.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 72
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083296052283613303",
+            "url": "https://x.com/NASA/status/2083296052283613303",
+            "handle": "NASA",
+            "authorName": "NASA",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1321163587679784960/0ZxKlEKB_normal.jpg",
+            "verified": true,
+            "text": "The sky is full of excitement this month! You can look forward to seeing:\n- A lunar and solar eclipse\n- The Perseid meteor shower\n- Venus at its brightest\n\nLearn more about how to catch August’s celestial sights. https://t.co/4Tk2sQgUD1",
+            "createdAt": "2026-07-31T20:57:39.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 153,
+              "retweets": 1173,
+              "likes": 5177,
+              "views": 1956086
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083295759718334465/vid/avc1/1280x720/D3xjHdrPFC88lCbZ.mp4?tag=14"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084205512372207976",
+          "url": "https://x.com/memegoai/status/2084205512372207976",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "给一只蟑螂背上约 6 克的“潜水服”，它能在水下活动 3 小时。\n\n日经报道，这套装置来自南洋理工大学和早稻田大学团队，目标是让“赛博昆虫”能进低氧、积水和狭窄空间做探查，之后再和无线通信、传感器配合。\n\n人进不去的缝里，先让它钻一圈。",
+          "createdAt": "2026-08-03T09:11:31.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2,
+            "retweets": 0,
+            "likes": 0,
+            "views": 191
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084067060322124179",
+            "url": "https://x.com/nikkei/status/2084067060322124179",
+            "handle": "nikkei",
+            "authorName": "日本経済新聞 電子版（日経電子版）",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1161879315933351936/CQbpby6s_normal.jpg",
+            "verified": true,
+            "text": "「潜水スーツ」着用させたゴキブリ、水中で3時間活動\nhttps://t.co/kziJJcXiL8\n\n約6グラムの潜水スーツを着用させた水中実験では、最大3時間の活動ができました。\n\n実用化すれば、水たまりなど人が立ち入れない空間が多い災害現場などで調査範囲が拡大します。",
+            "createdAt": "2026-08-03T00:01:21.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 398,
+              "retweets": 1677,
+              "likes": 9168,
+              "views": 1943704
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084140528799809539",
+          "url": "https://x.com/memegoai/status/2084140528799809539",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "两具智利木乃伊，替一段殖民史补上了病毒 DNA 证据。\n\n研究者在生活于 1492—1631 年间的两人遗骸中，意外找到天花病毒序列。7 月 30 日发表于《Science》的研究比较古今基因组后，确认这一变体来自欧洲分支，支持天花由欧洲殖民者带入当地的历史记录。\n\n最妙的一点：团队原本只是在测试人类 DNA 分析软件。",
+          "createdAt": "2026-08-03T04:53:18.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2,
+            "retweets": 0,
+            "likes": 2,
+            "views": 249
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083960520386707882",
+            "url": "https://x.com/Nature/status/2083960520386707882",
+            "handle": "Nature",
+            "authorName": "nature",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1808863282091991040/EzGcmXyr_normal.jpg",
+            "verified": true,
+            "text": "Thanks to 400 year-old Chilean mummies, we know how smallpox reached the Americas\n\nhttps://t.co/YGH6wvJFTq",
+            "createdAt": "2026-08-02T16:58:00.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 4,
+              "retweets": 52,
+              "likes": 105,
+              "views": 41001
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084140159520706643",
+          "url": "https://x.com/memegoai/status/2084140159520706643",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "宇树科技这周走到 A 股定价环节。\n\n7 月 31 日发行文件给出日程：8 月 5 日初步询价，8 月 10 日申购。2025 年人形机器人卖出 5215 台、收入 8.68 亿元，公司全年营收 16.99 亿元。\n\n上交所文件：https://t.co/FdBCsyltXP\n\n动作视频以后还会刷屏。更适合长期追踪的，是交付量、复购和毛利率。",
+          "createdAt": "2026-08-03T04:51:50.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 310
+          },
+          "media": []
+        },
+        {
+          "id": "2084135932224241764",
+          "url": "https://x.com/memegoai/status/2084135932224241764",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "这次不只是又多了一个“Max”，而是 Max 也要开权重了。\n\nQwen 刚发布 3.8-Max。官方称它有 2.4T 参数，并表示下周将放出 3.8-Max 和 27B 的开放权重。\n\n对开发者，先别急着拿几张榜单判胜负。许可证、推理成本、工具链，以及长任务能否稳定复现，才决定它会不会真的进生产。\n\n模型发得很快；能让团队用起来，才是下一场竞争。",
+          "createdAt": "2026-08-03T04:35:02.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2,
+            "retweets": 0,
+            "likes": 2,
+            "views": 313
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084100707423289643",
+            "url": "https://x.com/Alibaba_Qwen/status/2084100707423289643",
+            "handle": "Alibaba_Qwen",
+            "authorName": "Qwen",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+            "verified": true,
+            "text": "📢Meet Qwen3.8-Max — our most capable model to date. \n\nNext week, the open weights of Qwen3.8-Max will be released, and Qwen3.8-27B is also going open-weights to meet you all!🎉\n\nQwen3.8-Max, a new bar for coding and cowork at 2.4T parameters:\n\n- Autonomous coding: 10+ days of self-evolving development, from empty folder to production without hand-holding, complete project trace in the GitHub：https://t.co/iVHZWQoeSo\n- Real work, real results: Production-quality deliverables across hundreds of professions.\n- Long-horizon mastery: System-level autonomous planning with closed-loop adaptive learning, driving 500+ turns of chip design optimization and 365 days of e-commerce strategy.\n- Native multimodal intelligence: Vision isn't just input — it's a continuous feedback loop for planning, execution, and self-correction.\n\n💰Pricing:\nInput: $2.0 / M tokens\nOutput: $6.0 / M tokens\nImplicit Caching: $0.25 / M tokens\n\nStart building with Qwen3.8-Max! 🚀\n\n📖 Blog: https://t.co/iwjmQxLBof\n✅ Qwen Studio: https://t.co/4V2pFvDovG\n⚡ API: https://t.co/gAGqaLQGbN",
+            "createdAt": "2026-08-03T02:15:04.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 850,
+              "retweets": 1952,
+              "likes": 15261,
+              "views": 2686594
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOw1F2ebgAAkpJJ.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084134035086078296",
+          "url": "https://x.com/memegoai/status/2084134035086078296",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "这张图有道理，但“DeepSeek Kill Zone”更像竞争格局草图，不是一条能直接量化的“斩杀线”。\n\n便宜且够用，确实最先挤压同质 API 和只靠模型转售的产品。但一家模型公司会不会被淘汰，不能只看价格和单个 benchmark：生态入口、私有数据、企业交付、合规、地域可用性和推理系统效率，都会改写答案。\n\n真正危险的组合是：贵、弱、没有迁移成本，还讲不清在替谁解决什么问题。\n\n对中国团队也一样，降成本是第一步；能不能留住用户，才是第二条曲线。",
+          "createdAt": "2026-08-03T04:27:29.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 219
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083516193743524342",
+            "url": "https://x.com/jenzhuscott/status/2083516193743524342",
+            "handle": "jenzhuscott",
+            "authorName": "Jen Zhu",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1780838209074966528/sLoqyoHY_normal.jpg",
+            "verified": true,
+            "text": "DeepSeek Kill Zone. \n\nModels that are inferior and significantly more expensive should cut spending and be in survival mode ASAP. \n\nModels that are superior but also more expensive or slightly inferior but with comparable pricing can survive a bit longer. https://t.co/DUdVbGqfMA",
+            "createdAt": "2026-08-01T11:32:25.000Z",
+            "ageDays": 1,
+            "metrics": {
+              "replies": 73,
+              "retweets": 205,
+              "likes": 1671,
+              "views": 156607
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOoi78TbAAAsvql.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084113291291562111",
+          "url": "https://x.com/memegoai/status/2084113291291562111",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "中国“拉索”这次抓到的，不只是高能量，而是“会变”的高能量。🌌\n\n论文报告，天鹅座 X-3 发出的伽马射线延伸到 3.7 PeV；信号约 10σ，月尺度变化为 8.6σ，并出现轨道调制迹象。几组时间线索把发射区域压到双星系统内部或附近。\n\n这让黑洞或中子星附近的粒子加速过程，多了一个能按时间追踪的窗口。它是基础科学进展，不等于宇宙线来源之谜已经解开。\n\n论文 7 月 22 日在线发表：https://t.co/CKcR6WrHqT",
+          "createdAt": "2026-08-03T03:05:04.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 163
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083062601844486318",
+            "url": "https://x.com/PDChinese/status/2083062601844486318",
+            "handle": "PDChinese",
+            "authorName": "人民日報  People's Daily",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1246467753252474880/KHLBAK4__normal.jpg",
+            "verified": true,
+            "text": "【大科學裝置拉索新發現，認證首個拍電子伏伽馬射線變源】據中國科學院高能物理研究所消息，由該所聯合國內外多家研究機構通過國家重大科技基礎設施高海拔宇宙線觀測站（LHAASO，拉索），發現最高能量的光子發自黑洞（或中子星）瘋狂吸噬大質量伴星吹出的強烈星風的過程，表明這個位於天鵝座非常特別的雙星系統（Cygnus X-3）是迄今為止能夠產生最高能量的粒子加速器。拉索測到的精確時變特徵、超高的伽馬射線能量及其能譜特徵共同確認了這個宇宙線的源天體，宇宙線粒子能量至少到達30PeV（1PeV=10的15次方電子伏特），遠超當前主流的理論預期。相關成果近日在學術期刊《國家科學評論》發表。\n\n通過認證這個雙星系統為首個具有時變特徵的超高能伽馬射線源，開啟了超高能時域天文學的新領域，開闢了研究黑洞等緻密天體附近極端物理過程的新途徑。",
+            "createdAt": "2026-07-31T05:30:00.000Z",
+            "ageDays": 3,
+            "metrics": {
+              "replies": 9,
+              "retweets": 11,
+              "likes": 38,
+              "views": 19670
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOhdpz2a8AAbWPI.png"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084091154434490541",
+          "url": "https://x.com/memegoai/status/2084091154434490541",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "Sakana AI 刚把 Namazu API 放出来了。🐟\n\n它不是简单换个日文界面：官方产品页称，Namazu 基于 Kimi K2.6，用内部数据针对日语和日本业务场景调优，并把 Web 搜索、代码执行接进同一套 OpenAI SDK 兼容接口。官方列出的价格是输入 $0.95/百万 tokens、输出 $4/百万 tokens，搜索和代码执行另计。\n\n对中文开发者来说，值得看的不是“又一个模型”，而是区域语言模型开始从翻译和对话，走向工具调用与工作流入口。边界也要留着：目前公开材料主要是 Sakana 的产品说明和自测，不能直接当成通用能力榜单。\n\n官方原帖：https://t.co/NJDVnSkSe5\n产品页：https://t.co/ykxZn0lU7d\n\n来源：Sakana AI 官方公告与产品页；模型基础、工具能力和价格按官方口径，独立评测与实际使用体验仍待补充。",
+          "createdAt": "2026-08-03T01:37:06.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 346
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084078649062641773",
+            "url": "https://x.com/SakanaAILabs/status/2084078649062641773",
+            "handle": "SakanaAILabs",
+            "authorName": "Sakana AI",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1885939209388929024/dtnrOdGp_normal.jpg",
+            "verified": true,
+            "text": "🐟 Sakana Namazu API 公開 🐟\n\n本日、Sakana AIは大規模言語モデル「Namazu」をアップデートし、API「Sakana Namazu（サカナ・ナマズ）」として提供を開始しました。\n\nSakana Namazu API: https://t.co/4EatcdUW9N 🐟 https://t.co/VpyhCUv9k4",
+            "createdAt": "2026-08-03T00:47:24.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 29,
+              "retweets": 189,
+              "likes": 997,
+              "views": 159551
+            },
+            "media": [
+              {
+                "type": "animated_gif",
+                "url": "https://video.twimg.com/tweet_video/HOwiczybcAAB0oj.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084074644722839994",
+          "url": "https://x.com/memegoai/status/2084074644722839994",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "一个挺实用的开源项目刚在 Hacker News 出现：Mu，想把“日常互联网”直接做成 Agent 的工具箱。\n\n仓库 README 写明，它把新闻、搜索、邮件、市场、天气、视频、地点、图片、文件、日历等 67 个工具，放到一个 MCP endpoint 里；可以直接连接 https://t.co/pbyx4KasYK，也能自托管成一个 Go 二进制。项目采用 AGPL-3.0。\n\n我觉得它有意思的点不只是工具多，而是把搜索、存储、邮件这类有副作用的能力放进同一套授权边界里。对做 Agent 的人来说，下一步要看的其实是：权限、审计和成本控制能不能跟上。\n\n项目：https://t.co/PPnjCrjTMy\n\n来源：Mu 官方仓库 README 与 GitHub 页面；工具数量和能力以当前版本为准。",
+          "createdAt": "2026-08-03T00:31:30.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 248
+          },
+          "media": []
+        },
+        {
+          "id": "2084069119343882727",
+          "url": "https://x.com/memegoai/status/2084069119343882727",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "AI 产业的内存需求，已经传到游戏机价格了？\n\nThe Verge 报道，Xbox 在英国和欧洲的多款机型将涨价：\n\n512GB Xbox Series S：€349.99 / £299.99 → €499.99 / £429.99，涨幅超过 43%；\n\n1TB Xbox Series X 光驱版：€599.99 / £499.99 → €799.99 / £669.99，单台多 €200 / £170。\n\n报道把这轮涨价放在 RAM 和存储成本上升的背景里，并称这是 Xbox 第三轮涨价。先留个边界：微软官方价格公告和供应链成本数据还要单独核对，但 AI 服务器需求外溢到消费电子，已经不只是芯片公司的故事了。\n\n原文：https://t.co/2nPuMuAo1q\n\n来源：The Verge，2026 年 8 月 2 日；价格与因果背景均按报道口径表述",
+          "createdAt": "2026-08-03T00:09:32.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 206
+          },
+          "media": []
+        },
+        {
+          "id": "2084064674564485217",
+          "url": "https://x.com/memegoai/status/2084064674564485217",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "俄亥俄州博览会今年的海报比赛，允许申报时使用 AI；明年要禁用了。\n\n官网写得很直白：比赛最初在 2024 年设立时，AI 可以使用，但参赛者要在申请中说明。官方现在承认，生成式 AI 这几年变化太快，2027 年的规则将改为禁止 AI。\n\n2026 年比赛共有 38 件作品，第一名是 Christin Billips。官网没有说获奖作品就是 AI 生成的，所以别把“允许使用”和“冠军用了 AI”混成一件事。\n\n这类争议最后都会落到同一个问题：比赛要评的是成品，还是作者的创作过程？\n\n来源：https://t.co/vbLssPP0wR\n\n来源：Ohio State Fair 官方 Poster Contest 页面；规则调整与获奖信息以官网为准",
+          "createdAt": "2026-08-02T23:51:53.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 1,
+            "retweets": 0,
+            "likes": 0,
+            "views": 231
+          },
+          "media": []
+        },
+        {
+          "id": "2084019095469699555",
+          "url": "https://x.com/memegoai/status/2084019095469699555",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "明尼苏达州针对“AI 裸照”应用的禁令，已经先执行了。\n\n据 TechCrunch，联邦法官拒绝了 xAI 暂时阻止禁令的请求。理由很现实：xAI 到 7 月 29 日才申请，而法律 8 月 1 日就要生效，法官认为伤害并不紧迫。\n\n这不等于 xAI 输掉整场官司，只是禁令先落地，诉讼继续。xAI 认为法律范围过宽；州方则希望先限制利用 AI 制作和传播非自愿性色情图片的应用。\n\nAI 监管开始进入很具体的阶段：模型能不能生成，和平台现在能不能提供，可能要分开看了。\n\n来源：https://t.co/M9ckeDSmwx\n\n来源：TechCrunch，援引美国联邦地区法院裁定；诉讼后续与法律最终范围仍待继续审理",
+          "createdAt": "2026-08-02T20:50:46.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 3,
+            "retweets": 0,
+            "likes": 1,
+            "views": 221
+          },
+          "media": []
+        },
+        {
+          "id": "2084000327792226748",
+          "url": "https://x.com/memegoai/status/2084000327792226748",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "Coldcard 官方目前置顶着一条安全公告：部分固件生成的 Bitcoin 种子，可能存在熵不足风险。\n\n官方列出的受影响范围包括：Mk2/Mk3 的 4.0.1（2021 年 3 月）至 4.1.9；Mk4/Mk5 的标准固件 5.6.0、Edge 6.6.0X 之前；Q 的标准固件 1.5.0Q、Edge 6.6.0QX 之前。\n\n最容易被忽略的一句是：更新固件不能修复已经生成的旧种子。符合条件的钱包要按官方指引迁移到新种子；“冷钱包离线”也不等于种子生成过程一定安全。\n\n官方公告还列出独立、私密的骰子熵和强唯一 BIP-39 passphrase 等风险例外，但不建议把“我应该没事”当安全策略。先核固件版本，再按官方迁移流程处理，别把助记词输入任何网站。\n\n官方公告：https://t.co/tklb3HQzvS\n\n来源：Coinkite / Coldcard Security Advisory；盗币规模与攻击仍在进行的说法来自 Decrypt 对 Galaxy Research 的转述",
+          "createdAt": "2026-08-02T19:36:11.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 3,
+            "retweets": 0,
+            "likes": 1,
+            "views": 289
+          },
+          "media": []
+        },
+        {
+          "id": "2083994215592374507",
+          "url": "https://x.com/memegoai/status/2083994215592374507",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "OpenAI 8 月 1 日发布了一篇很不寻常的研究更新：官方称，内部版本 Astra 在数学和理论计算机科学上，对 10 个长期未解决问题给出了新结果，涉及高维几何、编码理论、群论、量子复杂性和后量子密码。\n\n这次它把证据链也一起放出来了：人类整理成论文，用 Lean 做形式化证书，还公开了模型的推理讲解。OpenAI 称，整批求解的成本估算约 2,000 美元（按 Sol API 费率）。\n\n边界也要写清：这是 OpenAI 的发布，不等于数学界已经完成独立验证。接下来更值得看的，是这些证明能不能被同行复核、引用，并催生后续研究。🤔\n\n原文：https://t.co/MAIuhp9nLT\nLean 证书：https://t.co/OCqjzKViVz\n\n来源：OpenAI 官方研究文章与 GitHub",
+          "createdAt": "2026-08-02T19:11:54.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2,
+            "retweets": 0,
+            "likes": 0,
+            "views": 192
+          },
+          "media": []
+        },
+        {
+          "id": "2083985632674951487",
+          "url": "https://x.com/memegoai/status/2083985632674951487",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "Google 7 月 30 日更新 Gemini Spark：它开始直接接入 Chrome，替你处理一些网页差事。\n\n官方给的例子很具体：在你授权后，Spark 可以调用已登录账号和保存的密码，帮你预约看房、查航班，甚至走到预订流程；涉及付款等敏感动作，会交回用户确认。Chrome 自动浏览先在美国推出。\n\n同一篇公告还说，Spark 已向 160 多个国家的 Google AI Pro 用户开放。对中文用户来说，真正值得看的不是“又多了一个 Agent”，而是 AI 开始进入真实账号和真实流程了：权限、误操作和责任边界，才是接下来最难的产品题。👀\n\n官方原文：https://t.co/WPZeTmozei\n\n来源：Google Blog，2026 年 7 月 30 日",
+          "createdAt": "2026-08-02T18:37:48.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2,
+            "retweets": 0,
+            "likes": 1,
+            "views": 310
+          },
+          "media": []
+        },
+        {
+          "id": "2083984058258985190",
+          "url": "https://x.com/memegoai/status/2083984058258985190",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "Base 今天有个项目，把 AI agent 框架和 Meme 交易叙事撞到了一起。\n\nhttps://t.co/PbkBYs2kB7 自称开源 MIT agent framework，网站列出 67 个 skills；GitHub 页面显示 586 stars。与此同时，$aeon 登上 Base 1h 成交榜首，GMGN 当前快照约有 120 万美元成交、38 万美元流动性。\n\n但这条只适合当观察，不适合喊单：GMGN 同时标出疑似诱导交易指标 58.5%，创建者历史上开过 182 个 token，社区接管（CTO）标记为 1。\n\n产品可以研究，币的风险要单独算。\n\n官方项目：https://t.co/ZY64ygIYUM\n代码仓库：https://t.co/qMdrn1RP6K\n链上快照：https://t.co/tB4MB5rH0b\n\n来源：aeon 官方网站、GitHub 与 GMGN",
+          "createdAt": "2026-08-02T18:31:32.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 1,
+            "likes": 0,
+            "views": 229
+          },
+          "media": []
+        },
+        {
+          "id": "2083975974367183122",
+          "url": "https://x.com/memegoai/status/2083975974367183122",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "BSC 这两天冒出的“股币”，已经玩到下一层了。\n\n一边是 NVDAB、SPYB 这样的代币化证券；另一边是 GPU、RTX、NVDA6900 这样的股票 Meme。\n\nGMGN 数据里，GPU 和 RTX 的报价地址都指向 NVDAB。股票刚搬上链，Meme 已经开始拿它当流动性底座了。👀\n\n但别混在一起看：bStocks 不等于直接持有股票，股票 Meme 更不代表获得英伟达背书。\n\n官方说明：\nhttps://t.co/FlK8FPQICd\n\n来源：Binance bStocks 公告",
+          "createdAt": "2026-08-02T17:59:25.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 1,
+            "retweets": 0,
+            "likes": 0,
+            "views": 257
+          },
+          "media": []
+        },
+        {
+          "id": "2083965122536763760",
+          "url": "https://x.com/memegoai/status/2083965122536763760",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "Uniswap 又往“链上金融 App”走了一步 👀\n\n新上线的 Earn，把 USDC、USDT 和 ETH 的借贷收益直接放进 Web App 与钱包。底层由 Morpho 提供金库基础设施、Gauntlet 负责策略策展；首批支持以太坊主网。\n\n用户少跳一个页面，Uniswap 多拿一层分发入口。DEX 的竞争已经从换币，扩到钱包、收益和资产看板。\n\n不过，随时可提不等于无风险：收益会变，合约和借贷市场风险也还在。",
+          "createdAt": "2026-08-02T17:16:18.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2,
+            "retweets": 0,
+            "likes": 0,
+            "views": 388
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083206518325821615",
+            "url": "https://x.com/Uniswap/status/2083206518325821615",
+            "handle": "Uniswap",
+            "authorName": "Uniswap",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1831348758753206272/y2Z0hMrl_normal.jpg",
+            "verified": true,
+            "text": "Earn is now live on Uniswap Web App and Wallet\n\nDeposit USDC, USDT, or ETH and put your assets to work in just a few steps\n\nEarnings grow in real-time, with no lock-ups on withdrawals https://t.co/WLFwoY3JFZ",
+            "createdAt": "2026-07-31T15:01:52.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 77,
+              "retweets": 76,
+              "likes": 544,
+              "views": 153750
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083203274686013440/vid/avc1/1800x1800/ZnDbjswU79Xy7zuh.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083960259090305138",
+          "url": "https://x.com/memegoai/status/2083960259090305138",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "DeepSeek 这次新 Flash，我更在意的不是 82.7，而是它先接到了 Codex。👀\n\n官方文档里，这个 Flash 版本同时给出：\n• 1M 上下文\n• Responses API + Codex 接入\n• 官方并发上限 2,500\n• 缓存未命中输入/输出 $0.14 / $0.28 / 百万 token\n\n这不等于真实项目已经稳赢。代码库里的完成率、返工次数和账单，还得自己跑。\n\n但产品方向很清楚：先把 Agent 高频任务跑起来。\n\nhttps://t.co/vNLCqYekxl\n\n官方来源 DeepSeek API Change Log",
+          "createdAt": "2026-08-02T16:56:58.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 1,
+            "retweets": 0,
+            "likes": 0,
+            "views": 225
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOu13ZYaYAAHuQD.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083939305152716925",
+          "url": "https://x.com/memegoai/status/2083939305152716925",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "国产视频模型这回真要卷到开放权重了 👀\n\nMiniMax 昨天说 H3 会在几天内开放给开发者，今天又补了一句：Open weights soon。\n\n视频能不能打，下面这段 7 分钟评测自己看。对开发者更实在的，还是权重什么时候落地、许可证怎么写。\n\n先别急着翻仓库，官方目前只说了 soon；这两条帖子里，发布日期和许可证都没写 😄",
+          "createdAt": "2026-08-02T15:33:42.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 569
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083373860796153869",
+            "url": "https://x.com/MiniMax_AI/status/2083373860796153869",
+            "handle": "MiniMax_AI",
+            "authorName": "MiniMax (official)",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1875100548535574529/VxHk9HyU_normal.jpg",
+            "verified": false,
+            "text": "For the first time, an open video model sits at the same table as the closed frontier. That was the point of H3 - one model across tasks and modalities, priced for production, and in a few days, open for anyone to build on. \n\nBenchmarks are the snapshot. The ecosystem is the story. 🩵",
+            "createdAt": "2026-08-01T02:06:50.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 18,
+              "retweets": 22,
+              "likes": 445,
+              "views": 28864
+            },
+            "media": []
+          }
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "SearchTimeline",
+      "requested": 20,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "1967019451020439920",
+          "url": "https://x.com/memegoai/status/1967019451020439920",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 Pumpfun 直播币 研究报告 》 By MMG\n\n最近一直在观察直播币，在尝试找参与角度\n经历去年的直播整改风波后，pumpfun 也在不断推广新的直播\n创始团队的野心说自己目标是对标 Twitch Tiktok\n\n或许在不久的将来，Pumpfun 会迎来自己的 SPEED、MrBeast\n\n下面的项目有点，关于整体的个人看法先说下\n\n1、Pumpfun 直播币拉盘在我看来是一场精心策划的阳谋（官方推广、签约大 KOL、拉盘、打造特色事件推动）也是正常，毕竟商业化\n\n2、有经济模型的直播币值得高看 而不是单纯的主播陪聊、装疯卖傻，参考 Streamer\\KIND\\FTP。FTP 看上去不错，直播给社区捐赠实物。\n\n3、未来会有更多的 Bagwork 这类特色博主，观众和 alon 都喜欢。\n\n$Bagwork\n27M\n\n叙事：\n$Bagwork 是一种与三位19岁年轻人相关的迷因币，他们在直播中进行疯狂的特技表演，比如在棒球场上奔跑并被健身影响者布拉德利·马丁（Bradley Martin）扇耳光。\n他们用开发者费用包租了一架私人飞机前往拉斯维加斯参加一场MMA赛事。该项目被比作MrBeast的直播版本，得到了@pumpdotfun的支持。\n\n个人观点：\n很有特色，网上称是 Pumpfun 的 ISHOWSPEED\n\n---\n\n$STREAMER\n30M\n叙事：\n$STREAMER 是一个基于 Solana 的代币，旨在通过将 100% 的交易费用捐赠给主播来架起加密货币与主流流媒体之间的桥梁。目标是出现在顶级 Twitch 主播的捐赠排行榜上，利用他们的直播宣传来扩大曝光。该项目与 PumpFun 对创作者经济的关注相一致，并在“Subathon 月”期间推出，当时像 Kai Cenat 和 IShowSpeed 的主播吸引了大量观众。该模型创造了一个飞轮：费用资助主播 → 主播推广代币 → 增加的交易量产生更多费用。早期采用者包括那些发现病毒式关注潜力的交易者，尽管对可持续性和开发者匿名性存在怀疑。\n\n个人观点：\n经济模型看上去能形成一定的循环和发展\n\n---\n\n$MITCH\n6M\n\n叙事：\n$MITCH 是由 Mitch 发起的一个 meme 币，他是一位知名的 Solana 交易者。\n该代币与他的形象紧密相连，Mitch 持有 80% 的供应量，并承诺不出售。它作为创作者资本市场（CCM）叙事的一部分而出现，利用 https://t.co/AmrOkKFQTA 为内容创作者提供的动态费用结构。\n\n个人观点：\nDEV 持有 80% 导致了市值看上去很高\n\n---\n\n$ONBOARDING\n1.2M\n\n叙事：\n$ONBOARDING 通过一个实时代币游戏将 Twitch 观众和主播聚集在一起。它方块状的紫色标志向经典的 8 位元表情包和 Twitch 的外观致敬。粉丝们使用与创作者费用相关的 bits 和小额捐款作为数字燃料，将实时支持转化为一个社区驱动的表情包泵。主播们在实时中赚取代币，而聊天则为每个里程碑欢呼。\n\n个人观点：\n当前有经济模型的直播币能高看一眼\n\n---\n\n$KIND\n5.7M\n\n叙事：\n$KIND 是由 YouTube 创作者 Cole Caetano 推出的代币，旨在通过将 100% 的创作者奖励捐赠给零观众的小主播来支持他们。\n该项目建立在 Caetano 两年的慈善倡议基础上，之前曾被 ABC 和《早安美国》报道。首笔 200 美元的捐款已完成。\n\n个人观点：\n当前有经济模型的直播币能高看一眼\n\n---\n\n$HAM\n3.4M\n\n叙事：\n$ham 使用火腿图像作为其标志，玩弄食物主题和互联网文化。它通过将一种常见的熟肉变成代币吉祥物，拥抱轻松幽默的表情包风格。简单、醒目的视觉效果和名称利用了共同的幽默，使其在语言和文化背景中易于适应。\n作者是 @wheresyujin , 在ins 上有 4.7 万粉丝。她是\n@FaZeClan\n的成员。有人说创作者在几天前被秘密签约加入 Pump Fun ，在 pumpfun 上发行了代币并直播，dev的Ins互动率很高，Alon 也关注她的推特\n\n个人观点：\n作者是 INS 网红 ，\n是 FaZeClan （570 万关注，一个专业的电子竞技和娱乐组织） 成员\n\n---\n\n$RASMR\n4.7M\n\n叙事：\n作者是@rasmr_eth 知名的直播博主。但前天因为乌克兰和查理遇难事件调侃在社交上引起了负面反响。\n\n个人观点：\n主要围绕博主个人的直播币\n\n---\n\n$BASEDD\n5.4M\n\n叙事：\n$BASEDD 是一个建立在 Solana 区块链上的 meme 币，与 SolJakey 的内容倡议 \"BASEDD HOUSE\" 相关。\n该项目强调一个 24/7 的直播创作者社区，整合了 NFT 和代币经济学。它旨在促进创作者之间的真实性和病毒式传播，帮助他们制作病毒内容。开发团队据称持有 70% 的代币供应。\n\n个人观点：\n推出了三个月的直播币，有自己的特色\n\n---\n\n$GNZYSTRM\n2.1M \n\n叙事：\n$GNZYSTRM 是一个与主播 Gainzy 相关的 meme 币，他拥有 310,000 名粉丝。\n在他以 794 SOL（167,500 美元）出售了 73.5% 的供应量后，该代币经历了 99.4% 的下跌，并声称这是意外。这件事对他造成不好的影响，目前 MC 并没有回去。\n\n个人观点：\n主要围绕博主个人的直播币，我觉得他是故意砸盘，道德锁仓不靠谱\n\n---\n\n$FTP\n2.8M\n\n叙事：\n$FTP 将每一次代币交易转变为公开行为：每笔交易都会触发一次直播的餐食捐赠，惠及社区。\n它明亮的绿色标志和闪电图案将表情包文化与真实的食品捐赠活动联系在一起，利用轻松透明的方式为洛杉矶及其他地区的人们提供食物。\n\n个人观点：\n直播+餐饮捐赠特色\n\nEnd.. \n\n有新项目会在社区更新",
+          "createdAt": "2025-09-14T00:15:57.000Z",
+          "ageDays": 323,
+          "metrics": {
+            "replies": 10,
+            "retweets": 47,
+            "likes": 172,
+            "views": 54997
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G0w-yqRbcAEYldZ.png"
+            }
+          ]
+        },
+        {
+          "id": "2083934786448752703",
+          "url": "https://x.com/memegoai/status/2083934786448752703",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "从今天起，欧洲的聊天机器人要先“报身份”了。\n\n欧盟 AI 法案的新透明度规则 8 月 2 日开始适用：聊天机器人要说明用户正在与 AI 互动，AI 生成或修改的内容要加机器可读标记，深度伪造也要标注。\n\n对面向欧盟用户的中国团队，这会直接变成一张产品改造清单：身份提示、内容标记和投诉处理，都要重新核对。",
+          "createdAt": "2026-08-02T15:15:45.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 283
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083826887286231249",
+            "url": "https://x.com/DigitalEU/status/2083826887286231249",
+            "handle": "DigitalEU",
+            "authorName": "Digital EU 🇪🇺",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1894311347954896896/LPmbr3j7_normal.jpg",
+            "verified": false,
+            "text": "New transparency rules under the AI Act start to apply in the EU.\n\nStarting today:\n\n💠Chatbots must identify themselves\n💠AI-generated content must be marked\n💠deepfakes labelled\n💠emotion recognition or biometric categorisation disclosed\n\nRead more here:🔗https://t.co/zI54WxNZtP https://t.co/ILEZDTw0lm",
+            "createdAt": "2026-08-02T08:07:00.000Z",
+            "ageDays": 1,
+            "metrics": {
+              "replies": 57,
+              "retweets": 117,
+              "likes": 331,
+              "views": 26644
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOjnU29WoAACJcd.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "1947140550890799377",
+          "url": "https://x.com/memegoai/status/1947140550890799377",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 为什么说 $ANI 是下一个松鼠 而不是 GORK 》\n\n首先， ANI 是什么\n\nANI 是 GROK 的 AI 伴侣形象\n基本以后 使用 GROK 的人 都会知道 ANI 形象\n十分讨好，好看，性感，可爱\n\nAI 伴侣这种更加体现 GROK 的人文关怀和温度\n而不是冷冰冰的 你问我答\n\nSo, $ANI 概念很清晰 \n\n马斯克 + AI 伴侣 +  辐射 GROK 用户生态\n\n就说我们说的，一个 MEME 要强大，他必须满足要破圈，不仅仅是 WEB3，而是被 WEB2 即非加密圈的人 熟知\n\n---------\n\n和 GROK 比，$grok 除了 WEB3 人，很少人感知，这东西其实只是 或者 grok 员工相关部署的一个简单模型，比 grok少了点限制，给你玩弄而已\n\n类似之前的粗口版本grok420\n或者你本地部署一个deeepseek 仅此而已\n\n---------\n\n和松鼠比\n\n他能 串联 WBE2+WEB3， 马斯克喊单\n\n也是现在最新最热的 AI\n\n一个伟大的 meme 需要\n\n影响力人物喊单/背书 + WEB2/WEB3 破圈\n\nANI 以后会覆盖 GROK 生态的 手机、电脑、推特、特斯拉汽车车机等\n\n只要使用 GROK，那必然会出现 ANI \nMEME 不怕下跌，只怕被遗忘",
+          "createdAt": "2025-07-21T03:44:18.000Z",
+          "ageDays": 378,
+          "metrics": {
+            "replies": 10,
+            "retweets": 11,
+            "likes": 21,
+            "views": 5289
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GwWfgn4X0AAOD2h.png"
+            }
+          ]
+        },
+        {
+          "id": "1846910097739702433",
+          "url": "https://x.com/memegoai/status/1846910097739702433",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 Meme超级周期来袭 与 Memego 介绍》\nhttps://t.co/jBSq3fk7XG\n\nMeme 超级周期来临! 🌊\n\n- Meme 币市场正在爆发\n\n近期KOL Murad 在TOKEN2049 大会上发表了关于迷因币超级周期的演讲，他认为还有8 到14 个月的迷因狂潮，并且发布自己看好的迷因币种列表，并且疯狂喊单。\n\n- 机遇与风险并存\nMEME 成为主流的趋势似乎已成事实，对于投机的玩家来说，驱利是天然的目标。而主流价值币的衰落，为之前 VC 价值体系带来挑战，是时候进行反思和改变，夺回自己的舞台了。\n\nMemeGo: 你的 Meme 交易利器 💪\n\nmemego 覆盖meme所需要的绝多数功能，监控、交易和分析。\n\n革新 —— 传统meme玩家，需 TG、飞书、微信、推特、工具 或者手机等，memego改变了这个局面，只需要一个memego 即可。\n\n核心优势: 闪电般的速度 ⚡\n\n1. 实时监控:   \n\n- 第一时间捕捉市场动向   \n- 热门 Meme 币趋势一目了然   \n- KOL、聪明钱实时监控\n\n2. 快速分析:   \n\n- 智能算法,秒级生成洞察   \n- 帮你在海量信息中找到关键\n\n3. 高效交易:   \n\n- 一键下单,抢占先机   \n- 多链支持,无缝切换\n\n为什么选择 MemeGo? 🤔\n\n- 多链支持: 不错过任何机会 \n- 多平台集成: 一站管理所有交易\n- 用户友好: 新手也能轻松上手\n等等\n\n未来展望: 与你共同成长 🌱\n\n- 不断优化监控系统,提供更精准的市场洞察\n- 引入AI分析,助你做出更明智的决策\n- 扩展社交功能,建立 Meme 交易者社区\n- 推出移动应用,随时随地掌控市场\n\n## 加入 MemeGo,在 Meme 超级周期中脱颖而出! 🏆\n\n- 网址:  https://t.co/jBSq3fk7XG\n\n- 关注我们: @memego2024",
+          "createdAt": "2024-10-17T13:44:15.000Z",
+          "ageDays": 654,
+          "metrics": {
+            "replies": 56,
+            "retweets": 57,
+            "likes": 134,
+            "views": 73096
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GaGC_lHagAA_MxB.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GaGDlslb0AANKxV.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GaGDyOXb0AA5BhN.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GaGEc_Db0AcbCJZ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1724334471552569377",
+          "url": "https://x.com/memegoai/status/1724334471552569377",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 ATOM 节点强化 - 以及 自建节点 》\n\nhttps://t.co/oUU5fsf7bS\n\n今早的抢购证明了好的节点的重要性\n- 引用了来自前鹅厂的科学家 @0xFatDog  的教程\n以及 NextDao 的 ATOM 自建教程 \n\n#ATOM",
+          "createdAt": "2023-11-14T07:52:29.000Z",
+          "ageDays": 993,
+          "metrics": {
+            "replies": 9,
+            "retweets": 58,
+            "likes": 116,
+            "views": 48777
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/F-4F7I2b0AAGBwk.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084218582830076255",
+          "url": "https://x.com/memegoai/status/2084218582830076255",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "@0xphilo 真的吗",
+          "createdAt": "2026-08-03T10:03:27.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 376
+          },
+          "media": []
+        },
+        {
+          "id": "1850176168726790387",
+          "url": "https://x.com/memegoai/status/1850176168726790387",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 MemeGo 监控设计（已支持 SOL)》\nhttps://t.co/jBSq3fk7XG\n\n1、监控设计\n监控 链（后续或许支持其他）SOL ETH \n\n2、如何使用\n\n三个模块、项目、动作、同车人\n1、项目基本信息、安全分析、K 线和其他\n2、行为动作，转入与转出，功能（行为分析和项目聪明钱分析）\n3、同车的人，车上有谁\n\n3、功能\n\n分类栏，我自选（即将支持、全部、聪明钱、KOL）\n添加监控 - 可增加自己能看到的地址\n\n链选择（SOL \\ ETH 可全选，但需选一）\n\n三分钟 —— 过滤超过三分钟的\n\n显示转账 —— 默认过滤转账，打开即可看\n语音 —— 播报重要监控",
+          "createdAt": "2024-10-26T14:02:27.000Z",
+          "ageDays": 645,
+          "metrics": {
+            "replies": 2,
+            "retweets": 11,
+            "likes": 30,
+            "views": 5799
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/Ga0laYKbUAAalqe.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/Ga0laYHbMAE_DMh.png"
+            }
+          ]
+        },
+        {
+          "id": "1910554674056589564",
+          "url": "https://x.com/memegoai/status/1910554674056589564",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "GM 监控一键导出\n\nhttps://t.co/cvwYMP1qid\n\n基于这个贴做了个脚本 大家有需要可以 F12 跑一下\n\n有问题请反馈",
+          "createdAt": "2025-04-11T04:45:05.000Z",
+          "ageDays": 479,
+          "metrics": {
+            "replies": 3,
+            "retweets": 4,
+            "likes": 36,
+            "views": 8493
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GoOnObUbYAMxaHt.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "1910332541145579874",
+            "url": "https://x.com/xinyi_eth/status/1910332541145579874",
+            "handle": "xinyi_eth",
+            "authorName": "Xinyi",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1897664088219807744/7ed_M8VN_normal.jpg",
+            "verified": true,
+            "text": "好像挺多人不知道怎么导出gmgn备注的\n\n换号必备，拿到备注以后让deepseek给批量处理一下\n直接发送gmgn的格式让它处理 https://t.co/QxP3D7lVF7",
+            "createdAt": "2025-04-10T14:02:24.000Z",
+            "ageDays": 479,
+            "metrics": {
+              "replies": 26,
+              "retweets": 18,
+              "likes": 84,
+              "views": 35320
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/GoLdRiIbIAA7nl2.jpg"
+              },
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/1910332485210374145/vid/avc1/720x1280/IO6uQxZ273KHH3Ih.mp4?tag=16"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/GoLdRiDa4AA3eWG.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "1908438975561523220",
+          "url": "https://x.com/memegoai/status/1908438975561523220",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "Babylon 把社区反撸让人心痛不已\n\nMemego团队在Babylon前100个质押节点中也占据了两个大节点\n\n空投无情，MMG有情\n\nMemego决定给受伤用户赠送终身免费会员，并承诺未来会有相关潜在空投\n\n需要登记为会员的请联系小助手\nWx: MemegoAi https://t.co/gewAIOjOQL",
+          "createdAt": "2025-04-05T08:38:03.000Z",
+          "ageDays": 485,
+          "metrics": {
+            "replies": 12,
+            "retweets": 7,
+            "likes": 35,
+            "views": 19330
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GnwjH34bYAURqHs.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1721743559957922295",
+          "url": "https://x.com/memegoai/status/1721743559957922295",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 比特币生态板块 更新了》\n\nhttps://t.co/zgg22HKTbM\n\n因为 今天 RGB 比较火热，调整了下 RGB \n简单介绍 RGB 和 RGB 环境配置\n\n#RGB #BTC",
+          "createdAt": "2023-11-07T04:17:07.000Z",
+          "ageDays": 1000,
+          "metrics": {
+            "replies": 12,
+            "retweets": 32,
+            "likes": 105,
+            "views": 64987
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/F-TcTwLbYAAjjVK.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1971907490981072999",
+          "url": "https://x.com/memegoai/status/1971907490981072999",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 复盘下 XPL 链第一狗 Trillions 》\n\n平时和小伙伴喜欢玩新链、新台子第一狗的习惯\n\n一般都会出现 10x 的机会\n\n从今年 XDOG - X LAYER  - 最高 50M\nMDOG - Morph  - 最高 2M\nADOG-ASTER\nGDOG - GateLayer 等开始\n\n9.18 提前准备好了，等 25 号开始埋伏第一狗\n\n从当下的平台设施 DYOR 是当前最通用的平台，加上 Plasma 本质是 EVM\n\n---\n\n按照过去的策略，第一个射出来+ 链缩写+DOG ，一般是金狗\n\n一开始进入的是 大概 80K 的 PDOG\n\n最高去到 500K，按道理这时候已经有 5 倍+ 的收益了\n\n但是慢慢开始出现不对劲的情况\n\nPDOG 开始跌，出现了 Plasmao 吉祥物 400K\n\n这时候开始换龙头了。。\n\n但是吉祥物 似乎也没上去，这时候\n\nTrillions 横空出生。。\n\nPDOG、PCAT、Plasmo 没能扛起大旗。\n\n因为一开始 大家的思维惯性是 猫、狗 或者吉祥物能代表一个链的meme精神\n\n但是回想起 ，这几天 大家都共同跟随 Plamsa 这个 口号 \"Trillions\"\n\n更能代表其文化\n\n复盘下 总结就是\n\n后续 如果出现 新台子、新链，第一狗机会还是要参与的\n\n但是 要筛选出真正的狗王，要结合其特有的文化，而不再是公式化， XX + DOG \n\n当所有人都预判到的答案，往往不是最正确的答案。\n\nhttps://t.co/jBSq3fk7XG",
+          "createdAt": "2025-09-27T11:59:16.000Z",
+          "ageDays": 309,
+          "metrics": {
+            "replies": 8,
+            "retweets": 6,
+            "likes": 50,
+            "views": 19699
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G12csb4b0AIJ5DQ.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G12d_UHb0AACcFO.png"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G12eTQIaIAA-KZv.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G12edzmb0AEQc7D.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1967153959115899132",
+          "url": "https://x.com/memegoai/status/1967153959115899132",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 TCG （Trading Card Games）调研报告 》 By MMG\n\nTCG 是最近比较火热的概念\n\n以下 依次从 \n1、什么是 TCG 开始介绍\n2、TCG 项目有哪些，他们的特色和背景\n3、以 Cards 为例子分析 TCG 收入结构\n4、TCG 未来的展望\n\n---\n\n交易卡游戏（Trading Card Games, TCG）是一种集收藏、策略竞技和交易于一体的卡牌游戏，玩家通过购买、交易卡牌进行对战或收藏投资。\n\n--\n\n交易卡游戏（Trading Card Games, TCG）近年来快速增长，尤其在 Pokémon TCG 推动下，得益于以下催化剂：\n\nPokémon 30 周年（2026 年）\n\nRWA 与区块链整合\n\nCrypto 社区与 Web3 趋势\n\n文化与投资热潮：TCG 市场预计 2026 年超 2 亿美元\n\n---\n\n热门平台分别有：\n\nCourtyard\n\nCollectorCrypt ( Cards)\n\nPhygitals\n\nEmporium\n\n还有 https://t.co/3lkxxJL5Do \\ https://t.co/q0HtUcc7So \n\n因为部分数据来自\nhttps://t.co/IyrxsAWi8O\n\n所以主要介绍上述四个为主\n\n----\n\n简单总结：\n\n龙头： Courtyard 、 CollectorCrypt \n\n已发币： CollectorCrypt （ Cards) \n\n未发币： Courtyard、Phygitals  、 Emporium\n\n---\n\nCourtyard\n\nhttps://t.co/hXU9AW2HFa（@Courtyard_io ）是一个创新的 NFT 和区块链平台，专注于将物理交易卡游戏（Trading Card Games, TCG）收藏品（如 Pokémon 卡牌）代币化，实现数字所有权和全球交易。它成立于 2021 年，总部位于美国旧金山，是一家私营公司，已完成 Series A 融资轮次，总额 3000 万美元，由 Forerunner Ventures 领投，其他投资者包括 NEA、Y Combinator、Burst Capital、Prelude 和 ParaFi。\n\n--\n\nCollectorCrypt\n\nCollector Crypt（ @Collector_Crypt ）是一个领先的区块链平台。Collector Crypt 于 2023 年 2 月完成种子轮融资，不过具体融资金额未对外披露，此次融资由 GSR、Big Brain Holdings、FunFair Ventures、Genesis Block Ventures、Master Ventures Investment Management、StarLaunch 以及 Telos 等多家机构联合参投。该平台将物理卡牌数字化为 NFT，支持抽卡（Gacha）机制、交易和赎回\n\n--\n\nPhygitals\n\nPhygitals（@phygitals ）是一个创新的“phygital”（物理+数字）收藏平台，专注于交易卡游戏（Trading Card Games, TCG）收藏品的代币化，特别是 Pokémon TCG。它基于 Solana 区块链构建，成立于约 2024 年底（从早期帖子可见），强调将物理卡牌转化为 NFT，实现即时交易、赎回和社区互动\n\n---\n\nEmporium\n\nTCG Emporium（ @TCG_Emporium）是一个专注于交易卡游戏（Trading Card Games, TCG）的数字抽卡和收藏平台，基于 Solana 区块链构建，主要针对 Pokémon TCG 和 One Piece TCG 等热门卡牌游戏。它强调随机抽取高品质（仅 PSA 10 级）卡牌的乐趣，同时提供便捷的买卖机制，类似于数字“开包”系统，但更注重真实世界资产（RWA）的代币化收藏。\n\n---\n\n数据来源：https://t.co/IyrxsAWi8O\n\n从 周交易量分析，其实 Courtyard （未发币）一直是老大\nCards 今年慢慢发力，最近增长迅速\n八月份 40M VOL , 九月份 目前看是有机会达到 90M 以上\n\nPhygitals 因为暗示将发币，交易量也超过 Cards\n\n交易量 = 抽卡交易量 + NFT 市场交易量\n\nRevenue = Gacha + Marketplace Fees/Royalties\n\nExpense = Buyback\n\nGross Revenue = Revenue - Expense\n\nDune 上收入公式大概是这样\n\n其实我觉得有点粗糙，和我自己的计算公式有点出入\n\n---\n\n我们可以以 Cards 为例子\n\nCards 里面收入结构可以很多分别是\n\n抽卡、 回收（85% 市场价）、二级市场费率（2%）、 上链费（NFT托管）\n\n当然成本有 保险柜、 Gas、物流、技术成本、运营成本\n\n但是 经过多方位计算 \n\n净利估算：综合以上，50 美元抽卡中，平台净利约 10-20%，即 5-10 美元。  示例：50 美元抽卡，入货 25 美元，运营 7 美元，交易/回购差价 3-5 美元，剩余为利润。Collector Crypt 数据显示净利率约 12.5%，符合此估算。\n\n因为存在多种卡包，我们暂定50 为主要数据统计，因为 50 是最多的。\n\n其实抽卡这部分才是主要收入，即一天 1M 的交易量，实际例如估计是 13wu 左右，最近是基本这个数据\n\n可以说是十分暴利\n\n（今早有个 1.3M+ 收入，经考证，是假的）\n\n现在还在爬坡期，这个数据还会继续涨下去\n\n今早看到这个，还是很有想象力的\n\n注意：Cards 当前实际流通为 10% \n\n----\n关于 TCG 的畅想 \n\nCards @TuomHolmberg 上周直播的时候说过，Cards 后面还会推出球星卡。\n\n宝可梦 30 周年、 NBA 即将开始新赛季、2026 世界杯\n感觉未来一段时间还是有不少可玩度和话题度\n加上这周 Cards 和 @moonbirds 也推出了 RWA 盒子 NFT\n未来也会和更多的优质蓝筹合作\n\n----\n\n今天是周日，就简单总结下\n\n其实可以得出\n1、这个总的来说利润很高，需求量很大 （ 每天入货都要断货）\n\n2、当前主要头部是 Yard\\Cards ，还有虎视眈眈的 Phygitals。\n\n3、Phygitals 即将发币，是个最近可以参与的机会。\n\n4、Courtyard 或许是个大机会，毕竟有 Y Combinator 投资 （ Coinbase 、 Axiom 的投资机构）\n\n--\n\n我们社群很早开始研究 Cards \n\n有兴趣的可以 看 https://t.co/xoTnAZ1opk\n\n选择进入社群",
+          "createdAt": "2025-09-14T09:10:26.000Z",
+          "ageDays": 323,
+          "metrics": {
+            "replies": 8,
+            "retweets": 9,
+            "likes": 33,
+            "views": 17754
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G0y2JIUbcAIuANg.png"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G0y4b2tacAAmJIH.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G0y5P0AacAAkZtd.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G0y7LUcbEAA8dAA.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1968241615203705092",
+          "url": "https://x.com/memegoai/status/1968241615203705092",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 机器人Robotics 赛道第二篇总结 》 By MMG\n\n2025 年可以说是机器人赛道快速发展的一年。\n国内有宇数科技带起的机器人赛道，国外有马斯克等人形机器人Optimus概念。前爆火的人工智能大多还是在互联网、语言模型上竞争，宇树科技和马斯克是直接将人工智能大步引入到工业品。\n\n机器人对于现在的我们来说，还是新物种+新型生产力。机器人赛道继续火热下去有望复刻 2024 的 AI 叙事。\n\n--\n\n接下来 会继续探索/介绍 目前整理的多个机器人（Robotics）项目\n\n--\n\n个人观点前置：\n\n未发币看好的项目有： openmind \\  psdnai \\ PrismaXai\n\n已发币看好的项目有：peaq \\  RICE \\ CODEC \\ RBR \\ SLC\n\n主要维度是参考其  团队、背景、融资、项目进度 和用户数据等。\n\n--\n\n总结 相关 机器人项目/WEB3 相关，大概可以分为\n网络/系统、 物理数据收集、远程操控平台、AIAGENT 几个分类\n\n--\n\nopenmind \n@openmind_agi \n未发币\n\nOpenMind 融资2000万美元，希望通过开源的系统提升机器人的理解和学习能力，其主要产品包括：\n\nOM1：AI原生操作系统，号称“机器人的安卓系统”，硬件无关且开源。它能够赋予机器感知、记忆、规划和控制的能力，帮助机器人理解世界，并根据情境采取相关的行动。 此前在黑客松中就有选手用OM1在48小时内构建了阿尔茨海默症护理机器人。\n\nFABRIC：去中心化协调层。通过区块链的方式，允许机器人共享数据、快速学习（如语言），并支持共识、执行和结算。\n\n--\n\npeaq\n@peaq\n120M\n\npeaq融资2100万美金，是一个专注于DePIN和机器经济的Layer 1。\n\npeaq支持机器人、无人机、传感器等机器设备在区块链上获得自主身份（self-sovereign IDs）、进行点对点支付、数据存储和自动化操作，能够完成诸如机器人出租、无人机交付和自主机器协作等用例，构建完整的“机器经济”，让机器人等设备也能像AI Agent一样独立赚钱和互动。\n\n项目基于Substrate框架构建，兼容Polkadot，已连接90多个区块链。目前有peaq链上已50多个DePIN项目，包括Silencio（噪声监测）、MapMetrics（驾驶赚钱）、Farmsent（农业供应链）和Natix（智能驾驶）等。网络连接了超过450万台设备和机器，为能源、移动、交通、农业、环境等20多个行业提供去中心化网络服务。\n\n--\n\nGEOD\n@geodnet\n\n60M\n\nGEODNET 融资1500万，专注于定位服务——通过去中心化的方式构建全球最大的实时动态（RTK）定位网络，提供厘米级精度的全球导航卫星系统（GNSS）服务。\n\n项目最初构建在Polygon上，目前已拓展到Solana上。\n\n网络允许任何人购买并安装GEODNET 的硬件矿工设备（“卫星矿工”），收集并上传 RTK 校正数据到网络，赚取 $GEOD 代币奖励，并最终赋能网络为机器人、自动驾驶车辆、无人机和元宇宙等应用提供高精度定位支持。\n\n目前网络已覆盖 145 个国家，超过 19,000 个站点，并已交付超过 207,178 GB 的 RTK 数据。\n\n--\n\npsdnai\n@PrismaXai\n未发币\n\nPrismaX由a16z CSX领投 ，总融资1100万美元。想要通过人工的介入，帮助机器人最终实现高度自主的能力。\n\n目前推出远程操控（tele-op）平台，允许用户在浏览器上远程操作机械臂，并将这些操作数据转化为高质量的训练数据，对模型进行优化。这个过程中，操作员将获得平台代币奖励。\n\n平台预计未来将远程接入宇树、优必选等多款知名机器人中。\n\n短期内专注于远程操控与视觉数据，用于模型训练；\n中期将通过远程人力指挥的方式，使机器人有能力完成实际任务；\n长期看，最终实现机器人的完全或高度自主。\n\n--\n\nNRN\n@NRNAgents\n\n28.7M\n\nNRN Agents 是一个运行在 Arbitrum 上的去中心化 AI Agent 开发与训练平台。最早以游戏中的 AI Agent 为起点，正在将业务逐渐拓展到具身机器人背后的AI Agent中去——通过“仿真到现实”（Sim-to-Real）框架，为机器人AI Agent提供高效的训练与部署解决方案。\n\n用户可通过浏览器直接控制模拟机器人，每次操作生成高质量行为数据，为机器人系统提供模仿学习（Imitation Learning）的训练资料；同时，系统中的AI Agent还可以通过强化学习（Reinforcement Learning）基于现实交互持续优化，无需完全重新训练。\n\n项目目前处于早期阶段，主要聚焦于机械臂（RME-1）的操作。后期将扩充至机器人的格斗、田径比赛等竞技运动能力。\n\n--\n\nAUKI\n@AukiNetwork\n\n68.4M\n\nAuki Network想要为机器人和智能机器构建一个去中心化的神经网络，让他们对物理世界更加了解。核心业务是构建一个DePIN网络，允许各种设备（如机器人、智能眼镜）实时共享位置和感知数据，形成协作的空间理解。\n\n网络基于Posemesh协议，包括提供计算资源的计算节点、提供运动和传感器数据的机器人等智能设备端组成的运动节点、利用前两者生成3D地图或空间模型的重建节点、以及管理这些3D空间的域名节点。这些节点会根据自己的贡献获得$AUKI代币奖励。\n\n--\n\nROBOT\n@RoboStack_io\n\n2.6M\n\nRoboStack 是一个云原生模拟和集成平台。不仅为机器人开发和部署提供逼真的环境建模和可扩展的计算基础设施，还通过 RCP（Robot Context Protocol）协议在不同的硬件、软件和通信标准之间，构建了一个标准化通信协议，简化了底层机器人硬件与软件层AI Agent 的对接。\n\n原生代币 $ROBOT已在virtuals平台发射，用户可以在virtuals参与 $ROBOT质押，在SIM lord中为自己看好的机器人项目投票，将有机会获得奖励。\n\n--\n\nfrodobots\n@frodobots\n未发币\n\nFrodoBots Lab是一家机器人实验室，通过游戏化方式推动真实世界数据收集和具身智能发展。其核心产品 Earth Rover 是一种可远程控制的 sidewalk 机器人（在人行道上行走的机器人），售价 249-399 美元，可以用于游戏、数据收集和AI研究。目前FrodoBots 已在全球部署了数百台Earth Rover，并开源了2000小时的真实世界驾驶数据集。\n\nFrodoBots 通过创新的机器人硬件、去中心化平台和 AI 框架，构建了一个融合娱乐与科研的生态系统。\n\n--\n\nBitRobotNetwork\n@BitRobotNetwork\n\n未发币\n\nBitRobot Network 是 FrodoBots Lab 与 Protocol Labs 联合开发的基于 Solana 的去中心化平台，获 600 万美元融资。该网络采用子网（subnet）架构，每个子网贡献特定资源，如计算能力、机器人车队、数据集（真实或合成）或 AI 模型，覆盖从 sidewalk 机器人到人形机器人的多种形态。首个子网 ET Fuji 已上线，下面将详细介绍。\n\n--\nSAM\n@samismoving\n未发币\n\nSAM 最初是由 FrodoBots 和 \n@virtuals_io\n 共同开发的 AI Agent，用于远程操作 Earth Rover 机器人。后来，它演变为 https://t.co/qdvtXuWPHo（Launchpad）平台上发射 AI Agent 的核心框架，所有后续 AI Agent 都会基于 SAM 的架构构建，并向其支付 5% 的费用分成。\n\nSAM 能够通过 Earth Rover 收集运行数据，用于提升整体 AI Agent 的能力。同时，它还会通过 X（Twitter）实时直播部分冒险过程，展示具体的互动、竞赛或数据收集场景，兼具娱乐性和教育价值。\n\n--\n\nSAPIEN\n@JoinSapien\n\n69M\n\nSapien（X 账号 @JoinSapien\n）是一个去中心化的 AI 数据铸造厂（decentralized data foundry），旨在通过全球数百万人类贡献者创建高质量、透明的 AI 训练数据。其核心理念是“Millions of Minds Creating Quality Data”，强调人类智慧在 AI 发展中的关键作用，避免 AI 模型的“黑箱”训练过程。项目于 2025 年左右活跃起来\n\n融资与发展：虽未直接提及具体融资，但类似项目（如 https://t.co/Movds10OEL）已获 General Catalyst 等投资 870 万美元，用于扩展 AI 研究。Sapien 被视为“Web3 版的 Scale AI”，市场潜力巨大（AI 数据标注市场预计 2030 年达 171 亿美元）。\n\n--\n\n RICE\n@realRiceAI\n\n21M\n\nRICE AI 是一个结合人工智能、机器人技术和区块链的去中心化项目，旨在解决机器人训练数据稀缺的问题，通过构建一个去中心化物理基础设施网络（DePIN）来推动通用人工智能（AGI）机器人的发展。该项目基于 Rice Robotics 的真实世界应用场景，已在日本等市场部署机器人（如 SoftBank、7-11 和 Mitsui Fudosan），并利用 $RICE 代币激励机制创建全球首个去中心化机器人 AI 数据平台。\n\n融资与背书：已融资 750 万美元，由 FLOKI 和 DWF Labs 支持。入选 BNB Chain 的 MVB（Most Valuable Builder）程序和 NVIDIA Inception 计划，增强其在区块链和 AI 领域的信誉。\n真实应用：依托 Rice Robotics 的部署经验，已在日本零售和房地产场景中应用机器人，积累真实数据。\n\n--\n\nCODEC\n@codecopenflow\n27.5M\n\nCodecFlow（@codecopenflow\n）是一个基于 Solana 区块链的 AI 和机器人执行层项目，旨在为 AI 操作员（Operators）和机器人提供统一的执行框架。它将各种输入源（如传感器、智能合约、GPS 和钱包）通过一个统一网关连接起来，利用大型语言模型（LLMs）和视觉语言模型（VLMs）进行推理、训练，并通过视觉语言动作模型（VLAs）执行动作。该项目支持从桌面设备到人形机器人、机械臂、无人机和游戏等多种应用场景，强调跨设备和跨平台的无缝集成。\n\nCodecFlow 起源于开源 AI 机器人项目（如 Hugging Face 的 LeRobotHF），团队成员通过社区协作逐步构建。项目定位为 Solana 上的执行层，强调跨设备集成（如机器人臂、无人机），团队背景主要集中在工程和 AI 领域，而非传统区块链创始人模式。没有证据显示有知名 VC 支持或大型公司背景，但与 Hugging Face 的合作突显了其在机器人 AI 生态中的技术实力。\n\n核心团队成员与背景：@_lilkm_\n（lil’km）：项目核心开发者之一，是 Hugging Face Robotics 团队的工程师，专注于 AI 与机器人领域。他负责构建 Physical AI 相关工作，并在 CodecFlow 中贡献 HIL（Human-in-the-Loop）强化学习模拟演示。该成员的背景包括机器人工程和开源项目（如 LeRobotHF），并担任 Hugging Face 机器人部门的代码审查员。这显示了团队在 AI 模型训练和机器人应用方面的专业性。\n@unmoyai\n（Moyai）：另一位关键贡献者，一年前开始参与 CodecFlow 的开发，最初是为了帮助 @_lilkm_\n 提升 LeRobotHF 项目的质量生活（QoL）改进。随后，其工作扩展到 Optr（Operator Kit，早起 Alpha 版本）的开发。这表明团队具有实际的开源开发经验，专注于工具和框架的迭代。\n\n---\n\n RBR \n@UseRobora\n\n17.8M\n\nRobora（@UseRobora\n）是一个专注于**模块化机器人（Modular Robotics）**的Web3项目，旨在将机器人技术与区块链、AI和去中心化基础设施相结合，实现物理AI的链上验证和实际应用。根据其X账号的bio描述，它是“模块化机器人领域的第一名”（First in Modular Robotics），并链接到其官方网站（https://t.co/IGDzldmb9u或类似，基于bio中的https://t.co/rWhdqJWiwI短链）。\n\nRobora（模块化机器人 Web3 项目）团队由多名在 AI、机器人软件、硬件设计和区块链领域拥有丰富经验的专业人士组成。根据项目官网（https://t.co/IGDzldmb9u）和 X 账号（@UseRobora\n）的公开信息，团队核心成员聚焦于将物理 AI 与去中心化技术融合，背景多来自顶级科技公司和研究机构。项目强调团队的创新性和跨学科协作，目前处于早期发展阶段，团队规模较精干（约 4-5 名核心成员公开）。\n\nGuang Cheng Luo（罗广成） - 联合创始人（Co-founder）\n背景：机器人和 AI 领域的资深研究工程师，曾在 Google DeepMind 担任研究工程师，参与先进 AI 研究项目。他的专业知识涵盖机器人算法优化和物理 AI 应用，是 Robora 愿景的核心推动者。\n\nLarry HashpowerX（@LarryHashpowerX\n） - 首席业务官（Chief Business Officer）或核心代表\n背景：HashpowerX 公司的首席业务官，同时担任政策和 CID（可能指社区或加密 ID）顾问。拥有 Web3 和区块链领域的丰富经验，专注于商业拓展和合作伙伴关系。\n\n技术团队成员Dimitri Molchanov - 软件工程师（Software Engineer）\n背景：拥有超过 8 年经验，曾在顶级科技巨头（如 Google 或类似）驱动创新项目，专长包括全栈开发、云架构和可扩展系统设计。领导过影响数百万用户的项目，擅长构建高效的软件基础设施。\n贡献：负责 Robora 的软件后端，支持链上计算和 AI 模块集成。\n\n公司实体：项目由深圳 Robora Automatic Robots Ltd Enterprise 支持，这是一家位于中国深圳的实体公司，专注于自动化机器人制造，体现了团队在全球制造链上的布局\n\n--\n\nBREW\n@homebrewrobots\n\n这个项目是一个专注于人形机器人（humanoid robots）软件和应用开发的开源生态系统。它强调构建机器人“应用”（apps）和终端用例（end-use cases），旨在通过 AI、加密货币和开源协作来民主化机器人技术。项目以“Brewie”作为核心机器人平台，结合了硬件自定义、数据共享和软件模块化开发，目标是让独立开发者（indie devs）能够轻松构建、训练和货币化机器人技能。以下是详细分析，包括背景、核心内容、技术方面、社区与市场潜力，以及潜在挑战。\n\n项目起源：HomebrewRobotics 源于 Homebrew Robotics Club 的理念，该俱乐部是一个硅谷的开源机器人社区，旨在通过 AI 和 crypto 推动机器人技术的开放共享。项目灵感来源于早期计算机革命（如 Homebrew Computer Club），但聚焦于现代机器人领域。官方网站（https://t.co/uvYysijMrH）强调“构建开源、负担得起的机器人生态系统”，包括数据和软件市场、AI 驱动编程工具，以及可自定义硬件的人形机器人。\n\n--\n\neMDR\n@modulr_cloud\n\n28.6M\n\nModulr Cloud（@Modulr_Robotics\n）是一个新兴的Web3项目，专注于去中心化操作系统（Decentralized Operating System），旨在为链上机器人应用（On-Chain Robotics Applications）提供底层支持。它被描述为“首个去中心化操作系统，驱动链上机器人应用”（The First Decentralized Operating System Powering On-Chain Robotics Applications），由@Theundline\n团队构建。\n\n核心创始人和领导成员Chris（@Theundline\n） - 创始人（Founder）\n背景：Chris 是 Modulr 的创始人，自述“Building the decentralized OS for robotics, automation and real-world systems”（构建机器人、自动化和现实世界系统的去中心化OS）。他负责项目整体愿景和技术领导，包括存储共识代码库的架构优化、伪编译器（Pseudo compiler）开发（将伪代码转换为Python和C，实现链上安全编译），以及 UndChain（Modulr 的底层链）的可靠性分数系统设计。\n\n--\n\nSLC \n@silencioNetwork\n\n8.4M\n\nSilencio Network（简称 Silencio）是一个基于区块链的去中心化物理基础设施网络（DePIN），专注于通过智能手机收集全球噪声数据，解决噪声污染问题，并将其转化为可行动的洞察。该项目于2024年底启动，已发展成为Web3领域中噪声情报领域的领先者，强调社区参与、数据隐私和可持续激励机制。截至2025年9月，它已成为AI和机器人技术的重要数据来源，被誉为“世界上最大的噪声数据网络”。\n\nSilencio Network 的团队由经验丰富的区块链、数据和技术专家组成，核心创始人三人领导项目发展。公司成立于2022年，总部位于德国慕尼黑（部分来源显示美国特拉华州威尔明顿），团队规模已从初创期的核心成员扩展到约17人，包括开发人员、UX专家、营销和合作伙伴经理等。团队强调社区驱动和创新，监督机构为 BlockSound Foundation，确保项目向去中心化治理演进。\n\nSilencio 的创始人团队具有互补背景，专注于区块链、加密货币和数据基础设施。以下是关键成员（基于公开来源，如 Crunchbase、Tracxn 和项目官网）：Thomas W. Messerer：联合创始人兼 CEO。拥有技术与区块链领域的丰富经验，领导 Silencio 的愿景，即创建全球最大的去中心化噪声数据银行。他负责整体战略，推动项目从噪声监测扩展到 AI 和机器人应用。关键成就：主导项目上链 peaq Network，并实现用户从数十万增长到 110 万+。\nTheo Messerer：联合创始人兼 COO（首席运营官）。负责运营和社区管理，常代表项目参与行业活动（如 TOKEN2049）。他强调社区参与，推动 Discord 等渠道从数千成员增长到 74,000+。关键成就：协调早期用户增长和合作伙伴关系，如与 peaq 的深度集成。\nEric Stotz：联合创始人兼 CIO（首席信息官）。利用其在加密货币交易所的经验（创办 Buenbit，拥有超过 100 万用户和 150 名员工），负责信息策略和数据管理。关键成就：构建安全的去中心化数据收集系统，确保隐私和可扩展性，推动项目成为 DePIN 领域的领先者。\n\nSilencio Network 已完成多轮融资，总额约 3.5M-4.8M 美元\n\n融资机构有 Blockchange Ventures（领投），Borderless Capital、MV Global、Blockchain Founders Fund、Advanced Blockchain AG、Prosper GmbH & Co. KG 等\n\n--\n\nXRT\n@AIRA_Robonomics\n\n12.5M\n\nRobonomics Network（简称 Robonomics，由 Airalab 团队开发）是一个去中心化的区块链平台，专注于将机器人、物联网（IoT）设备与 Web3 技术深度融合，实现机器与人类、机器与机器之间的经济和技术交互。该项目旨在构建一个安全的、成本有效的未来主义 IoT 生态系统，支持设备间的自主通信、数据存储和经济交易，而无需依赖中心化服务器，从而保护用户隐私并促进机器的经济独立。 \n\nRobonomics Network 是一个由 Airalab 团队于 2015 年发起的去中心化区块链项目，旨在通过 Web3 技术整合机器人和物联网（IoT），构建一个无需中心化服务器的机器经济生态系统。项目核心目标是实现机器人与 IoT 设备的自主交互、数据存储和经济交易，保护用户隐私并推动机器经济独立性。起源：2015 年，Airalab 开始探索多代理系统与市场机制结合，2016 年在 Ethereum 上进行无人机控制实验，2017 年发行预代币 AIRA（后转为 $XRT）。\n发展历程：2018-2020：在 Ethereum 主网上线 Robonomics，支持 Liability 合约（机器人服务支付）及 IPFS 存储，验证 DePIN（去中心化物理基础设施）应用，如水上无人机环境监测。\n2021-2022：转向 Polkadot/Kusama 生态，发布 Robonomics 1.0，赢得 Kusama 平行链槽位（ID 2048），推出 Datalog、DigitalTwin 等功能，发布白皮书 2.0 和资助计划。\n2023-2025：开发 https://t.co/Go5TFIB1GD 和 Tasmota 智能家居设备，推进欧盟认证，发布新 AIRA 白皮书（聚焦 AI 驱动代理），推出开源硬件（如 Altruist 传感器），并计划 Web3 机器人支持程序。\n\n--\n\nSHOW\n@SHOW_ROBOTICS\n\n2.7M\n\nSHOW Robotics（X 账号：@SHOW_ROBOTICS\n）是一个专注于“embodied AI”（具身人工智能）的机器人项目，旨在将人工智能与物理机器人硬件相结合，创建具有记忆、环境感知、个性和适应能力的真实机器人。他们强调“real robots, real time”（真实机器人，实时交互），目标是让个人用户能够轻松构建和拥有像伴侣、表演者或探索者这样的智能机器人。\n\nSHOW Robotics 是一个由工程师和开发者组成的“builder collective”（构建者集体），专注于具身人工智能（embodied AI）的硬件和软件开发。该团队强调透明度和实际构建，公开分享每周构建日志（build logs），并已部分“doxxed”（公开身份），但具体成员姓名未在公开渠道中明确列出。团队的核心目标是创建如 VitaNova 这样的真实机器人，支持实时交互和个性化的 AI 体验。他们定位为“real robots, real time”（真实机器人，实时），并与 Virtuals Protocol (@virtuals_io\n) 生态紧密合作。\n\n--\n\nROKO\n@RokoNetwork\n\n3.1M\n\nRoko Network（$ROKO）是一个基于区块链的深度技术项目，专注于将高精度时间同步（高分辨率定时）实现为无信任（trustless）、去中心化和可编程的形式，主要应用于AI、机器人和机器共识等领域。该项目旨在构建一个自组织的人机协作网络，融合AI、机器学习、区块链和虚拟现实技术，解决传统网络中时间同步的痛点，如延迟、篡改和共识问题\n\n核心创始人与领导层Dmitry Rakovitsky（Dmitry Rakovitsky，联合创始人兼CEO）：角色：领导项目整体战略和技术方向，负责将高精度时间同步（PTP协议）与区块链集成，推动AI和机器人应用。\n背景：一位经验丰富的区块链和科技企业家，专注于移动、Web 和云技术。他创办过多起初创公司，包括ROKO Labs（一家战略产品和技术咨询公司，自2012年起帮助VC/PE支持的企业和财富500强公司构建可扩展技术平台）。在ROKO Labs，他担任CEO，团队包括CTO、CPO和资深运营商，专注于数字产品开发。Dmitry 还曾领导Instabot（一个聊天机器人平台），并获得WestView Capital Partners的投资支持。\n\nSergei Selin（Sergei Selin，联合创始人，网络安全专家）：角色：负责项目安全架构，包括反作弊机制、验证者模型和时间RPC的反签名系统，确保网络的信任less属性。\n背景：网络安全领域的资深从业者，专注于算法惩罚和第三方认证（如Trust ID）的集成。他的经验帮助Roko Network防范NTP漂移和篡改攻击。团队在2024年9月的黑客马拉松帖子中提到，与Zymbit（安全计算模块）和Timebeat（硬件定时）的合作，可能涉及Sergei的输入，以构建边缘设备白皮书。\n\n规模与文化：小型核心团队（约5-10人），强调自治和创新，如2024年12月的“团队玩弄新技术”视频和2025年3月的“AI群集”简化解释。团队活跃于X，发布周报、AMA和提案（如生态预算#2），并参与Web3 Global Talks讨论AI和平应用。\n资助与支持：获得MOROS NET资助，并申请Polkadot生态资金。团队背景多样，融合区块链专家、安全工程师和企业家，但部分成员保持匿名以聚焦技术而非个人品牌。\n\n更多内容请看：\n\nhttps://t.co/xoTnAZ1opk",
+          "createdAt": "2025-09-17T09:12:23.000Z",
+          "ageDays": 320,
+          "metrics": {
+            "replies": 7,
+            "retweets": 4,
+            "likes": 11,
+            "views": 3394
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G1CYwSmaYAAlhND.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083924141053550685",
+          "url": "https://x.com/memegoai/status/2083924141053550685",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "一张惊艳的 AI 输出，适合展示；一组失败样本，才更接近真实决策。\n\n之后我们做模型评测，会把任务边界写清楚：同一份输入、具体模型版本、运行轮次、成功条件，以及最关键的失败条件。\n\n写作、代码、研究和生图不是同一道题。我们不会给模型做一个脱离场景的“总榜”，而是回答更实际的问题：这件事交给谁，返工会更少？\n\n能复现的结论，才值得拿来选工具。",
+          "createdAt": "2026-08-02T14:33:27.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 219
+          },
+          "media": []
+        },
+        {
+          "id": "2084220146856685730",
+          "url": "https://x.com/memegoai/status/2084220146856685730",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "@shenfanlaogou 最后一个任务是这样的",
+          "createdAt": "2026-08-03T10:09:40.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 0,
+            "views": 49
+          },
+          "media": []
+        },
+        {
+          "id": "1713470446082166949",
+          "url": "https://x.com/memegoai/status/1713470446082166949",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 什么是 RAAS ， 绝对的未来趋势 - 从即将上的 Celestia Tia 说起 - 简单易懂》\n\n区块链不仅是 zks、starknet、L0\n\n为什么 Base、Linea 从宣布到落地这么快\n\n别人 Tia 单号撸了几千块，你还不知道什么是 RAAS ？\n\n@CelestiaOrg @alt_layer 是 RAAS，到底什么是 RAAS\n\n#Altlayer #Linea #TOMO",
+          "createdAt": "2023-10-15T08:22:43.000Z",
+          "ageDays": 1023,
+          "metrics": {
+            "replies": 9,
+            "retweets": 11,
+            "likes": 24,
+            "views": 8697
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/F8dz-dQa4AAbil-.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1721469350119645394",
+          "url": "https://x.com/memegoai/status/1721469350119645394",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 喜欢学习 Starknet 的有福了 》\nhttps://t.co/iulvy0gFBm\n\n免费Starknet 课程：\n介绍什么是 Starknet\nStarknet 的底层原来\n开发语言 Cairo 的中文教程\n全链引擎 Dojo 的中文教程\n全链游戏学习与介绍\n证明器Sharp 、排序器 Madara\n官方全开源的证明器Stone 等\n\n学起来了\n\n#BTC #LayerZero #TheSimpsons #DORK",
+          "createdAt": "2023-11-06T10:07:31.000Z",
+          "ageDays": 1001,
+          "metrics": {
+            "replies": 4,
+            "retweets": 11,
+            "likes": 31,
+            "views": 8091
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/F-PicF9bgAAzdaE.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1720111210027503777",
+          "url": "https://x.com/memegoai/status/1720111210027503777",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 Starknet 与全链游戏 / 为什么看好 Starknet 上的全链游戏》\n\n今天，我们探索 Starknet 生态系统\nDojo 和 Cartridge 等关键的链上游戏基础设施\nStarknet 上的热门全链游戏\n\n参考：https://t.co/wFCgsY5orp",
+          "createdAt": "2023-11-02T16:10:45.000Z",
+          "ageDays": 1004,
+          "metrics": {
+            "replies": 3,
+            "retweets": 21,
+            "likes": 52,
+            "views": 12448
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/F98OOZGbgAA_QtF.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1726172006457250292",
+          "url": "https://x.com/memegoai/status/1726172006457250292",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "《 Atom 节点原生安装整理》\n\nhttps://t.co/ew5p1dii0j\n整理了atom 节点原生安装的两个平台教程\n大家反映docker 安装的问题\n\n原文分别出自：\nhttps://t.co/P6MfWdhT86\nhttps://t.co/Xw0InnmxC9\n\n#ATOM",
+          "createdAt": "2023-11-19T09:34:11.000Z",
+          "ageDays": 988,
+          "metrics": {
+            "replies": 2,
+            "retweets": 47,
+            "likes": 98,
+            "views": 45326
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/F_SX5J3bYAAoUH7.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "1725851723930227095",
+            "url": "https://x.com/zhangch30063843/status/1725851723930227095",
+            "handle": "zhangch30063843",
+            "authorName": "厂长",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1522005268900368384/o0y97_9V_normal.jpg",
+            "verified": false,
+            "text": "#BTC #铭文  #atomicals\n如何用windows 编译原生的 atomicals 索引程序\n\n为什么要编译原生的，因为docker 性能太差，速度太慢了\n\n难点：windows 安装项目的时候，由于，python缺少leveldb 对应的windows包，所以需要自己现编译。\n\n该项目基于python 3.10.x ，需要用到的链接：\n\nhttps://t.co/jiUDf6S7oI\n\n一、windows 编译需要的准备工具：\nvc 编译工具，提前安装visual studio 2022，安装vc+\n\n二、安装vcpkg\n由于项目要用到leveldb，而作者没有发布 leveldb 的windows 包，所以需要现编译，打开CMD输入以下命令：\n\nd:\ngit clone https://t.co/7JeHx8zXcv\n.\\vcpkg\\bootstrap-vcpkg.bat\n​\n我这里 安装的路径在D盘，是：D:\\vcpkg\n三、安装leveldb\n.\\vcpkg\\vcpkg install leveldb --triplet x64-windows\n安装之后的头文件和库文件的目录分别是：\n\nD:\\vcpkg\\installed\\x64-windows\\include\nD:\\vcpkg\\installed\\x64-windows\\lib\n\n四、python 安装项目\n\ngit clone https://t.co/jiUDf6S7oI\ncd atomicals-electrumx\n\npip install --user --global-option=build_ext --global-option=\"-ID:\\vcpkg\\installed\\x64-windows\\include\" --global-option=\"-LD:\\vcpkg\\installed\\x64-windows\\lib\" --global-option=\"-lleveldb\" -r requirements.txt\npip install python-dotenv\n\n五、修改源代码\n\n支持项目读取 .env文件，将下面的代码加入 lib\\env_base.py 中\nfrom dotenv import load_dotenv\nload_dotenv()\n\n六、修改配置文件\n修改bitcoin core rpc 的url 和本地索引存储路径\n\n七、启动索引程序\npython electrumx_server\n​系统预计5个小时跑完索引",
+            "createdAt": "2023-11-18T12:21:30.000Z",
+            "ageDays": 988,
+            "metrics": {
+              "replies": 22,
+              "retweets": 27,
+              "likes": 72,
+              "views": 81181
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/F_N0FDdb0AA3Gtn.jpg"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/F_N0KzZbQAA0CmK.jpg"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/F_N0OrPbYAEWi_t.png"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/F_N0sHPbsAAEWL6.png"
+              }
+            ]
+          }
+        },
+        {
+          "id": "1901632667201720604",
+          "url": "https://x.com/memegoai/status/1901632667201720604",
+          "handle": "memegoai",
+          "authorName": "SuperToken",
+          "verified": true,
+          "text": "#BSC #BASE #OKX #BN #BTC\n\nBSC  BASE 行情超级火热，OKX 被迫下架，多个BOT受到牵连无法运行\n\nMemego 正常运行不受影响，向多个 BOT 会员送出季度会员\n请加微信助手  MemegoAi https://t.co/jadlCotV05",
+          "createdAt": "2025-03-17T13:52:13.000Z",
+          "ageDays": 503,
+          "metrics": {
+            "replies": 17,
+            "retweets": 14,
+            "likes": 18,
+            "views": 3472
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GmP0wibbIAAPR5d.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "evidenceGaps": []
+}

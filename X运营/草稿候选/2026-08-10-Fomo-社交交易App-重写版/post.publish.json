@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T11:53:05+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-社交交易App-重写版/post.md",
+    "sha256": "1c4ba31f6e492ff2637d5de23bf7c29d039b5d4fbcdfc7585654a852ee90d255"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "GMGN 开始追踪 Fomo 钱包：这款“交易朋友圈”为什么突然冒头？",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "bc05baae7bec7704923d975b50c786e0ce9a18c82330e03213bb4b5661548e38",
+    "body_start_sentinel": "GMGN 开始追踪 Fomo 钱包：这款“交易朋友圈”为什么突然冒头？",
+    "body_end_sentinel": "团队近期表态：https://x.com/seyong/status/2086441394403414502\n数据口径：https://defillama.com/fees\n服务条款：https://fomo.family/terms",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/gmgnai/status/2085733804489220402",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T03:54:27.865Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

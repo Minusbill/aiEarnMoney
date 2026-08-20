@@ -1,0 +1,69 @@
+# Local and generated metadata
+.DS_Store
+.playwright-cli/
+
+# Dependencies and build caches
+node_modules/
+**/.cache/
+**/.render-tmp/
+**/.media/
+
+# Local temporary and generated output
+tmp/
+output/
+outputs/
+
+# Video and audio assets (kept locally, not committed)
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.webm
+*.flv
+*.mpeg
+*.mpg
+*.3gp
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aac
+*.ogg
+*.aiff
+
+# Video-production source media and generated review/output directories
+X运营/视频项目/**/final/
+X运营/视频项目/**/assets/
+X运营/视频项目/**/audio/
+X运营/视频项目/**/ui-capture/
+X运营/视频项目/**/review/
+X运营/视频项目/**/release-previews/
+X运营/视频项目/**/node_modules/
+X运营/视频项目/motion-runtime/out/
+X运营/视频项目/motion-runtime/public/
+
+# Published/result artwork and rendered document outputs
+**/images/
+**/配图/
+**/assets/
+**/snapshots/
+**/motion-review*/
+**/docx-render*/
+**/build/
+*.docx
+
+# Historical audit/runtime results and video review frames
+X运营/运营系统/扫描结果/
+**/final/
+**/snapshots*/
+**/source-qa/
+**/source-review/
+**/peer-source-review/
+**/qa-frames/
+**/*contact-sheet*.png
+**/frame-*.png
+**/frame_*.png
+**/*配图/
+X运营/品牌/2026-08-17-纯纯-X资料图/
+X运营/封面试验/

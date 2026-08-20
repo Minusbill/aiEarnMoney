@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-07T13:54:19+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-Kimi-K3-GitHub-Copilot/post.md",
+    "sha256": "f6f3a722fec25f914b65f5966585d616c36a16411b6652b62cf4955d9fbbcaed"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Kimi K3 进入 GitHub Copilot",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "fe2fa65a6630a63ab502b0f9ba35cd43c93ae4277ab5b5456e8ccbe92416631b",
+    "body_start_sentinel": "Kimi K3 开始进入 GitHub Copilot。",
+    "body_end_sentinel": "对开发者来说，模型入口又往前走了一步：开放权重模型不只在模型平台里调用，也开始进入日常编码工具。具体覆盖范围和上线节奏，原帖没有展开。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quotedPostUrl": "https://x.com/Kimi_Moonshot/status/2085596756377788925",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-07T06:10:14.012Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

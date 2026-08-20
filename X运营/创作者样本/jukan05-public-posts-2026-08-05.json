@@ -1,0 +1,988 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-05T09:05:30.433Z",
+  "handle": "jukan05",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 50,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084899621420024108",
+          "url": "https://x.com/jukan05/status/2084899621420024108",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "Korean media reports that Solidigm, a subsidiary of SK hynix, is pursuing a pre-IPO funding round ahead of a potential Nasdaq listing.\n\nThe company is reportedly targeting a valuation of KRW 50 trillion in the fundraising round.\n\nSolidigm is a U.S.-based subsidiary established in 2021 to house Intel’s NAND flash and SSD business, which SK hynix agreed to acquire for approximately KRW 10 trillion in 2020.",
+          "createdAt": "2026-08-05T07:09:39.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 10,
+            "retweets": 19,
+            "likes": 129,
+            "views": 26130
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO8NCDVakAAZpFb.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084899623869755759",
+          "url": "https://x.com/jukan05/status/2084899623869755759",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "https://t.co/wUzCmgAagM",
+          "createdAt": "2026-08-05T07:09:40.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 5,
+            "views": 9359
+          },
+          "media": []
+        },
+        {
+          "id": "2084886157415084168",
+          "url": "https://x.com/jukan05/status/2084886157415084168",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "China's CXMT Plays Hardball — Strengthening Samsung and SK's DRAM Bargaining Power\n\nApple, which had recently been evaluating China's Changxin Memory Technologies (CXMT) as a new supply-chain source in a bid to cut costs, is understood to be struggling in negotiations to secure further price reductions. Paradoxically, with the cheap-Chinese-component workaround now blocked, Samsung Electronics and SK hynix have been relieved of the burden of shipping commodity DRAM and are concentrating their production lines on high-value AI memory such as high-bandwidth memory (HBM) — creating a market dynamic in which they now hold complete control over global memory pricing power.\n\n◆ \"More expensive than Samsung\" — CXMT rebuffs Apple as DRAM market leadership flips\n\nAccording to semiconductor industry sources on the 5th, Apple recently negotiated with CXMT over supply pricing for mobile DRAM including LPDDR5X, seeking to ease manufacturing cost pressure on its next iPhone and smart-device lineups, but was reportedly refused a price cut. CXMT instead held firm at prices equal to or higher than those quoted by Samsung Electronics and SK hynix. In effect, Apple — long a byword for buying power in the finished-goods market — has been stonewalled by a component supplier's hardball pricing.\n\nBehind CXMT's willingness to flatly reject Apple's demands is the wholesale volume sweep by Chinese IT giants such as Huawei and Xiaomi. With Washington's semiconductor sanctions on China still in force, Chinese device makers pursuing domestic self-sufficiency have locked up CXMT's DRAM output in advance through high-priced long-term contracts — leaving CXMT with no reason to bend to an Apple that demands both exacting quality qualification and lower prices. Analysts say the solid captive demand of China's domestic market is providing CXMT with a powerful pricing shield.\n\nThe \"cross-diversification into cheap Chinese components\" playbook favored by Apple and other global device giants for beating down component prices has been rendered useless amid the commodity DRAM shortage. Finished-goods divisions have historically deliberately dangled Chinese panels or memory as bait to pressure affiliates and incumbent suppliers, thereby seizing the upper hand in annual pricing contracts. But as the supply-demand imbalance across the memory market accelerates, the balance of power is seen as having shifted decisively from set makers to memory manufacturers.\n\n◆ Big Tech's cheap workaround closes — the shortage spreads to commodity DRAM\n\nThis phenomenon is read as a knock-on effect of the sharp drop in absolute capacity for commodity DRAM (DDR5, LPDDR5X) caused by the buildout of HBM-dedicated production lines throughout the first half. As major memory makers cut wafer input for commodity DRAM and concentrated on HBM packaging processes to meet demand from next-generation AI servers and accelerators, even commodity DRAM prices have surged, entrenching the \"memflation\" phenomenon. With Chinese memory makers — once viewed as the alternative — now demanding full price as well, Big Tech has lost its detour around rising costs.\n\nThe market's read is that this episode is feeding a virtuous cycle delivering record practical windfalls to Korean semiconductor giants Samsung Electronics and SK hynix. Because CXMT is absorbing large volumes of China-focused commodity DRAM, Korean firms have been fully freed from the shipment pressure of clearing low-priced commodity volume and from the associated price-decline risk.\n\nInto the space vacated by commodity DRAM oversupply fears, Samsung Electronics and SK hynix are aggressively pushing forward ultra-high-value AI memory lineups such as HBM4, LPCAMM2 and eSSD. Having reengineered their product mix toward high-value products, the two now hold unrivaled pricing power heading into second-half long-term pricing negotiations with global Big Tech.\n\n\"An unusual situation has emerged in which CXMT is holding the price floor and thereby firmly underpinning commodity DRAM pricing as well,\" one industry official said. \"With the commodity DRAM floor intact and Samsung and SK hynix monopolizing leadership in high-value AI memory like HBM4, operating margins and global market control for Korea's semiconductor camp should rise all the more steeply in the second half.\"",
+          "createdAt": "2026-08-05T06:16:09.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 35,
+            "retweets": 41,
+            "likes": 308,
+            "views": 76980
+          },
+          "media": []
+        },
+        {
+          "id": "2084886159352832428",
+          "url": "https://x.com/jukan05/status/2084886159352832428",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "https://t.co/yiwdK4O9FK",
+          "createdAt": "2026-08-05T06:16:10.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 3,
+            "likes": 15,
+            "views": 15011
+          },
+          "media": []
+        },
+        {
+          "id": "2084885618757079402",
+          "url": "https://x.com/jukan05/status/2084885618757079402",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "SOUTH KOREAN MEDIA: APPLE RECENTLY NEGOTIATED WITH CXMT OVER SUPPLY PRICES FOR MOBILE DRAM, INCLUDING LPDDR5X, IN AN EFFORT TO EASE MANUFACTURING COST PRESSURES ON ITS NEXT-GENERATION IPHONE AND SMART DEVICE LINEUP, BUT CXMT REJECTED ITS REQUEST FOR PRICE CUTS\n\nSOUTH KOREAN MEDIA: CXMT INSTEAD INSISTED ON PRICES THAT WERE HIGHER THAN OR COMPARABLE TO THOSE OFFERED BY SAMSUNG ELECTRONICS AND SK HYNIX\n\n$AAPL",
+          "createdAt": "2026-08-05T06:14:01.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 75,
+            "retweets": 109,
+            "likes": 1062,
+            "views": 233638
+          },
+          "media": []
+        },
+        {
+          "id": "2084879332246425967",
+          "url": "https://x.com/jukan05/status/2084879332246425967",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "It appears that Victory Giant has resolved the issue. https://t.co/iDius13w7U",
+          "createdAt": "2026-08-05T05:49:02.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 6,
+            "retweets": 5,
+            "likes": 77,
+            "views": 50424
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO76naxaMAAnbS0.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084854662843531424",
+          "url": "https://x.com/jukan05/status/2084854662843531424",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "👀👀",
+          "createdAt": "2026-08-05T04:11:01.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 6,
+            "retweets": 7,
+            "likes": 101,
+            "views": 44688
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084783185678967292",
+            "url": "https://x.com/HedgeyeTech/status/2084783185678967292",
+            "handle": "HedgeyeTech",
+            "authorName": "Felix Wang, CFA",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1729635434811002880/2Qdv0s4H_normal.jpg",
+            "verified": true,
+            "text": "An engineer from $AAPL chatting at the YMTC booth…. Hmm🙃 https://t.co/AF7FuiXbCt",
+            "createdAt": "2026-08-04T23:26:59.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 2,
+              "retweets": 10,
+              "likes": 63,
+              "views": 96720
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HO6jQbQagAAw7FC.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084839619255013478",
+          "url": "https://x.com/jukan05/status/2084839619255013478",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "Counterpoint Research published a worthwhile piece on the reported U.S. restrictions on imports of Chinese optical modules.\n\n\"In an AI supercluster, a missing batch of optical transceivers renders billion-dollar GPU allocations idle. Constraining transceiver imports risks delaying the commercial turn-up of next-generation 800G/1.6T clusters by multiple quarters.\"\n\nThe US restriction on imports of Chinese optical transceivers is nothing short of self inflicted damage. US data centers will literally grind to a halt.",
+          "createdAt": "2026-08-05T03:11:14.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 32,
+            "retweets": 31,
+            "likes": 253,
+            "views": 75231
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO7V66Wa4AAcoA3.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2084837987733676194",
+            "url": "https://x.com/neil_shah/status/2084837987733676194",
+            "handle": "neil_shah",
+            "authorName": "Neil Shah",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1585884364369702912/52P-DChv_normal.jpg",
+            "verified": true,
+            "text": "Here is our @CounterPointTR full take on\n\n@InnoLightTech , @CoherentCorp , @Lumentum : Who Wins and Loses in the Proposed FCC Ban on Chinese Transceivers \n\nhttps://t.co/OqnqBPmy0U\n\n$COHR $LITE $TSEM $POET $MRVL $AVGO $MSFT $GOOG $NVDA $META $AWS",
+            "createdAt": "2026-08-05T03:04:45.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 4,
+              "retweets": 5,
+              "likes": 39,
+              "views": 82883
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084839622002298896",
+          "url": "https://x.com/jukan05/status/2084839622002298896",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "https://t.co/SZGEjWuGt5",
+          "createdAt": "2026-08-05T03:11:14.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2,
+            "retweets": 1,
+            "likes": 12,
+            "views": 12930
+          },
+          "media": []
+        },
+        {
+          "id": "2084827928135979127",
+          "url": "https://x.com/jukan05/status/2084827928135979127",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "https://t.co/nJsEFk9GOO",
+          "createdAt": "2026-08-05T02:24:46.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2,
+            "retweets": 1,
+            "likes": 15,
+            "views": 13726
+          },
+          "media": []
+        },
+        {
+          "id": "2084827925833302106",
+          "url": "https://x.com/jukan05/status/2084827925833302106",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "REUTERS: SAMSUNG AND SK HYNIX ARE EXPLORING THE ADOPTION OF CHINESE-MADE EQUIPMENT AS U.S. SANCTIONS COULD MAKE IT MORE DIFFICULT TO BRING EQUIPMENT INTO THEIR CHINA FABS\n\nAccording to Reuters sources, the two companies began testing AMEC’s etching equipment about two years ago, although no decision has yet been made on broader deployment.\n\nThe aim is not to expand production capacity in China, but to keep Chinese suppliers in reserve in case U.S. restrictions are extended to the servicing, repair, or replacement of existing Western equipment.\n\nSamsung operates a NAND plant in Xi’an, while SK Hynix operates a DRAM plant in Wuxi and NAND facilities in Dalian. These plants currently rely heavily on etching equipment from U.S. suppliers such as Applied Materials and Lam Research.\n\nAMEC’s equipment is already used by Chinese chipmakers including YMTC. Chinese tools are about 20% to 30% cheaper than comparable foreign equipment, while the technology gap has also narrowed in areas such as etching, deposition, cleaning, and planarization.\n\nApproval from Samsung or SK Hynix would provide AMEC with significant technical and commercial validation and could, over the longer term, pose a threat to established global equipment suppliers such as Applied Materials, Lam Research, and KLA.",
+          "createdAt": "2026-08-05T02:24:46.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 21,
+            "retweets": 65,
+            "likes": 439,
+            "views": 64109
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO7L72masAAcBoJ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084808262831182018",
+          "url": "https://x.com/jukan05/status/2084808262831182018",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "https://t.co/lsj6y8jMER",
+          "createdAt": "2026-08-05T01:06:38.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 1,
+            "retweets": 0,
+            "likes": 12,
+            "views": 11888
+          },
+          "media": []
+        },
+        {
+          "id": "2084808259618455956",
+          "url": "https://x.com/jukan05/status/2084808259618455956",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "TSMC Expands Outsourcing of Key Packaging Step CoW… Expected to Ease AI Chip Manufacturing Bottleneck\n\nTSMC is expanding outsourced production of a major process step for artificial intelligence (AI) chips. The move is seen as a step toward resolving the bottleneck in AI chip manufacturing. Much of the volume TSMC had been handling in-house is set to go to outsourced semiconductor assembly and test (OSAT) firms, and a large-scale wave of equipment investment is expected to follow.\n\nAccording to industry sources on the 4th, TSMC has decided to place additional CoW (chip-on-wafer) packaging volume — part of the CoWoS process used to manufacture AI chips — with ASE and other OSAT providers. In response, major OSAT companies are moving ahead with equipment orders to build new production lines. Purchase order (PO) discussions are also reportedly underway with Korean materials, components, and equipment suppliers. The specific investment scale has not been disclosed, but capacity is expected to be expanded substantially versus current levels.\n\nCoWoS is TSMC's 2.5D packaging technology, used in building AI chips. A processor (SoC) for AI workloads, such as a GPU, sits at the center with high-bandwidth memory (HBM) placed around it, and an intermediate substrate called an interposer is used to connect the two.\n\nTSMC refers to the step of attaching the chips to the interposer as CoW, and the step of bonding that interposer to the main substrate as WoS (wafer-on-substrate).\n\nUntil now, TSMC has mainly outsourced WoS, the bonding to the main substrate. ASE, Amkor, and SPIL have been producing it under technology licenses from TSMC. Some CoW work was also outsourced, but only in limited volumes.\n\nThe decision to significantly expand CoW outsourcing this time is attributed to the persistent bottleneck in AI chip manufacturing. Demand has surged as not only global AI chip designers (fabless firms) led by Nvidia, but also AI data center operators, move to develop and deploy their own custom silicon.\n\nTSMC is estimated to hold roughly 90% of the global AI chip manufacturing market. With demand continuing to grow and TSMC's own capacity insufficient to meet it, the company is looking to increase outsourcing.\n\n\"TSMC has continued to invest in packaging capacity for AI chip manufacturing, but it is still being criticized for bottlenecks at the packaging stage,\" an industry official said. \"This expansion of outsourcing is an attempt to scale up capacity together with its key OSAT partners, as market demand keeps expanding.\"\n\nAs OSATs receiving CoW volume from TSMC ramp up equipment investment, back-end materials, components, and equipment suppliers are also expected to benefit. Investment is seen concentrating in particular on dicing — cutting wafers and interposers — and on the bonding processes that join wafers to interposers.\n\nAccording to multiple sources in the Korean equipment industry, discussions on supplying CoW-related tools are underway in the laser processing and bonding segments.\n\n$ASX $AMKR",
+          "createdAt": "2026-08-05T01:06:37.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 22,
+            "retweets": 17,
+            "likes": 156,
+            "views": 67003
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO66A13boAEQlhD.png"
+            }
+          ]
+        },
+        {
+          "id": "2084783027629298002",
+          "url": "https://x.com/jukan05/status/2084783027629298002",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "👀 https://t.co/n3QMt0TRgX",
+          "createdAt": "2026-08-04T23:26:21.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 13,
+            "retweets": 7,
+            "likes": 158,
+            "views": 93818
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO6jFicbwAA5s0x.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084610837457895511",
+          "url": "https://x.com/jukan05/status/2084610837457895511",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "Will China still allow InP exports to the U.S.? I’m very bearish on AXTI. Now I’m starting to wonder whether U.S. companies will even be able to use CXMT DRAM.\n\nNot financial advice. Do your own research.",
+          "createdAt": "2026-08-04T12:02:08.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 77,
+            "retweets": 29,
+            "likes": 681,
+            "views": 126893
+          },
+          "media": []
+        },
+        {
+          "id": "2084590539215864245",
+          "url": "https://x.com/jukan05/status/2084590539215864245",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "Fuck, are you kidding me? This news comes out the day after I buy Innolight? I seriously want to die.",
+          "createdAt": "2026-08-04T10:41:29.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 131,
+            "retweets": 38,
+            "likes": 1033,
+            "views": 426806
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084588349571133703",
+            "url": "https://x.com/jukan05/status/2084588349571133703",
+            "handle": "jukan05",
+            "authorName": "Jukan",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2037840794992988160/tnSqJgqt_normal.jpg",
+            "verified": true,
+            "text": "The Trump administration is reportedly moving to ban imports of Chinese optical transceivers… https://t.co/K8JtfN2QLv",
+            "createdAt": "2026-08-04T10:32:46.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 88,
+              "retweets": 128,
+              "likes": 1264,
+              "views": 1024931
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HO3xub8aUAAqplK.png"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084588349571133703",
+          "url": "https://x.com/jukan05/status/2084588349571133703",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "The Trump administration is reportedly moving to ban imports of Chinese optical transceivers… https://t.co/K8JtfN2QLv",
+          "createdAt": "2026-08-04T10:32:46.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 88,
+            "retweets": 128,
+            "likes": 1264,
+            "views": 1024931
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO3xub8aUAAqplK.png"
+            }
+          ]
+        },
+        {
+          "id": "2084588352217747557",
+          "url": "https://x.com/jukan05/status/2084588352217747557",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "https://t.co/pCzQO5kKCi",
+          "createdAt": "2026-08-04T10:32:47.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 1,
+            "retweets": 7,
+            "likes": 45,
+            "views": 34192
+          },
+          "media": []
+        },
+        {
+          "id": "2084568746644095267",
+          "url": "https://x.com/jukan05/status/2084568746644095267",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "CHINA’S CXMT IS PREPARING TO PRODUCE ADVANCED LPDDR6 CHIPS IN SMALL QUANTITIES BY THE END OF THIS YEAR. — BBG",
+          "createdAt": "2026-08-04T09:14:53.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 25,
+            "retweets": 39,
+            "likes": 569,
+            "views": 93009
+          },
+          "media": []
+        },
+        {
+          "id": "2084568748477079680",
+          "url": "https://x.com/jukan05/status/2084568748477079680",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "https://t.co/Y6O99UoiUV",
+          "createdAt": "2026-08-04T09:14:53.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 1,
+            "retweets": 1,
+            "likes": 25,
+            "views": 19204
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "SearchTimeline",
+      "requested": 50,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084588349571133703",
+          "url": "https://x.com/jukan05/status/2084588349571133703",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "The Trump administration is reportedly moving to ban imports of Chinese optical transceivers… https://t.co/K8JtfN2QLv",
+          "createdAt": "2026-08-04T10:32:46.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 88,
+            "retweets": 128,
+            "likes": 1264,
+            "views": 1024931
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO3xub8aUAAqplK.png"
+            }
+          ]
+        },
+        {
+          "id": "1984811453887697167",
+          "url": "https://x.com/jukan05/status/1984811453887697167",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "I didn’t expect Xi Jinping to dislike Korean makgeolli this much lol.\n\nHe’s making such a “Wha—what is this?!” kind of face.\n\n(Makgeolli = traditional Korean rice wine) https://t.co/xnxLH3FcMq",
+          "createdAt": "2025-11-02T02:35:01.000Z",
+          "ageDays": 276,
+          "metrics": {
+            "replies": 360,
+            "retweets": 621,
+            "likes": 8964,
+            "views": 1974701
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G4t3fyObsAAowYH.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084590539215864245",
+          "url": "https://x.com/jukan05/status/2084590539215864245",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "Fuck, are you kidding me? This news comes out the day after I buy Innolight? I seriously want to die.",
+          "createdAt": "2026-08-04T10:41:29.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 131,
+            "retweets": 38,
+            "likes": 1033,
+            "views": 426806
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084588349571133703",
+            "url": "https://x.com/jukan05/status/2084588349571133703",
+            "handle": "jukan05",
+            "authorName": "Jukan",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2037840794992988160/tnSqJgqt_normal.jpg",
+            "verified": true,
+            "text": "The Trump administration is reportedly moving to ban imports of Chinese optical transceivers… https://t.co/K8JtfN2QLv",
+            "createdAt": "2026-08-04T10:32:46.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 88,
+              "retweets": 128,
+              "likes": 1264,
+              "views": 1024931
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HO3xub8aUAAqplK.png"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084899621420024108",
+          "url": "https://x.com/jukan05/status/2084899621420024108",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "Korean media reports that Solidigm, a subsidiary of SK hynix, is pursuing a pre-IPO funding round ahead of a potential Nasdaq listing.\n\nThe company is reportedly targeting a valuation of KRW 50 trillion in the fundraising round.\n\nSolidigm is a U.S.-based subsidiary established in 2021 to house Intel’s NAND flash and SSD business, which SK hynix agreed to acquire for approximately KRW 10 trillion in 2020.",
+          "createdAt": "2026-08-05T07:09:39.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 10,
+            "retweets": 19,
+            "likes": 129,
+            "views": 26130
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO8NCDVakAAZpFb.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084885618757079402",
+          "url": "https://x.com/jukan05/status/2084885618757079402",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "SOUTH KOREAN MEDIA: APPLE RECENTLY NEGOTIATED WITH CXMT OVER SUPPLY PRICES FOR MOBILE DRAM, INCLUDING LPDDR5X, IN AN EFFORT TO EASE MANUFACTURING COST PRESSURES ON ITS NEXT-GENERATION IPHONE AND SMART DEVICE LINEUP, BUT CXMT REJECTED ITS REQUEST FOR PRICE CUTS\n\nSOUTH KOREAN MEDIA: CXMT INSTEAD INSISTED ON PRICES THAT WERE HIGHER THAN OR COMPARABLE TO THOSE OFFERED BY SAMSUNG ELECTRONICS AND SK HYNIX\n\n$AAPL",
+          "createdAt": "2026-08-05T06:14:01.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 75,
+            "retweets": 109,
+            "likes": 1062,
+            "views": 234133
+          },
+          "media": []
+        },
+        {
+          "id": "2051894739843362932",
+          "url": "https://x.com/jukan05/status/2051894739843362932",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "I read Goldman Sachs’ AI report, and I was genuinely impressed.\n\nThe core insight is as follows:\n\nAgentic AI could turn AI from a capex-heavy cost burden into a business where usage growth drives margin expansion. As token costs fall, more complex agents become economically viable. These agents then consume far more tokens through longer context windows, repeated reasoning loops, validation, tool use, and always-on background monitoring.\n\nThis increase in token usage improves infrastructure utilization, strengthens unit economics, and gives hyperscalers and model providers more room to reinvest in model quality, distribution, and capacity.\n\nIn other words, the bull case for AI capex is not simply that usage will grow. It is that this usage growth can increasingly flow through at attractive incremental margins. Goldman Sachs argues that this margin inflection is beginning to appear from 2026 onward.",
+          "createdAt": "2026-05-06T05:20:02.000Z",
+          "ageDays": 91,
+          "metrics": {
+            "replies": 106,
+            "retweets": 450,
+            "likes": 2852,
+            "views": 508191
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HHnK-iEaMAAUsxL.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2051892897159794757",
+            "url": "https://x.com/jukan05/status/2051892897159794757",
+            "handle": "jukan05",
+            "authorName": "Jukan",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2037840794992988160/tnSqJgqt_normal.jpg",
+            "verified": true,
+            "text": "We have only just entered the early innings. https://t.co/keHgvgf20w",
+            "createdAt": "2026-05-06T05:12:43.000Z",
+            "ageDays": 91,
+            "metrics": {
+              "replies": 35,
+              "retweets": 140,
+              "likes": 1283,
+              "views": 777121
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HHnJq6jbcAAGVGQ.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084879332246425967",
+          "url": "https://x.com/jukan05/status/2084879332246425967",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "It appears that Victory Giant has resolved the issue. https://t.co/iDius13w7U",
+          "createdAt": "2026-08-05T05:49:02.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 6,
+            "retweets": 5,
+            "likes": 77,
+            "views": 50474
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO76naxaMAAnbS0.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083033961786490913",
+          "url": "https://x.com/jukan05/status/2083033961786490913",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "https://t.co/V958wRsFxj",
+          "createdAt": "2026-07-31T03:36:12.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 61,
+            "retweets": 312,
+            "likes": 2463,
+            "views": 352715
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOhsVgAbIAA6kYH.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2082961401392316859",
+            "url": "https://x.com/firstadopter/status/2082961401392316859",
+            "handle": "firstadopter",
+            "authorName": "tae kim",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2038758350561607680/NDo0EYpY_normal.jpg",
+            "verified": true,
+            "text": "Sounds like Apple is expecting further memory chip price hikes in the coming quarters:\n\nApple earnings call: \"Let me back up and talk about memory in general, because I know this is a subject on many of your minds. If you look at, as I'd said on the last call, we paid more for memory in the March quarter than the December quarter. As I alluded to last quarter, we expected to pay significantly more in the June quarter than the March quarter, and that is what happened. It was partially offset by the benefit of carry-in inventory.\"\n\n\"For September, we expect to pay even higher memory costs, and we're able to offset partly by a few factors, and let me walk through kind of what they are. The first is, as you would expect, we have a benefit from some carry-in inventory in the September quarter. However, we believe we'll see decreasing benefit from this over time beyond the September quarter.\"\n\n\"On the pricing front, we reluctantly raised prices, I would say. We did it because we're in what I would characterize as a 100-year flood on the memory pricing, with exponential increases in memory prices.\"",
+            "createdAt": "2026-07-30T22:47:52.000Z",
+            "ageDays": 5,
+            "metrics": {
+              "replies": 21,
+              "retweets": 41,
+              "likes": 509,
+              "views": 328688
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084783027629298002",
+          "url": "https://x.com/jukan05/status/2084783027629298002",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "👀 https://t.co/n3QMt0TRgX",
+          "createdAt": "2026-08-04T23:26:21.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 13,
+            "retweets": 7,
+            "likes": 158,
+            "views": 93818
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO6jFicbwAA5s0x.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084827925833302106",
+          "url": "https://x.com/jukan05/status/2084827925833302106",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "REUTERS: SAMSUNG AND SK HYNIX ARE EXPLORING THE ADOPTION OF CHINESE-MADE EQUIPMENT AS U.S. SANCTIONS COULD MAKE IT MORE DIFFICULT TO BRING EQUIPMENT INTO THEIR CHINA FABS\n\nAccording to Reuters sources, the two companies began testing AMEC’s etching equipment about two years ago, although no decision has yet been made on broader deployment.\n\nThe aim is not to expand production capacity in China, but to keep Chinese suppliers in reserve in case U.S. restrictions are extended to the servicing, repair, or replacement of existing Western equipment.\n\nSamsung operates a NAND plant in Xi’an, while SK Hynix operates a DRAM plant in Wuxi and NAND facilities in Dalian. These plants currently rely heavily on etching equipment from U.S. suppliers such as Applied Materials and Lam Research.\n\nAMEC’s equipment is already used by Chinese chipmakers including YMTC. Chinese tools are about 20% to 30% cheaper than comparable foreign equipment, while the technology gap has also narrowed in areas such as etching, deposition, cleaning, and planarization.\n\nApproval from Samsung or SK Hynix would provide AMEC with significant technical and commercial validation and could, over the longer term, pose a threat to established global equipment suppliers such as Applied Materials, Lam Research, and KLA.",
+          "createdAt": "2026-08-05T02:24:46.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 21,
+            "retweets": 65,
+            "likes": 439,
+            "views": 64109
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO7L72masAAcBoJ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084886157415084168",
+          "url": "https://x.com/jukan05/status/2084886157415084168",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "China's CXMT Plays Hardball — Strengthening Samsung and SK's DRAM Bargaining Power\n\nApple, which had recently been evaluating China's Changxin Memory Technologies (CXMT) as a new supply-chain source in a bid to cut costs, is understood to be struggling in negotiations to secure further price reductions. Paradoxically, with the cheap-Chinese-component workaround now blocked, Samsung Electronics and SK hynix have been relieved of the burden of shipping commodity DRAM and are concentrating their production lines on high-value AI memory such as high-bandwidth memory (HBM) — creating a market dynamic in which they now hold complete control over global memory pricing power.\n\n◆ \"More expensive than Samsung\" — CXMT rebuffs Apple as DRAM market leadership flips\n\nAccording to semiconductor industry sources on the 5th, Apple recently negotiated with CXMT over supply pricing for mobile DRAM including LPDDR5X, seeking to ease manufacturing cost pressure on its next iPhone and smart-device lineups, but was reportedly refused a price cut. CXMT instead held firm at prices equal to or higher than those quoted by Samsung Electronics and SK hynix. In effect, Apple — long a byword for buying power in the finished-goods market — has been stonewalled by a component supplier's hardball pricing.\n\nBehind CXMT's willingness to flatly reject Apple's demands is the wholesale volume sweep by Chinese IT giants such as Huawei and Xiaomi. With Washington's semiconductor sanctions on China still in force, Chinese device makers pursuing domestic self-sufficiency have locked up CXMT's DRAM output in advance through high-priced long-term contracts — leaving CXMT with no reason to bend to an Apple that demands both exacting quality qualification and lower prices. Analysts say the solid captive demand of China's domestic market is providing CXMT with a powerful pricing shield.\n\nThe \"cross-diversification into cheap Chinese components\" playbook favored by Apple and other global device giants for beating down component prices has been rendered useless amid the commodity DRAM shortage. Finished-goods divisions have historically deliberately dangled Chinese panels or memory as bait to pressure affiliates and incumbent suppliers, thereby seizing the upper hand in annual pricing contracts. But as the supply-demand imbalance across the memory market accelerates, the balance of power is seen as having shifted decisively from set makers to memory manufacturers.\n\n◆ Big Tech's cheap workaround closes — the shortage spreads to commodity DRAM\n\nThis phenomenon is read as a knock-on effect of the sharp drop in absolute capacity for commodity DRAM (DDR5, LPDDR5X) caused by the buildout of HBM-dedicated production lines throughout the first half. As major memory makers cut wafer input for commodity DRAM and concentrated on HBM packaging processes to meet demand from next-generation AI servers and accelerators, even commodity DRAM prices have surged, entrenching the \"memflation\" phenomenon. With Chinese memory makers — once viewed as the alternative — now demanding full price as well, Big Tech has lost its detour around rising costs.\n\nThe market's read is that this episode is feeding a virtuous cycle delivering record practical windfalls to Korean semiconductor giants Samsung Electronics and SK hynix. Because CXMT is absorbing large volumes of China-focused commodity DRAM, Korean firms have been fully freed from the shipment pressure of clearing low-priced commodity volume and from the associated price-decline risk.\n\nInto the space vacated by commodity DRAM oversupply fears, Samsung Electronics and SK hynix are aggressively pushing forward ultra-high-value AI memory lineups such as HBM4, LPCAMM2 and eSSD. Having reengineered their product mix toward high-value products, the two now hold unrivaled pricing power heading into second-half long-term pricing negotiations with global Big Tech.\n\n\"An unusual situation has emerged in which CXMT is holding the price floor and thereby firmly underpinning commodity DRAM pricing as well,\" one industry official said. \"With the commodity DRAM floor intact and Samsung and SK hynix monopolizing leadership in high-value AI memory like HBM4, operating margins and global market control for Korea's semiconductor camp should rise all the more steeply in the second half.\"",
+          "createdAt": "2026-08-05T06:16:09.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 35,
+            "retweets": 41,
+            "likes": 308,
+            "views": 76980
+          },
+          "media": []
+        },
+        {
+          "id": "2084579895628509670",
+          "url": "https://x.com/jukan05/status/2084579895628509670",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "@airkatakana @grok How do I become a cat?",
+          "createdAt": "2026-08-04T09:59:11.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2,
+            "retweets": 0,
+            "likes": 15,
+            "views": 4754
+          },
+          "media": []
+        },
+        {
+          "id": "2084839619255013478",
+          "url": "https://x.com/jukan05/status/2084839619255013478",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "Counterpoint Research published a worthwhile piece on the reported U.S. restrictions on imports of Chinese optical modules.\n\n\"In an AI supercluster, a missing batch of optical transceivers renders billion-dollar GPU allocations idle. Constraining transceiver imports risks delaying the commercial turn-up of next-generation 800G/1.6T clusters by multiple quarters.\"\n\nThe US restriction on imports of Chinese optical transceivers is nothing short of self inflicted damage. US data centers will literally grind to a halt.",
+          "createdAt": "2026-08-05T03:11:14.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 32,
+            "retweets": 31,
+            "likes": 253,
+            "views": 75231
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO7V66Wa4AAcoA3.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2084837987733676194",
+            "url": "https://x.com/neil_shah/status/2084837987733676194",
+            "handle": "neil_shah",
+            "authorName": "Neil Shah",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1585884364369702912/52P-DChv_normal.jpg",
+            "verified": true,
+            "text": "Here is our @CounterPointTR full take on\n\n@InnoLightTech , @CoherentCorp , @Lumentum : Who Wins and Loses in the Proposed FCC Ban on Chinese Transceivers \n\nhttps://t.co/OqnqBPmy0U\n\n$COHR $LITE $TSEM $POET $MRVL $AVGO $MSFT $GOOG $NVDA $META $AWS",
+            "createdAt": "2026-08-05T03:04:45.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 4,
+              "retweets": 5,
+              "likes": 39,
+              "views": 82883
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2081729771415949370",
+          "url": "https://x.com/jukan05/status/2081729771415949370",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "Its performance is inferior to ASML’s.\n\nSome components are imported from Japan, but most are made in China.\n\nWow. https://t.co/8dOS6nc4r6",
+          "createdAt": "2026-07-27T13:13:48.000Z",
+          "ageDays": 8,
+          "metrics": {
+            "replies": 70,
+            "retweets": 71,
+            "likes": 879,
+            "views": 305117
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOPJdoWbYAEY2Y3.png"
+            }
+          ],
+          "quotedPost": {
+            "id": "2081727917885903032",
+            "url": "https://x.com/jukan05/status/2081727917885903032",
+            "handle": "jukan05",
+            "authorName": "Jukan",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2037840794992988160/tnSqJgqt_normal.jpg",
+            "verified": true,
+            "text": "Oh shit\n\nThe information: China Starts Mass-Producing Homegrown DUV Chipmaking Tools, An Advance for Local Chip Industry  A Chinese state-backed company has begun manufacturing one of the key pieces of equipment used in chip manufacturing for the first time, a key development in Beijing’s drive to reduce its reliance on foreign technology to make chips",
+            "createdAt": "2026-07-27T13:06:26.000Z",
+            "ageDays": 8,
+            "metrics": {
+              "replies": 71,
+              "retweets": 112,
+              "likes": 914,
+              "views": 524371
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOPIXpga4AAAK5B.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083403403317973180",
+          "url": "https://x.com/jukan05/status/2083403403317973180",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "I’m going to be blunt. Watching everyone on FinTwit pile on and mock Leopold over this latest drawdown, you honestly come across like a bunch of condescending old farts sneering at a talented young guy. Seriously.\n\nIs it because your returns are worse than Leopold’s and you feel inferior to him?",
+          "createdAt": "2026-08-01T04:04:13.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 211,
+            "retweets": 52,
+            "likes": 1703,
+            "views": 273230
+          },
+          "media": []
+        },
+        {
+          "id": "2084101052371206373",
+          "url": "https://x.com/jukan05/status/2084101052371206373",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "I’m unable to comment publicly on the SemiAnalysis report released a few days ago. Thank you for your understanding.",
+          "createdAt": "2026-08-03T02:16:26.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 35,
+            "retweets": 7,
+            "likes": 609,
+            "views": 143446
+          },
+          "media": []
+        },
+        {
+          "id": "2084074061907566775",
+          "url": "https://x.com/jukan05/status/2084074061907566775",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "LFG!",
+          "createdAt": "2026-08-03T00:29:11.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 17,
+            "retweets": 11,
+            "likes": 367,
+            "views": 109724
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083970220901961849",
+            "url": "https://x.com/Midnight_Captl/status/2083970220901961849",
+            "handle": "Midnight_Captl",
+            "authorName": "Nick Dorsey",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2075243967147327488/FSOMcYvf_normal.jpg",
+            "verified": true,
+            "text": "I heard from a trusted source that Anthropic’s ARR as of mid July was $80B\n\nAt the pace they’re on there’s a chance they crack $100B ARR by the end of August",
+            "createdAt": "2026-08-02T17:36:33.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 41,
+              "retweets": 43,
+              "likes": 720,
+              "views": 531054
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2082456875866759480",
+          "url": "https://x.com/jukan05/status/2082456875866759480",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "Finally, some welcome news.\n\nIn a report published today, JPMorgan said that most leveraged ETFs in the Korean stock market have been liquidated and estimated that hedge funds’ deleveraging is also about 90% complete. https://t.co/P3SLcoJTJn",
+          "createdAt": "2026-07-29T13:23:04.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 170,
+            "retweets": 666,
+            "likes": 5261,
+            "views": 858389
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOZfGXybsAAM7OZ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084808259618455956",
+          "url": "https://x.com/jukan05/status/2084808259618455956",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "TSMC Expands Outsourcing of Key Packaging Step CoW… Expected to Ease AI Chip Manufacturing Bottleneck\n\nTSMC is expanding outsourced production of a major process step for artificial intelligence (AI) chips. The move is seen as a step toward resolving the bottleneck in AI chip manufacturing. Much of the volume TSMC had been handling in-house is set to go to outsourced semiconductor assembly and test (OSAT) firms, and a large-scale wave of equipment investment is expected to follow.\n\nAccording to industry sources on the 4th, TSMC has decided to place additional CoW (chip-on-wafer) packaging volume — part of the CoWoS process used to manufacture AI chips — with ASE and other OSAT providers. In response, major OSAT companies are moving ahead with equipment orders to build new production lines. Purchase order (PO) discussions are also reportedly underway with Korean materials, components, and equipment suppliers. The specific investment scale has not been disclosed, but capacity is expected to be expanded substantially versus current levels.\n\nCoWoS is TSMC's 2.5D packaging technology, used in building AI chips. A processor (SoC) for AI workloads, such as a GPU, sits at the center with high-bandwidth memory (HBM) placed around it, and an intermediate substrate called an interposer is used to connect the two.\n\nTSMC refers to the step of attaching the chips to the interposer as CoW, and the step of bonding that interposer to the main substrate as WoS (wafer-on-substrate).\n\nUntil now, TSMC has mainly outsourced WoS, the bonding to the main substrate. ASE, Amkor, and SPIL have been producing it under technology licenses from TSMC. Some CoW work was also outsourced, but only in limited volumes.\n\nThe decision to significantly expand CoW outsourcing this time is attributed to the persistent bottleneck in AI chip manufacturing. Demand has surged as not only global AI chip designers (fabless firms) led by Nvidia, but also AI data center operators, move to develop and deploy their own custom silicon.\n\nTSMC is estimated to hold roughly 90% of the global AI chip manufacturing market. With demand continuing to grow and TSMC's own capacity insufficient to meet it, the company is looking to increase outsourcing.\n\n\"TSMC has continued to invest in packaging capacity for AI chip manufacturing, but it is still being criticized for bottlenecks at the packaging stage,\" an industry official said. \"This expansion of outsourcing is an attempt to scale up capacity together with its key OSAT partners, as market demand keeps expanding.\"\n\nAs OSATs receiving CoW volume from TSMC ramp up equipment investment, back-end materials, components, and equipment suppliers are also expected to benefit. Investment is seen concentrating in particular on dicing — cutting wafers and interposers — and on the bonding processes that join wafers to interposers.\n\nAccording to multiple sources in the Korean equipment industry, discussions on supplying CoW-related tools are underway in the laser processing and bonding segments.\n\n$ASX $AMKR",
+          "createdAt": "2026-08-05T01:06:37.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 22,
+            "retweets": 17,
+            "likes": 156,
+            "views": 67003
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO66A13boAEQlhD.png"
+            }
+          ]
+        },
+        {
+          "id": "2084610837457895511",
+          "url": "https://x.com/jukan05/status/2084610837457895511",
+          "handle": "jukan05",
+          "authorName": "Jukan",
+          "verified": true,
+          "text": "Will China still allow InP exports to the U.S.? I’m very bearish on AXTI. Now I’m starting to wonder whether U.S. companies will even be able to use CXMT DRAM.\n\nNot financial advice. Do your own research.",
+          "createdAt": "2026-08-04T12:02:08.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 77,
+            "retweets": 29,
+            "likes": 681,
+            "views": 126893
+          },
+          "media": []
+        }
+      ]
+    }
+  },
+  "evidenceGaps": []
+}

@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "吃豆人负责吃豆子，没想到还可能顺手把你家宽带借给陌生人。📺\n\n安全公司 Mnemonic 拆三星电视时发现，商店里有些小游戏藏着一个开关：一打开，别人的网页访问会从你家网络出去。连进过“编辑精选”的吃豆人游戏，也带着这套功能。\n\n好在研究者测试时，开关是关着的。三星也说，新 App 已经不许带这类功能，旧的在清。\n\n电视上装个小游戏，本来想消磨时间，没想到还得防它兼职“租网”。\n\n研究原文：https://www.mnemonic.io/resources/blog/samsungs-recommendation-rent-out-your-tvs-internet-connection/\n三星回应报道：https://techcrunch.com/2026/08/03/samsung-bans-smart-tv-apps-that-share-users-internet-connections-with-strangers/\n\n原文就放这儿，想看细节再点开。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

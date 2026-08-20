@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>SpaceX公众号分块粘贴</title>
+  <style>
+    body { margin: 0; background: #eef1f5; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { max-width: 677px; margin: 0 auto; background: #fff; }
+    section { min-height: 24px; padding: 28px 22px; border-bottom: 8px solid #eef1f5; outline: none; }
+  </style>
+</head>
+<body>
+  <main id="blocks"></main>
+  <script>
+    fetch("公众号粘贴块.json")
+      .then((response) => response.json())
+      .then(({ blocks }) => {
+        const root = document.querySelector("#blocks");
+        for (const block of blocks) {
+          const section = document.createElement("section");
+          section.id = `block-${block.index}`;
+          section.contentEditable = "true";
+          section.innerHTML = block.html;
+          root.appendChild(section);
+        }
+      });
+  </script>
+</body>
+</html>

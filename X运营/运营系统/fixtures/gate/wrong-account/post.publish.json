@@ -1,0 +1,48 @@
+{
+  "source": {
+    "markdown": "post.md",
+    "sha256": "f64c9b047c7c9f792e1b637299734a0eae9b488df77942a8f35d2cb27f652094"
+  },
+  "content": {
+    "body_heading": "X正文",
+    "body_sha256": "08199e4d6f3b34e079e7cf4ba6e9c8dd88d13fb4099dc4795c4eb8c4881248c6",
+    "body_start_sentinel": "alpha",
+    "body_end_sentinel": "omega",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@wrong-account"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "account_exact",
+        "detail": "targets[0].account does not match @memegoai"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:38:45.573Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

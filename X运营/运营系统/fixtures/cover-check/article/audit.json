@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "report",
+  "mode": "draft",
+  "account": "@memegoai",
+  "title": "隔离封面文章",
+  "body_text": "这是第一段正文，用于验证封面进入发布清单后的顺序。 来源 官方产品页公开展示该功能。 信息截止：2026 08 12。",
+  "image_count": 2,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "draft_saved"
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 2,
+  "sourceTexts": [
+    "production-docs/pilot/performance-audition-part-a.txt",
+    "production-docs/pilot/performance-audition-part-b.txt"
+  ],
+  "audioFile": "audio/performance-auditions/f-segmented.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "parts": [
+    {
+      "manifest": "production-docs/pilot/performance-f-part-a.json",
+      "audioFile": "audio/performance-auditions/f-directed-part-a.mp3",
+      "sha256": "9a63640fd3f95be1dc93c3b512f34bf7ca71f4ce66b8ae2f495db59e967b0f50",
+      "trim": {
+        "startSec": 0.282,
+        "endSec": 6.16
+      }
+    },
+    {
+      "manifest": "production-docs/pilot/performance-f-part-b.json",
+      "audioFile": "audio/performance-auditions/f-directed-part-b.mp3",
+      "sha256": "89d614bc4c2bf982dfa18b0adfc3c3afe12c7b2ef14c7b1a88a2726ae4b2e7d0",
+      "trim": {
+        "startSec": 0.308,
+        "endSec": 9.31
+      }
+    }
+  ],
+  "join": {
+    "type": "non-overlapping concat",
+    "pauseSec": 0.38,
+    "reason": "Preserve a natural semantic breath without overlapping two readable voice states."
+  },
+  "measured": {
+    "durationSec": 15.26,
+    "sha256": "f225eaf7ef59c20488375ec453cf41cff0ee46f70fe06648cd54e86dc9db26b9",
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "channels": 1
+  },
+  "audition": {
+    "id": "f-segmented",
+    "label": "C",
+    "purpose": "two-section directed performance"
+  }
+}

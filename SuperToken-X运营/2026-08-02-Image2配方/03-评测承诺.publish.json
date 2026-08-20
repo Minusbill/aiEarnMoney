@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-02T22:26:02+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-Image2配方/03-评测承诺.md",
+    "sha256": "e88484e4aa6bccd73bd1c658e9af723b847096a8027564c5224a02f386694724"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "模型评测要留下失败样本",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "aa65b09b19777a079d70306b70c762d8ce0c1180ce6d430af81065652fe84e4a",
+    "body_start_sentinel": "一张惊艳的 AI 输出，适合展示；一组失败样本，才更接近真实决策。",
+    "body_end_sentinel": "能复现的结论，才值得拿来选工具。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

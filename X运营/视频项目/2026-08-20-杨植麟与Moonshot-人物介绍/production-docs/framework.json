@@ -1,0 +1,97 @@
+{
+  "version": "2.2",
+  "methodology": "科普视频口播方法论-v2.10.1",
+  "techTier": "A",
+  "topic": "杨植麟与 Moonshot：K3 引爆之后",
+  "contentType": "person_intro",
+  "audience": "听说过 Kimi K3，但不了解杨植麟和月之暗面来路的普通科技观众",
+  "durationSecTarget": 90,
+  "durationProfile": "short_explainer",
+  "durationRationale": "K3 主线旁白约 459 字，按 xiaohe2 实测语速约 82–88 秒；正式时长以定稿后的单轨旁白实测为准。",
+  "chapterPlan": [
+    { "id": "ch00-k3-detonation", "question": "K3 的爆炸有多大？谁做出来的？", "evidenceGoal": "跑分超 GPT、马斯克与黄仁勋点赞、美股下跌建立冲击，直接给出公司与创始人名字。", "visibleChange": "K3 数据卡与美股波动收束为杨植麟公开照片与片名。", "durationSec": 16 },
+    { "id": "ch01-who", "question": "杨植麟的能力从哪里来？", "evidenceGoal": "奥赛保送清华、特等奖学金与 Transformer-XL / XLNet 一作。", "visibleChange": "公式网格变成 NLP 模型结构，接到两篇论文年份钉。", "durationSec": 13 },
+    { "id": "ch02-silicon-to-moonshot", "question": "他拒绝了什么，选择了什么？", "evidenceGoal": "拒绝苹果、联合创立循环智能、2023 年创办月之暗面与 Kimi 超长上下文。", "visibleChange": "时间线点亮三个节点，公司名意象出现。", "durationSec": 16 },
+    { "id": "ch03-kimi-takeoff", "question": "资本怎样为这条路线下注？", "evidenceGoal": "阿里 8 亿美元与美团龙珠领投 20 亿美元、估值翻四倍。", "visibleChange": "两个融资节点沿时间线点亮。", "durationSec": 10 },
+    { "id": "ch04-k2-top", "question": "K3 之前，K2 做了什么？", "evidenceGoal": "Kimi K2 开源并在数学推理等多项榜单登顶全球第一。", "visibleChange": "官方仓库节点与带机构名的榜单注记点亮。", "durationSec": 8 },
+    { "id": "ch05-k3-redefines", "question": "K3 之后，世界怎么变？", "evidenceGoal": "媒体“Kimi 时刻”称呼、上市进程与约 500 亿美元媒体估值。", "visibleChange": "外部标签依次退场，只留下继续向右的研究路线。", "durationSec": 15 },
+    { "id": "ch06-louder-sound", "question": "收束：他做出了怎样的声音？", "evidenceGoal": "大学摇滚乐队经历（媒体细节）收束到模型让硅谷听见更大的声音。", "visibleChange": "音乐意象淡出，收在公开代码与模型路线。", "durationSec": 12 }
+  ],
+  "splitDecision": { "decision": "single", "rationale": "全片以 K3 引爆为核心倒叙一条人物路线，拆分会切断冲击与积累的因果。" },
+  "fourSignatures": {
+    "question": "杨植麟如何带出 Moonshot，Kimi K3 又如何让世界重新审视中国 AI？",
+    "viewerDecision": "观众能说清杨植麟从奥赛保送到 Transformer-XL 一作、拒绝苹果回国创办月之暗面的关键节点，以及 K2 登顶到 K3 引爆的崛起线。",
+    "motionThesis": "见 motion-thesis.md",
+    "factBoundary": [
+      "循环智能和月之暗面是不同主体；杨植麟是联合创始人，模型成果属于团队。",
+      "K2 榜单名次是发布期快照，必须点出榜单来源；K3 跑分与点赞按媒体口径，不写成全面超越。",
+      "阿里 8 亿美元、200 亿美元与 500 亿美元是不同时点与口径的媒体估值，分别标注，不合并成单一“最新估值”。",
+      "“Kimi 时刻”是媒体概括性称呼，不是官方或学术定义。",
+      "摇滚乐队细节按媒体报道使用，只作人物记忆点，不扩写私生活。",
+      "仲裁与争议事件不进入本片口播与画面。",
+      "结尾不宣布国别胜负，不写成中国 AI 已全面领先。"
+    ]
+  },
+  "contentContract": {
+    "factProtagonist": "杨植麟从信息学竞赛保送清华、Transformer-XL / XLNet 一作、拒绝硅谷回国，到 2023 年创办月之暗面并推出 Kimi 的可核验行动。",
+    "openingEvidenceObject": "开场 8 秒内出现 Kimi K3 发布与美股波动的媒体数据卡，再落到杨植麟公开照片。",
+    "evidenceChain": [
+      { "claim": "1992 年 11 月出生于广东；高中信息学奥赛全国联赛一等奖保送清华。", "evidenceObject": "具名媒体转述本人履历。", "source": "https://www.sina.cn/news/detail/5324249978112216.html", "sourceType": "named_reliable_media" },
+      { "claim": "清华大学特等奖学金；卡内基梅隆博士；Transformer-XL、XLNet 一作。", "evidenceObject": "论文作者列表与具名媒体。", "source": "https://arxiv.org/abs/1901.02860；https://arxiv.org/abs/1906.08237", "sourceType": "primary" },
+      { "claim": "博士毕业前拒绝苹果等硅谷 offer 回国，联合创立循环智能。", "evidenceObject": "博士导师回应与具名媒体。", "source": "https://www.eet-china.com/mp/a514100.html", "sourceType": "named_reliable_media" },
+      { "claim": "2023 年创办月之暗面；2023 年 10 月 Kimi 上线，主打超长上下文。", "evidenceObject": "公司产品发布与具名媒体。", "source": "https://www.moonshot.cn", "sourceType": "official" },
+      { "claim": "2024 年 5 月阿里投资 8 亿美元；2026 年 5 月美团龙珠领投 20 亿美元、媒体称估值超 200 亿美元。", "evidenceObject": "具名媒体报道。", "source": "https://finance.eastmoney.com/news/1354,202405253087030980.html；https://wap.eastmoney.com/a/202605073729816037.html", "sourceType": "named_reliable_media" },
+      { "claim": "2025 年 7 月 Kimi K2 开源，数学推理等多项榜单登顶全球第一。", "evidenceObject": "官方开源与科技部官网报道。", "source": "https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202507/t20250722_211122.html", "sourceType": "official" },
+      { "claim": "2026 年 7 月 K3 发布，媒体称跑分超 GPT、马斯克与黄仁勋点赞、美股下跌，并称“Kimi 时刻”；上市进程启动，Pre-IPO 估值约 500 亿美元。", "evidenceObject": "具名媒体报道。", "source": "https://www.jiemian.com/article/14793961.html；https://www.stheadline.com/zh-hans/stock-market/3595089/；https://m.thepaper.cn/newsDetail_forward_33651935", "sourceType": "named_reliable_media" },
+      { "claim": "杨植麟大学时期组过摇滚乐队，团名藏有程式彩蛋。", "evidenceObject": "具名媒体报道。", "source": "https://www.chinatimes.com/cn/realtimenews/20260725001331-260409", "sourceType": "named_reliable_media" }
+    ],
+    "closingBoundary": "片尾用摇滚乐队记忆点收束到“让硅谷听见更大的声音”；不宣布国别胜负，也不将融资写成技术证明。",
+    "timeSensitivity": "dated_background",
+    "observedAt": "2026-08-20T00:00:00+08:00",
+    "typeSpecificPlan": "以 K3 引爆开场，倒叙杨植麟的求学、论文一作与回国创业，再沿 Kimi 起飞、K2 登顶推回 K3 重新定义牌局。榜单名次点机构名与日期，估值分口径标注；仲裁与争议不进旁白与画面；摇滚细节只作收束记忆点。"
+  },
+  "comparisonContract": {
+    "applicable": false,
+    "subjectsOrGeographies": [],
+    "dimensions": [],
+    "comparableMetrics": [],
+    "nonComparableItems": [],
+    "conclusionBoundary": "本片不做中美模型总排名；K2 榜单名次、K3 跑分与美股波动不组合成笼统领先结论。"
+  },
+  "sources": [
+    "https://www.sina.cn/news/detail/5324249978112216.html",
+    "https://www.toutiao.com/w/1868588304123904/",
+    "https://www.eet-china.com/mp/a514100.html",
+    "https://www.chinaventure.com.cn/news/80-20240304-379973.html",
+    "https://www.moonshot.cn",
+    "https://finance.eastmoney.com/news/1354,202405253087030980.html",
+    "https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202507/t20250722_211122.html",
+    "https://www.bjnews.com.cn/detail/175307258819093.html",
+    "https://wap.eastmoney.com/a/202605073729816037.html",
+    "https://www.jiemian.com/article/14793961.html",
+    "https://www.stheadline.com/zh-hans/stock-market/3595089/",
+    "https://m.thepaper.cn/newsDetail_forward_33651935",
+    "https://www.chinatimes.com/cn/realtimenews/20260725001331-260409"
+  ],
+  "cannotClaim": [
+    "杨植麟独自完成 Transformer-XL、XLNet 或 Kimi 系列模型",
+    "循环智能与月之暗面是同一个公司",
+    "Kimi K2 / K3 全面超越 OpenAI 或全球所有模型",
+    "美股下跌全部由 K3 单独造成",
+    "200 亿美元与 500 亿美元是同一口径的确认估值",
+    "月之暗面已经完成上市",
+    "中国 AI 已经全面领先",
+    "仲裁与争议事件的任何一方结论"
+  ],
+  "trialRulesThisFilm": [
+    "motion-thesis",
+    "beat-map",
+    "state-change-ratio-80",
+    "effective-type-size"
+  ],
+  "status": {
+    "runbookStep": 0,
+    "pilotPassed": false,
+    "publishBlocked": true
+  }
+}

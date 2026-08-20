@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-05T09:11:05.083Z",
+  "handle": "Polymarket",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 50,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084371830635160010",
+          "url": "https://x.com/Polymarket/status/2084371830635160010",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "You can now livestream &amp; Livetrade your favorite tennis matches — exclusively within the Polymarket app.\n\nWe're honored to be named the Official Prediction Market Provider of the ATP. https://t.co/A8GjgN33xt",
+          "createdAt": "2026-08-03T20:12:24.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 173,
+            "retweets": 95,
+            "likes": 812,
+            "views": 4758018
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084371736598835200/vid/avc1/1920x1080/Dtfdf-tiVqj_aFg8.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084928396123885705",
+          "url": "https://x.com/Polymarket/status/2084928396123885705",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Spain reveals it held \"constructive\" talks with EU over the Ceuta migrant crisis.",
+          "createdAt": "2026-08-05T09:04:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 21,
+            "retweets": 5,
+            "likes": 27,
+            "views": 12700
+          },
+          "media": []
+        },
+        {
+          "id": "2084925627065360735",
+          "url": "https://x.com/Polymarket/status/2084925627065360735",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: UK safety testers reveal Anthropic’s AI created fake human profiles &amp; impersonated real people in an attempt to get malicious code approved on GitHub.",
+          "createdAt": "2026-08-05T08:53:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 31,
+            "retweets": 7,
+            "likes": 62,
+            "views": 15940
+          },
+          "media": []
+        },
+        {
+          "id": "2084914302666801333",
+          "url": "https://x.com/Polymarket/status/2084914302666801333",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: Scientists warn an invasive malaria mosquito is spreading across Africa at a pace they have “never seen anything like.”",
+          "createdAt": "2026-08-05T08:08:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 127,
+            "retweets": 39,
+            "likes": 387,
+            "views": 37015
+          },
+          "media": []
+        },
+        {
+          "id": "2084906249540468993",
+          "url": "https://x.com/Polymarket/status/2084906249540468993",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Britain’s cereal harvest is reportedly on track to be the worst in more than 4 decades after repeated heatwaves &amp; drought.",
+          "createdAt": "2026-08-05T07:36:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 59,
+            "retweets": 17,
+            "likes": 132,
+            "views": 30465
+          },
+          "media": []
+        },
+        {
+          "id": "2084899454721679394",
+          "url": "https://x.com/Polymarket/status/2084899454721679394",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Apple’s annual sales in India surpass $10,000,000,000.00 for the first time.",
+          "createdAt": "2026-08-05T07:09:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 60,
+            "retweets": 10,
+            "likes": 122,
+            "views": 32839
+          },
+          "media": []
+        },
+        {
+          "id": "2084886368371482767",
+          "url": "https://x.com/Polymarket/status/2084886368371482767",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Lab monkey prices in China have reportedly surged to roughly $26,000 each, as the biotech boom overwhelms supply.",
+          "createdAt": "2026-08-05T06:17:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 89,
+            "retweets": 59,
+            "likes": 570,
+            "views": 58131
+          },
+          "media": []
+        },
+        {
+          "id": "2084876805488672819",
+          "url": "https://x.com/Polymarket/status/2084876805488672819",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Chinese AI startup Lovart is reportedly exploring a Hong Kong IPO.",
+          "createdAt": "2026-08-05T05:39:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 40,
+            "retweets": 5,
+            "likes": 108,
+            "views": 37276
+          },
+          "media": []
+        },
+        {
+          "id": "2084875043868455298",
+          "url": "https://x.com/Polymarket/status/2084875043868455298",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: South Korea’s neonatal intensive-care system is reportedly nearing “a state of catastrophe” as the number of residents working in NICUs has crashed 94%.",
+          "createdAt": "2026-08-05T05:32:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 40,
+            "retweets": 28,
+            "likes": 209,
+            "views": 50140
+          },
+          "media": []
+        },
+        {
+          "id": "2084867494250979776",
+          "url": "https://x.com/Polymarket/status/2084867494250979776",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: North Korea warns Japan will “regret” its military buildup as North Korea weighs further action.",
+          "createdAt": "2026-08-05T05:02:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 62,
+            "retweets": 23,
+            "likes": 253,
+            "views": 56593
+          },
+          "media": []
+        },
+        {
+          "id": "2084864222547046717",
+          "url": "https://x.com/Polymarket/status/2084864222547046717",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "🚨 NEW POLYMARKET: Who will attend Cristiano Ronaldo's wedding?\n\nhttps://t.co/LkDVeUkllS",
+          "createdAt": "2026-08-05T04:49:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 54,
+            "retweets": 11,
+            "likes": 65,
+            "views": 82700
+          },
+          "media": []
+        },
+        {
+          "id": "2084854156129636564",
+          "url": "https://x.com/Polymarket/status/2084854156129636564",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: New Zealand’s unemployment rate surges to a decade-high 5.6%",
+          "createdAt": "2026-08-05T04:09:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 35,
+            "retweets": 15,
+            "likes": 213,
+            "views": 48927
+          },
+          "media": []
+        },
+        {
+          "id": "2084847864757526748",
+          "url": "https://x.com/Polymarket/status/2084847864757526748",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: U.S., Iran, &amp; Oman are reportedly nearing a deal to reopen the Strait of Hormuz, with an announcement targeted for Wednesday.",
+          "createdAt": "2026-08-05T03:44:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 83,
+            "retweets": 42,
+            "likes": 404,
+            "views": 49622
+          },
+          "media": []
+        },
+        {
+          "id": "2084850132697129436",
+          "url": "https://x.com/Polymarket/status/2084850132697129436",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "66% chance of a Hormuz agreement by the 15th. \n\nhttps://t.co/EpOumQSczB",
+          "createdAt": "2026-08-05T03:53:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 8,
+            "retweets": 4,
+            "likes": 35,
+            "views": 15373
+          },
+          "media": []
+        },
+        {
+          "id": "2084844825841381617",
+          "url": "https://x.com/Polymarket/status/2084844825841381617",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Bank of Korea to buy physical gold for the first time in 13 years.",
+          "createdAt": "2026-08-05T03:31:55.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 60,
+            "retweets": 62,
+            "likes": 640,
+            "views": 56043
+          },
+          "media": []
+        },
+        {
+          "id": "2084846488148906446",
+          "url": "https://x.com/Polymarket/status/2084846488148906446",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "28% chance Gold hits $5,000 by the end of the year. \n\nhttps://t.co/tvGiDCu0Ya",
+          "createdAt": "2026-08-05T03:38:32.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 3,
+            "retweets": 2,
+            "likes": 20,
+            "views": 16216
+          },
+          "media": []
+        },
+        {
+          "id": "2084846354724225108",
+          "url": "https://x.com/Polymarket/status/2084846354724225108",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: South Korean police raid Starbucks Korea HQ.",
+          "createdAt": "2026-08-05T03:38:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 111,
+            "retweets": 182,
+            "likes": 1806,
+            "views": 107927
+          },
+          "media": []
+        },
+        {
+          "id": "2084839316765675919",
+          "url": "https://x.com/Polymarket/status/2084839316765675919",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: Polymarket​.com projects Democratic Socialist William Lawrence has won the Democratic primary in Michigan’s 7th Congressional District — 99.9% chance. https://t.co/wi0H6Mb8ju",
+          "createdAt": "2026-08-05T03:10:02.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 46,
+            "retweets": 17,
+            "likes": 203,
+            "views": 32206
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO7WC3LXUAAXfEW.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO7V7mfXkAAmnUQ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084839543199432991",
+          "url": "https://x.com/Polymarket/status/2084839543199432991",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "62% chance Lawrence wins the MI-07 election.\n\nhttps://t.co/wUkU6KDJ8K",
+          "createdAt": "2026-08-05T03:10:56.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 3,
+            "retweets": 2,
+            "likes": 10,
+            "views": 16239
+          },
+          "media": []
+        },
+        {
+          "id": "2084838805127799221",
+          "url": "https://x.com/Polymarket/status/2084838805127799221",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: Australia's stock market briefly surges to a record high.",
+          "createdAt": "2026-08-05T03:08:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 36,
+            "retweets": 9,
+            "likes": 109,
+            "views": 37117
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "SearchTimeline",
+      "requested": 50,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084928396123885705",
+          "url": "https://x.com/Polymarket/status/2084928396123885705",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Spain reveals it held \"constructive\" talks with EU over the Ceuta migrant crisis.",
+          "createdAt": "2026-08-05T09:04:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 21,
+            "retweets": 5,
+            "likes": 28,
+            "views": 12700
+          },
+          "media": []
+        },
+        {
+          "id": "2084810913756938276",
+          "url": "https://x.com/Polymarket/status/2084810913756938276",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: Rep. Wesley Bell defeats former Rep. Cori Bush in Missouri Democratic primary rematch. https://t.co/8wUPrA6abe",
+          "createdAt": "2026-08-05T01:17:10.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 41,
+            "retweets": 32,
+            "likes": 435,
+            "views": 61362
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO68Sq9WMAE4997.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO68YLUXIAA4wpJ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2081922065360212189",
+          "url": "https://x.com/Polymarket/status/2081922065360212189",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Hiker walks 10 miles down Montana’s tallest mountain after impaling himself on a pole, hoping to avoid a costly helicopter evacuation.",
+          "createdAt": "2026-07-28T01:57:55.000Z",
+          "ageDays": 8,
+          "metrics": {
+            "replies": 882,
+            "retweets": 1575,
+            "likes": 45317,
+            "views": 49216108
+          },
+          "media": []
+        },
+        {
+          "id": "2084790486590517503",
+          "url": "https://x.com/Polymarket/status/2084790486590517503",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: San Francisco park rangers reportedly threatened a father with a $192 fine for teaching tennis to his own children on a public court without a permit.",
+          "createdAt": "2026-08-04T23:56:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 199,
+            "retweets": 266,
+            "likes": 4309,
+            "views": 159628
+          },
+          "media": []
+        },
+        {
+          "id": "2084829846027260030",
+          "url": "https://x.com/Polymarket/status/2084829846027260030",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: Trump-backed Mike Rogers wins Michigan’s Republican Senate primary &amp; will face Abdul El-Sayed. https://t.co/rW7iBaRl8f",
+          "createdAt": "2026-08-05T02:32:24.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 68,
+            "retweets": 68,
+            "likes": 875,
+            "views": 73526
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO7NcPpXwAAwE2W.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO7NrQYWMAANvtE.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084914302666801333",
+          "url": "https://x.com/Polymarket/status/2084914302666801333",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: Scientists warn an invasive malaria mosquito is spreading across Africa at a pace they have “never seen anything like.”",
+          "createdAt": "2026-08-05T08:08:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 127,
+            "retweets": 39,
+            "likes": 388,
+            "views": 37015
+          },
+          "media": []
+        },
+        {
+          "id": "2082937756171243730",
+          "url": "https://x.com/Polymarket/status/2082937756171243730",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: White House reveals U.S. homicides fell 18% in the first half of 2026, putting the country on pace for its lowest murder level in at least 126 years.",
+          "createdAt": "2026-07-30T21:13:54.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 170,
+            "retweets": 508,
+            "likes": 6468,
+            "views": 272568
+          },
+          "media": []
+        },
+        {
+          "id": "2084377564236099742",
+          "url": "https://x.com/Polymarket/status/2084377564236099742",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Analysis of 64 college majors finds early childhood education is the only major that earns less, on average, than a high school diploma.",
+          "createdAt": "2026-08-03T20:35:11.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 66,
+            "retweets": 52,
+            "likes": 615,
+            "views": 69421
+          },
+          "media": []
+        },
+        {
+          "id": "2084812906743447701",
+          "url": "https://x.com/Polymarket/status/2084812906743447701",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: Polymarket projects Rep. John James has secured the Republican nomination for Michigan governor — &gt;99% chance. https://t.co/pRT1E5Gl4m",
+          "createdAt": "2026-08-05T01:25:05.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 37,
+            "retweets": 52,
+            "likes": 804,
+            "views": 53304
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO69ipEWEAEbAD5.png"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO691WmXcAECFu7.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084309799324270791",
+          "url": "https://x.com/Polymarket/status/2084309799324270791",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: Progressive Abdul El-Sayed soars to a near-certain chance of winning Michigan’s Democratic Senate primary.\n\n98% chance with one day to go. https://t.co/ucvQavRwIp",
+          "createdAt": "2026-08-03T16:05:55.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 348,
+            "retweets": 223,
+            "likes": 3038,
+            "views": 1031805
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOz0baeXEAAoGRF.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOz0bacWIAAnVII.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084371830635160010",
+          "url": "https://x.com/Polymarket/status/2084371830635160010",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "You can now livestream &amp; Livetrade your favorite tennis matches — exclusively within the Polymarket app.\n\nWe're honored to be named the Official Prediction Market Provider of the ATP. https://t.co/A8GjgN33xt",
+          "createdAt": "2026-08-03T20:12:24.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 173,
+            "retweets": 95,
+            "likes": 812,
+            "views": 4758018
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084371736598835200/vid/avc1/1920x1080/Dtfdf-tiVqj_aFg8.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084728648871952848",
+          "url": "https://x.com/Polymarket/status/2084728648871952848",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: More than 25 million U.S. adults under 35 now live with their parents — a record high.",
+          "createdAt": "2026-08-04T19:50:16.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 291,
+            "retweets": 667,
+            "likes": 5632,
+            "views": 280702
+          },
+          "media": []
+        },
+        {
+          "id": "2084749801560629317",
+          "url": "https://x.com/Polymarket/status/2084749801560629317",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: Abdul El-Sayed is a near-lock to win Michigan's Democratic Senate primary, with polls set to close in under 4 hours.\n\n98% chance. https://t.co/odoRMXzGkN",
+          "createdAt": "2026-08-04T21:14:20.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 199,
+            "retweets": 161,
+            "likes": 2195,
+            "views": 699278
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO6E1WnW0AIw0SG.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO6E2o7WMAEnIoZ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084925627065360735",
+          "url": "https://x.com/Polymarket/status/2084925627065360735",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: UK safety testers reveal Anthropic’s AI created fake human profiles &amp; impersonated real people in an attempt to get malicious code approved on GitHub.",
+          "createdAt": "2026-08-05T08:53:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 31,
+            "retweets": 7,
+            "likes": 62,
+            "views": 15940
+          },
+          "media": []
+        },
+        {
+          "id": "2083608752280772641",
+          "url": "https://x.com/Polymarket/status/2083608752280772641",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: U.S. embassies in 10 Middle Eastern countries urge Americans to consider leaving or be ready to depart if tensions with Iran escalate.",
+          "createdAt": "2026-08-01T17:40:12.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 64,
+            "retweets": 184,
+            "likes": 1703,
+            "views": 398274
+          },
+          "media": []
+        },
+        {
+          "id": "2084758582847852804",
+          "url": "https://x.com/Polymarket/status/2084758582847852804",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Trump declares \"America is winning\" as stocks surge to a record high.",
+          "createdAt": "2026-08-04T21:49:13.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 87,
+            "retweets": 40,
+            "likes": 645,
+            "views": 63441
+          },
+          "media": []
+        },
+        {
+          "id": "2081854745870741711",
+          "url": "https://x.com/Polymarket/status/2081854745870741711",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "BREAKING: Brazilian President Lula's reelection odds surge to an all-time high. \n\n63% chance. https://t.co/a2NIqS1EJZ",
+          "createdAt": "2026-07-27T21:30:25.000Z",
+          "ageDays": 8,
+          "metrics": {
+            "replies": 672,
+            "retweets": 1220,
+            "likes": 13247,
+            "views": 1752296
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOQ7AleW8AE4FNU.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOQ7H0XWcAEyldv.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084638216800374795",
+          "url": "https://x.com/Polymarket/status/2084638216800374795",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: U.S. trade deficit shrinks to $73,300,000,000.00.",
+          "createdAt": "2026-08-04T13:50:56.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 83,
+            "retweets": 74,
+            "likes": 1135,
+            "views": 99370
+          },
+          "media": []
+        },
+        {
+          "id": "2084289229400502285",
+          "url": "https://x.com/Polymarket/status/2084289229400502285",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "JUST IN: Anthropic CEO reportedly increasingly concerned that new hires are working there for a paycheck, as opposed to the company’s mission.",
+          "createdAt": "2026-08-03T14:44:11.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 2247,
+            "retweets": 968,
+            "likes": 21764,
+            "views": 9943961
+          },
+          "media": []
+        },
+        {
+          "id": "2082677333454913849",
+          "url": "https://x.com/Polymarket/status/2082677333454913849",
+          "handle": "Polymarket",
+          "authorName": "Polymarket",
+          "verified": true,
+          "text": "NEW: California startup Satyress unveils a 2 meter tall centaur robot designed to enter disaster zones too dangerous for humans. https://t.co/WdwEnKM2bC",
+          "createdAt": "2026-07-30T03:59:05.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 1788,
+            "retweets": 1763,
+            "likes": 11974,
+            "views": 4371038
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOcn_1uW0AAHvZ-.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "evidenceGaps": []
+}

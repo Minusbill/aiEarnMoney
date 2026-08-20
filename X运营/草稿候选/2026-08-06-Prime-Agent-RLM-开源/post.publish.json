@@ -1,0 +1,73 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "draft",
+  "account": "@memegoai",
+  "title": "Prime Agent 开源 RLM 编码/研究 Agent",
+  "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Prime-Agent-RLM-开源/post.md",
+  "source_urls": [
+    "https://www.primeintellect.ai/blog/prime-agent",
+    "https://github.com/PrimeIntellect-ai/prime-agent"
+  ],
+  "body_start_sentinel": "Prime Intellect 开源了 Prime Agent：长任务不靠把上下文一股脑塞进对话，而是把上下文、子 Agent 和工具调用放进持续运行的 Python 环境。",
+  "body_end_sentinel": "https://github.com/PrimeIntellect-ai/prime-agent",
+  "media": [],
+  "publish_gate": "DRAFT_REVIEW_REQUIRED",
+  "reason": "一手来源和开源仓库清楚，但与 2 小时内已发的 Meta Muse Code 同属终端编码 Agent；未做隔离环境实测，先保留草稿。",
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "required_gates",
+        "detail": "required_gates must be an array"
+      },
+      {
+        "gate": "source_hash_exact",
+        "detail": "source.markdown is required"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "cannot extract body without source.markdown"
+      },
+      {
+        "gate": "body_start_present",
+        "detail": "cannot check without body Markdown"
+      },
+      {
+        "gate": "body_end_present",
+        "detail": "cannot check without body Markdown"
+      },
+      {
+        "gate": "zero_placeholders",
+        "detail": "cannot check without body text"
+      },
+      {
+        "gate": "zero_local_or_base64_references",
+        "detail": "cannot check without body text"
+      },
+      {
+        "gate": "image_hashes_exact",
+        "detail": "content.images must be an array"
+      },
+      {
+        "gate": "image_count_exact",
+        "detail": "content.images must be an array"
+      },
+      {
+        "gate": "section_order_preserved",
+        "detail": "content.sections must be an array"
+      },
+      {
+        "gate": "account_exact",
+        "detail": "targets must be a non-empty array"
+      },
+      {
+        "gate": "authorized_mode_exact",
+        "detail": "targets must be a non-empty array"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:57.361Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

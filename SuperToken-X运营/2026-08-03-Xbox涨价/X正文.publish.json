@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T03:29:43+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-03-Xbox涨价/X正文.md",
+    "sha256": "f468a0a8185a46946cb9639e79b9ecc59373b599272f22ab07bb71f3d72a99b7"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Xbox 在欧洲涨价：AI 内存需求开始传到消费电子？",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "0a8221c889c51c60daaa91eb330c371bd5a8e8968c4518cc5e28a545d4556979",
+    "body_start_sentinel": "AI 产业的内存需求，已经传到游戏机价格了？",
+    "body_end_sentinel": "来源：The Verge，2026 年 8 月 2 日；价格与因果背景均按报道口径表述",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

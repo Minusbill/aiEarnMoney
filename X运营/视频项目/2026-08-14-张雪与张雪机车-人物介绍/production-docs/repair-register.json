@@ -1,0 +1,996 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "repair-proof@1",
+  "mediaScopes": {
+    "cover_concept_candidate": {
+      "mediaFile": "assets/cover-concept-zhangxue-chunchun-v3.png",
+      "mediaSha256": "cb8100ba9a4f04e388e27952681cd2259e43d1beda57f2d598d7d79975d90b21"
+    },
+    "cover_multi_profile_candidate": {
+      "mediaFile": "final/cover-review/contact-sheet.png",
+      "mediaSha256": "99c5d0636e84f9baa990c2379457eabcaa69e1fa69e46a60bf4926fcbb963c0f"
+    },
+    "pilot_shaky_v1": {
+      "mediaFile": "final/pilot/rejected-v1/pilot-shaky.mp4",
+      "mediaSha256": "0d6d1933d509b470cec2ac7e26cc14e49fe8c36c9355e8f3fb399c9fb560e8b6"
+    },
+    "pilot_caption_collision": {
+      "mediaFile": "final/pilot/pilot.mp4",
+      "mediaSha256": "d78ce4ed1fdd9ed511d8a105ab69621e05e0b8aac62dfe76c9c7bc379e59ebf4"
+    },
+    "pilot_v3_title_caption_safe": {
+      "mediaFile": "final/pilot/pilot.mp4",
+      "mediaSha256": "00e66298ed296e1da699c423a2bbf218a5c32eb59e23ac58e0d169d4ffd6b419"
+    },
+    "pilot_worldssp_text_safe": {
+      "mediaFile": "final/pilot/pilot.mp4",
+      "mediaSha256": "00e66298ed296e1da699c423a2bbf218a5c32eb59e23ac58e0d169d4ffd6b419"
+    },
+    "pilot_white_captions_safe": {
+      "mediaFile": "final/pilot/pilot.mp4",
+      "mediaSha256": "9a609654977b9d9e2d8ff403f1bb7c79fa81cbcf20b93a3ff222730c729fcf60"
+    },
+    "pilot_person_story_rebuild_v2": {
+      "mediaFile": "final/pilot/rebuild-v2/pilot.mp4",
+      "mediaSha256": "a117259971321c472f1526e189ea69624ab2a11f74a1a83cd81c8550d446f41e"
+    },
+    "cover_v3_title_16_9": {
+      "mediaFile": "assets/cover-video-1920x1080.png",
+      "mediaSha256": "3b6cc9703325bb38ab760cf74a90286467d9e1a8387ac56bf97457656e955e61"
+    },
+    "cover_douyin_vertical_identity_mismatch": {
+      "mediaFile": "assets/cover-douyin-vertical-v3-1080x1440.png",
+      "mediaSha256": "c12f931f614872a759b7825e44628c02b1df7c4294296e9add2753f60dfe57ed"
+    },
+    "redwood_official_post_evidence": {
+      "mediaFile": "assets/source-gzw-heading.png",
+      "mediaSha256": "4b1773140966ab4f46f0e227365add2e1d06c531750bc2ff928516e9a17fdc33"
+    },
+    "formal_v10_master_audio_sync": {
+      "mediaFile": "final/video.mp4",
+      "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+      "qaFile": "final/qa.json",
+      "qaSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997",
+      "visualFlashScanFile": "final/visual-flash-scan.json",
+      "visualFlashScanSha256": "4ff5916c2d62d2cfaa583295348a19c5a102916656174e46d22496f5dbb0400e",
+      "motionReviewFile": "final/formal-v10-motion-review/motion-review.json",
+      "motionReviewSha256": "8ce9c3f64941a6d170d03889ea037402c54701d40ef81e672bdb32d32722aaf8"
+    },
+    "pilot_threejs_timeline_v3": {
+      "mediaFile": "final/pilot/threejs-timeline-v3/candidate.mp4",
+      "mediaSha256": null
+    },
+    "pilot_cartoon_rider_route_v1": {
+      "mediaFile": "final/pilot/cartoon-rider-v1/candidate.mp4",
+      "mediaSha256": "413e0206c6e6f2af1fdb76a65007e36d3bee4f263cffba7681b62a9ec39cd7d4"
+    },
+    "pilot_pixel_rider_route_v2": {
+      "mediaFile": "final/pilot/pixel-rider-v2/candidate.mp4",
+      "mediaSha256": "ac60b3f89b95b1c20bdfa96dd284560b612e670f3c207f6f5db974db6759b914"
+    },
+    "pilot_pixel_rider_route_v3": {
+      "mediaFile": "final/pilot/pixel-rider-v3/candidate.mp4",
+      "mediaSha256": null
+    },
+    "pilot_pixel_rider_route_v4": {
+      "mediaFile": "final/pilot/pixel-rider-v4/candidate.mp4",
+      "mediaSha256": "10fff8b1641232b77427322e02488372d5549e31a4c1b5c5b3893a96b081c3e2"
+    },
+    "pilot_pixel_documentary_v5": {
+      "mediaFile": "final/pilot/pixel-documentary-v5/candidate.mp4",
+      "mediaSha256": "5a84b7095a5a8db9ea496a5daef8f8615197de4520d40d709d1d43e853d9e516"
+    },
+    "pilot_story_documentary_v6": {
+      "mediaFile": "final/pilot/story-documentary-v6/candidate-layout-v2.mp4",
+      "mediaSha256": "7df79dc79671216723ad6ce798617350fda35b29e2022ad54b3a41a6120c2621"
+    },
+    "pilot_story_documentary_v7_continuous": {
+      "mediaFile": "final/pilot/story-documentary-v7/candidate-story-spine-v2-continuous.mp4",
+      "mediaSha256": "c523a8a58f4ae0ba331d96412090e15966ae28b69162c17e662f2aa250b46612"
+    },
+    "pilot_story_documentary_v8": {
+      "mediaFile": "final/pilot/story-documentary-v8/candidate-story-spine-v8-r4b.mp4",
+      "mediaSha256": "c92b8b8dfa25e398dacce67fd50853586cd5a8a1392ccc172119c1177f23914e",
+      "qaFile": "final/pilot/story-documentary-v8/qa-r4b.json",
+      "qaSha256": "69ba557bb3f9753c75a982eda1d167b6d0ccd447acceda1dec0a96bd1244869c",
+      "visualFlashScanFile": "final/pilot/story-documentary-v8/qa-r4b-visual-flash-scan.json",
+      "visualFlashScanSha256": "2a27ca5372c04f742ced64ff4d8b890e77f0248564d0cee81231614d5f03334f",
+      "motionReviewFile": "final/pilot/story-documentary-v8/motion-review-r4b/motion-review.json",
+      "motionReviewSha256": "3f66f0e7119dd1f553e9e5d06b61f4fca1f29dc1ed88cdf198b77b923f0a7852"
+    },
+    "pilot_story_documentary_v9": {
+      "mediaFile": "final/pilot/story-documentary-v9/candidate-story-spine-v9r13.mp4",
+      "mediaSha256": "2c66c1959819a4aa7fb0478483f4ebb0f562eda1ff9b98fdee4e0cd648a90591",
+      "qaFile": "final/pilot/story-documentary-v9/qa-v9r13.json",
+      "qaSha256": "8952ecf93b712997d1b8b6fce134669bcb7d3e7e6a87009d9faf491d7825930d",
+      "visualFlashScanFile": "final/pilot/story-documentary-v9/qa-v9r13-visual-flash-scan.json",
+      "visualFlashScanSha256": "a876299fab44c019f01bbb8a2582266fc920719c1c33070435dd2db29cab4f39",
+      "motionReviewFile": "final/pilot/story-documentary-v9/motion-review-v9r13/motion-review.json",
+      "motionReviewSha256": "371d5cab944346bd96f0c1d3553b5b6a9a198b9ef5eb4c6be5ecf093cd98d0b2"
+    }
+  },
+  "issues": [
+    {
+      "id": "cover-shared-action-and-story-direction",
+      "title": "封面缺少人车共同动作与时间方向",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-16T21:58:00+08:00",
+      "finding": "旧候选中人物与车辆并排出现，张雪与纯纯没有操作同一个机械点，观众无法从封面读出修车到世界赛场的行动线。",
+      "candidateFix": "V3 将摩托车车头改为朝右进入赛道；张雪的扭力扳手和纯纯的检查灯落在同一个发动机螺栓上；左侧恢复为连续标题安全区。",
+      "acceptanceCriteria": "用户在原尺寸画面上确认共同动作、修理店到赛道的方向和缩略图可读性；概念图仍不得越级成为具名人物或产品事实证据。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "cover_v3_title_16_9",
+      "historicalEvidence": [
+        "production-docs/cover.json",
+        "assets/cover-video-1920x1080.png"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "cover-multi-aspect-recomposition",
+      "title": "封面不能只交付单张 16:9",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-16T22:18:00+08:00",
+      "finding": "单张横版封面无法证明 4:3、3:4 与 9:16 展示位中的标题、张雪、820RR 和纯纯都保持完整。",
+      "candidateFix": "当前已建立独立的 V3 16:9 与 4:3 标题构图，4:3 不从横版裁切；3:4 与 9:16 尚未生成，不能写成已交付。",
+      "acceptanceCriteria": "用户在审阅板与原尺寸文件中确认当前 16:9 和 4:3 的第一阅读点、共同维修动作与缩略图可读性；竖版只有在实际需要发布时再按 V3 体系原生重构并做后台预览签收。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "cover_multi_profile_candidate",
+      "historicalEvidence": [
+        "production-docs/cover.json",
+        "production-docs/cover-founder-story.html",
+        "production-docs/render-cover-variants.mjs",
+        "final/cover-review/contact-sheet.png"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "cover-douyin-vertical-identity-mismatch",
+      "title": "抖音竖封面人物形象未对齐已签收横版",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-18T00:00:00+08:00",
+      "finding": "候选错误复用了早期 direct-workshop 3:4 底图，成年修车人的脸型、服装与用户已确认的 V3 横版不一致。",
+      "candidateFix": "以当前 V3 横版无字概念图和纯纯主参考作为输入，Image2 生成 1024x1536 原生竖版安全源；只裁上下无主体区到 1080x1440，再由 title-integrated-v4-douyin-3x4.html 确定性排入标题。",
+      "acceptanceCriteria": "用户在原尺寸和缩略图中确认成年修车人、纯纯、共同维修点及标题均与当前 V3 横版体系一致；通过后才进入抖音后台预览。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "cover_douyin_vertical_identity_mismatch",
+      "historicalEvidence": [
+        "assets/cover-video-1920x1080.png",
+        "assets/cover-douyin-vertical-v4-native-1024x1536.png",
+        "assets/cover-douyin-vertical-v4-1080x1440.png",
+        "final/cover-review/title-integrated-v4-douyin-3x4-preview-270x360.png"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-camera-stability-and-current-script-audio",
+      "title": "代表段出现抖动，且必须切换到现稿开场旁白",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-16（用户反馈；精确时刻未记录）",
+      "finding": "用户反馈旧代表段存在抖动。旧版同时使用返修前长旁白裁出的开场，不能证明与当前逐字稿一致。",
+      "candidateFix": "新版代表段使用无人工推镜的静态封面、稳定的采访和赛事短派生，并以当前逐字稿前三句单独合成临时旁白。新版视频、QA、闪屏扫描和关键帧预检均绑定同一 SHA。",
+      "acceptanceCriteria": "用户完整播放新版代表段，确认没有可感知抖动，两个硬切和末帧停留的节奏成立；临时声音不替代后续同稿 A/B/C 盲听选声。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_white_captions_safe",
+      "historicalEvidence": [
+        "final/pilot/pilot.mp4",
+        "final/pilot/qa.json",
+        "final/pilot/visual-flash-scan.json",
+        "final/pilot/motion-review-white-captions-safe/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-captions-obscure-source-text",
+      "title": "本片字幕覆盖事实片段自带文字",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "2006 年采访和 WorldSSP 转播短派生均已有可读字幕或图文信息，但代表段又在底部叠加本片单行字幕，形成重复并可能遮挡源片文字。",
+      "candidateFix": "恢复本片烧录字幕，但改为白字深描边且逐镜定位：采访在右侧原有黑边中下部，赛事在右上。时间线声明采访底部文字区、赛事左侧排名/Race 2 与底部文字区；渲染器在烧录前检测字幕边界不得相交。",
+      "acceptanceCriteria": "重渲染后，4.173–16.273 秒仍有可读的本片字幕，但不进入采访顶部标题、右上说明、底部字幕，也不进入赛事的 Race 2、左侧实时排名和底部字幕；用户完整播放确认。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_white_captions_safe",
+      "historicalEvidence": [
+        "production-docs/pilot/timeline.json",
+        "final/pilot/pilot.mp4",
+        "final/pilot/qa.json",
+        "final/pilot/visual-flash-scan.json",
+        "final/pilot/motion-review-white-captions-safe/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-worldssp-letterbox-obscures-source-text",
+      "title": "赛事片段上下黑边挤压源字幕",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "旧版赛事短派生在顶部叠加信息栏，并为宽画幅补上下黑边，导致原始底部中文字幕贴近黑边，阅读空间被挤压。",
+      "candidateFix": "从原始赛事源重新派生左锚定 16:9 画面：纵向不裁，保留原始 Race 2、左侧实时排名和底部中文字幕；仅裁去最右侧非核心赛道区域，不增加顶部标题栏或上下黑边。本片白字字幕单独置于右上，避开原始文字。",
+      "acceptanceCriteria": "用户完整播放新版代表段，确认赛事段没有黑边遮挡或挤压原始字幕，左侧实时排名、底部中文字幕和主车群均可读；本片白字字幕不覆盖这些源文字；第三方画面权利边界不因此改变。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_white_captions_safe",
+      "historicalEvidence": [
+        "assets/safe/worldssp-race2-8.0-15.4-left-anchor-safe-hold.mp4",
+        "production-docs/pilot/source-qa/worldssp-race2-left-anchor-visual-flash-scan.json",
+        "production-docs/pilot/timeline.json",
+        "production-docs/pilot/shot-recipes.json",
+        "final/pilot/pilot.mp4",
+        "final/pilot/qa.json",
+        "final/pilot/visual-flash-scan.json",
+        "final/pilot/motion-review-white-captions-safe/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-captions-missing-after-collision-repair",
+      "title": "避碰修复后本片字幕缺失",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "为避免覆盖源片字幕，上一候选将采访和赛事两段的本片字幕直接移除，导致用户无法跟随本片口播。",
+      "candidateFix": "恢复两段白色主字幕，分镜放置在右侧黑边和赛事右上；封面主标题已承载第一句问题，不重复堆叠底部字幕。字幕实现强制保留审核原句，显示层只去掉最后一个句末标点。",
+      "acceptanceCriteria": "用户完整播放当前代表段，确认本片字幕清晰为白色、与口播同步，且没有遮挡采访或赛事源片自带文字。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_white_captions_safe",
+      "historicalEvidence": [
+        "production-docs/pilot/timeline.json",
+        "production-docs/pilot/captions.json",
+        "final/pilot/pilot.mp4",
+        "final/pilot/pilot.srt",
+        "final/pilot/pilot.render.json",
+        "final/pilot/qa.json",
+        "final/pilot/visual-flash-scan.json",
+        "final/pilot/motion-review-white-captions-safe/motion-review.json",
+        "final/pilot/motion-review-white-captions-safe/interview-caption-480.png",
+        "final/pilot/motion-review-white-captions-safe/race-caption-480.png"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-person-story-missing-middle-achievements",
+      "title": "代表段无法证明人物传记的中段成就线",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "旧代表段长期停留在 2006 年采访和赛事转播，缺少凯越共同创业、达喀尔、重庆重新造车、真实工厂和 820RR 成就的连续叙事，因此即使字幕和抖动问题修复，也不能代表人物片的创作方向。",
+      "candidateFix": "重做为 19.267 秒中段代表段：凯越两张真实达喀尔照片分别建立共同创业后的赛车语境与三车完赛团队结果，新华社照片建立成年张雪与重庆工厂的关系，WorldSBK 官方 Race 2 照片落到 820RR 与 Debise 的分站双胜。三次转场均为全幅硬切，没有照片推镜或交叉叠页。",
+      "acceptanceCriteria": "用户完整观看候选后，能够复述四个阶段并区分凯越与 ZXMOTO；确认 2024 达喀尔照片和 2026 工厂照片没有被误读为 2017、2023 或 2024 的同日现场；确认白色字幕不遮挡水印、人物面部、赛车或赛事信息。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_person_story_rebuild_v2",
+      "historicalEvidence": [
+        "production-docs/pilot/narration-rebuild-v2.txt",
+        "production-docs/pilot/timeline-rebuild-v2.json",
+        "production-docs/pilot/shot-recipes-rebuild-v2.json",
+        "production-docs/pilot/pilot-review.json",
+        "final/pilot/rebuild-v2/pilot.mp4",
+        "final/pilot/rebuild-v2/qa.json",
+        "final/pilot/rebuild-v2/visual-flash-scan.json",
+        "final/pilot/rebuild-v2/motion-review/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "redwood-investment-fact-visual-unavailable",
+      "title": "红杉中国投资段缺少可审阅的官方事实画面",
+      "severity": "release_blocker",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "production",
+      "reportedAt": "2026-08-17T16:10:00+08:00",
+      "finding": "小红书已登录网页端显示“当前笔记暂时无法浏览，请打开小红书 App 扫码查看”。现有国资委转载《证券日报》标题截面只证明该报道出处，与红杉中国官方投资笔记无关，不能作为同年 8 月投资关系或未披露金额、估值的事实画面。",
+      "candidateFix": "本次人物传记重构已从当前 `script.md`、`narration.txt`、字幕源和正式母版删除红杉段，改以凯越达喀尔和浙创投 A 轮的独立时间节点推进。旧音轨和旧母版仅作审计，不得作为正式候选；仍需在当前母版完整人工终审中确认红杉主张没有重新进入画面、口播或字幕。",
+      "acceptanceCriteria": "每个红杉主张都有同源官方事实画面，或相关旁白已被重新审核并从正式单轨中移除；不得以其他融资报道、搜索页、生成图或编辑标题代替。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "formal_v10_master_audio_sync",
+      "historicalEvidence": [
+        "assets/source-gzw-heading.png",
+        "production-docs/asset-manifest.md",
+        "production-docs/timeline.json",
+        "production-docs/script.md",
+        "production-docs/narration.txt",
+        "production-docs/narration.json",
+        "final/video.mp4",
+        "final/qa.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-threejs-worldssp-photo-visual-hierarchy",
+      "title": "WorldSSP 图片抢占时间线的视觉主语",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "初版 Three.js 时间线在 2026 节点直接显示红色赛道墙、绿色赛事字和赛车涂装，照片即使尺寸有限仍形成独立高饱和焦点，压过人物轨迹和终点节点。",
+      "candidateFix": "A55 只保留 820RR、车手和终点线的裁切，以低色度冷灰绿显示；照片缩至 294×165，取消透视浮起与强投影，在 2026 节点和角色归属说明建立后才出现。",
+      "acceptanceCriteria": "用户观看 2026 节点时先读到 WorldSSP 的时间线终点与角色边界，再把照片识别为可追溯的赛事证据；照片不与字幕、2024 节点或轨道形成遮挡，也不因显示处理改变车手、车队、车型或赛果的事实表述。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_threejs_timeline_v3",
+      "historicalEvidence": [
+        "production-docs/asset-manifest.md",
+        "motion-runtime/src/ZhangXueTimelinePilotV1.tsx",
+        "final/pilot/threejs-timeline-v3/preflight/before-frame-470.png"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-threejs-kove-story-and-source-screenshot",
+      "title": "凯越阶段缺少可见赛车线，新闻文字不应进入主画面",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "初版时间线把 2017 年共同创业的新闻文字截面直接放进画面，凯越只留下两处文字节点；观众既被来源截图打断，也看不见这段经历如何进入达喀尔。",
+      "candidateFix": "移除 A41 的主画面使用，台账仍保留其作为 2017 共同创业来源；改用 A56 的真实凯越达喀尔现场图，以低色度铜色短暂接在 2023 节点之后，并固定说明照片发生在 2024 年。标题与图例明确区分凯越共同创业阶段和 2024 年 ZXMOTO 重新创业。",
+      "acceptanceCriteria": "用户不看新闻截图也能读出凯越共同创业、达喀尔阶段、重庆重新创业和 WorldSSP 终点；2024 达喀尔照片不会被误读为 2017 或 2023 当日，凯越与 ZXMOTO 不会被误读为同一家公司延续。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_threejs_timeline_v3",
+      "historicalEvidence": [
+        "production-docs/asset-manifest.md",
+        "motion-runtime/src/ZhangXueTimelinePilotV1.tsx",
+        "final/pilot/threejs-timeline-v3/candidate.mp4"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-threejs-timeline-replaced-by-cartoon-rider-route",
+      "title": "抽象三维时间线改为二维人物接力路线",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "原 Three.js 轨道缺少张雪的人物推进感；高饱和赛事图和来源文字容易抢走视觉主语，也无法直观看出修车、骑行、再造车的成长关系。",
+      "candidateFix": "以一条二维道路承接三个无名概念角色：少年推通用摩托、青年骑行、当前阶段以更成熟且稍丰满的骑手形象继续前进。事实节点只由旗标、来源带和可追溯资料窗建立；人物、服装和通用摩托均不承担历史肖像或产品事实。WorldSSP 资料窗在路线和人物淡出后才展开，本片字幕在右侧独立安全区，避开源片左侧排名与底部文字。",
+      "acceptanceCriteria": "用户完整观看候选后能读出三段人物接力和凯越、达喀尔、重庆重新造车、WorldSSP 的推进关系；赛事资料窗不比路线更早成为视觉主语；字幕、赛事源字幕和排名互不遮挡。概念人物不得被表述为张雪任一年的真实外貌、年龄、体型、车辆或活动。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_cartoon_rider_route_v1",
+      "historicalEvidence": [
+        "production-docs/pilot/timeline-cartoon-rider-v1.json",
+        "production-docs/pilot/shot-recipes-cartoon-rider-v1.json",
+        "production-docs/asset-manifest.md",
+        "motion-runtime/src/ZhangXueTimelinePilotV1.tsx",
+        "final/pilot/cartoon-rider-v1/candidate.mp4",
+        "final/pilot/cartoon-rider-v1/qa.json",
+        "final/pilot/cartoon-rider-v1/motion-review/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-cartoon-route-v1-horizontal-start-scale-and-growth",
+      "title": "二维骑手路线未从 2006 起步，且人物、车辆与成长关系失衡",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "V1 从 2017 开始、道路斜向上升，人物和车过大，三段替换没有电子游戏式的连续成长，也看不出不同时期的小型通用车变化。",
+      "candidateFix": "V2 从 2006 年车队愿望开始，采用严格水平道路、六个小型透明像素精灵和六台概念通用车。人物在检查点后依次升级，只有轻微步伐起伏；820RR 与 WorldSSP 在概念路线降低权重后由官方资料窗单独建立。",
+      "acceptanceCriteria": "用户完整观看候选后，确认道路保持水平、2006 是第一个日期锚点、六个角色和车辆可读且不遮挡节点；能够区分概念车型演进与 Debise 驾驶 820RR 的真实赛事事实；无可感知抖动或字幕、资料窗重叠。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_pixel_rider_route_v2",
+      "historicalEvidence": [
+        "production-docs/pilot/timeline-pixel-rider-v2.json",
+        "production-docs/pilot/shot-recipes-pixel-rider-v2.json",
+        "production-docs/pilot/captions-pixel-rider-v2.json",
+        "production-docs/asset-manifest.md",
+        "motion-runtime/src/ZhangXueTimelinePilotV2.tsx",
+        "final/pilot/pixel-rider-v2/candidate.mp4"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-pixel-route-v2-age-and-vehicle-story-is-too-flat",
+      "title": "像素路线需要读出年龄递进与车辆用途，不能只把六张精灵平铺",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "V2 虽已从 2006 起步并有六个角色，但角色被压得很小、阶段间没有连续交接，车辆的外形和叙事用途也没有充分区分。用户要求同一横向游戏式道路上看见年龄逐步变化，以及各时期车辆的代表性。",
+      "candidateFix": "新建 V3，不覆盖 V2：六个概念年龄层在同一道路和同一右行方向上，严格对齐字幕句群边界逐一接力；检查点只短暂飞出像素碎片，不留巨型门洞或人物空屏。每段车只用“概念小排量通勤车、训练街车、研发样车、团队越野车、现代街车、运动型车”表达职业状态，并由修理铺、车队/工厂、蓝图、山地、工厂、终点六个编辑地标支撑。KOVE 450 Rally EX 和 820RR 不用生成替身；前者仅在事实边界中说明为 2024 达喀尔车手 Mason Klein 的车型，后者只在 WorldSBK 官方资料窗中出现且归因 Debise。",
+      "acceptanceCriteria": "用户完整观看 V3 后能按顺序说出 2006 车队愿望、车队/工厂、共同创立凯越、达喀尔团队、重庆张雪机车和 WorldSSP；看得出人物从年轻到成熟的递进，且每次换代只出现一个可读人物状态。用户不会把前五段通用车误认为张雪的真实座驾，也不会把 2023 概念越野车或 2026 概念运动型车误认为张雪本人驾驶。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_pixel_rider_route_v3",
+      "historicalEvidence": [
+        "production-docs/visual-rebuild-plan.md",
+        "production-docs/pilot/narration-pixel-rider-v3.txt",
+        "production-docs/pilot/timeline-pixel-rider-v3.json",
+        "production-docs/pilot/captions-pixel-rider-v3.json",
+        "production-docs/pilot/shot-recipes-pixel-rider-v3.json",
+        "motion-runtime/src/ZhangXueTimelinePilotV3.tsx",
+        "final/pilot/pixel-rider-v3/candidate.mp4",
+        "final/pilot/pixel-rider-v3/qa.json",
+        "final/pilot/pixel-rider-v3/motion-review/motion-review.json",
+        "production-docs/pilot/pilot-review-pixel-rider-v3.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-pixel-route-v4-lacks-evidence-playback-and-biography-rhythm",
+      "title": "V4 中段只有身份说明，缺少资料播放与人物传记节奏",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "V4 虽从 2006 起步并区分了张雪、凯越车手团队和 Debise，但六段都以像素角色、年份、身份和车辆边界说明推进。真实资料只在末尾 WorldSSP 窗口集中出现，中段缺少采访、车队、工厂和赛事资料接管画面的节奏，整体更像动态说明板，不像人物传记。",
+      "candidateFix": "V5 保留为技术对照，V6 废除 31 秒约束。V6 的 2006 原话单独播放；凯越依次展示 2017 共同创业关系、两段 2023 KOVE MOTO 官方资料与 Dakar 官方三车结果；2024 单独建立重庆张雪机车，2026 再以 WorldSBK 官方 Race 2 精华和官方庆祝的现场原声收束。路线降为低权重方向提示，资料段是主阅读对象。职业段原先把阶段概念角色与路线中写死的 2006 人物精灵叠在同一帧，现改为不含人物的进度点；任何一帧只保留一个人物主体。",
+      "acceptanceCriteria": "用户完整观看 V6 后，能复述 2006、2017、2023、2024、2026 的人物路径，并区分张雪本人、凯越车手团队和 Debise；同一时空不出现两个张雪或概念人物与张雪真实资料并列。2006 原声、2023 凯越资料、WorldSBK Race 2 原声精华与官方庆祝原声均实际播放，且每次资料播放前后各有清楚稳定的解释或结果状态。2017 与 2024 不伪造同期现场，所有后续资料显示实际日期，本片字幕绝不进入源片文字区。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_story_documentary_v6",
+      "historicalEvidence": [
+        "production-docs/pilot/v6-story-documentary-plan.md",
+        "production-docs/pilot/timeline-story-documentary-v6.json",
+        "production-docs/pilot/captions-story-documentary-v6.json",
+        "production-docs/pilot/shot-recipes-story-documentary-v6.json",
+        "production-docs/visual-rebuild-plan.md",
+        "production-docs/milestone-evidence-matrix.md",
+        "final/pilot/story-documentary-v6/candidate.mp4",
+        "final/pilot/story-documentary-v6/qa.json",
+        "final/pilot/story-documentary-v6/motion-review/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-v6-route-and-caption-safety-zones",
+      "title": "V6 路线、静态事实和本片字幕必须互不遮挡",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user_and_frame_review",
+      "reportedAt": "2026-08-17",
+      "finding": "用户要求横向路线不遮挡内容、动画必须有叙事作用。关键帧复核同时发现：凯越结果页的顶部字幕会压住静态标题；WorldSSP 关系页、工厂资料页和结尾页把静态文字放进两行底部字幕区；原路线的厚度和检查点与事实卡之间没有统一安全距离。",
+      "candidateFix": "将 V6 固定为上方事实区、中下方骑行区和底部字幕区；细化道路并缩小骑手，路线只在骑手经过检查点时点亮节点和连接杆。凯越结果页把标题收进顶部字幕安全区下方，工厂、WorldSSP 关系与结尾文本上移出底部字幕区。",
+      "acceptanceCriteria": "重渲后，在早年路线、职业路线、凯越结果、工厂资料、WorldSSP 关系和结尾各至少抽取一张全分辨率帧，确认线、骑手、静态文字和本片字幕没有相交；用户完整播放确认路线的点亮与前进能解释节点推进，而不是无意义移动。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_story_documentary_v6",
+      "historicalEvidence": [
+        "production-docs/pilot/v6-story-documentary-plan.md",
+        "motion-runtime/src/ZhangXueTimelinePilotV6.tsx",
+        "final/pilot/story-documentary-v6/candidate.mp4",
+        "final/pilot/story-documentary-v6/qa.json",
+        "final/pilot/story-documentary-v6/motion-review/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-v6-biography-is-a-list-not-a-connected-story",
+      "title": "人物片需要一条持续推进的角色变化，而非节点履历",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-17",
+      "finding": "V6 虽补入凯越、重庆和 WorldSSP 资料，但中段仍以阶段信息罗列推进，观众难以判断整支片究竟想表达什么。用户明确指出 2006 原片结尾“有梦想就去追”应成为全片情绪回扣，而不能仅把热血素材堆在片头片尾。",
+      "candidateFix": "V7 只保留一个可复述变化：从 2006 年“请让我上场”，到后来“让自己做的车上场”。早年愿望、职业与工厂、凯越达喀尔、重庆重新起步、820RR 和 WorldSSP 双胜分别承担这个变化的一个动作；2006 节目片尾原画回扣“有梦想就去追”，不额外归因或重复解释。",
+      "acceptanceCriteria": "用户完整观看 V7 后，能复述同一条人物变化，并判断凯越与重庆两段都在推动该变化；若仍被看成事件清单，继续重做而非进入正式旁白和母版。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_story_documentary_v7_continuous",
+      "historicalEvidence": [
+        "production-docs/pilot/v7-story-treatment-2026-08-17.md",
+        "production-docs/pilot/timeline-story-documentary-v7.json",
+        "production-docs/pilot/shot-recipes-story-documentary-v7.json",
+        "production-docs/pilot/pilot-review-story-documentary-v7.json",
+        "final/pilot/story-documentary-v7/candidate-story-spine-v2-continuous.mp4"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-v7-chapter-gaps-break-continuity",
+      "title": "章节间的空白帧造成断片",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "frame_review",
+      "reportedAt": "2026-08-17",
+      "finding": "V7 的第一版在每个章节之间保留约 0.4 秒浅色全屏空白。闪屏扫描没有把它归为瞬时脉冲，但抽帧显示这会让连续人物叙事断开。",
+      "candidateFix": "V2 将 11 个时序段首尾接齐，以不透明直接切换承接真实资料、旁白资料和赛事原声；旧 V1 保留为问题证据，不被覆盖。",
+      "acceptanceCriteria": "用户完整观看 V2 后确认章节切换连续、没有空白帧、叠页或突兀抖动；持续变化仍按匹配 SHA 的关键帧逐项人工审看。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_story_documentary_v7_continuous",
+      "historicalEvidence": [
+        "final/pilot/story-documentary-v7/candidate-story-spine-v1.mp4",
+        "final/pilot/story-documentary-v7/candidate-story-spine-v2-continuous.mp4",
+        "final/pilot/story-documentary-v7/qa-v2-continuous.json",
+        "final/pilot/story-documentary-v7/motion-review-v2-continuous/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-v8-story-spine-needs-human-review",
+      "title": "人物传记必须由因果推进，不能让资料和文字各说各话",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-18",
+      "finding": "旧候选虽放入 2006 原声、凯越、重庆和 WorldSSP，但大字页、重复采访画面和抽象时间线仍把它剪成资料罗列。用户无法判断影片到底想表达什么，并明确要求 2006 原声与节目片尾的“有梦想就去追”承接为一条完整故事。",
+      "candidateFix": "V8 用唯一主线组织五段：从争取一次上场机会，到补齐机械和制造能力；从凯越团队把车带到达喀尔终点，到在重庆做出 820RR 并让职业车手带去 WorldSSP。去掉中段大字、进度条和新闻截图，真实资料全画面建立，短行动路标只在段首短暂出现；原声资料不叠本片字幕。片尾只保留节目画面与原始字幕，不将“有梦想就去追”归为张雪本人语录。",
+      "acceptanceCriteria": "用户完整观看当前 SHA 候选后，能复述“从想让自己上场，到让自己做的车上场”的变化；能说明凯越和 ZXMOTO 分别在这条线上的作用；全片没有大字资料页、同屏双层字幕、空白帧、可感知抖动或把节目片尾字幕误读为张雪语录。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_story_documentary_v8",
+      "historicalEvidence": [
+        "production-docs/pilot/v8-story-treatment-2026-08-18.md",
+        "production-docs/pilot/timeline-story-documentary-v8.json",
+        "production-docs/pilot/shot-recipes-story-documentary-v8.json",
+        "motion-runtime/src/ZhangXueStoryPilotV8.tsx",
+        "final/pilot/story-documentary-v8/candidate-story-spine-v8-r4b.mp4",
+        "final/pilot/story-documentary-v8/qa-r4b.json",
+        "final/pilot/story-documentary-v8/qa-r4b-visual-flash-scan.json",
+        "final/pilot/story-documentary-v8/motion-review-r4b/motion-review.json",
+        "final/pilot/story-documentary-v8/motion-review-r4b/contact-sheet.png",
+        "final/pilot/story-documentary-v8/motion-review-r4b/remaining-full-review.png"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-v9-age-nodes-missing-from-main-route",
+      "title": "14、16、17 岁必须属于主时间线，而不是开场旁注",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-18",
+      "finding": "用户指出旧 V9 路线仍以 2006 为首个可见锚点，14 岁独立生活、16 岁修车、17 岁开车行虽然在口播出现，却没有成为同一条人物推进路线的节点；这削弱了人物起点和后续十九岁愿望之间的因果关系。",
+      "candidateFix": "V9r6 将路线扩为九节点：14 岁、16 岁、17 岁、2006、2009–2013、2017、2023、2024.04、2026.03。14 岁只点亮独立生活，16、17 岁由同一概念角色推车，抵达 2006 后才切换为骑行；人物始终向右前进，终点停在 2026。",
+      "acceptanceCriteria": "用户完整播放当前候选并确认：三个年龄节点均可读且顺序正确；14 岁不被误读为骑摩托；16 到 17 岁再到 2006 只有一个人物；时间线没有倒流，片尾回到 2006 原片不被误读为路线倒退。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_story_documentary_v9",
+      "historicalEvidence": [
+        "production-docs/pilot/story-spine-v9-plan.md",
+        "production-docs/pilot/timeline-story-documentary-v9.json",
+        "production-docs/pilot/shot-recipes-story-documentary-v9.json",
+        "motion-runtime/src/ZhangXueStoryPilotV9.tsx",
+        "final/pilot/story-documentary-v9/candidate-story-spine-v9r13.mp4",
+        "final/pilot/story-documentary-v9/qa-v9r13.json",
+        "final/pilot/story-documentary-v9/qa-v9r13-visual-flash-scan.json",
+        "final/pilot/story-documentary-v9/motion-review-v9r13/motion-review.json",
+        "production-docs/pilot/pilot-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-v9-opening-interview-source-audio-missing",
+      "title": "开场采访画面未接入独立同期声",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-18",
+      "finding": "V9r6 的开场采访 MP4 只有视频流；合成代码虽设置了视频音量，但没有单独接入与该段同步的 m4a，因此观众听到的是静音画面。",
+      "candidateFix": "V9r13 保持同一 4.100 秒采访原始 AAC 作为独立 Audio 与无声视频同步播放，旁白仍从第 219 帧开始，不与采访重叠。",
+      "acceptanceCriteria": "用户完整播放开场，确认能听到采访原声，原声结束后的桥接与旁白接入自然，且没有双声、削波或错位。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_story_documentary_v9r13",
+      "historicalEvidence": [
+        "assets/safe/interview-2006-29.3-33.4-original-audio-internal.m4a",
+        "motion-runtime/src/ZhangXueStoryPilotV9.tsx",
+        "production-docs/pilot/shot-recipes-story-documentary-v9.json",
+        "final/pilot/story-documentary-v9/candidate-story-spine-v9r13.mp4",
+        "final/pilot/story-documentary-v9/qa-v9r13.json",
+        "final/pilot/story-documentary-v9/qa-v9r13-visual-flash-scan.json",
+        "final/pilot/story-documentary-v9/motion-review-v9r13/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-v9-skill-route-lags-narration",
+      "title": "职业积累段的骑手位置落后于 2009–2013 旁白",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-18",
+      "finding": "V9r6 将 2006 到 2017 的骑手位移压到职业积累段的最后 3.6 秒，观众听到 2009、2013 与重庆造车时，骑手仍停在 2006。",
+      "candidateFix": "V9r13 沿用当前临时旁白时间码，把职业车队、2009–2012 浙江工厂、2013 重庆造车和造车理解分别映射为 520→720、720→840、840→880、880→920；“2009 年到 2012 年”起句时骑手已落在 2009–2013 节点，72.108 秒抵达 2017 后稳定停留。",
+      "acceptanceCriteria": "用户在完整播放中确认骑手只向右走，并且每次经过 2009–2013 和 2017 节点都与对应旁白同步，没有倒流、突然跳位或遮挡节点文字。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_story_documentary_v9r13",
+      "historicalEvidence": [
+        "motion-runtime/src/ZhangXueStoryPilotV9.tsx",
+        "production-docs/pilot/timeline-story-documentary-v9.json",
+        "production-docs/pilot/shot-recipes-story-documentary-v9.json",
+        "final/pilot/story-documentary-v9/candidate-story-spine-v9r13.mp4",
+        "final/pilot/story-documentary-v9/qa-v9r13.json",
+        "final/pilot/story-documentary-v9/qa-v9r13-visual-flash-scan.json",
+        "final/pilot/story-documentary-v9/motion-review-v9r13/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    },
+    {
+      "id": "pilot-v9-ending-callback-abrupt-and-short",
+      "title": "节目片尾回扣突兀且停留不足",
+      "severity": "major",
+      "status": "verified",
+      "scope": "formal_v10_master_audio_sync",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-18",
+      "finding": "V9r6 在 2026 路线回顾后直接全幅切入 2006 年节目片尾，只停留 5.700 秒，缺少“后来结果回应早年愿望”的视觉承接。",
+      "candidateFix": "V9r13 保持 2006 节点亮白脉冲；“回到那句给年轻人的鼓励”先稳定停留约 1.6 秒，再让骑手从 2026 终点向右驶离画布，最后由 2006 节点展开原片。V14 派生仍保留 8.200 秒原片与 2.500 秒同源安全末帧；骑手离场不新增 2026 年之后的事实节点。",
+      "acceptanceCriteria": "用户完整播放片尾，确认标题有足够阅读停顿，骑手右行离场自然且不构成时间线倒流，2006 节点与原片展开构成可读回扣，原片停留足以读完节目字幕，且新增静帧没有可感知跳变。",
+      "evidence": [
+        {
+          "kind": "machine",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "final/qa.json",
+          "fileSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997"
+        },
+        {
+          "kind": "human",
+          "scope": "formal_v10_master_audio_sync",
+          "mediaSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+          "file": "production-docs/frame-review.md",
+          "fileSha256": "346796afe73391df3b460e1c7353e85647fded85ce66e4fdf48af5e068a8a072"
+        }
+      ],
+      "historicalScope": "pilot_story_documentary_v9r13",
+      "historicalEvidence": [
+        "assets/safe/interview-2006-1088.9-1091.1-phrase-hold-v9r7.mp4",
+        "production-docs/pilot/source-qa/interview-2006-1088.9-1091.1-phrase-hold-v9r7-visual-flash-scan.json",
+        "motion-runtime/src/ZhangXueStoryPilotV9.tsx",
+        "production-docs/pilot/shot-recipes-story-documentary-v9.json",
+        "final/pilot/story-documentary-v9/candidate-story-spine-v9r13.mp4",
+        "final/pilot/story-documentary-v9/qa-v9r13.json",
+        "final/pilot/story-documentary-v9/qa-v9r13-visual-flash-scan.json",
+        "final/pilot/story-documentary-v9/motion-review-v9r13/motion-review.json"
+      ],
+      "finalVerificationNote": "项目用户于 2026-08-18T17:12:27+08:00 确认当前正式母版六道终审通过；本项历史问题按当前母版与时间码复核关闭。"
+    }
+  ]
+}

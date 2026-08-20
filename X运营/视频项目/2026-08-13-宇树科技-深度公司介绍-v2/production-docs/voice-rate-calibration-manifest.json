@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/voice-rate-calibration.txt",
+  "audioFile": "audio/auditions/placeholder.mp3",
+  "provider": "volcengine_seed",
+  "voice": { "id": "xiaohe2", "label": "火山引擎女声 xiaohe2" },
+  "speedRatio": -5,
+  "performance": {
+    "delivery": "自然、有一点好奇和对话感的成年女性科技讲解者。像纯纯AI带观众现场看产品，而不是照着书面稿念。第一句从容落地，问句轻微转折；产品和数字段清晰、不抢拍；结尾把边界平稳落下。避免撒娇、夸张情绪和播音腔。",
+    "emphasisPhrases": ["真的只会跳秧歌吗", "按下暂停", "G1 人形机器人", "Go2 四足机器人", "17 亿元", "经营现金为正"],
+    "pausePolicy": "第一句前不加静音；问句后留 0.35–0.50 秒；从产品切到数据、从事实切到边界时留短气口；关键数字前微停，数字后完整落字；不拖字、不吞字、不为了变快赶句子。",
+    "contextTexts": [],
+    "sectionId": "unitree-rate-calibration"
+  },
+  "measured": { "durationSec": null, "sha256": "", "codec": "" }
+}

@@ -1,0 +1,16 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "draft",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "AI Agent 最费劲的，常常不是第一次写对，而是第二天还能不能接着干。\n\nAmazon 开源 Kiro Crew：它把项目上下文、用户纠正和定时/事件触发放进一个长期工作区。跨会话记住项目，反复出现的改法还能沉淀成技能。\n\n长任务总算不用每次从“这项目是干嘛的”重新开始。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "draft_saved",
+  "quoted_post_url": "https://x.com/SwamiSivasubram/status/2084696944803291606",
+  "native_quote_media_preserved": true,
+  "verified_at": "2026-08-05T01:53:00+08:00"
+}

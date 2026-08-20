@@ -1,0 +1,25 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T09:49:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084456661549527477",
+  "quoted_post_url": "https://x.com/Google/status/2084306026577244627",
+  "official_source_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+  "attached_media_count": 0,
+  "quoted_official_media": {
+    "count": 1,
+    "kind": "Google 官方 X 原帖的 50 秒演示视频",
+    "preserved": true
+  },
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "SuperToken @memegoai",
+    "visible_body_start": "会逛网页的 Gemini，到了付款前得踩刹车。🛑",
+    "visible_body_end": "网页 Agent 真正难的不是会点按钮，而是知道哪一颗不能替你点。",
+    "visible_quote_author": "Google @Google",
+    "visible_official_video_quote": true
+  }
+}

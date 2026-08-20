@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-16T16:43:40+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-16-牛来-互联网观影现象/post.md",
+    "sha256": "b9032bd4aef5432960875cb35ff593fa17c0599cc8826f61e04ab18a41abe046"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "《牛来》为什么会火？观众买的不是电影票，是一个在场证明",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "ccff314454149826287f20ed9054ddf5cc15cd3a202d7557316fec63b2592643",
+    "body_start_sentinel": "《牛来》为什么会火？观众买的不是电影票，是一个在场证明",
+    "body_end_sentinel": "配图均为 SuperToken 原创概念图，只解释传播机制，不代表影片画面或真实观影现场。",
+    "sections": [],
+    "expected_image_count": 2,
+    "images": [
+      {
+        "index": 1,
+        "alt": "梗走进影院",
+        "source": "images/01-meme-to-cinema.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-16-牛来-互联网观影现象/images/01-meme-to-cinema.png",
+        "exists": true,
+        "sha256": "2f52e9a54a07beaf0e005eab4e14c7f1264ed0bacc2b5d9a1ab68bda713ee7d3"
+      },
+      {
+        "index": 2,
+        "alt": "预期与现场核对",
+        "source": "images/02-expectation-to-verification.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-16-牛来-互联网观影现象/images/02-expectation-to-verification.png",
+        "exists": true,
+        "sha256": "c83877589bb0a20c1dab95ecc6442ac5cc6b55580840dc9c7cc6c1740ea22d5d"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "post_text_exact",
+        "detail": "x.observed.json body_text does not match post.md"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-16T08:46:14.154Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

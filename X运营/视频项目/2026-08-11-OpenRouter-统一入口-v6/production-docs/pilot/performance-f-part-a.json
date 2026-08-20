@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/performance-audition-part-a.txt",
+  "audioFile": "audio/performance-auditions/f-directed-part-a.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "speedRatio": -4,
+  "audioSampleRate": 48000,
+  "performance": {
+    "sectionId": "openrouter-pilot-performance-f-part-a-v1",
+    "contextTexts": [
+      "像朋友之间突然想到一个值得解释的问题。首句有真实好奇，句尾自然上扬；停一下，再把‘不只是’说成关键反差。",
+      "自然成年女声，近距离、有思考感。不要播音腔，不要刻意甜，不要拖字。"
+    ]
+  },
+  "audition": {
+    "id": "f-directed-part-a",
+    "purpose": "segmented expressive performance opening"
+  },
+  "measured": {
+    "durationSec": 6.504,
+    "sha256": "9a63640fd3f95be1dc93c3b512f34bf7ca71f4ce66b8ae2f495db59e967b0f50",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-11T21:07:45.546Z",
+  "ttsChars": 31
+}

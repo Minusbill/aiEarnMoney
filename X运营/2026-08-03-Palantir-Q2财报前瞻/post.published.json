@@ -1,0 +1,20 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "content_kind": "x-post",
+  "published_at": "2026-08-03T20:49:00+08:00",
+  "edited_at": "2026-08-03T20:56:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084262133865558196",
+  "image_count": 0,
+  "link_card": {
+    "source": "https://www.palantir.com/q1-2026-letter/en/",
+    "title": "Q1 2026 | Letter to Shareholders"
+  },
+  "verification": {
+    "visible_account": "@memegoai",
+    "body_matches_source": true,
+    "latest_version_verified": true,
+    "source_links_visible": 2,
+    "uploaded_media_count": 0
+  }
+}

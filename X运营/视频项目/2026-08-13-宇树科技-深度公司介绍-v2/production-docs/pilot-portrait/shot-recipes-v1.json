@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot-portrait/timeline-v1.json",
+  "status": "draft_representative_segment_pending_horizontal_final_review",
+  "shots": [
+    {
+      "id": "portrait-shot-01-cover",
+      "timelineBeatId": "portrait-cover-prelude",
+      "narrativeAction": "竖屏首帧先显示纯纯、G1 和 Go2，0.6 秒内无旁白、无裁切。",
+      "mainMotion": "stable-first-frame",
+      "sourceAssets": [
+        {
+          "file": "assets/cover-wechat-channels-1080x1920.png",
+          "evidenceRole": "editorial_explanation",
+          "subject": "纯纯品牌主持人与 Unitree G1、Go2 真实产品主体的竖版确定性封面",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "sourceContract": "production-docs/cover.json"
+        }
+      ],
+      "startState": "标题、纯纯与两款真实产品均完整可见。",
+      "endState": "首帧保持稳定后才进入旁白。",
+      "transitionOut": "opaque_cut",
+      "holdSec": 0.6
+    },
+    {
+      "id": "portrait-shot-02-product-triad",
+      "timelineBeatId": "portrait-product-triad",
+      "narrativeAction": "按口播顺序展示 G1、Go2、B2 的真实官网动作，再给 Go2 价格与 App 下载入口所在的官网首屏局部。",
+      "mainMotion": "contained-product-video-to-page",
+      "sourceAssets": [
+        {
+          "file": "assets/official-video/g1-learning.mp4",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree G1 官网公开动作",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "source": "https://www.unitree.com/g1"
+        },
+        {
+          "file": "assets/official-video/go2-shot-a-safe-hold.mp4",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree Go2 官网公开动作",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "source": "https://www.unitree.com/go2"
+        },
+        {
+          "file": "assets/official-video/b2-stairs-action-safe-v2.mp4",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree B2 官网公开楼梯演示",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "source": "https://www.unitree.com/b2"
+        },
+        {
+          "file": "ui-capture/unitree-go2-2026-08-13/full.png",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree Go2 官网公开首屏中的价格与 App 下载入口",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "source": "https://www.unitree.com/go2"
+        }
+      ],
+      "startState": "G1 官网产品主体建立，字幕位于中下安全区。",
+      "endState": "B2 真实产品主体完整停留，不与 Go2 官网页或字幕叠读。",
+      "transitionOut": "pilot_end",
+      "holdSec": 0.8,
+      "captionSafety": "底部 248px 之外放置单行字幕；媒体窗、标题和来源标识均不进入字幕区。"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v8_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v8-craft",
+    "delivery": "这一段像把愿望变成能力的过程讲清楚。句子自然，年份不抢戏，最后一句把重心落在维修、制造、送去比赛的连续动作上。",
+    "emphasisPhrases": [
+      "职业车队",
+      "机械师",
+      "重庆造车",
+      "维修、制造，再送去比赛"
+    ],
+    "pausePolicy": "身份转换之间有短气口；最后一句不要加速。",
+    "contextTexts": [
+      "这一段像把愿望变成能力的过程讲清楚。句子自然，年份不抢戏，最后一句把重心落在维修、制造、送去比赛的连续动作上。",
+      "需要自然强调的词语：职业车队、机械师、重庆造车、维修、制造，再送去比赛。",
+      "停顿策略：身份转换之间有短气口；最后一句不要加速。"
+    ]
+  },
+  "sourceText": "production-docs/pilot/narration-v8-voice-b.txt",
+  "audioFile": "audio/pilot/v8-voice-b.mp3",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceTextSha256": "3d47c281222b199bd08b7e029e5c7373f9b837c10986055099bc1817fc9b4442",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "785877aa1b0535fd827e412f0173a19a0aa5ba7fc68c15453d4ffcedf88cfc29",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "ed7c6fc6654416899ef925cbed35dd00a53f77227d4a32e2fceb4ab595bbb669"
+  },
+  "measured": {
+    "durationSec": 18.36,
+    "sha256": "773d9201385b1221ee10d95321f45a3705fca11100413bb493ac24197afe4e37",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T17:14:40.018Z",
+  "ttsChars": 90,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "3d47c281222b199bd08b7e029e5c7373f9b837c10986055099bc1817fc9b4442",
+    "reconstructedTextSha256": "3d47c281222b199bd08b7e029e5c7373f9b837c10986055099bc1817fc9b4442",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 90,
+      "sourceSegmentSha256": "3d47c281222b199bd08b7e029e5c7373f9b837c10986055099bc1817fc9b4442",
+      "requestChars": 90,
+      "requestText": "后来，他把“上场”这件事，往更里面走了一层。进职业车队，做特技车手，也做机械师；去浙江的摩托车工厂，再到重庆造车。他不只想骑上一辆车，也开始学习怎样把一辆车维修、制造，再送去比赛。",
+      "requestTextSha256": "3d47c281222b199bd08b7e029e5c7373f9b837c10986055099bc1817fc9b4442",
+      "ttsChars": 90,
+      "sectionId": "zhangxue-v8-craft"
+    }
+  ]
+}

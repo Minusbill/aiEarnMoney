@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0",
+  "status": "machine_aligned_pending_human_review",
+  "method": "whisper.cpp small zh sentence timestamps on v2.3 fixed-gain master, then add exact 2 second opening silence",
+  "source": {
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "rawAudioFile": "audio/pilot-narration-v2.3-xiaohe.mp3",
+    "rawAudioSha256": "cd01c8c3b8ea8f078df259bf408a4342b1c447d7f41533b102b412df4f1401d4",
+    "masterAudioFile": "audio/pilot-narration-v2.3-xiaohe-master.wav",
+    "masterAudioSha256": "5ec339dd03443eaf82ed360ba1278d430be38823f606703d295af5936214d1a4",
+    "masterDurationSec": 18.384,
+    "referenceAudioFile": "audio/pilot-narration-v2.3-xiaohe-timeline.wav",
+    "referenceAudioSha256": "a05ac30f9aad6c1667c39f2c17b842e3c0dabcff67e33817a72dc7ee1e7c91da",
+    "referenceDurationSec": 20.384,
+    "openingSilenceSec": 2,
+    "asrArtifact": "production-docs/alignment/pilot-v23-whisper-small.json",
+    "asrModel": "/Users/bill/.cache/chunchunai-video/whisper/ggml-small.bin",
+    "asrModelSha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b"
+  },
+  "audioProcessing": {
+    "operation": "decode v2.3 MP3 to mono PCM WAV, apply fixed +3.7 dB linear gain, then prepend 2.000 seconds of mono PCM silence",
+    "forbiddenOperationsApplied": [],
+    "timeStretch": false,
+    "pitchShift": false,
+    "pauseEdit": false,
+    "limiter": false,
+    "rawIntegratedLufs": -22.58,
+    "rawTruePeakDb": -4.88
+  },
+  "sentences": [
+    {
+      "id": "s1",
+      "authoritativeText": "2025 年春晚，把宇树推到了全国观众面前。",
+      "asrStartSec": 0,
+      "asrEndSec": 4.16,
+      "timelineStartSec": 2,
+      "timelineEndSec": 6.16
+    },
+    {
+      "id": "s2",
+      "authoritativeText": "可它真的只会跳秧歌吗？",
+      "asrStartSec": 4.16,
+      "asrEndSec": 6.32,
+      "timelineStartSec": 6.16,
+      "timelineEndSec": 8.32
+    },
+    {
+      "id": "s3",
+      "authoritativeText": "那一夜，机器人跳舞成了最醒目的画面。",
+      "asrStartSec": 6.32,
+      "asrEndSec": 9.88,
+      "timelineStartSec": 8.32,
+      "timelineEndSec": 11.88
+    },
+    {
+      "id": "s4",
+      "authoritativeText": "跳舞这个标签太亮。",
+      "asrStartSec": 9.88,
+      "asrEndSec": 11.72,
+      "timelineStartSec": 11.88,
+      "timelineEndSec": 13.72
+    },
+    {
+      "id": "s5",
+      "authoritativeText": "公司本身反而更容易看不清。",
+      "asrStartSec": 11.72,
+      "asrEndSec": 14.28,
+      "timelineStartSec": 13.72,
+      "timelineEndSec": 16.28
+    },
+    {
+      "id": "s6",
+      "authoritativeText": "今天先按下暂停。",
+      "asrStartSec": 14.28,
+      "asrEndSec": 15.96,
+      "timelineStartSec": 16.28,
+      "timelineEndSec": 17.96
+    },
+    {
+      "id": "s7",
+      "authoritativeText": "宇树究竟是一家什么公司？",
+      "asrStartSec": 15.96,
+      "asrEndSec": 18.28,
+      "timelineStartSec": 17.96,
+      "timelineEndSec": 20.28
+    }
+  ],
+  "knownAsrLimit": "Whisper 将“宇树”误识别为“羽树”，并将“秧歌”误识别为拉丁字串；ASR 文本不进入字幕，只采用句群边界。最后约 0.104 秒保留为语音尾部和产品链终态停留。",
+  "humanChecksRequired": [
+    "确认 00:02.00 首句进入自然，没有第一帧立即发声。",
+    "确认 00:06.16、00:08.32、00:11.88、00:13.72、00:16.28、00:17.96 的字幕切换均在前句完整结束后发生。",
+    "确认 00:20.28 旁白收住且产品链终态已建立，不出现卡半屏、抖动或继续漂移。"
+  ]
+}

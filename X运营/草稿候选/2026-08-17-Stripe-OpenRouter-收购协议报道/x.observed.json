@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "Bloomberg 援引知情人士称，Stripe 已敲定收购 OpenRouter 的协议，金额超过 70 亿美元。TechCrunch 跟进称，Stripe 发言人没有就此置评。\n\nOpenRouter 是模型路由服务。开发者接入一次 API，可以调用不同公司的模型和推理供应商。\n\n双方还没公布交割时间、付款方式，也没说明产品会如何整合。对现有用户来说，更重要的是接口、定价和路由中立性会不会变。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

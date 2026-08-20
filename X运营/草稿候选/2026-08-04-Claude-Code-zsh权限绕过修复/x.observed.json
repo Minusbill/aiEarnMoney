@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "Claude Code 修了一个会把“该确认”跳过去的边角。🧯\n\nAnthropic 今早发布 v2.1.221：在 zsh 的 `[[ ... ]]` 正则条件里，Bash 工具的权限检查可能被隐藏命令绕过。更新后，受影响命令会重新要求确认。\n\n这只描述 Claude Code 的 Bash 权限检查，不等于终端本身有通用漏洞；但给 Agent 放终端权限的人，今天的动作很简单：更新。\n\nRelease：\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.221\n\n范围：仅适用于 Claude Code 的 Bash 工具权限检查。",
+  "image_count": 1,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

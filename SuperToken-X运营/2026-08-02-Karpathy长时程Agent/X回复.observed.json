@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "2 小时、5500 行代码，听起来很强。\n\n可模型自己看不出画面坏了，人就得一次次回来救场。\n\n以后算 Agent 成本，我更想看一个数字：完成一次任务，需要把人叫回来几次。Token 越来越便宜，人类注意力没有。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

@@ -1,0 +1,19 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-05T00:18:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084675244321808701",
+  "quoted_post_url": "https://x.com/Reuters/status/2084664453778296933",
+  "image_count": 0,
+  "native_quote_media_count": 1,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "body_text": "特斯拉中国制造电动车 7 月销量同比涨了 37.8%。\n\nReuters 转引中国乘联会数据。这个指标说的是中国制造车的销量，别直接读成中国消费者多买了 37.8%。\n\n国内零售和出口拆分，才是下一步要看的。",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_quote_source": "@Reuters",
+    "visible_quote_media_count": 1
+  }
+}

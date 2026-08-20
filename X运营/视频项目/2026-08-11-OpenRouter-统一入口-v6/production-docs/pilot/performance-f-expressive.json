@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/performance-audition-full.txt",
+  "audioFile": "audio/performance-auditions/f-expressive.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "speedRatio": -6,
+  "audioSampleRate": 48000,
+  "performance": {
+    "sectionId": "openrouter-pilot-performance-f-expressive-v1",
+    "contextTexts": [
+      "像一位懂技术的成年女性在和朋友解释，不是在朗读稿子。声音自然、亲近、有判断力，允许明显但克制的语速和重音变化。",
+      "表演曲线：首句带真实好奇，句尾自然上扬；第二句在‘不只是’形成反差；列举三类关系时节奏稍紧、逐项落点；最后一句明显放松，在‘一个入口’稳稳收住。",
+      "不要播音腔，不要全程同一音高，不要逐字用力。句内有轻重，句群之间留自然气口，结尾不要拖字。"
+    ]
+  },
+  "audition": {
+    "id": "f-expressive",
+    "label": "A",
+    "purpose": "single-track expressive performance"
+  },
+  "measured": {
+    "durationSec": 14.904,
+    "sha256": "8f79faf646ecc804d87f2e4972835ae61ed86a81bf6de2c19f1ed985b68677bc",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-11T21:07:14.842Z",
+  "ttsChars": 83
+}

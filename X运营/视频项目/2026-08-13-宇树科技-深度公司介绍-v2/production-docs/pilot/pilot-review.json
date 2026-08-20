@@ -1,0 +1,129 @@
+{
+  "schemaVersion": "1.3",
+  "verdict": "passed",
+  "humanReviewed": true,
+  "reviewer": "用户（纯纯AI制作方）",
+  "reviewedAt": "2026-08-14T01:51:03Z",
+  "video": "final/pilot/pilot-v30-go2-safe-sync-candidate.mp4",
+  "qaFile": "final/pilot/pilot-v30-go2-safe-sync-candidate-qa.json",
+  "videoSha256": "b5270957989f47d1a3edfc04e75860635cf79b0d1565d6c54d82163915c6a67e",
+  "visualFlashReview": {
+    "reportFile": "final/pilot/pilot-v30-go2-safe-sync-candidate-qa-visual-flash-scan.json",
+    "reportSha256": "f1c3ffd774dbcb0dafd0515b027debdf5aba943a6d139f2df553b3ee7ff53a1f",
+    "videoSha256": "b5270957989f47d1a3edfc04e75860635cf79b0d1565d6c54d82163915c6a67e",
+    "sustainedChanges": [
+      {
+        "startFrame": 33,
+        "endFrame": 39,
+        "midpointFrame": 36,
+        "status": "pass",
+        "narrativeReason": "封面幕帘揭示 H1，建立春晚事实语境。",
+        "handoffMechanism": "不透明幕帘，前后状态不叠读。",
+        "reviewer": "用户（纯纯AI制作方）",
+        "reviewedAt": "2026-08-14T01:51:03Z"
+      },
+      {
+        "startFrame": 64,
+        "endFrame": 71,
+        "midpointFrame": 68,
+        "status": "pass",
+        "narrativeReason": "招股书证据板建立，解释春晚带来的品牌关注。",
+        "handoffMechanism": "H1 事实图持续可见，纸质信息板由左侧进入。",
+        "reviewer": "用户（纯纯AI制作方）",
+        "reviewedAt": "2026-08-14T01:51:03Z"
+      },
+      {
+        "startFrame": 177,
+        "endFrame": 177,
+        "midpointFrame": 177,
+        "status": "pass",
+        "narrativeReason": "问句镜切出“会跳舞”标签，提出公司业务问题。",
+        "handoffMechanism": "H1 主体保持，编辑层不与第二可读页面叠压。",
+        "reviewer": "用户（纯纯AI制作方）",
+        "reviewedAt": "2026-08-14T01:51:03Z"
+      },
+      {
+        "startFrame": 237,
+        "endFrame": 237,
+        "midpointFrame": 237,
+        "status": "pass",
+        "narrativeReason": "编辑观察由提问进入强调，保留问题而不作普遍性断言。",
+        "handoffMechanism": "同一标签对象连续承接。",
+        "reviewer": "用户（纯纯AI制作方）",
+        "reviewedAt": "2026-08-14T01:51:03Z"
+      },
+      {
+        "startFrame": 462,
+        "endFrame": 462,
+        "midpointFrame": 462,
+        "status": "pass",
+        "narrativeReason": "暂停标签收束为 H1 节点，为产品结构关系图让位。",
+        "handoffMechanism": "H1 事实对象和编辑标签保持可辨，后续关系图不抢先叠入。",
+        "reviewer": "用户（纯纯AI制作方）",
+        "reviewedAt": "2026-08-14T01:51:03Z"
+      },
+      {
+        "startFrame": 579,
+        "endFrame": 579,
+        "midpointFrame": 579,
+        "status": "pass",
+        "narrativeReason": "关系图完成后切入 G1 官网实拍，展示人形产品。",
+        "handoffMechanism": "明确硬切证据边界，不伪造 H1 与 G1 同一现场。",
+        "reviewer": "用户（纯纯AI制作方）",
+        "reviewedAt": "2026-08-14T01:51:03Z"
+      },
+      {
+        "startFrame": 672,
+        "endFrame": 672,
+        "midpointFrame": 672,
+        "status": "pass",
+        "narrativeReason": "G1 连续源片进入产品对照镜，保持人形产品的动作连续。",
+        "handoffMechanism": "同一 G1 原视频连续承接。",
+        "reviewer": "用户（纯纯AI制作方）",
+        "reviewedAt": "2026-08-14T01:51:03Z"
+      },
+      {
+        "startFrame": 709,
+        "endFrame": 712,
+        "midpointFrame": 711,
+        "status": "pass",
+        "narrativeReason": "G1 到 Go2 的编辑揭示，建立人形与四足两个产品形态。",
+        "handoffMechanism": "不透明硬边环形遮罩；Go2 单镜头安全派生源在遮罩内出现，不含半透明实拍叠影。",
+        "reviewer": "用户（纯纯AI制作方）",
+        "reviewedAt": "2026-08-14T01:51:03Z"
+      }
+    ]
+  },
+  "checks": {
+    "hook_question_plus_visible_object": {
+      "status": "pass",
+      "timecode": "00:00",
+      "note": "用户签收：首句提出“宇树究竟是什么公司”的问题，H1 春晚事实画面同时可见。"
+    },
+    "at_least_two_non_entrance_state_changes": {
+      "status": "pass",
+      "timecode": "00:05, 00:15, 00:23",
+      "note": "用户签收：证据板建立、标签收束和 G1 到 Go2 的产品形态揭示均为非单纯入场的状态变化。"
+    },
+    "one_main_motion_per_shot": {
+      "status": "pass",
+      "timecode": "00:00-00:26",
+      "note": "用户签收：每个镜头有单一主要运动，G1 到 Go2 使用不透明揭示，不叠读。"
+    },
+    "readable_type_and_no_english_midword_break": {
+      "status": "pass",
+      "timecode": "00:00-00:26",
+      "note": "用户签收：中文标题、底部字幕和产品型号可读，未见英文词内断行。"
+    },
+    "human_voice_not_obvious_reading": {
+      "status": "pass",
+      "timecode": "00:02-00:26",
+      "note": "用户签收：已选 B 女声用于代表段，听感和语速通过。"
+    },
+    "evidence_sourced_in_pilot": {
+      "status": "pass",
+      "timecode": "00:00-00:26",
+      "note": "用户签收：H1 春晚图、招股书证据板、G1 与 Go2 均按来源合同呈现。"
+    }
+  }
+}

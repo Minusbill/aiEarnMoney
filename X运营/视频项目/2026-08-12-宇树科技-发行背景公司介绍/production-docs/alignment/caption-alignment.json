@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "status": "machine_aligned_pending_human_review",
+  "method": "whisper.cpp small zh sentence timestamps, then authoritative narration sentence grouping",
+  "source": {
+    "audioFile": "audio/narration.mp3",
+    "audioSha256": "be7100f2ddbf0693afc9e67b3f100e00c02163d2e379bc433b3ac9cb566b7064",
+    "audioDurationSec": 141.096,
+    "asrArtifact": "production-docs/alignment/whisper-small.json",
+    "asrModel": "ggml-small.bin",
+    "asrModelSha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b"
+  },
+  "rules": {
+    "captionText": "Authoritative narration text, not ASR transcription.",
+    "captionStart": "Aligned sentence start.",
+    "captionEnd": "Aligned sentence end; final caption includes tail silence.",
+    "sceneBoundary": "Completed narration thought, not estimated duration.",
+    "keyVisualAnchor": "Never before the matching narrated phrase begins.",
+    "knownAsrLimit": "ASR misrecognizes some Chinese proper nouns and digits; it supplies timing only after comparison with the approved narration."
+  },
+  "manualChecksRequired": [
+    "试听 00:08.54、00:35.18、01:13.30、01:38.02、02:08.26 的字幕与画面切点。",
+    "确认数字、英文品牌和人名均在对应口播出现后才高亮。",
+    "确认字幕不在一句话尚未说完时切走，也不在自然停顿后滞留。"
+  ]
+}

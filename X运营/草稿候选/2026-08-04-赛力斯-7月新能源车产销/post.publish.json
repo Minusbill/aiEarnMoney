@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T11:12:02+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-赛力斯-7月新能源车产销/post.md",
+    "sha256": "9d46546312810f02acb53148799f6ee78d7240f3f76520b3dd09a338b3ca7dcf"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "赛力斯 7 月新能源车销量同比少 45.65%",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "cec92111228c357ae965810b54273389f422cec771de4416c9b90057dd83e2f9",
+    "body_start_sentinel": "赛力斯 7 月新能源车销量 24,229 辆，同比少 45.65%。",
+    "body_end_sentinel": "数据口径：公司月度产销快报",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "赛力斯 7 月新能源车产销数据卡",
+        "source": "images/seres-july-2026-sales.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-赛力斯-7月新能源车产销/images/seres-july-2026-sales.png",
+        "exists": true,
+        "sha256": "c21b6d1606a408aa5f9c4844fa401e53e584dd9b0b943c8921c07986226679db"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:55.660Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

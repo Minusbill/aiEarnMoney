@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.3",
+  "title": "梁文锋人物片开场代表段 v14 当前稿预览",
+  "purpose": "用当前逐字稿的原句审看市场反应、R1 发布和人物问题能否形成连续叙事。市场反应只说明它进入全球视野，不被画成模型能力结论。",
+  "audioFile": "audio/pilot/liangwenfeng-opening-v14-xiaohe2.mp3",
+  "audioBoundary": "仅使用 v14 试音承载代表段。音频实测 17.376 秒，不构成正式选声、正式旁白或完整时间轴。",
+  "timingAuthority": "audio/pilot/liangwenfeng-opening-v14-xiaohe2.mp3@6da76a37caf0159fd3adc711ce8728cc6eadde090760f61e31d2e1fb4bc4aeee",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "captionMapFile": "production-docs/pilot/captions-v14-preview.json",
+  "captionBoundary": "字幕逐字取自当前 narration.txt。每个主状态仅在完整句群后的静音中切换；白字深描边放在已登记的暗场或空区，不叠写背景的完整句子。",
+  "transition": { "type": "cut", "durationSec": 0 },
+  "beats": [
+    {
+      "id": "pilot-v14-market-reaction",
+      "startSec": 0,
+      "endSec": 8.02,
+      "caption": "2025 年 1 月 27 日，英伟达一天损失了 5930 亿美元市值，创下华尔街单家公司单日纪录。",
+      "captionLines": ["2025 年 1 月 27 日，英伟达一天损失了", "5930 亿美元市值，创下华尔街单家公司单日纪录"],
+      "captionTheme": "dark",
+      "captionStyle": "outline",
+      "captionTop": 690,
+      "captionCenterX": 960,
+      "captionPointSize": 48,
+      "sourceStatus": "自制的日期和量级关系图以 Reuters 引用的 LSEG 数据为界。R1 发布点只建立时间关系；市场反应不是技术评测或单一因果模型。",
+      "visual": { "kind": "image", "src": "assets/pilot-v14/market-reaction.png", "fit": "cover" }
+    },
+    {
+      "id": "pilot-v14-r1-release",
+      "startSec": 8.02,
+      "endSec": 12,
+      "caption": "一周前，这家杭州公司刚刚发布推理模型 R1。",
+      "captionLines": ["一周前，这家杭州公司", "刚刚发布推理模型 R1"],
+      "captionTheme": "dark",
+      "captionStyle": "outline",
+      "captionTop": 650,
+      "captionCenterX": 408,
+      "captionPointSize": 48,
+      "sourceTextExclusionZones": [
+        { "x": 0.42, "y": 0.2, "width": 0.52, "height": 0.6, "reason": "DeepSeek-R1 官方论文标题、蓝鲸标识与作者区" }
+      ],
+      "sourceStatus": "DeepSeek-R1 官方技术报告标题页建立发布时间对象。画面不展示 benchmark 或性能结论。",
+      "visual": { "kind": "image", "src": "assets/pilot-v14/r1-release.png", "fit": "cover" }
+    },
+    {
+      "id": "pilot-v14-person-question",
+      "startSec": 12,
+      "endSec": 17.376,
+      "caption": "一个研究机器视觉、后来做量化交易的人，为什么又把资源投进基础模型？",
+      "captionLines": ["一个研究机器视觉、后来做量化交易的人，", "为什么又把资源投进基础模型"],
+      "captionTheme": "dark",
+      "captionStyle": "outline",
+      "captionTop": 606,
+      "captionCenterX": 480,
+      "captionPointSize": 48,
+      "sourceTextExclusionZones": [
+        { "x": 0.56, "y": 0, "width": 0.44, "height": 0.78, "reason": "梁文锋人物公开照片的脸、手势与讲台" }
+      ],
+      "sourceStatus": "具名媒体公开的梁文锋讲台照片只建立人物公开形象。机器视觉、量化交易与基础模型标签是编辑关系图，照片不单独证明任何履历或技术结果。",
+      "visual": { "kind": "image", "src": "assets/pilot-v14/person-question.png", "fit": "cover" }
+    }
+  ]
+}

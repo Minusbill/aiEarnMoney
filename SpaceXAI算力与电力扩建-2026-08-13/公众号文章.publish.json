@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T02:58:34+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SpaceXAI算力与电力扩建-2026-08-13/公众号文章.md",
+    "sha256": "e29f84171382136722f99596b69552968eaad2f7108581f30016328d1c5b93d6"
+  },
+  "content": {
+    "kind": "report",
+    "title": "SpaceXAI扩建算力，真正要抢的是电力",
+    "summary": "马斯克在8月4日业绩会上给出SpaceXAI的算力目标：2026年底约2GW、2027年约10GW。当地媒体随后披露，为支撑这套规模，SpaceXAI规划的供电需求可能达到20GW，其中约15GW来自自建电厂。问题在于，当前公用事业实际提供的电力仍不到500MW，临时燃气轮机、永久电厂、许可和现金回收，才是这条扩张路径真正要解决的部分。本文不把SPCX当日上涨简单归因于单一消息。",
+    "body_heading": "X正文",
+    "body_sha256": "9fee040dfffdaab62ef3a4dd961804de8db49f5d9fb957ac9f2c96a291e1ebe3",
+    "body_start_sentinel": "SPCX今天上涨，市场很容易把注意力放到一个故事上：马斯克又要把SpaceXAI的超级算力中心继续做大。",
+    "body_end_sentinel": "信息截止：2026-08-13（Asia/Shanghai）。本文不构成投资建议。",
+    "sections": [
+      "一、10GW算力目标，背后是20GW供电需求",
+      "二、现实供电还不到500MW，差距不是一句“扩容”能抹平",
+      "三、临时燃气轮机能争取时间，不能消除长期约束",
+      "四、市场在交易什么：确定的建设动作，还是远期目标",
+      "五、接下来最值得盯的三项数据",
+      "主要资料"
+    ],
+    "expected_image_count": 3,
+    "images": [
+      {
+        "index": 1,
+        "alt": "SpaceXAI扩建算力文章封面",
+        "source": "images/00-封面.png",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SpaceXAI算力与电力扩建-2026-08-13/images/00-封面.png",
+        "exists": true,
+        "sha256": "de9ebe4bf3dcf9af1be428e650a887af7a1f743f85d30526ec38317a8d805ab0"
+      },
+      {
+        "index": 2,
+        "alt": "",
+        "source": "images/01-算力与供电目标.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SpaceXAI算力与电力扩建-2026-08-13/images/01-算力与供电目标.png",
+        "exists": true,
+        "sha256": "d02b9d93798557c5b25e2334b2c23d94ec2043ca0a2577e3f9940813f0183c3b"
+      },
+      {
+        "index": 3,
+        "alt": "",
+        "source": "images/02-当前供电与永久电厂.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SpaceXAI算力与电力扩建-2026-08-13/images/02-当前供电与永久电厂.png",
+        "exists": true,
+        "sha256": "7391c8704d4b8bb0d5b93f7791bc5843e7b7f00b0611bb2b7e332eacfc26d9de"
+      }
+    ],
+    "cover": {
+      "contract": "/Users/bill/Documents/AI赚钱/SpaceXAI算力与电力扩建-2026-08-13/cover.json",
+      "contract_sha256": "2ef168038b33825f3d913f480dd80d9907887db8b171c33541988cb7d230934d",
+      "profile": "article",
+      "output_path": "/Users/bill/Documents/AI赚钱/SpaceXAI算力与电力扩建-2026-08-13/images/00-封面.png",
+      "output_sha256": "de9ebe4bf3dcf9af1be428e650a887af7a1f743f85d30526ec38317a8d805ab0"
+    }
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact",
+    "cover_contract_exact",
+    "cover_is_first_image"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

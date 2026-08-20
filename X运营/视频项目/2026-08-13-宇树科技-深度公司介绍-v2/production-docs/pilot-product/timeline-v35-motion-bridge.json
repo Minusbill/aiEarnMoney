@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "silent_visual_assembly_pilot",
+  "status": "pending_human_review",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 23.2,
+  "timingAuthority": "frame_locked_visual_timeline",
+  "narrationBoundary": "This silent pilot verifies factual product-motion assembly only. It is not mapped to the final narration and cannot substitute for production-docs/timeline.json.",
+  "revisionReason": "The four opaque bridges remain single-reading state changes. Each is 1.4 seconds, uses a single 56px label, reaches full opacity at frame 7, and stays stable through frame 41 so the state label remains readable at 480px review width.",
+  "beats": [
+    { "id": "motion-01-g1-official-action", "startFrame": 0, "endFrame": 108, "startSec": 0, "endSec": 3.6, "caption": "", "intent": "Establish the real G1 action before any product-page explanation." },
+    { "id": "motion-02-g1-opaque-bridge", "startFrame": 108, "endFrame": 150, "startSec": 3.6, "endSec": 5, "caption": "G1 动作 → G1 官网页", "intent": "Let the one-line state label settle before revealing the G1 public page." },
+    { "id": "motion-03-g1-public-page", "startFrame": 150, "endFrame": 204, "startSec": 5, "endSec": 6.8, "caption": "", "intent": "Hold the actual G1 public-page state without synthetic UI or camera drift." },
+    { "id": "motion-04-go2-opaque-bridge", "startFrame": 204, "endFrame": 246, "startSec": 6.8, "endSec": 8.2, "caption": "G1 官网页 → Go2 动作", "intent": "Separate the G1 page from the distinct Go2 product with one readable opaque state." },
+    { "id": "motion-05-go2-official-action", "startFrame": 246, "endFrame": 328, "startSec": 8.2, "endSec": 10.933333, "caption": "", "intent": "Establish the existing continuous Go2 official action and its same-file held end state." },
+    { "id": "motion-06-go2-page-opaque-bridge", "startFrame": 328, "endFrame": 370, "startSec": 10.933333, "endSec": 12.333333, "caption": "Go2 动作 → Go2 官网页", "intent": "Let the one-line state label settle before revealing the public page." },
+    { "id": "motion-07-go2-public-page", "startFrame": 370, "endFrame": 456, "startSec": 12.333333, "endSec": 15.2, "caption": "", "intent": "Hold the real Go2 public-page state." },
+    { "id": "motion-08-b2-opaque-bridge", "startFrame": 456, "endFrame": 498, "startSec": 15.2, "endSec": 16.6, "caption": "Go2 官网页 → B2 跑动", "intent": "Separate Go2 from the B2 public outdoor run with one readable opaque state." },
+    { "id": "motion-09-b2-public-outdoor-run", "startFrame": 498, "endFrame": 696, "startSec": 16.6, "endSec": 23.2, "caption": "", "intent": "Use the v33 single-state B2 outdoor source through its same-file safe ending." }
+  ]
+}

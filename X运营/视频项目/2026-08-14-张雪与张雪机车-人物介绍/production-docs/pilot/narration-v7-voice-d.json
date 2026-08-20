@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v7_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v7-pilot-zxmoto",
+    "delivery": "这是一次重新起步，不要读成企业宣传。重庆、ZXMOTO 和 820RR 的名称清楚，最后一句自然接回开头的车队愿望。",
+    "emphasisPhrases": [
+      "重庆",
+      "ZXMOTO",
+      "三缸运动型摩托车",
+      "送进赛场"
+    ],
+    "pausePolicy": "公司成立与品牌名分开读；“进一支车队”前留一拍。",
+    "contextTexts": [
+      "这是一次重新起步，不要读成企业宣传。重庆、ZXMOTO 和 820RR 的名称清楚，最后一句自然接回开头的车队愿望。",
+      "需要自然强调的词语：重庆、ZXMOTO、三缸运动型摩托车、送进赛场。",
+      "停顿策略：公司成立与品牌名分开读；“进一支车队”前留一拍。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v7-voice-d.txt",
+  "sourceTextSha256": "0cf32b728b4b64622635c428648ee20d432e5aaecafacebb9068a11febd4e579",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "fc61f5ca5326f23dc50339ffe286059678e3d73c4f4cea959c49ecf5147636e9",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v7-voice-d.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "f744a79e5922a77f05c6a0ac925fbd1529561db5e8e3567d56c5e01ca2d5bca1"
+  },
+  "measured": {
+    "durationSec": 16.944,
+    "sha256": "1117f5df97e79267c3b89962a1f603600f8c217e6a3dd16f29c71af4c54edc46",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T16:49:57.936Z",
+  "ttsChars": 91,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "0cf32b728b4b64622635c428648ee20d432e5aaecafacebb9068a11febd4e579",
+    "reconstructedTextSha256": "0cf32b728b4b64622635c428648ee20d432e5aaecafacebb9068a11febd4e579",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 91,
+      "sourceSegmentSha256": "0cf32b728b4b64622635c428648ee20d432e5aaecafacebb9068a11febd4e579",
+      "requestChars": 91,
+      "requestText": "2024 年 4 月，重庆张雪机车工业有限公司成立，品牌叫 ZXMOTO。张雪又从重庆起步。820RR 是一台三缸运动型摩托车。现在的目标，已经从进一支车队，变成把自己的车送进赛场。",
+      "requestTextSha256": "0cf32b728b4b64622635c428648ee20d432e5aaecafacebb9068a11febd4e579",
+      "ttsChars": 91,
+      "sectionId": "zhangxue-v7-pilot-zxmoto"
+    }
+  ]
+}

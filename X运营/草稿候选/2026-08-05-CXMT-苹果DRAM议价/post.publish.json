@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T20:35:42+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-CXMT-苹果DRAM议价/post.md",
+    "sha256": "ef7863c688095160230c963e44dcb8f2f64744ec031196b17d1036e6244a98c8"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "CXMT 与苹果 DRAM 议价：议价位置变化（草稿）",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "36cd032e1cdd7e3bb7453a5df97314467e8c488660efa35223ddefdc1e91b4c2",
+    "body_start_sentinel": "若苹果向长鑫存储（CXMT）谈手机 DRAM（含 LPDDR5X）价格却没拿到降价，重点就不只是一单价格，而是议价位置可能在变：本土厂商先用长期合同锁住产能后，苹果就很难再用“中国替代供应商”去压三星和 SK 海力士的报价。",
+    "body_end_sentinel": "来源：https://x.com/jukan05/status/2084886157415084168",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.178Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

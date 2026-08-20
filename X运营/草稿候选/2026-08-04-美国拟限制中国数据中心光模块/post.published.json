@@ -1,0 +1,19 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T21:27:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084632203586416705",
+  "quoted_source_url": null,
+  "attached_media_count": 1,
+  "native_quote_media_count": 0,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_body_start": "美国 AI 数据中心，可能先少掉一条“中国光模块”供应线。",
+    "visible_attached_media_count": 1,
+    "visible_source_links": 2
+  }
+}

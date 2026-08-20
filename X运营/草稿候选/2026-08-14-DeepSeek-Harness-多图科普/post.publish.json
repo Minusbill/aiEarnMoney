@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-14T11:33:34+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-DeepSeek-Harness-多图科普/post.md",
+    "sha256": "50232d2f26c4fe6311fe9a24fc719807796360fc6755a72f51a23f23a8fc2a43"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "4e43872b9c65e166921dffbc6a44d0589eb10ff2ad7b32cb771a4d75ae979c33",
+    "body_start_sentinel": "DeepSeek 昨晚开源了一套让模型干活的 Agent 底盘。",
+    "body_end_sentinel": "https://x.com/deepseek_ai/status/2087887408440164663\nhttps://github.com/deepseek-ai/deepseek-harness",
+    "sections": [],
+    "expected_image_count": 4,
+    "images": [
+      {
+        "index": 1,
+        "alt": "DeepSeek Harness：模型、工具、会话、沙箱与执行循环组成可替换的 Agent 工作台",
+        "source": "images/01-agent-workbench.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-DeepSeek-Harness-多图科普/images/01-agent-workbench.png",
+        "exists": true,
+        "sha256": "bb4b9aa7ce158b0eb956c1f0e6833b5c6d021344c42269410788b4363b160681"
+      },
+      {
+        "index": 2,
+        "alt": "一个 AI Agent 的四个部分：模型是大脑，工具是手，会话是工作日志，沙箱与审批是门禁",
+        "source": "images/02-four-parts.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-DeepSeek-Harness-多图科普/images/02-four-parts.png",
+        "exists": true,
+        "sha256": "6602c8347ad0ea52cafe483cdb7b4f8f70c4502f59e40343698dfd893caf9bed"
+      },
+      {
+        "index": 3,
+        "alt": "从一体化黑盒到插件工作台：模型、工具、会话、沙箱、循环和 UI 可以按需替换",
+        "source": "images/03-plugin-architecture.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-DeepSeek-Harness-多图科普/images/03-plugin-architecture.png",
+        "exists": true,
+        "sha256": "4fad2d791a7b9b285f4011e4e46246f94f75bc3e6353dd13a20c1ae68b4ff207"
+      },
+      {
+        "index": 4,
+        "alt": "DeepSeek Harness 当前能确认的操作路径，以及 Developer Preview、文本路由和官方跑分缺失等边界",
+        "source": "images/04-use-and-boundaries.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-DeepSeek-Harness-多图科普/images/04-use-and-boundaries.png",
+        "exists": true,
+        "sha256": "7444039cdc8f89cf09c5ff8d0bd4529aa195b8d47468589b53889ae3fff6958f"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-14T03:49:11.017Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

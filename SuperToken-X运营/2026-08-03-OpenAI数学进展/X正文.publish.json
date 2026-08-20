@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T03:11:15+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-03-OpenAI数学进展/X正文.md",
+    "sha256": "3b7c64d0ee03bdd35d8a79182a9e2d4f1fd2cb2a8424aec85cdd278d7b355a2f"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "OpenAI 这次没发模型，发了十个数学结果",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "32d4419b7621fd177bbba0b5cb75672d9c78a11deeb192b62d6bd0ec5b8d9a01",
+    "body_start_sentinel": "OpenAI 8 月 1 日发布了一篇很不寻常的研究更新：官方称，内部版本 Astra 在数学和理论计算机科学上，对 10 个长期未解决问题给出了新结果，涉及高维几何、编码理论、群论、量子复杂性和后量子密码。",
+    "body_end_sentinel": "来源：OpenAI 官方研究文章与 GitHub",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

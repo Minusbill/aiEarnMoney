@@ -1,0 +1,798 @@
+{
+  "schemaVersion": "1.0",
+  "status": "candidate_asr_char_alignment",
+  "authoritativeText": "production-docs/narration.txt",
+  "authoritativeTextSha256": "a8310e007c98ca9ef4921253cc7fca3bfd2624414bea8477bc8b760bf0761be0",
+  "audio": {
+    "file": "audio/narration.mp3",
+    "sha256": "9f79ec22b8ca7fc9414c076b2d2578d5361a74709d255edd4679a816aca3b755",
+    "durationSec": 187.008,
+    "voice": "xiaohe2",
+    "pitch": 0,
+    "speed": -3
+  },
+  "timingEvidence": {
+    "file": "production-docs/rebuild-v8-threejs/alignment/transcript.json",
+    "sha256": "5b67b5425e0c63b85e1aa5be2d2a1c4f5b8c504608313d007948d7d2de19f2d8",
+    "method": "source-to-ASR character alignment; transcript is timing-only and display text stays exactly in narration.txt"
+  },
+  "displayPolicy": "白字深色底部安全带；不与任何资料、路线标签、图表或人物照片共用阅读区。",
+  "segments": [
+    {
+      "id": "caption-001",
+      "text": "2025 年 1 月 27 日，",
+      "displayText": "2025 年 1 月 27 日，",
+      "startSec": 0.1,
+      "endSec": 2.285,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-002",
+      "text": "英伟达单日市值蒸发 5930 亿美元，",
+      "displayText": "英伟达单日市值蒸发 5930 亿美元，",
+      "startSec": 2.31,
+      "endSec": 5.822,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-003",
+      "text": "创下华尔街纪录。",
+      "displayText": "创下华尔街纪录",
+      "startSec": 5.847,
+      "endSec": 7.559,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-004",
+      "text": "震源是一家杭州公司：",
+      "displayText": "震源是一家杭州公司：",
+      "startSec": 7.615,
+      "endSec": 9.358,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-005",
+      "text": "它的 App 刚在美国苹果应用商店登顶，",
+      "displayText": "它的 App 刚在美国苹果应用商店登顶，",
+      "startSec": 9.383,
+      "endSec": 13.115,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-006",
+      "text": "下载量超过 ChatGPT。",
+      "displayText": "下载量超过 ChatGPT",
+      "startSec": 13.14,
+      "endSec": 15.768,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-007",
+      "text": "一周前，",
+      "displayText": "一周前，",
+      "startSec": 15.793,
+      "endSec": 16.431,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-008",
+      "text": "这家公司刚发布推理模型 R1。",
+      "displayText": "这家公司刚发布推理模型 R1",
+      "startSec": 16.456,
+      "endSec": 19.304,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-009",
+      "text": "很多人第一次听到梁文锋，",
+      "displayText": "很多人第一次听到梁文锋，",
+      "startSec": 19.329,
+      "endSec": 21.735,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-010",
+      "text": "就是这一周。",
+      "displayText": "就是这一周",
+      "startSec": 21.76,
+      "endSec": 22.84,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-011",
+      "text": "做出 DeepSeek 的人，",
+      "displayText": "做出 DeepSeek 的人，",
+      "startSec": 22.865,
+      "endSec": 25.493,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-012",
+      "text": "是谁？",
+      "displayText": "是谁",
+      "startSec": 25.518,
+      "endSec": 25.935,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-013",
+      "text": "1985 年，",
+      "displayText": "1985 年，",
+      "startSec": 25.96,
+      "endSec": 27.04,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-014",
+      "text": "梁文锋出生在广东湛江，",
+      "displayText": "梁文锋出生在广东湛江，",
+      "startSec": 27.065,
+      "endSec": 29.25,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-015",
+      "text": "父亲是小学老师。",
+      "displayText": "父亲是小学老师",
+      "startSec": 29.275,
+      "endSec": 30.987,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-016",
+      "text": "四十年后，",
+      "displayText": "四十年后，",
+      "startSec": 31.264,
+      "endSec": 31.681,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-017",
+      "text": "这个名字上了华尔街的头条。",
+      "displayText": "这个名字上了华尔街的头条",
+      "startSec": 31.706,
+      "endSec": 34.523,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-018",
+      "text": "十七岁进入浙江大学，",
+      "displayText": "十七岁进入浙江大学，",
+      "startSec": 34.8,
+      "endSec": 36.323,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-019",
+      "text": "研究机器视觉，",
+      "displayText": "研究机器视觉，",
+      "startSec": 36.348,
+      "endSec": 37.649,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-020",
+      "text": "2010 年硕士毕业。",
+      "displayText": "2010 年硕士毕业",
+      "startSec": 37.674,
+      "endSec": 39.638,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-021",
+      "text": "毕业后，",
+      "displayText": "毕业后，",
+      "startSec": 39.663,
+      "endSec": 40.301,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-022",
+      "text": "他进入股票量化交易。",
+      "displayText": "他进入股票量化交易",
+      "startSec": 40.326,
+      "endSec": 42.29,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-023",
+      "text": "没有金融履历，",
+      "displayText": "没有金融履历，",
+      "startSec": 42.315,
+      "endSec": 43.616,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-024",
+      "text": "就从数据、模型和程序一点点试。",
+      "displayText": "就从数据、模型和程序一点点试",
+      "startSec": 43.641,
+      "endSec": 46.49,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-025",
+      "text": "2015 年，",
+      "displayText": "2015 年，",
+      "startSec": 46.515,
+      "endSec": 47.595,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-026",
+      "text": "梁文锋和浙大校友共同创立幻方量化。",
+      "displayText": "梁文锋和浙大校友共同创立幻方量化",
+      "startSec": 47.62,
+      "endSec": 51.131,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-027",
+      "text": "此后几年，",
+      "displayText": "此后几年，",
+      "startSec": 51.156,
+      "endSec": 52.015,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-028",
+      "text": "量化策略几乎全部换成 AI 模型，",
+      "displayText": "量化策略几乎全部换成 AI 模型，",
+      "startSec": 52.04,
+      "endSec": 55.11,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-029",
+      "text": "算力从一张卡走到万卡规模。",
+      "displayText": "算力从一张卡走到万卡规模",
+      "startSec": 55.135,
+      "endSec": 57.762,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-030",
+      "text": "2019 年，",
+      "displayText": "2019 年，",
+      "startSec": 57.787,
+      "endSec": 59.057,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-031",
+      "text": "幻方 AI 成立，",
+      "displayText": "幻方 AI 成立，",
+      "startSec": 59.113,
+      "endSec": 60.193,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-032",
+      "text": "萤火集群随后投入运行。",
+      "displayText": "萤火集群随后投入运行",
+      "startSec": 60.218,
+      "endSec": 62.403,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-033",
+      "text": "别人看它是一家量化基金。",
+      "displayText": "别人看它是一家量化基金",
+      "startSec": 62.428,
+      "endSec": 64.834,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-034",
+      "text": "它内部却藏着一支 AI 团队、一套训练系统、一座计算集群。",
+      "displayText": "它内部却藏着一支 AI 团队、一套训练系统、一座计算集群",
+      "startSec": 64.859,
+      "endSec": 70.139,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-035",
+      "text": "2023 年，",
+      "displayText": "2023 年，",
+      "startSec": 70.164,
+      "endSec": 71.244,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-036",
+      "text": "梁文锋决定再往前走一步。",
+      "displayText": "梁文锋决定再往前走一步",
+      "startSec": 71.269,
+      "endSec": 73.675,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-037",
+      "text": "7 月，",
+      "displayText": "7 月，",
+      "startSec": 73.7,
+      "endSec": 74.117,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-038",
+      "text": "团队独立成立深度求索，",
+      "displayText": "团队独立成立深度求索，",
+      "startSec": 74.142,
+      "endSec": 76.518,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-039",
+      "text": "幻方是出资方之一。",
+      "displayText": "幻方是出资方之一",
+      "startSec": 76.574,
+      "endSec": 78.096,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-040",
+      "text": "新公司没有先做容易变现的应用。",
+      "displayText": "新公司没有先做容易变现的应用",
+      "startSec": 78.121,
+      "endSec": 81.19,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-041",
+      "text": "目标很直接：",
+      "displayText": "目标很直接：",
+      "startSec": 81.215,
+      "endSec": 82.295,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-042",
+      "text": "“做研究，",
+      "displayText": "“做研究，",
+      "startSec": 82.32,
+      "endSec": 82.958,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-043",
+      "text": "做探索。”",
+      "displayText": "做探索”",
+      "startSec": 82.983,
+      "endSec": 83.621,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-044",
+      "text": "梁文锋说，",
+      "displayText": "梁文锋说，",
+      "startSec": 83.646,
+      "endSec": 84.505,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-045",
+      "text": "创新首先是一个信念问题：",
+      "displayText": "创新首先是一个信念问题：",
+      "startSec": 84.53,
+      "endSec": 86.937,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-046",
+      "text": "“为什么硅谷那么有创新精神？",
+      "displayText": "“为什么硅谷那么有创新精神",
+      "startSec": 86.962,
+      "endSec": 89.589,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-047",
+      "text": "首先是敢。”",
+      "displayText": "首先是敢”",
+      "startSec": 89.614,
+      "endSec": 90.473,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-048",
+      "text": "量化本可以让他继续闷声赚钱。",
+      "displayText": "量化本可以让他继续闷声赚钱",
+      "startSec": 90.498,
+      "endSec": 93.346,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-049",
+      "text": "他把这张券，",
+      "displayText": "他把这张券，",
+      "startSec": 93.371,
+      "endSec": 94.641,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-050",
+      "text": "押在了研究上。",
+      "displayText": "押在了研究上",
+      "startSec": 94.697,
+      "endSec": 95.778,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-051",
+      "text": "他定方向、找人、调资源，",
+      "displayText": "他定方向、找人、调资源，",
+      "startSec": 95.803,
+      "endSec": 97.767,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-052",
+      "text": "把难题交给一支年轻的本土团队。",
+      "displayText": "把难题交给一支年轻的本土团队",
+      "startSec": 97.792,
+      "endSec": 100.861,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-053",
+      "text": "梁文锋说，",
+      "displayText": "梁文锋说，",
+      "startSec": 100.886,
+      "endSec": 101.745,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-054",
+      "text": "做出 V2 的团队没有海外归国成员，",
+      "displayText": "做出 V2 的团队没有海外归国成员，",
+      "startSec": 101.77,
+      "endSec": 105.061,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-055",
+      "text": "都是应届生、没毕业的博士，",
+      "displayText": "都是应届生、没毕业的博士，",
+      "startSec": 105.086,
+      "endSec": 107.492,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-056",
+      "text": "还有工作才几年的年轻人。",
+      "displayText": "还有工作才几年的年轻人",
+      "startSec": 107.517,
+      "endSec": 109.923,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-057",
+      "text": "他招人只看热爱和好奇心。",
+      "displayText": "他招人只看热爱和好奇心",
+      "startSec": 109.948,
+      "endSec": 112.354,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-058",
+      "text": "一个想法出现，",
+      "displayText": "一个想法出现，",
+      "startSec": 112.379,
+      "endSec": 113.68,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-059",
+      "text": "有人愿意做就先聚起来；",
+      "displayText": "有人愿意做就先聚起来；",
+      "startSec": 113.705,
+      "endSec": 115.891,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-060",
+      "text": "显示出潜力，",
+      "displayText": "显示出潜力，",
+      "startSec": 115.916,
+      "endSec": 116.996,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-061",
+      "text": "公司再集中算力和人员。",
+      "displayText": "公司再集中算力和人员",
+      "startSec": 117.021,
+      "endSec": 119.396,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-062",
+      "text": "论文、代码和模型权重，",
+      "displayText": "论文、代码和模型权重，",
+      "startSec": 119.673,
+      "endSec": 121.637,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-063",
+      "text": "他全部公开。",
+      "displayText": "他全部公开",
+      "startSec": 121.662,
+      "endSec": 122.742,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-064",
+      "text": "别人把代码当护城河。",
+      "displayText": "别人把代码当护城河",
+      "startSec": 122.767,
+      "endSec": 124.731,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-065",
+      "text": "他选择拆掉护城河，",
+      "displayText": "他选择拆掉护城河，",
+      "startSec": 124.756,
+      "endSec": 126.5,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-066",
+      "text": "把地基亮给所有人。",
+      "displayText": "把地基亮给所有人",
+      "startSec": 126.525,
+      "endSec": 128.268,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-067",
+      "text": "2024 年，",
+      "displayText": "2024 年，",
+      "startSec": 128.293,
+      "endSec": 129.563,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-068",
+      "text": "V2、V3 相继发布。",
+      "displayText": "V2、V3 相继发布",
+      "startSec": 129.84,
+      "endSec": 131.021,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-069",
+      "text": "2025 年 1 月 20 日，",
+      "displayText": "2025 年 1 月 20 日，",
+      "startSec": 131.046,
+      "endSec": 133.032,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-070",
+      "text": "R1 发布。",
+      "displayText": "R1 发布",
+      "startSec": 133.057,
+      "endSec": 133.836,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-071",
+      "text": "硅谷投资人 Marc Andreessen 把这一刻比作“AI 的 Sputnik moment”。",
+      "displayText": "硅谷投资人 Marc Andreessen 把这一刻比作“AI 的 Sputnik moment”",
+      "startSec": 133.861,
+      "endSec": 139.282,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-072",
+      "text": "人们把这一周叫作：",
+      "displayText": "人们把这一周叫作：",
+      "startSec": 139.307,
+      "endSec": 140.277,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-073",
+      "text": "DeepSeek 时刻。",
+      "displayText": "DeepSeek 时刻",
+      "startSec": 140.302,
+      "endSec": 142.146,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-074",
+      "text": "从一张卡，",
+      "displayText": "从一张卡，",
+      "startSec": 142.171,
+      "endSec": 142.9,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-075",
+      "text": "到万卡集群，",
+      "displayText": "到万卡集群，",
+      "startSec": 142.925,
+      "endSec": 143.842,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-076",
+      "text": "再到这一刻。",
+      "displayText": "再到这一刻",
+      "startSec": 143.867,
+      "endSec": 144.785,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-077",
+      "text": "2025 年 9 月，",
+      "displayText": "2025 年 9 月，",
+      "startSec": 144.81,
+      "endSec": 146.104,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-078",
+      "text": "R1 的训练方法论文登上《Nature》，",
+      "displayText": "R1 的训练方法论文登上《Nature》，",
+      "startSec": 146.129,
+      "endSec": 149.309,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-079",
+      "text": "进入正式同行讨论。",
+      "displayText": "进入正式同行讨论",
+      "startSec": 149.334,
+      "endSec": 150.817,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-080",
+      "text": "2026 年 4 月，",
+      "displayText": "2026 年 4 月，",
+      "startSec": 150.842,
+      "endSec": 152.136,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-081",
+      "text": "V4 发布。",
+      "displayText": "V4 发布",
+      "startSec": 152.161,
+      "endSec": 152.89,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-082",
+      "text": "Artificial Analysis 的综合智能榜把它排进全球第 10，",
+      "displayText": "Artificial Analysis 的综合智能榜把它排进全球第 10，",
+      "startSec": 152.915,
+      "endSec": 158.432,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-083",
+      "text": "Vals AI 的代码榜排开源第 1。",
+      "displayText": "Vals AI 的代码榜排开源第 1",
+      "startSec": 158.457,
+      "endSec": 160.982,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-084",
+      "text": "离最顶尖的模型，",
+      "displayText": "离最顶尖的模型，",
+      "startSec": 161.007,
+      "endSec": 162.418,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-085",
+      "text": "已经很近了。",
+      "displayText": "已经很近了",
+      "startSec": 162.443,
+      "endSec": 163.444,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-086",
+      "text": "同年，",
+      "displayText": "同年，",
+      "startSec": 163.469,
+      "endSec": 163.854,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-087",
+      "text": "DeepSeek 完成首轮外部融资，",
+      "displayText": "DeepSeek 完成首轮外部融资，",
+      "startSec": 163.879,
+      "endSec": 166.942,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-088",
+      "text": "媒体称投后估值约 4500 亿元人民币；",
+      "displayText": "媒体称投后估值约 4500 亿元人民币；",
+      "startSec": 166.967,
+      "endSec": 170.153,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-089",
+      "text": "第二轮仍在推进，",
+      "displayText": "第二轮仍在推进，",
+      "startSec": 170.178,
+      "endSec": 171.475,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-090",
+      "text": "寻求接近 5000 亿元。",
+      "displayText": "寻求接近 5000 亿元",
+      "startSec": 171.5,
+      "endSec": 173.365,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-091",
+      "text": "梁文锋在 2024 年的采访里说：",
+      "displayText": "梁文锋在 2024 年的采访里说：",
+      "startSec": 173.39,
+      "endSec": 176.009,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-092",
+      "text": "“中国 AI 不可能永远处在跟随的位置。”",
+      "displayText": "“中国 AI 不可能永远处在跟随的位置”",
+      "startSec": 176.034,
+      "endSec": 179.032,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-093",
+      "text": "今天，",
+      "displayText": "今天，",
+      "startSec": 179.057,
+      "endSec": 179.437,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-094",
+      "text": "DeepSeek 让世界看到了中国 AI 的崛起，",
+      "displayText": "DeepSeek 让世界看到了中国 AI 的崛起，",
+      "startSec": 179.462,
+      "endSec": 183.021,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-095",
+      "text": "和更多可能性。",
+      "displayText": "和更多可能性",
+      "startSec": 183.046,
+      "endSec": 183.994,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-096",
+      "text": "而 DeepSeek 时刻，",
+      "displayText": "而 DeepSeek 时刻，",
+      "startSec": 184.019,
+      "endSec": 185.987,
+      "timingConfidence": 1
+    },
+    {
+      "id": "caption-097",
+      "text": "只是开始。",
+      "displayText": "只是开始",
+      "startSec": 186.012,
+      "endSec": 186.965,
+      "timingConfidence": 1
+    }
+  ]
+}

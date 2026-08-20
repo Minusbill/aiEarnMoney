@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T12:10:20+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-Claude-Code-zsh权限绕过修复/post.md",
+    "sha256": "49983a24c0f31f33154905945c4feaf5f3d38467ed3dd532169e91113c240992"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Claude Code：zsh 权限检查绕过修复",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "010a5b5889c22b1dc1a5c41873810ca94a632c514d87ac9119bd90b5c376d098",
+    "body_start_sentinel": "Claude Code 修了一个会把“该确认”跳过去的边角。🧯",
+    "body_end_sentinel": "范围：仅适用于 Claude Code 的 Bash 工具权限检查。",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "Claude Code v2.1.221 修复 zsh 条件中的 Bash 工具权限检查绕过，SuperToken 原创制图",
+        "source": "images/claude-code-zsh-permission-fix.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-Claude-Code-zsh权限绕过修复/images/claude-code-zsh-permission-fix.png",
+        "exists": true,
+        "sha256": "91859a482c2fb9d174a52567305bde08dd3d441ee65e500f6fb1b5bbffed4dae"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json exists but body_text is missing"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:55.861Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

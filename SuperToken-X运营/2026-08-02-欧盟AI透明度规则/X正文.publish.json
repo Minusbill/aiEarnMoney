@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-02T23:14:36+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-欧盟AI透明度规则/X正文.md",
+    "sha256": "2195af0dea99f090d1e45dae7741597417d1beff9b014a8bb9ee8516b71c3040"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "欧洲的聊天机器人，今天起要先报身份",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "a5151e5976f6f51b911a6668f9e6fc817fee38026bf7c080db27b54e2ef5557d",
+    "body_start_sentinel": "从今天起，欧洲的聊天机器人要先“报身份”了。",
+    "body_end_sentinel": "对面向欧盟用户的中国团队，这会直接变成一张产品改造清单：身份提示、内容标记和投诉处理，都要重新核对。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

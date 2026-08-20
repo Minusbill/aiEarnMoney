@@ -1,0 +1,146 @@
+{
+  "version": "2.6",
+  "methodology": "科普视频口播方法论-v2.10.1",
+  "techTier": "A",
+  "topic": "SuperToken 是什么：它如何把多模型、成本更可控的选择和企业扩展，放进一个面向客户的产品介绍？",
+  "contentType": "product_intro",
+  "audience": "需要在代码、文本、图像或视频任务之间切换的个人开发者、内容创作者、技术团队，以及需要统一接入与扩展方案的企业用户",
+  "durationSecTarget": 78,
+  "durationProfile": "short_explainer",
+  "durationRationale": "本片是客户介绍，不做逐项配置教程、文档导览、官网录屏或模型清单。72 秒用原创空间动效解释多模型、按任务使用能力和从个人到企业的扩展；它是产品能力概览，不是可逐步复现的操作演示。",
+  "chapterPlan": [],
+  "splitDecision": {
+    "requiredAboveSec": 900,
+    "decision": "not_applicable",
+    "rationale": "本片是一个产品概览。某一种工具配置、某一类图像或视频模型的实操，各自另做独立教程。",
+    "standaloneChapterIds": []
+  },
+  "format": "16:9 横版中文产品介绍",
+  "fourSignatures": {
+    "question": "当客户面对越来越多 AI 模型时，SuperToken 怎样让多模型选择、成本控制和企业扩展变得更容易开始？",
+    "viewerDecision": "观众能判断 SuperToken 是否适合自己：需要在代码、图像或视频任务之间切换，想让成本更可控，或正从个人使用走向团队与企业扩展时，值得进一步了解；固定价格、容量和具体企业条件另行确认。",
+    "motionThesis": "同一张“任务卡”从封面的产品名进入来源已绑定的代表性模型场，再穿过成本、开发结构模块/无字分镜和个人/团队/企业三层实体，最后回到带官网地址的品牌锁定。见 motion-thesis.md。",
+    "factBoundary": [
+      "本片的产品事实以 2026-08-17 可访问的 SuperToken 官方文档、无认证模型广场，以及后续在隔离浏览器状态下采集的公开 Infinite Canvas 工作台为准。模型、分组、价格和可用性都是当前快照。",
+      "SuperToken 官方快速入门将其定义为面向开发者和团队的 AI 网关，用于统一接入主流大模型并向常见 AI 工具提供稳定的 API 入口。本片不把它比较或等同于 OpenRouter 或任何上游厂商。",
+      "本片不在画面中展示文档、参数、接口或来源；它们只用于稿件事实核验。",
+      "官方分组与计价说明明确费用取决于模型、输入输出量、所选分组和部分特殊计费方式。本片将“便宜”表达为“成本更可控”，不写成未经同口径比较支持的全市场最低价结论。",
+      "官方快速入门将企业适用场景写为稳定可控的统一网关、团队权限与结算能力、私有化或专属线路扩展。用户已确认企业方案面向高并发业务；但没有公开并发数、QPS、SLA 或压测报告，因此本片仅说需按场景确认方案，不说“高并发已被公开证明”。",
+      "SuperToken 系统负责人已授权本片使用截至制作日的内部后台定性规模口径：已服务多家企业，已有上千名用户。它不是官网公开统计，不披露企业名称、精确数量、活跃或付费口径，也不构成增长、收入或服务能力承诺。",
+      "Infinite Canvas 的“授权后自动读取账户可用图片与视频模型”只适用于该工作台的已授权路径；它不能被泛化成所有工具都无需配置，也不等于无需余额、额度或上游条件。",
+      "任务卡、工具轨道、关系标识、材质、镜头和 3D 效果均为编辑解释，不是 SuperToken 控制台、调用结果、系统架构或性能承诺。"
+    ]
+  },
+  "videoGoal": "让第一次接触 SuperToken 的客户听懂四件事：它是什么；它能把多模型集中到同一个平台；它为什么有助于更可控地使用成本；个人、团队和企业分别如何继续使用与扩展。",
+  "contentContract": {
+    "factProtagonist": "SuperToken 的产品能力边界：一个入口承接多模型、开发、图像、视频和企业扩展；所有可见空间对象都是编辑解释。",
+    "openingEvidenceObject": "封面中确定性排版的 SuperToken 产品名，以及随后三类任务被同一入口收束的编辑关系。",
+    "evidenceChain": [
+      {
+      "claim": "SuperToken 是面向开发者和团队的 AI 网关服务，可统一接入主流大模型，并向常见 AI 工具提供稳定的 API 入口。",
+        "evidenceObject": "快速入门的产品定义和适用对象。",
+        "source": "https://docs.supertoken.cc/guide/",
+        "sourceType": "official",
+        "observedAt": "2026-08-17T15:00:00+08:00"
+      },
+      {
+        "claim": "公开模型广场能按供应商、token groups、计费方式与 endpoint type 查看当前模型，页面同时出现文本、图片和视频相关模型。",
+        "evidenceObject": "公开模型广场的采集记录，仅作后台事实核验，不进入成片。",
+        "source": "https://supertoken.cc/pricing",
+        "sourceType": "official",
+        "observedAt": "2026-08-17T09:11:05+08:00"
+      },
+      {
+        "claim": "官方模型选择指南要求先确认工具接口，再确认文本、代码、推理、图片或视频能力，最后看分组和价格。",
+        "evidenceObject": "模型选择指南的“选择顺序”段落。",
+        "source": "https://docs.supertoken.cc/guide/models",
+        "sourceType": "official",
+        "observedAt": "2026-08-17T16:02:00+08:00"
+      },
+      {
+        "claim": "官方分组与计价说明写明：费用与模型、输入输出量、所选分组和部分特殊计费方式有关；不同分组价格不同，模型与价格以模型广场和控制台实际展示为准。",
+        "evidenceObject": "分组与计价说明。",
+        "source": "https://docs.supertoken.cc/guide/pricing",
+        "sourceType": "official",
+        "observedAt": "2026-08-17T16:20:00+08:00"
+      },
+      {
+        "claim": "官方工具文档列出 Codex、Claude Code、Cursor、Gemini CLI 与 CC-Switch；API 概览提供 OpenAI、Anthropic、图片和视频相关接口。",
+        "evidenceObject": "工具概览与 API 概览。",
+        "source": "https://docs.supertoken.cc/tools/；https://docs.supertoken.cc/api/",
+        "sourceType": "official",
+        "observedAt": "2026-08-17T16:02:00+08:00"
+      },
+      {
+        "claim": "Infinite Canvas 在连接 SuperToken 并完成授权后，自动完成凭据配置、读取当前账号可用的图片和视频模型；普通用户不必手动创建 API Key。",
+        "evidenceObject": "Infinite Canvas 使用教程的连接与授权说明，仅作后台事实核验，不进入成片。",
+        "source": "https://docs.supertoken.cc/tools/infinite-canvas/",
+        "sourceType": "official",
+        "observedAt": "2026-08-17T16:02:00+08:00"
+      },
+      {
+        "claim": "团队可分发不同权限和配额的 API Key，并按模型、项目和成员统计费用。",
+        "evidenceObject": "快速入门的技术团队与企业用户说明。",
+        "source": "https://docs.supertoken.cc/guide/",
+        "sourceType": "official",
+        "observedAt": "2026-08-17T16:02:00+08:00"
+      },
+      {
+      "claim": "官方快速入门将企业适用场景列为稳定可控的统一网关、团队权限与结算能力，以及私有化或专属线路扩展。",
+        "evidenceObject": "快速入门的企业用户段落。",
+        "source": "https://docs.supertoken.cc/guide/",
+        "sourceType": "official",
+      "observedAt": "2026-08-17T16:20:00+08:00"
+    }
+    ],
+    "closingBoundary": "本片说明产品使用方向，不展示官网或真实操作。具体模型是否可用、价格、分组、余额、地区、授权状态和某个工具的完整配置，必须以当时的产品页面、控制台和对应说明为准。",
+    "timeSensitivity": "current_event",
+    "observedAt": "2026-08-17T16:02:00+08:00",
+    "typeSpecificPlan": "本片不用官网、模型广场、文档、接口、Canvas 或控制台作为画面。公开资料只承担后台核验；开发、创作、团队和企业用明确的编辑解释实体呈现，不能伪装成真实调用、控制台、生成结果或性能测试。"
+  },
+  "comparisonContract": {
+    "applicable": false,
+    "subjectsOrGeographies": [],
+    "dimensions": [],
+    "comparableMetrics": [],
+    "nonComparableItems": [
+      "本片不比较 SuperToken、OpenRouter 或任何上游厂商的模型数量、价格、路由、性能、隐私或可靠性。"
+    ],
+    "conclusionBoundary": "“统一网关”是官方产品定义，不是同类产品之间的等价或优劣结论。"
+  },
+  "sources": [
+    "https://docs.supertoken.cc/guide/",
+    "https://docs.supertoken.cc/guide/models",
+    "https://docs.supertoken.cc/guide/pricing",
+    "https://docs.supertoken.cc/tools/",
+    "https://docs.supertoken.cc/tools/infinite-canvas/",
+    "https://docs.supertoken.cc/api/",
+    "https://supertoken.cc/pricing",
+    "https://canvas.supertoken.cc/image",
+    "https://canvas.supertoken.cc/video"
+  ],
+  "cannotClaim": [
+    "会员后可以无限制使用任意模型，或无需核对余额、额度和计费。",
+    "每个模型需要独立 API Key，或一个 Key 永远适用于所有工具和模型。",
+    "SuperToken 会自动为每个任务选择最佳、最低价或最快的模型。",
+    "所有列示模型、节点或接口在所有时段、账号和地区都同样可用。",
+    "SuperToken 整体比任何上游或同类服务更便宜，除非补齐同期、同模型、同地区、同计费规则的可公开比较。",
+    "SuperToken 的高并发能力、QPS、SLA、可用性或压测结果，除非补齐可公开的企业规格或报告。",
+    "SuperToken 与 OpenRouter 或任何上游厂商在模型覆盖、价格、路由、隐私或可靠性上等价。",
+    "公开页面、未连接工作台或编辑关系动画等同于认证控制台、真实调用结果或第三方性能评测。",
+    "Infinite Canvas 的一键授权可外推为所有工具都不需要 Key、Base URL 或授权。"
+  ],
+  "trialRulesThisFilm": [
+    "motion-thesis",
+    "beat-map",
+    "state-change-ratio-80",
+    "effective-type-size",
+    "editorial-relationship-boundary"
+  ],
+  "status": {
+    "runbookStep": 4,
+    "pilotPassed": false,
+    "publishBlocked": true,
+    "previousPilot": "superseded_by_2026-08-17_task-first_product_rewrite"
+  }
+}

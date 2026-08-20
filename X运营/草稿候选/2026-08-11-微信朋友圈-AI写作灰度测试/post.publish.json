@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T06:52:00+08:00",
+  "source": {
+    "markdown": "post.md",
+    "sha256": "6ff96876dd289710d09b1fd40d57d29b237169db266f8a19611cbe4314cfd84d"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "微信朋友圈 AI 写作灰度测试",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "e5a2d7d1fecba7db065b5d238d3e6559c68aec5a043fdb6575ee689a24fa1f97",
+    "body_start_sentinel": "朋友圈也开始测试 AI 写文案和 AI 评论了。",
+    "body_end_sentinel": "https://technode.com/2026/08/10/wechat-tests-ai-assisted-writing-and-comments-in-moments/",
+    "sections": [
+      "微信朋友圈 AI 写作灰度测试",
+      "X正文"
+    ],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T22:51:54.549Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

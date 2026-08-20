@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-07T16:48:46+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-ByteDance-10T模型/post.md",
+    "sha256": "ef52105748abaccb72267a073547c4736d8db33c2c88e6d6a3ac8f95b0fb43e9"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "字节跳动据报训练 10 万亿参数模型",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "9b6548d8e36cbac792567517d42726799bf2a3c8c2ed0dccba29022500b66864",
+    "body_start_sentinel": "《金融时报》报道称，字节跳动正在训练一个最高约 10 万亿参数的 AI 模型，规模约是 Kimi K3 的 3 倍，接近 Anthropic Mythos 5。",
+    "body_end_sentinel": "参数按各官方页面口径引用。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-07T08:49:12.138Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

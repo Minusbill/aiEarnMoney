@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0",
+  "targets": [
+    {
+      "platform": "douyin",
+      "profile": "douyin_horizontal_4_3",
+      "preview": {
+        "status": "passed",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T18:51:04+08:00",
+        "evidenceFile": "final/douyin-cover-v5-v4-preview-checked-20260818.jpg"
+      },
+      "chapterFeature": {
+        "name": "智能章节",
+        "status": "available_not_enabled",
+        "observedAt": "2026-08-18T18:51:04+08:00",
+        "evidenceFile": "final/douyin-cover-v5-v4-preview-checked-20260818.jpg"
+      }
+    },
+    {
+      "platform": "douyin",
+      "profile": "douyin_vertical_3_4",
+      "preview": {
+        "status": "passed",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T18:51:04+08:00",
+        "evidenceFile": "final/douyin-cover-v5-v4-preview-checked-20260818.jpg"
+      },
+      "chapterFeature": {
+        "name": "智能章节",
+        "status": "available_not_enabled",
+        "observedAt": "2026-08-18T18:51:04+08:00",
+        "evidenceFile": "final/douyin-cover-v5-v4-preview-checked-20260818.jpg"
+      }
+    },
+    {
+      "platform": "bilibili",
+      "profile": "bilibili_home_4_3",
+      "preview": {
+        "status": "passed",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T19:51:33+08:00",
+        "evidenceFile": "release-previews/bilibili-cover-dual-preview-v2-20260818.jpg"
+      }
+    },
+    {
+      "platform": "bilibili",
+      "profile": "bilibili_profile_16_9",
+      "preview": {
+        "status": "passed",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T19:51:33+08:00",
+        "evidenceFile": "release-previews/bilibili-cover-dual-preview-v2-20260818.jpg"
+      }
+    },
+    {
+      "platform": "wechat_channels",
+      "profile": "wechat_channels_profile_3_4",
+      "preview": {
+        "status": "pending",
+        "reviewer": "",
+        "reviewedAt": "",
+        "evidenceFile": "release-previews/wechat-channels-cover-dual-preview-v5-20260818.png"
+      }
+    },
+    {
+      "platform": "wechat_channels",
+      "profile": "wechat_channels_share_4_3",
+      "preview": {
+        "status": "pending",
+        "reviewer": "",
+        "reviewedAt": "",
+        "evidenceFile": "release-previews/wechat-channels-cover-dual-preview-v5-20260818.png"
+      }
+    },
+    {
+      "platform": "x",
+      "profile": "x_video_first_frame_16_9",
+      "preview": {
+        "status": "pending",
+        "reviewer": "",
+        "reviewedAt": "",
+        "evidenceFile": "release-previews/x-first-frame-20260818.jpg"
+      }
+    },
+    {
+      "platform": "xiaohongshu",
+      "profile": "xiaohongshu_feed_preview_3_4",
+      "preview": {
+        "status": "pending",
+        "reviewer": "",
+        "reviewedAt": "",
+        "evidenceFile": "release-previews/xiaohongshu-feed-preview-20260818.png"
+      }
+    }
+  ]
+}

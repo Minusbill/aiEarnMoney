@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T21:26:47+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-SK海力士-大连NAND二期/post.md",
+    "sha256": "a16501dd15cf482b98ae16e4ea6eda1fa3f0c4b5c00ed0ecb840fcbef6cb4155"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "SK 海力士大连 NAND 二期",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "df502afa57ae36e19391f4ece3272a015ad9972ed22e4dfed815c043d490f603",
+    "body_start_sentinel": "SK 海力士准备重启大连 NAND 二期厂。",
+    "body_end_sentinel": "来源：https://x.com/yicaichina/status/2087353385226027372",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2087531581695218160 2026-08-12-SK海力士-大连NAND二期 SIMILAR 1 https://x.com/memegoai/status/2087531581695218160 2026-08-12-SK海力士-大连NAND二期 SIMILAR 0.0249 https://x.com/memegoai/status/2087009675116187832 2026-08-11-Anthropic-IPO-WSJ SIM"
+      },
+      {
+        "gate": "record_schema",
+        "detail": "ERROR: ENOENT: no such file or directory, stat '/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-SK海力士-大连NAND二期/发布记录.md' Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/X运营/运营系统/record_schema.mjs check /Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-SK海力士-大连N"
+      },
+      {
+        "gate": "candidate_evidence",
+        "detail": "cannot read 候选台账.md: ENOENT"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-12T15:51:17.638Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

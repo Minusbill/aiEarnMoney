@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T09:10:15+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/DeepSeek-V4-Flash-公众号与X-2026-08-02/DeepSeek-V4-Flash-公众号文章.md",
+    "sha256": "943e9f32ac6a6b3c963ad7753b4362aa2c1a03c8a91083899dff8cf83f8769e6"
+  },
+  "content": {
+    "kind": "report",
+    "title": "DeepSeek V4-Flash 更新：82.7 分之外，Codex 先接入",
+    "summary": "：DeepSeek 把 V4 Flash API 推入公测时，同时放出了 1M 上下文、Responses API、Codex 接入、并发和价格这组字段。82.7 分值得看，但测试系统和更新范围同样要看清。",
+    "body_heading": "公众号正文",
+    "body_sha256": "2a46a87df8089ff4d07d40115e1919f5a4494f2542e9293f7feb283bbbb1ead2",
+    "body_start_sentinel": "原创技术解读封面，不代表 DeepSeek 官方页面；纯纯AI原创制图。",
+    "body_end_sentinel": "发布素材（不进入正文） 封面建议 ：使用 images/00 cover v2.png 。 互动问题 ：你会先用 V4 Flash 跑哪一类代码任务？仓库理解、Bug 修复，还是长流程工具调用？",
+    "sections": [
+      "一、82.7 分很抢眼，但它不是一张“裸模型成绩单”",
+      "二、这次更像一次开发者侧更新，APP 和网页端没有换模型",
+      "三、价格、并发和协议放在一起，才是它的产品意思",
+      "四、为什么 Codex 接入比一个分数更重要",
+      "五、这波热度之后，下一步看什么",
+      "发布素材（不进入正文）"
+    ],
+    "expected_image_count": 3,
+    "images": [
+      {
+        "index": 1,
+        "alt": "封面：DeepSeek V4 Flash 技术解读",
+        "source": "images/00-cover-v2.png",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/DeepSeek-V4-Flash-公众号与X-2026-08-02/images/00-cover-v2.png",
+        "exists": true,
+        "sha256": "8f36babf7c7495b91e3142b29ca170d9e302a613dcc53ab36e2bbe3ce7e782d6"
+      },
+      {
+        "index": 2,
+        "alt": "图表：82.7 分的测试边界",
+        "source": "images/01-agent-system-v3.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/DeepSeek-V4-Flash-公众号与X-2026-08-02/images/01-agent-system-v3.png",
+        "exists": true,
+        "sha256": "5514bcc250858d9ace3f9c90ce3b7b9e0caa8b534b0a1a05c0e8e780fab5b09f"
+      },
+      {
+        "index": 3,
+        "alt": "图表：V4-Flash 与 V4-Pro 官方字段对比",
+        "source": "images/02-codex-entry-v3.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/DeepSeek-V4-Flash-公众号与X-2026-08-02/images/02-codex-entry-v3.png",
+        "exists": true,
+        "sha256": "1fc6ee6c7ac4c6a079c133fbc2b61390f44c89a998b2aa06e7005b6901350a54"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "wechat",
+      "mode": "publish",
+      "account": "纯纯AI"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

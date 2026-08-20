@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "channel": "video",
+  "topicClass": "light_product",
+  "headline": "一个产品问题",
+  "subtitle": "一条可核验的解释",
+  "layout": {"kind": "product_explainer", "headlineLines": ["一个产品", "问题"]},
+  "visualMetaphor": "用两层视觉区分概念和事实。",
+  "characterMode": "none",
+  "officialAssets": [
+    {"file": "valid/assets/official.png", "source": "https://example.com/product", "role": "官方事实画面"}
+  ],
+  "conceptAssets": [],
+  "evidenceBoundary": "这张封面不证明产品实际效果。",
+  "output": {"file": "valid/assets/cover.png", "width": 1920, "height": 1080},
+  "qa": {"sha256": "470b2585cbe9f50d52d746c52c2d91478a668609fa6c08c906e90eb2ff18f822", "status": "pending_human_review"}
+}

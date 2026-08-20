@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T10:52:31+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-NASA-Roman-135万名字深空随行/post.md",
+    "sha256": "61e84fb1a438c4a50ce4196e3dfd6767ff01fceef34dcd23a292f3af7fd5ef37"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "NASA Roman 望远镜带 135 万个名字去深空",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "eba1c559b2ebe115414b8fce69eb95755709a5b620545e0d9fe72c837c2d2ee4",
+    "body_start_sentinel": "135 万个名字，已经排进 NASA 的“深空行李箱”。",
+    "body_end_sentinel": "名字不会替谁完成观测，Roman 要做的是大范围巡天。真正的出发时间，还得等 NASA 后续更新。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:55.939Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

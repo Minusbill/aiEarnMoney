@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T04:58:00.000Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Apple-CEO交接/post.md",
+    "sha256": "e020d6451d260251fcadbd7fb054b410299b4def383d8c876c85db5109925521"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Apple CEO 交接进入倒计时",
+    "summary": "Apple 4 月公布的 CEO 交接将在 9 月 1 日生效。",
+    "body_heading": "X正文",
+    "body_sha256": "fdc9450989e0d97ea5b5eb2532c24191a3840fae2b71828d037cf93ec7b1a510",
+    "body_start_sentinel": "苹果 CEO 交接进入倒计时。",
+    "body_end_sentinel": "这次是一次内部接班：从供应链与运营出身的 CEO，交给长期负责 iPhone、iPad、Mac、AirPods 硬件的工程负责人。新产品和 AI 方向会不会变，等 9 月之后的动作。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/business/status/2046331076239303075",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T04:51:13.133Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

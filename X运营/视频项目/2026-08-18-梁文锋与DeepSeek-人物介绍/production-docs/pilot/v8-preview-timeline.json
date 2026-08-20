@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.3",
+  "title": "梁文锋人物片开场代表段 v8 审看预览",
+  "purpose": "审看资料停留、色彩节奏与中性路线承接。它不替换当前 pilot-review 候选，也不构成正式声音选择、完整时间线或发布签收。",
+  "audioFile": "audio/pilot/liangwenfeng-opening-v7-xiaohe2.mp3",
+  "audioBoundary": "仅复用 v7 试音承载视觉审看。音频实测 20.256 秒，不构成正式选声、正式旁白或完整时间轴。",
+  "timingAuthority": "audio/pilot/liangwenfeng-opening-v7-xiaohe2.mp3@92f57f33514b089ab8a7817b20ca63fac3dc98aa3e1a7ce74575c2962e2e3a5f",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "captionMapFile": "production-docs/pilot/captions.json",
+  "captionBoundary": "字幕逐字使用既有 v7 代表段口播映射。仅改变资料停留和路线承接，不改字幕文字。",
+  "transition": { "type": "cut", "durationSec": 0 },
+  "beats": [
+    {
+      "id": "pilot-person-arrival",
+      "startSec": 0,
+      "endSec": 4.1,
+      "sourceStatus": "先停留 2.2 秒签收根封面，再切入中性路线舞台。人物公开照片仍只建立身份，不说明履历、技术能力或市场结果。",
+      "visual": { "kind": "video", "src": "assets/pilot-v8/opening.mp4", "fit": "cover", "sourceStartSec": 0 }
+    },
+    {
+      "id": "pilot-r1-market-reaction",
+      "startSec": 4.1,
+      "endSec": 9.05,
+      "caption": "DeepSeek-R1 发布一周后，英伟达一天损失了 5930 亿美元市值。",
+      "captionLines": ["DeepSeek-R1 发布一周后，", "英伟达一天损失了 5930 亿美元市值"],
+      "captionTheme": "dark",
+      "captionStyle": "outline",
+      "captionTop": 670,
+      "captionCenterX": 540,
+      "captionPointSize": 48,
+      "sourceStatus": "先短读 R1 官方仓库与 Reuters 市场关系图，再进入中性数据路线。市场反应不是技术评测或单一因果模型。",
+      "visual": { "kind": "video", "src": "assets/pilot-v8/market.mp4", "fit": "cover", "sourceStartSec": 0 }
+    },
+    {
+      "id": "pilot-sixteen-year-2019",
+      "startSec": 9.05,
+      "endSec": 12.4,
+      "caption": "梁文锋说，外界看到的是 2015 年后的幻方，",
+      "captionLines": ["梁文锋说，外界看到的是 2015 年", "后的幻方，"],
+      "captionTheme": "dark",
+      "captionStyle": "outline",
+      "captionTop": 640,
+      "captionCenterX": 470,
+      "captionPointSize": 48,
+      "sourceStatus": "2019 幻方官网页面只短读年份和可见节点，随后不透明切到中性年份路线。画面中的城市与人物不被归因给梁文锋或 DeepSeek。",
+      "sourceTextExclusionZones": [
+        { "x": 0.56, "y": 0.15, "width": 0.36, "height": 0.53, "reason": "幻方官网裁切中的年份、标题与正文" }
+      ],
+      "visual": { "kind": "video", "src": "assets/pilot-v8/history-2019.mp4", "fit": "cover", "sourceStartSec": 0 }
+    },
+    {
+      "id": "pilot-sixteen-year-2021",
+      "startSec": 12.4,
+      "endSec": 15.7,
+      "caption": "他们其实做了十六年。",
+      "captionLines": ["他们其实做了十六年"],
+      "captionTheme": "dark",
+      "captionStyle": "outline",
+      "captionTop": 660,
+      "captionCenterX": 470,
+      "captionPointSize": 52,
+      "sourceStatus": "2021 幻方官网页面只短读年份和萤火二号节点，随后进入人物问题的中性路线。机房维护人员不是梁文锋或 DeepSeek 员工。",
+      "sourceTextExclusionZones": [
+        { "x": 0.56, "y": 0.15, "width": 0.36, "height": 0.53, "reason": "幻方官网裁切中的年份、标题与正文" }
+      ],
+      "visual": { "kind": "video", "src": "assets/pilot-v8/history-2021.mp4", "fit": "cover", "sourceStartSec": 0 }
+    },
+    {
+      "id": "pilot-career-question",
+      "startSec": 15.7,
+      "endSec": 20.256,
+      "caption": "一个做机器视觉的人，为什么从量化交易走向基础模型？",
+      "captionLines": ["一个做机器视觉的人，为什么从", "量化交易走向基础模型"],
+      "captionTheme": "dark",
+      "captionStyle": "outline",
+      "captionTop": 650,
+      "captionCenterX": 780,
+      "captionPointSize": 52,
+      "sourceStatus": "梁文锋公开照片先短读，再转入路线问题。人物照片只建立公开形象，不说明活动时间、履历或 DeepSeek 的技术结果。",
+      "visual": { "kind": "video", "src": "assets/pilot-v8/question.mp4", "fit": "cover", "sourceStartSec": 0 }
+    }
+  ]
+}

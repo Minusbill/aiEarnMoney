@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T18:10:47+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/Qwen3.8-Max-公众号-2026-08-03/Qwen3.8-Max-刷屏后海外开发者在等什么.md",
+    "sha256": "f5293080194a24f3b2096e7572db1aec6c01beecdf8b18a806637f5b65007d41"
+  },
+  "content": {
+    "kind": "report",
+    "title": "Qwen3.8-Max 刷屏的 24 小时：海外开发者为什么盯着下周的开放权重",
+    "summary": "：2.4 万亿参数、1M 上下文、低价 API，这些数字足够抢眼。还有一句更影响后续：Qwen 称下周开放权重。",
+    "body_heading": "公众号正文",
+    "body_sha256": "008aec6c0260f859eeb374e249873529c0f7ac761b0774c558d6fd9a7c09b503",
+    "body_start_sentinel": "这次发布里，有一句话没放在海报中央，却更像一个交付节点。",
+    "body_end_sentinel": "信息截止：2026 年 8 月 3 日 17:25（北京时间）。本文不构成模型采购、投资或部署建议；模型版本、价格、可用区域和许可证以正式文档为准。",
+    "sections": [
+      "一、今天刷屏的，是一组规格，也是一条交付承诺",
+      "二、一份权重会把竞争从 API 价格带到部署现场",
+      "三、榜单能提供坐标，不能替团队做选型",
+      "四、这轮海外反响，值得看的是接入速度",
+      "来源与说明"
+    ],
+    "expected_image_count": 3,
+    "images": [
+      {
+        "index": 1,
+        "alt": "Qwen3.8-Max 官方 Visual Agentic Intelligence 物料",
+        "source": "images/qwen-official-visual-agent.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/Qwen3.8-Max-公众号-2026-08-03/images/qwen-official-visual-agent.png",
+        "exists": true,
+        "sha256": "5cbcd9c7d1af2872f9d4972a49333f71a617ce922ec7614743c1f783b21cbd6a"
+      },
+      {
+        "index": 2,
+        "alt": "Qwen3.8-Max 官方基准测试物料",
+        "source": "images/qwen-official-benchmark-suite.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/Qwen3.8-Max-公众号-2026-08-03/images/qwen-official-benchmark-suite.jpg",
+        "exists": true,
+        "sha256": "bf79168fd93a291416902b5ceb371c07f3af13a24127c51af65b7ce24b2724e6"
+      },
+      {
+        "index": 3,
+        "alt": "Qwen3.8-Max 官方 16 天自主编程任务物料",
+        "source": "images/qwen-official-autonomous-coding.webp",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/Qwen3.8-Max-公众号-2026-08-03/images/qwen-official-autonomous-coding.webp",
+        "exists": true,
+        "sha256": "4d21814a480b7d370f92fea424a526734346d80d06ea0926afa53700548dd9d6"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "wechat",
+      "mode": "publish",
+      "account": "纯纯AI"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

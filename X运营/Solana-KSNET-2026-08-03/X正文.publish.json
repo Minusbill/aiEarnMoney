@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T09:31:42+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/Solana-KSNET-2026-08-03/X正文.md",
+    "sha256": "83ee340611cc1c468f5d1415e3fe68d27403bae468d862e42699ce5d16c502bd"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Solana：韩国 33 万家商户进入稳定币结算试点视野",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "c4b768cf357ce0a80ada8d081e9686c4c2b1d61d9426b6810bf374a6800cb4a3",
+    "body_start_sentinel": "Solana 官方周报里，有个数字值得单独拎出来：韩国支付网络 KSNET 已与 Solana Foundation 签署 MOU，计划把稳定币结算试点接入其约 33 万家商户网络。",
+    "body_end_sentinel": "来源：Solana 官方账号周报；KSNET 合作、商户数量和计算上限均按官方口径，试点落地与实际使用规模仍待后续披露。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

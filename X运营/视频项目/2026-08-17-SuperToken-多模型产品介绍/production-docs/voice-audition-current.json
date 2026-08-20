@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "以当前审核旁白重建 A/B 同稿试听；B 必须复用正式旁白的实际表演参数，不能用旧文案试听替代。",
+  "input": "production-docs/narration.txt",
+  "formalManifest": "production-docs/narration.json",
+  "output": "audio/auditions/current-v2/index.json",
+  "listenerOutput": "audio/auditions/current-v2/listener-package",
+  "status": "generating",
+  "takes": [
+    {
+      "id": "female-a-current",
+      "label": "A",
+      "manifest": "audio/auditions/female-a-current.json",
+      "audio": "audio/auditions/female-a-current.mp3",
+      "role": "当前文案的自然对话基线"
+    },
+    {
+      "id": "female-b-current",
+      "label": "B",
+      "manifest": "audio/auditions/female-b-current.json",
+      "audio": "audio/auditions/female-b-current.mp3",
+      "role": "正式旁白同一表演请求的可比较候选"
+    }
+  ]
+}

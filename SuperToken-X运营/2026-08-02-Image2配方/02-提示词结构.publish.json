@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-02T22:26:02+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-Image2配方/02-提示词结构.md",
+    "sha256": "02ca2f698414722f055dfe48c6928d7e94ba5bb72c73ce43812df7b020493add"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "生图提示词的四个变量",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "1112dc3f06f950affb9dfb9fb72ff8875a1f937f03e8d34235ba42dd50b0bab3",
+    "body_start_sentinel": "同一张“好看”的参考图，换一个模型往往就失效。原因通常不是模型听不懂，而是提示词没有把画面拆开。",
+    "body_end_sentinel": "先让每一行能被检查，再谈“风格”。这比不断往提示词里叠形容词更稳定。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.2",
+  "channel": "video",
+  "topicClass": "life_tech",
+  "headline": "宇树科技，到底是什么公司？",
+  "subtitle": "从四足到人形，先看清它的公开产品线",
+  "layout": {
+    "kind": "product_explainer",
+    "headlineLines": [
+      "宇树科技，",
+      "到底是什么公司？"
+    ],
+    "eyebrow": "机器人产品解释",
+    "factLabel": "宇树官网公开产品画面"
+  },
+  "visualMetaphor": "纯纯在右侧把无字产品卡整理为四足与人形两条路径，旁边保留宇树官网的真实机器人画面；概念层只帮助理解产品线，事实层只来自官网。",
+  "verifiedClaims": [
+    {
+      "claim": "宇树官网将公司描述为面向消费和行业的高性能足式、人形机器人和六轴机械臂等的研发、生产与销售企业。",
+      "source": "https://www.unitree.com/about",
+      "sourceType": "official"
+    },
+    {
+      "claim": "宇树官网分别展示 Go2 四足机器人和 G1 人形机器人。",
+      "source": "https://www.unitree.com/",
+      "sourceType": "official"
+    }
+  ],
+  "characterMode": "chunchun",
+  "officialAssets": [
+    {
+      "file": "assets/official-go2-cover.png",
+      "source": "https://www.unitree.com/",
+      "role": "宇树官网公开 Go2 产品页面画面；只证明采集时该产品的公开呈现。G1 的同源证据保留在项目素材清单与后续视频画面中。"
+    }
+  ],
+  "conceptAssets": [
+    {
+      "file": "assets/chunchun-unitree-product-lines-concept-v5.png",
+      "role": "Image2 以原先的无字 chibi 纯纯概念层为续作参考生成的无字概念层；保留大头、手绘线稿、双马尾、粉色背心与三枚彩扣，并在原生 2048x1152 原图审看中确认人物从头到鞋、双手和双马尾均完整可见；表达“把产品线分开看”，不是机器人、官网界面、实际使用效果或公司背书。",
+      "model": "Image2",
+      "nativeDimensions": "2048x1152",
+      "characterReference": {
+        "file": "小红书运营/品牌资产/纯纯角色参考.png",
+        "sha256": "4e9fa6456595962957ed98cdab3b294c3243c98c58bb8d9822b40a36173c3b0b"
+      },
+      "sourceArtifact": "https://pre-signed-firefly-prod.s3-accelerate.amazonaws.com/images/8be03a52-c7bf-4896-8344-1ca9f68a3f63"
+    }
+  ],
+  "evidenceBoundary": "封面右侧的纯纯插画只解释“把产品线分开看”。左侧的官网产品画面只证明公开采集时的产品呈现；封面不证明宇树的 IPO 阶段、估值、销量、通用自主能力、长期稳定性或实际部署结果。",
+  "output": {
+    "file": "assets/cover-video-1920x1080.png",
+    "width": 1920,
+    "height": 1080
+  },
+  "qa": {
+    "sha256": "d3da3545b4c4c348e18f11a406e4d1b1a8111b88160cacba2b70ffea044a901f",
+    "status": "pending_human_review"
+  },
+  "platformVariants": {}
+}

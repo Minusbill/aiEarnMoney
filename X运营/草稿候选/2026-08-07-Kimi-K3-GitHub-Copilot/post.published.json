@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085607224374898705",
+  "body_text": "Kimi K3 开始进入 GitHub Copilot。\n\nKimi 官方转发 GitHub 公告称，这款开放权重模型已正式开放使用，并开始在 GitHub Copilot 中逐步上线。\n\n对开发者来说，模型入口又往前走了一步：开放权重模型不只在模型平台里调用，也开始进入日常编码工具。具体覆盖范围和上线节奏，原帖没有展开。",
+  "verifiedAt": "2026-08-07T06:01:56.963Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v8r4_story_documentary_pilot",
+  "authoritativeText": "production-docs/pilot/narration-v8r4-voice-*.txt",
+  "timingAuthority": "production-docs/pilot/timeline-story-documentary-v8r4.json",
+  "policy": "只在临时旁白段显示本片白色字幕；2006、凯越、WorldSBK 与片尾原声资料不叠本片字幕。显示层最多两行，保持在事实照片下方安全带。",
+  "segments": [
+    {"startSec": 8.6, "endSec": 12.1, "displayLines": ["2006 年，十九岁的张雪想进车队"]},
+    {"startSec": 12.1, "endSec": 15.3, "displayLines": ["起点在湖南怀化的一间修车行", "白天修车，江边练车"]},
+    {"startSec": 15.3, "endSec": 18.5, "displayLines": ["他先把眼前每一台车弄明白"]},
+    {"startSec": 18.5, "endSec": 21.933, "displayLines": ["再去争取一次上场的机会"]},
+    {"startSec": 21.933, "endSec": 25.6, "displayLines": ["后来，他进职业车队", "做过特技车手，也当过机械师"]},
+    {"startSec": 25.6, "endSec": 29.5, "displayLines": ["去了浙江的摩托车工厂", "2013 年又到重庆造车"]},
+    {"startSec": 29.5, "endSec": 32.9, "displayLines": ["车队教他怎样比赛"]},
+    {"startSec": 32.9, "endSec": 36.133, "displayLines": ["车间教他怎样做一台", "能去比赛的车"]},
+    {"startSec": 36.133, "endSec": 40.3, "displayLines": ["2017 年，他和合伙人共同创立凯越机车"]},
+    {"startSec": 40.3, "endSec": 45.4, "displayLines": ["2023 年，凯越第一次参加达喀尔", "三辆赛车都抵达终点"]},
+    {"startSec": 45.4, "endSec": 51.6, "displayLines": ["车要跑下去", "团队也要跟上去"]},
+    {"startSec": 51.6, "endSec": 55.2, "displayLines": ["这段经历之后，他在重庆重新创业"]},
+    {"startSec": 55.2, "endSec": 60.0, "displayLines": ["2024 年 4 月，张雪机车成立", "品牌叫 ZXMOTO"]},
+    {"startSec": 60.0, "endSec": 63.5, "displayLines": ["820RR 是一台三缸运动型摩托车"]},
+    {"startSec": 63.5, "endSec": 69.6, "displayLines": ["年轻时他想进车队", "现在，他想把自己做的车送进车队"]},
+    {"startSec": 69.6, "endSec": 73.0, "displayLines": ["820RR 后来走到了葡萄牙"]},
+    {"startSec": 73.0, "endSec": 81.0, "displayLines": ["2026 年 3 月 28 日，瓦伦丁·德比斯驾驶它", "为 Evan Bros 赢下葡萄牙站 Race 1"]},
+    {"startSec": 81.0, "endSec": 86.0, "displayLines": ["第二天，德比斯、820RR 和 Evan Bros", "再赢 Race 2"]},
+    {"startSec": 86.0, "endSec": 92.5, "displayLines": ["中国摩博会赛后把第一场称为", "中国摩托车厂商在 WorldSSP 的首胜"]},
+    {"startSec": 92.5, "endSec": 97.0, "displayLines": ["德比斯把车骑过终点", "Evan Bros 把车带到赛场"]},
+    {"startSec": 97.0, "endSec": 105.433, "displayLines": ["二十年前那个想进车队的年轻人", "终于把自己做的车送到了最向往的位置"]}
+  ]
+}

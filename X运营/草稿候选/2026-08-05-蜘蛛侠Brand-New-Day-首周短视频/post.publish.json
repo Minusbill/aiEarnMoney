@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T01:06:13+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-蜘蛛侠Brand-New-Day-首周短视频/post.md",
+    "sha256": "4f1a8b2b1aa1e384f02e3a0068fd1cde73fefb4c9efb46de7191c03a06dd9ef0"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Spider-Man: Brand New Day 口碑推荐：纯纯AI X帖",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "6e0bde947ec3c5cebc8bdbb1392b83a38bbacc06033845c1f817f08916a5be0d",
+    "body_start_sentinel": "新《蜘蛛侠》可以放进周末片单。",
+    "body_end_sentinel": "不保证每个人都爱，但大银幕动作片想少踩雷，这部值得优先选。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.060Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

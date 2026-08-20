@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T15:05:12+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号草稿-2026-08-04/公众号文章.md",
+    "sha256": "f7822f22de3a6bca45ddb85ff159d62936e3de95de716d669f34157659e789bb"
+  },
+  "content": {
+    "kind": "report",
+    "title": "方桃子报价 25.8 万：AI 虚拟角色开始卖什么了？",
+    "summary": "报价单会制造冲击，公开合作、实际投放、复投和权利边界才会决定 AI 虚拟角色能不能成为长期生意。",
+    "body_heading": "公众号正文",
+    "body_sha256": "cbb8bb5ca38ae07228608e835a1107f3617d44b76041e3f0480ec78300b33444",
+    "body_start_sentinel": "一张 AI 虚拟角色的广告报价单，今天把不少人看愣了。",
+    "body_end_sentinel": "信息截止：2026 年 8 月 4 日 13:10（北京时间）。文中报价、粉丝和播放等数字来自 X 公开帖及媒体报道；尚未取得广告主、运营方或可核对的实际订单材料。本文不构成商业合作、投资或法律建议。",
+    "sections": [
+      "先把已知和未知分开",
+      "生成视频越来越便宜，为什么角色反而可能更贵",
+      "X 上其实有三种相反的判断",
+      "别盯着 25.8 万，盯这四个后续信号",
+      "对品牌和创作者，动作并不一样"
+    ],
+    "expected_image_count": 4,
+    "images": [
+      {
+        "index": 1,
+        "alt": "抖音公开页面截图：菲菲飞发布《被裁掉的女孩》第一季全集信息",
+        "source": "images/04-feifeifei-public-post.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号草稿-2026-08-04/images/04-feifeifei-public-post.png",
+        "exists": true,
+        "sha256": "be41c41e3b541e4a88bed0d9d4a2a48d59599a9993f5ba8af221f00e4cd235d7"
+      },
+      {
+        "index": 2,
+        "alt": "公开传播的达人服务报价截图：1至20秒16.8万元，21至60秒20.8万元，60秒以上25.8万元",
+        "source": "images/05-public-price-sheet.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号草稿-2026-08-04/images/05-public-price-sheet.png",
+        "exists": true,
+        "sha256": "49075d75c6630a68d8a686f879e2785fa6f80d9e36648ef4e67b2cb7ff300f0a"
+      },
+      {
+        "index": 3,
+        "alt": "AI 虚拟角色的价值链：生成内容、角色连续性、观众记忆、合作与复投",
+        "source": "images/01-value-chain.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号草稿-2026-08-04/images/01-value-chain.png",
+        "exists": true,
+        "sha256": "4916b3df82ef652510967c7e7347f1f1636d6d87d8644781dcc9f0208270a91f"
+      },
+      {
+        "index": 4,
+        "alt": "判断 AI 虚拟角色商业化的四个信号：公开合作、真实投放、复投和权利边界",
+        "source": "images/02-checklist.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号草稿-2026-08-04/images/02-checklist.png",
+        "exists": true,
+        "sha256": "4ebd1e59fef078e239c4578a16632e062170568149336a18bcf5fd6ce07ee9ee"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

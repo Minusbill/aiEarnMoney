@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "renderer": "remotion:UnitreeOverseasRoutesPilotV1",
+  "timingAuthority": "production-docs/timeline.json",
+  "sourceBeat": {
+    "id": "beat-10-overseas-routes",
+    "startSec": 247.175,
+    "endSec": 271.415
+  },
+  "durationSec": 24.24,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "narration": {
+    "file": "audio/narration.mp3",
+    "sha256": "18b3da2988648e44a050b422758739a041ec9650684c2c2833df5714ca0f7461",
+    "selection": "247.175s-271.415s",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "performance": "voice-audition-v4 B"
+  },
+  "captionContract": {
+    "authoritativeFile": "production-docs/narration.txt",
+    "timingFile": "production-docs/captions.json",
+    "asrRole": "timing_only",
+    "displayRule": "逐字继承审核稿；仅显示层移除每条末尾标点。"
+  },
+  "candidateDelivery": {
+    "status": "machine_pass_pending_human_review",
+    "file": "final/pilot-overseas/rebuild-v3/unitree-overseas-routes-pilot-v3-candidate.mp4",
+    "sha256": "e12dc98966afec49599a1fb0761a9f9c5243f96d3f882ac3149a8861a70951c2",
+    "durationSec": 24.233333,
+    "visualSource": "motion-runtime/out/unitree-overseas-routes-pilot-v3-visual.mp4",
+    "visualSourceSha256": "4aed6b9ef6639e92d3170b056e1cd972e723cd740f0ee82b45b7acb42f4143fe",
+    "referenceAudio": "final/pilot-overseas/rebuild-v3/narration-overseas-247.175-271.415.wav",
+    "referenceAudioSha256": "55308b6045987028145195a00bd305fb44cf991838074c15194929f962e925cd",
+    "qa": "final/pilot-overseas/rebuild-v3/unitree-overseas-routes-pilot-v3-candidate-qa.json",
+    "qaSha256": "04313a328a11caf1c225234a71f696e0b4d2d693c35ae96bbf573ed37cfffcc7",
+    "motionReview": "final/pilot-overseas/rebuild-v3/motion-review-candidate/motion-review.json",
+    "motionReviewSha256": "be6ff3e0796218c232f59c2067ea6c1af044c52d23a8ed9fae15a1c4228dfb22"
+  },
+  "beats": [
+    { "id": "overseas-01-overview", "startSec": 0, "endSec": 7.333333, "purpose": "用三家官方真实对象建立海外公开产品路线，不提前给出经营判断。" },
+    { "id": "overseas-02-atlas", "startSec": 7.333333, "endSec": 11.4, "purpose": "按旁白落到 Atlas 的运动、操作与工业任务路线。" },
+    { "id": "overseas-03-optimus", "startSec": 11.4, "endSec": 14.9, "purpose": "按旁白落到 Optimus 的人工智能与制造体系语境。" },
+    { "id": "overseas-04-figure", "startSec": 14.9, "endSec": 18.3, "purpose": "用 Figure 03 官方产品图建立人形机器人与企业任务路线。" },
+    { "id": "overseas-05-route-axis", "startSec": 18.3, "endSec": 24.24, "purpose": "任务轴逐项建立，再锁定不可直接并列的机器人业务财务边界。" }
+  ]
+}

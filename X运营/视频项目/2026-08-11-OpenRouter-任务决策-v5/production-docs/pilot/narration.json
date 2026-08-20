@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration.txt",
+  "audioFile": "audio/pilot-narration.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 48000,
+  "performance": {
+    "contextTexts": [
+      "自然、专业的成年女性科技讲解者，像在向朋友解释。开场问题轻微好奇并自然上扬；“不只是”与“备用路线”做轻重对比；说到“一个入口”时放慢半拍后自然收束。句群之间留自然气口。不要播音腔、不要拖字、不要逐句重启，也不要赶语速。"
+    ],
+    "sectionId": "openrouter-v5-pilot-continuity-c"
+  },
+  "continuity": {
+    "selectedVoiceEvidence": "2026-08-11-OpenRouter-统一入口-v6/audio/tts-review.json",
+    "userSelection": "C / 邻家女孩 2.0",
+    "paceBaseline": "2026-08-11-OpenRouter-统一入口-v6/production-docs/pilot/performance-f-part-b.json (speedRatio -5)",
+    "reason": "恢复已选女声与自然语速；旧的温柔淑女 2.0、-12 配置不是本片已选配置。"
+  },
+  "measured": {
+    "durationSec": 15.5,
+    "sha256": "35f1c0ba58287f91ee58b1fd12588148ce030a418c0cf2a52c776ec03e2f29c3",
+    "codec": "mp3",
+    "sampleRate": 48000,
+    "channels": 1
+  },
+  "beats": [
+    { "id": "pilot-01-cover", "startSec": 0, "endSec": 3.588 },
+    { "id": "pilot-02-model-choice", "startSec": 3.588, "endSec": 6.542 },
+    { "id": "pilot-03-relationships", "startSec": 6.542, "endSec": 11.33 },
+    { "id": "pilot-04-unified-entry", "startSec": 11.33, "endSec": 15.5 }
+  ],
+  "generatedAt": "2026-08-12T02:33:12+08:00",
+  "ttsChars": 85,
+  "mix": {
+    "source": "火山单轨生成后本地响度与结尾静音处理",
+    "integratedLufs": -16.3,
+    "truePeakDbfs": -1.4,
+    "endingPadSec": 0.5,
+    "note": "混音不改变 linjianvhai2 或 speedRatio -5；仍需人工试听判断真人感。"
+  }
+}

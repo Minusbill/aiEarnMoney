@@ -1,0 +1,27 @@
+{
+  "name": "chunchunai-motion-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture": "node capture-public-ui.mjs",
+    "render": "remotion render src/index.ts OpenRouterPilot out/openrouter-pilot-visual.mp4",
+    "render:caption-pilot": "remotion render src/index.ts CaptionedPilot out/openrouter-pilot-c-captions.mp4",
+    "still": "remotion still src/index.ts OpenRouterPilot"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.7.0",
+    "@remotion/cli": "4.0.484",
+    "@remotion/three": "4.0.484",
+    "playwright": "1.62.1",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.484",
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "@types/three": "^0.185.0",
+    "typescript": "6.0.3"
+  }
+}

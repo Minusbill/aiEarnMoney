@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.1",
+  "title": "宇树科技深度介绍 v2.4 - 春晚标签到官网实拍产品代表段",
+  "audioFile": "audio/pilot-narration-v2.4-xiaohe-timeline.wav",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "renderer": "remotion:UnitreeDeepDivePilot",
+  "timingStatus": "measured_v24_take_plus_asr_sentence_groups_and_authoritative_split_pending_human_review",
+  "timingSource": {
+    "text": "production-docs/pilot/narration.txt",
+    "audioManifest": "production-docs/pilot/narration-v2.4.json",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "rawAudioFile": "audio/pilot-narration-v2.4-xiaohe.mp3",
+    "rawAudioSha256": "0d222869aa6b74451886d8250803f7cd49b1de34076b1c1ad72c037ae82bb6c0",
+    "masterAudioFile": "audio/pilot-narration-v2.4-xiaohe-master.wav",
+    "masterAudioSha256": "41d0a6db8ee2d81ccbc08076f1e99043b6288fa61bf99056869d8665c721711c",
+    "audioSha256": "a121ad09c61f33dd14ac05b4740f2f7423c852975c2aaa88657dc5fd4f1104fa",
+    "spokenDurationSec": 24.048,
+    "openingSilenceSec": 2,
+    "durationSec": 26.048,
+    "alignmentArtifact": "production-docs/alignment/pilot-v24-caption-alignment.json",
+    "boundary": "v2.4 原轨仅做 +3.7 dB 固定线性增益，未变速、未改音高、未编辑停顿或加限幅；前置 2.000 秒单声道 PCM 静音。Whisper small 只提供句群时间戳；合并句群内的权威句界按审核稿和语义切分，字幕文字始终以审核后的旁白为准。"
+  },
+  "beats": [
+    {
+      "id": "pilot-01-cover-to-h1-establish",
+      "startSec": 0,
+      "endSec": 2,
+      "caption": "",
+      "sourceStatus": "第一帧使用本项目纯纯、Unitree G1 与 Go2 的 16:9 专用封面；在旁白前以不透明幕帘揭示 Unitree H1 春晚官方回顾图。概念主持人与真实产品素材分层。",
+      "visual": { "kind": "composite", "src": "assets/cover-video-1920x1080.png", "fit": "cover" }
+    },
+    {
+      "id": "pilot-02-spring-gala-reach",
+      "startSec": 2,
+      "endSec": 5.9,
+      "caption": "2025 年春晚，把宇树推到了全国观众面前。",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "宇树招股意向书披露，2025 年初春晚演出使公司在全国范围内的品牌知名度与关注度持续提升；H1 官方回顾图只证明该公开表演对象。",
+      "visual": { "kind": "image", "src": "assets/official-h1-spring-gala.jpg", "fit": "cover" }
+    },
+    {
+      "id": "pilot-03-question-the-label",
+      "startSec": 5.9,
+      "endSec": 7.9,
+      "caption": "可它真的只会跳秧歌吗？",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "“只会跳秧歌”是本片以问句提出的编辑观察，不是公众调查结论；H1 春晚回顾图仍是唯一事实对象。",
+      "visual": { "kind": "image", "src": "assets/official-h1-spring-gala.jpg", "fit": "cover" }
+    },
+    {
+      "id": "pilot-04-dance-dominates",
+      "startSec": 7.9,
+      "endSec": 11.2,
+      "caption": "那一夜，机器人跳舞成了最醒目的画面。",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "画面中的 H1 来自 Unitree 官方春晚回顾；“醒目”描述画面叙事焦点，不代表受众比例或调查结果。",
+      "visual": { "kind": "image", "src": "assets/official-h1-spring-gala.jpg", "fit": "cover" }
+    },
+    {
+      "id": "pilot-05-label-too-bright",
+      "startSec": 11.2,
+      "endSec": 12.95,
+      "caption": "跳舞这个标签太亮。",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "“标签太亮”是明确标注的纯纯AI编辑隐喻，不是公司披露或公众调查事实。",
+      "visual": { "kind": "editorial_overlay", "src": "assets/official-h1-spring-gala.jpg", "fit": "cover" }
+    },
+    {
+      "id": "pilot-06-company-obscured",
+      "startSec": 12.95,
+      "endSec": 15.4,
+      "caption": "公司本身反而更容易看不清。",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "“更容易看不清”是本片的编辑观察；画面以同一 H1 官方回顾图和可见的编辑标签表现，不替代经营或产品证据。",
+      "visual": { "kind": "editorial_overlay", "src": "assets/official-h1-spring-gala.jpg", "fit": "cover" }
+    },
+    {
+      "id": "pilot-07-pause-the-label",
+      "startSec": 15.4,
+      "endSec": 17.04,
+      "caption": "今天先按下暂停。",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "暂停键与标签收束均为纯纯AI编辑动作；H1 被收束为明确标注的春晚表演节点。",
+      "visual": { "kind": "editorial_overlay", "src": "assets/official-h1-spring-gala.jpg", "fit": "contain" }
+    },
+    {
+      "id": "pilot-08-expand-the-company",
+      "startSec": 17.04,
+      "endSec": 19.3,
+      "caption": "宇树究竟是一家什么公司？",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "H1 春晚节点与产品对象明确分开；B2、G1、IM6014 均使用 Unitree 官网直接对应的真实产品图。关系线属于编辑解释层，不替代产品本体。",
+      "visual": {
+        "kind": "composite_real_products",
+        "sources": [
+          "assets/official-h1-spring-gala.jpg",
+          "assets/official-b2-industry.jpg",
+          "assets/official-g1-cover.png",
+          "assets/official-im6014-joint-motor.png"
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "pilot-09-real-product-entry",
+      "startSec": 19.3,
+      "endSec": 22.4,
+      "caption": "答案先从两种真实产品形态开始看。",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "G1 连续室内动作来自 Unitree G1 产品页官网公开视频；画面只建立真实产品形态，不外推性能、客户任务或公司背书。",
+      "visual": { "kind": "official_video", "src": "motion-runtime/public/unitree-deep-dive-pilot/official-video/g1-learning.mp4", "fit": "cover" }
+    },
+    {
+      "id": "pilot-10-g1-go2-official-motion",
+      "startSec": 22.4,
+      "endSec": 26.048,
+      "caption": "G1 人形机器人，和 Go2 四足机器人。",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "G1 来自对应官网公开视频；Go2 使用同一官网原片第 7–65 帧的单一连续镜头，并复制同一安全末帧形成稳定停留。环形揭示和标签是纯纯AI编辑层，不把不同型号伪装成同一连续现场。",
+      "visual": { "kind": "official_video_pair", "sources": ["motion-runtime/public/unitree-deep-dive-pilot/official-video/g1-learning.mp4", "motion-runtime/public/unitree-deep-dive-pilot/official-video/go2-shot-a-safe-hold.mp4"], "fit": "cover" }
+    }
+  ]
+}

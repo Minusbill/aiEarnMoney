@@ -1,0 +1,21 @@
+{
+  "platform": "x",
+  "content_kind": "quote-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T04:41:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084379236807344543",
+  "quoted_post_url": "https://x.com/OpenAI/status/2084352161404920316",
+  "official_source_url": "https://openai.com/index/ten-advances-in-mathematics/",
+  "attached_media_count": 0,
+  "quoted_official_media_preserved": true,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_body_start": "OpenAI 这次没只晒分数。",
+    "quoted_card_author": "@OpenAI",
+    "quoted_video_duration_seconds": 23,
+    "visible_self_uploaded_media_count": 0
+  }
+}

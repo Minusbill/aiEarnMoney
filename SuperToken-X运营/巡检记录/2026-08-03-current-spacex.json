@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T16:32:16.594Z",
+  "handle": "SpaceX",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 15,
+      "returned": 21,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2080331023301161231",
+          "url": "https://x.com/SpaceX/status/2080331023301161231",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Watch Starship's thirteenth flight test https://t.co/qkYYJiX24h",
+          "createdAt": "2026-07-23T16:35:41.000Z",
+          "ageDays": 10,
+          "metrics": {
+            "replies": 2673,
+            "retweets": 5247,
+            "likes": 33250,
+            "views": 18221280
+          },
+          "media": []
+        },
+        {
+          "id": "2083630128236753383",
+          "url": "https://x.com/SpaceX/status/2083630128236753383",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "RT @NASAAdmin: It was great to be back at @SpaceX to join Ryne Barry for a conversation with employees and interns about Artemis, Starship,…",
+          "createdAt": "2026-08-01T19:05:09.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 0,
+            "retweets": 267,
+            "likes": 0,
+            "views": 99851
+          },
+          "media": []
+        },
+        {
+          "id": "2083414597738897621",
+          "url": "https://x.com/SpaceX/status/2083414597738897621",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Falcon 9 launches 24 @Starlink satellites from California https://t.co/KW48TWhBuS",
+          "createdAt": "2026-08-01T04:48:42.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 442,
+            "retweets": 1207,
+            "likes": 10635,
+            "views": 1404942
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOnGYLLXgAAY3KT.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOnGcDUWIAAbBOP.jpg"
+            },
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083414487923601408/vid/avc1/1920x1080/l4lg5ndVUTJ6reuI.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083405268361113600",
+          "url": "https://x.com/SpaceX/status/2083405268361113600",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Deployment of 24 @Starlink satellites confirmed",
+          "createdAt": "2026-08-01T04:11:38.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 234,
+            "retweets": 402,
+            "likes": 7456,
+            "views": 1413780
+          },
+          "media": []
+        },
+        {
+          "id": "2083386927521153342",
+          "url": "https://x.com/SpaceX/status/2083386927521153342",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Watch Falcon 9 launch 24 @Starlink satellites to orbit from California https://t.co/aP5Pq70RNd",
+          "createdAt": "2026-08-01T02:58:45.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 502,
+            "retweets": 828,
+            "likes": 4811,
+            "views": 1021800
+          },
+          "media": []
+        },
+        {
+          "id": "2083335902705934423",
+          "url": "https://x.com/SpaceX/status/2083335902705934423",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Starship in space set to Moonlight Sonata https://t.co/bgjkzwXD9z",
+          "createdAt": "2026-07-31T23:36:00.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 402,
+            "retweets": 1586,
+            "likes": 12694,
+            "views": 3477918
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083335686774788096/vid/avc1/3840x2160/DWyiOISNTzqX0PGI.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083296921230164378",
+          "url": "https://x.com/SpaceX/status/2083296921230164378",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "View of Starship in space from a Starlink V3 satellite on Flight 13.\n\nThis composite is made of imagery from four separate cameras on a single satellite. Six of the satellites were equipped with cameras to scan Starship’s heat shield and transmit imagery down to operators to continue testing methods of analyzing Starship’s heat shield readiness for return to launch site on future missions",
+          "createdAt": "2026-07-31T21:01:06.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 731,
+            "retweets": 3328,
+            "likes": 23454,
+            "views": 4338957
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083296564378816514/vid/avc1/3840x2160/5CDBV_5zSlNi65Q0.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082958972093669752",
+          "url": "https://x.com/SpaceX/status/2082958972093669752",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Ahead of our first earnings webcast, investors can submit questions using a new tool built with @grok → https://t.co/Ey5cQCAuTH",
+          "createdAt": "2026-07-30T22:38:13.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 314,
+            "retweets": 924,
+            "likes": 6290,
+            "views": 1306376
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2079297917668700496",
+            "url": "https://x.com/SpaceX/status/2079297917668700496",
+            "handle": "SpaceX",
+            "authorName": "SpaceX",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_normal.jpg",
+            "verified": true,
+            "text": "We will post our Q2 2026 financial and operational results on August 4, 2026. We will host a live audio-only webcast at 3:30 p.m. CT the same day → https://t.co/6VXtOOai3L https://t.co/ER84j615qc",
+            "createdAt": "2026-07-20T20:10:29.000Z",
+            "ageDays": 13,
+            "metrics": {
+              "replies": 326,
+              "retweets": 1121,
+              "likes": 8592,
+              "views": 2021663
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HNsmW0VbMAANL2Q.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2082916232865415192",
+          "url": "https://x.com/SpaceX/status/2082916232865415192",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "RT @NASAKennedy: In a month, NASA’s Nancy Grace Roman Space Telescope is set to embark on a journey to discover the unknowns of our univers…",
+          "createdAt": "2026-07-30T19:48:23.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 316,
+            "likes": 0,
+            "views": 99378
+          },
+          "media": []
+        },
+        {
+          "id": "2082893160779235577",
+          "url": "https://x.com/SpaceX/status/2082893160779235577",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "RT @Starlink: The first Starlink V3 satellites in space successfully deployed their solar arrays, fired their thrusters, established connec…",
+          "createdAt": "2026-07-30T18:16:42.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 2036,
+            "likes": 0,
+            "views": 95495
+          },
+          "media": []
+        },
+        {
+          "id": "2082771710818869482",
+          "url": "https://x.com/SpaceX/status/2082771710818869482",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Falcon 9 launches NROL-95 to orbit from pad 40 in Florida https://t.co/ToFvNYwHFj",
+          "createdAt": "2026-07-30T10:14:06.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 464,
+            "retweets": 1361,
+            "likes": 10623,
+            "views": 1696687
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOd86dXWQAAqxOQ.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOd87xRXUAAeofE.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOd88ImXQAACsdD.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082727931244417170",
+          "url": "https://x.com/SpaceX/status/2082727931244417170",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Falcon 9’s first stage lands on LZ-2 https://t.co/cRIUA40Phq",
+          "createdAt": "2026-07-30T07:20:08.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 310,
+            "retweets": 853,
+            "likes": 8165,
+            "views": 1773109
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082727730601242624/vid/avc1/3840x2160/M7uJGim2aUouUWqw.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082725724654555575",
+          "url": "https://x.com/SpaceX/status/2082725724654555575",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Liftoff! https://t.co/AeVtcwuDV7",
+          "createdAt": "2026-07-30T07:11:22.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 294,
+            "retweets": 904,
+            "likes": 9318,
+            "views": 1427896
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082725647265239040/vid/avc1/3840x2160/C1ewZDBxKYx9LU26.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082722674732626193",
+          "url": "https://x.com/SpaceX/status/2082722674732626193",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Watch Falcon 9 launch the @NRO_gov and @USSF_SSC’s NROL-95 mission from pad 40 in Florida  https://t.co/SHLMM2Oat4",
+          "createdAt": "2026-07-30T06:59:15.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 406,
+            "retweets": 781,
+            "likes": 4462,
+            "views": 930260
+          },
+          "media": []
+        },
+        {
+          "id": "2082715974642335953",
+          "url": "https://x.com/SpaceX/status/2082715974642335953",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "All systems are looking good, and weather is 70% favorable for liftoff. Propellant load is about to begin for today's launch of NROL-95 from Florida → https://t.co/7zieEW8VqZ https://t.co/TcTERoQOxU",
+          "createdAt": "2026-07-30T06:32:38.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 260,
+            "retweets": 618,
+            "likes": 5346,
+            "views": 922704
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOdHoJvXQAAuAoH.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082718948869431710",
+          "url": "https://x.com/SpaceX/status/2082718948869431710",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "About eight minutes after liftoff, Falcon 9’s first stage will return to Landing Zone 2 at Cape Canaveral Space Force Station, announcing its arrival with a sonic boom",
+          "createdAt": "2026-07-30T06:44:27.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 31,
+            "retweets": 65,
+            "likes": 993,
+            "views": 138762
+          },
+          "media": []
+        },
+        {
+          "id": "2082622310075302209",
+          "url": "https://x.com/SpaceX/status/2082622310075302209",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Falcon 9 to launch 18 more missions for the @USSpaceForce by September 2027 from pad 4E at Vandenberg Space Force Base",
+          "createdAt": "2026-07-30T00:20:26.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 174,
+            "retweets": 466,
+            "likes": 3688,
+            "views": 1174111
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2082580192359268642",
+            "url": "https://x.com/USSF_SSC/status/2082580192359268642",
+            "handle": "USSF_SSC",
+            "authorName": "Space Systems Command",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1426245153698631680/Hk-5Jd4L_normal.jpg",
+            "verified": false,
+            "text": "#SpaceForce and the National Security Space Launch Program support launches for sensing and targeting capabilities through additional task orders using an unprecedented Phase 3 Lane 1 acquisition timeline. https://t.co/m9ta6fqFDC https://t.co/4BYZHU6xGJ",
+            "createdAt": "2026-07-29T21:33:04.000Z",
+            "ageDays": 4,
+            "metrics": {
+              "replies": 24,
+              "retweets": 58,
+              "likes": 372,
+              "views": 1159755
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HObPpYZXsAAOorP.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2082186658162626898",
+          "url": "https://x.com/SpaceX/status/2082186658162626898",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Landing burn and splashdown of Starship on Flight 13 https://t.co/I1BWnGKpPo",
+          "createdAt": "2026-07-28T19:29:19.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 994,
+            "retweets": 4577,
+            "likes": 31364,
+            "views": 6485327
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOVpVmlWAAADPDg.jpg"
+            },
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082186248727281665/vid/avc1/3840x2160/S5jEyr7yPQflMeB5.mp4"
+            },
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082186268385923072/vid/avc1/3840x2160/AgPyGtPffPTHzV5u.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082186802912207064",
+          "url": "https://x.com/SpaceX/status/2082186802912207064",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "The Starship Recovery team has continued gathering imagery of the vehicle, which is still afloat in the Indian Ocean https://t.co/ozCJYtxXGU",
+          "createdAt": "2026-07-28T19:29:53.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 995,
+            "retweets": 7383,
+            "likes": 21314,
+            "views": 8043003
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOVp0DUW4AArI4k.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOVp1R_W8AA8SCl.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082164942862516225",
+          "url": "https://x.com/SpaceX/status/2082164942862516225",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Falcon 9 is vertical at pad 40 in Florida ahead of Thursday’s launch of the @NRO_gov and @USSF_SSC's NROL-95 mission → https://t.co/7zieEW8VqZ https://t.co/HvnFnNw50H",
+          "createdAt": "2026-07-28T18:03:01.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 383,
+            "retweets": 805,
+            "likes": 6637,
+            "views": 1112364
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOVVuPkWYAA2Nk6.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOVVvShWkAA9HaQ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2081894924291654060",
+          "url": "https://x.com/SpaceX/status/2081894924291654060",
+          "handle": "SpaceX",
+          "authorName": "SpaceX",
+          "verified": true,
+          "text": "Starship in space on Flight 13 https://t.co/rAxl8BqHsK",
+          "createdAt": "2026-07-28T00:10:04.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 853,
+            "retweets": 3367,
+            "likes": 26491,
+            "views": 6928575
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HORgFJZXIAAg48O.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HORgGTxWAAEBoSV.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HORgHixXYAAa19F.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HORgIh-XoAA5zZZ.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

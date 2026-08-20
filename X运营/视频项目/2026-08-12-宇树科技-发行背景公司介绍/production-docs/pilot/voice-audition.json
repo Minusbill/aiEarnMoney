@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.1",
+  "purpose": "宇树发行背景代表段的同稿盲听；只选择工作声线，不覆盖全片正式旁白。",
+  "input": "production-docs/pilot/narration.txt",
+  "baseManifest": "production-docs/pilot/narration.json",
+  "speedRatio": -2,
+  "output": "audio/auditions/pilot/index.json",
+  "takes": [
+    {
+      "id": "unitree-pilot-xiaohe-directed",
+      "label": "E",
+      "voice": "xiaohe2",
+      "performance": {
+        "delivery": "自然、有好奇心、带一点讲故事节奏的成年女性科技讲解者。像纯纯AI把一份刚看到的机器人公司文件讲给朋友听。开场轻微上扬，转折清楚，结尾干净收住。不要播音腔、不要拖字、不要男声。",
+        "emphasisPhrases": ["它到底是一家什么公司", "不只做人形", "拆开看"],
+        "pausePolicy": "首句后留短气口，问句后约 0.35 秒；结尾不拖慢。"
+      }
+    },
+    {
+      "id": "unitree-pilot-linjianvhai-directed",
+      "label": "F",
+      "voice": "linjianvhai2",
+      "performance": {
+        "delivery": "自然、有好奇心、带一点讲故事节奏的成年女性科技讲解者。像纯纯AI把一份刚看到的机器人公司文件讲给朋友听。开场轻微上扬，转折清楚，结尾干净收住。不要播音腔、不要拖字、不要男声。",
+        "emphasisPhrases": ["它到底是一家什么公司", "不只做人形", "拆开看"],
+        "pausePolicy": "首句后留短气口，问句后约 0.35 秒；结尾不拖慢。"
+      }
+    },
+    {
+      "id": "unitree-pilot-nuanyang-directed",
+      "label": "G",
+      "voice": "nuanyangnv2",
+      "performance": {
+        "delivery": "自然、有好奇心、带一点讲故事节奏的成年女性科技讲解者。像纯纯AI把一份刚看到的机器人公司文件讲给朋友听。开场轻微上扬，转折清楚，结尾干净收住。不要播音腔、不要拖字、不要男声。",
+        "emphasisPhrases": ["它到底是一家什么公司", "不只做人形", "拆开看"],
+        "pausePolicy": "首句后留短气口，问句后约 0.35 秒；结尾不拖慢。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "public_url": "https://x.com/memegoai/status/2085135835100598289",
+  "published_at": "2026-08-05T22:48:17.695Z",
+  "body_text": "Google DeepMind 这次不是简单“换帅”。\n\nGoogle 官方确认：Demis Hassabis 转任 Google DeepMind 主席和 Alphabet 首席科学家；Koray Kavukcuoglu 接手日常运营，负责模型、前沿研究、Gemini 应用与开发者团队。\n\nJeff Dean 则宣布在 Google 工作 27 年后离开，并与 Sanjay Ghemawat、Oriol Vinyals、Quoc Le 创办 Discovery Loop。\n\n公开行情数据显示，Alphabet 股价当日收盘跌约 4%，盘中低点跌幅超过 5%；这只能说明时间上同日发生，不能单独证明跌幅由人事变动造成。真正值得看的是：Google 把 DeepMind 的日常执行与 AGI/科学战略拆成了两条线。\n\nGoogle 公告：https://t.co/pAFSMxjqGk\nJeff Dean 原帖：https://t.co/rKkfgsQjEQ\n行情：https://t.co/BKV6HBjCLi\n\n先看清组织图，再讨论市场给出的答案。",
+  "image_count": 0,
+  "visible_native_quote_source": "https://x.com/JeffDean/status/2085083442669318443",
+  "visible_native_quote_media_count": 2,
+  "visible_metrics": {
+    "views": 6,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "bookmarks": null,
+    "follows": null,
+    "captured_at": "2026-08-05T22:49:02Z",
+    "provider": "apidance-twitter-posts"
+  },
+  "verified_at": "2026-08-05T22:49:02Z"
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T17:24:45+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号贴图-2026-08-04/公众号文章.md",
+    "sha256": "3f1ca29e1d7f0529e98e5046a836bac04b07562b8427041d10542de1b87f40e5"
+  },
+  "content": {
+    "kind": "report",
+    "title": "AI虚拟角色报价25.8万，成交了吗？",
+    "summary": "：报价单会制造冲击，公开合作、实际投放、复投和权利边界才是后续要核验的信号。",
+    "body_heading": "公众号正文",
+    "body_sha256": "ac4b76df63d12c67e137f11943fe568eafd2427f05d5dbdf75317639d190e576",
+    "body_start_sentinel": "方桃子的三档短视频服务报价，今天被很多人刷到了：",
+    "body_end_sentinel": "信息截止：2026 年 8 月 4 日（北京时间）。本文不构成商业合作、投资或法律建议。",
+    "sections": [],
+    "expected_image_count": 5,
+    "images": [
+      {
+        "index": 1,
+        "alt": "方桃子用户授权原图",
+        "source": "images/01-peach-user-provided.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号贴图-2026-08-04/images/01-peach-user-provided.png",
+        "exists": true,
+        "sha256": "a039a55ff39bedcd24e2fe1f6f89c0347a0d924d0928798ec74be06ba3b6b629"
+      },
+      {
+        "index": 2,
+        "alt": "公开报价与成交边界",
+        "source": "images/02-public-price-signal.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号贴图-2026-08-04/images/02-public-price-signal.png",
+        "exists": true,
+        "sha256": "cdfeb452912dcfbe134882a6bfcaa40621d2e07402a1d664ad39d300dbd84f3e"
+      },
+      {
+        "index": 3,
+        "alt": "报价单不能证明什么",
+        "source": "images/03-news-signal.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号贴图-2026-08-04/images/03-news-signal.png",
+        "exists": true,
+        "sha256": "96069f989e0cb71b9ca54d28343160879dcda726e15a6103237c9e92bbd3a458"
+      },
+      {
+        "index": 4,
+        "alt": "虚拟角色的连续运营价值",
+        "source": "images/04-value-chain.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号贴图-2026-08-04/images/04-value-chain.png",
+        "exists": true,
+        "sha256": "4916b3df82ef652510967c7e7347f1f1636d6d87d8644781dcc9f0208270a91f"
+      },
+      {
+        "index": 5,
+        "alt": "四个后续观察信号",
+        "source": "images/05-checklist.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/AI虚拟角色方桃子-公众号贴图-2026-08-04/images/05-checklist.png",
+        "exists": true,
+        "sha256": "4ebd1e59fef078e239c4578a16632e062170568149336a18bcf5fd6ce07ee9ee"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "wechat",
+      "mode": "publish",
+      "account": "纯纯AI"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

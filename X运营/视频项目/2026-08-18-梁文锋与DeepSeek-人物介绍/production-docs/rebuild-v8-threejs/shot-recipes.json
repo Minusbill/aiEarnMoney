@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.3",
+  "status": "candidate",
+  "methodBoundary": "真实人物和 DeepSeek 标识只用已登记的公开素材；路径、年份、关系和比较均为编辑构建的 Three.js/二维解释图，不替代事实对象。没有新闻整页、论文整页、GitHub 截图或生成式人物。",
+  "shots": [
+    {
+      "id": "full-v2-opening",
+      "startSec": 0,
+      "endSec": 26.08,
+      "narrativeAction": "签收封面建立人物与对象；市场反应由自制三维事件场收束到人物问题。",
+      "renderer": "Three.js deterministic route field + HyperFrames DOM editorial layer",
+      "factualSubjects": [
+        "已签收的梁文锋与 DeepSeek 根封面"
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/cover-single-subject-v5-1920x1080.png",
+          "source": "production-docs/cover.json",
+          "role": "已签收的梁文锋与 DeepSeek 根封面",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        }
+      ],
+      "transition": "persistent Three.js research route remains visible while the outgoing editorial layer becomes unreadable before the next layer enters",
+      "captionSafety": "bottom 174px reserved exclusively for white narration captions"
+    },
+    {
+      "id": "full-v2-person",
+      "startSec": 26.08,
+      "endSec": 46.635,
+      "narrativeAction": "真实人物照片停稳；机器视觉网格在三维路线中变成数据流。",
+      "renderer": "Three.js deterministic route field + HyperFrames DOM editorial layer",
+      "factualSubjects": [
+        "梁文锋具名媒体公开讲话形象",
+        "DeepSeek 官网蓝色鲸鱼标识"
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "role": "梁文锋具名媒体公开讲话形象",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "source": "https://www.deepseek.com/",
+          "role": "DeepSeek 官网蓝色鲸鱼标识",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        }
+      ],
+      "transition": "persistent Three.js research route remains visible while the outgoing editorial layer becomes unreadable before the next layer enters",
+      "captionSafety": "bottom 174px reserved exclusively for white narration captions"
+    },
+    {
+      "id": "full-v2-highflyer",
+      "startSec": 46.635,
+      "endSec": 70.284,
+      "narrativeAction": "年份钉与资源总线由左至右积累，关系图替代官网历史截图。",
+      "renderer": "Three.js deterministic route field + HyperFrames DOM editorial layer",
+      "factualSubjects": [
+        "DeepSeek 官网蓝色鲸鱼标识"
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "role": "梁文锋具名媒体公开讲话形象",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "source": "https://www.deepseek.com/",
+          "role": "DeepSeek 官网蓝色鲸鱼标识",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        }
+      ],
+      "transition": "persistent Three.js research route remains visible while the outgoing editorial layer becomes unreadable before the next layer enters",
+      "captionSafety": "bottom 174px reserved exclusively for white narration captions"
+    },
+    {
+      "id": "full-v2-branch",
+      "startSec": 70.284,
+      "endSec": 95.923,
+      "narrativeAction": "量化主线继续，金色决定节点将一部分资源引到独立蓝色研究支线。",
+      "renderer": "Three.js deterministic route field + HyperFrames DOM editorial layer",
+      "factualSubjects": [
+        "梁文锋具名媒体公开讲话形象",
+        "DeepSeek 官网蓝色鲸鱼标识"
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "role": "梁文锋具名媒体公开讲话形象",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "source": "https://www.deepseek.com/",
+          "role": "DeepSeek 官网蓝色鲸鱼标识",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        }
+      ],
+      "transition": "persistent Three.js research route remains visible while the outgoing editorial layer becomes unreadable before the next layer enters",
+      "captionSafety": "bottom 174px reserved exclusively for white narration captions"
+    },
+    {
+      "id": "full-v2-team",
+      "startSec": 95.923,
+      "endSec": 128.413,
+      "narrativeAction": "研究节点聚集成团队网络，再打开论文、代码与权重三个出口。",
+      "renderer": "Three.js deterministic route field + HyperFrames DOM editorial layer",
+      "factualSubjects": [
+        "DeepSeek 官网蓝色鲸鱼标识"
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "role": "梁文锋具名媒体公开讲话形象",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "source": "https://www.deepseek.com/",
+          "role": "DeepSeek 官网蓝色鲸鱼标识",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        }
+      ],
+      "transition": "persistent Three.js research route remains visible while the outgoing editorial layer becomes unreadable before the next layer enters",
+      "captionSafety": "bottom 174px reserved exclusively for white narration captions"
+    },
+    {
+      "id": "full-v2-models",
+      "startSec": 128.413,
+      "endSec": 144.93,
+      "narrativeAction": "三个版本节点沿同一空间路线依次点亮，不用模型网页或参数截图。",
+      "renderer": "Three.js deterministic route field + HyperFrames DOM editorial layer",
+      "factualSubjects": [
+        "DeepSeek 官网蓝色鲸鱼标识"
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "role": "梁文锋具名媒体公开讲话形象",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "source": "https://www.deepseek.com/",
+          "role": "DeepSeek 官网蓝色鲸鱼标识",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        }
+      ],
+      "transition": "persistent Three.js research route remains visible while the outgoing editorial layer becomes unreadable before the next layer enters",
+      "captionSafety": "bottom 174px reserved exclusively for white narration captions"
+    },
+    {
+      "id": "full-v2-impact",
+      "startSec": 144.93,
+      "endSec": 187.008,
+      "narrativeAction": "Nature、Artificial Analysis 与 Vals AI 三项成果按旁白逐项聚焦，落定为路线钉；资本状态只作为较弱的外部反馈，最后退回论文、代码和持续向右的路线。",
+      "renderer": "Three.js deterministic route field + HyperFrames DOM editorial layer",
+      "factualSubjects": [
+        "梁文锋具名媒体公开讲话形象",
+        "DeepSeek 官网蓝色鲸鱼标识"
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "role": "梁文锋具名媒体公开讲话形象",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "source": "https://www.deepseek.com/",
+          "role": "DeepSeek 官网蓝色鲸鱼标识",
+          "evidenceRole": "factual_subject_or_signed_cover"
+        }
+      ],
+      "transition": "persistent Three.js research route remains visible while the outgoing editorial layer becomes unreadable before the next layer enters",
+      "captionSafety": "bottom 174px reserved exclusively for white narration captions"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "OpenRouter 代表段女声盲听，不替换正式单轨",
+  "input": "production-docs/pilot/narration-v7.txt",
+  "baseManifest": "production-docs/pilot/narration.json",
+  "speedRatio": -12,
+  "output": "audio/auditions/index.json",
+  "takes": [
+    {
+      "id": "a",
+      "voice": "kailangjiejie2",
+      "label": "A"
+    },
+    {
+      "id": "b",
+      "voice": "sophie2",
+      "label": "B"
+    },
+    {
+      "id": "c",
+      "voice": "vivi2",
+      "label": "C"
+    }
+  ]
+}

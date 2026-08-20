@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.1",
+  "purpose": "同稿盲听选择已授权成年女声；仅用于选声，不替换正式旁白。",
+  "input": "production-docs/narration.txt",
+  "baseManifest": "production-docs/narration.json",
+  "speedRatio": -3,
+  "output": "audio/auditions/index.json",
+  "takes": [
+    {
+      "id": "female-a",
+      "label": "A",
+      "voice": "",
+      "performance": {
+        "delivery": "自然、专业的成年女性科技讲解者，像在向朋友解释。问句轻微上扬，转折轻微强调，句群之间自然换气。",
+        "emphasisPhrases": [],
+        "pausePolicy": "结论后可留 0.3–0.6 秒；不得拖字或吞字。"
+      }
+    },
+    {
+      "id": "female-b",
+      "label": "B",
+      "voice": "",
+      "performance": {
+        "delivery": "自然、专业的成年女性科技讲解者，像在向朋友解释。问句轻微上扬，转折轻微强调，句群之间自然换气。",
+        "emphasisPhrases": [],
+        "pausePolicy": "结论后可留 0.3–0.6 秒；不得拖字或吞字。"
+      }
+    }
+  ]
+}

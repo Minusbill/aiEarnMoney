@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T09:45:08.790Z",
+  "handle": "AlphaguyTrading",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "SearchTimeline",
+      "query": "from:AlphaguyTrading -is:retweet",
+      "requested": 20,
+      "returned": 8,
+      "cursorAvailable": false,
+      "posts": [
+        {
+          "id": "2084192608965062912",
+          "url": "https://x.com/AlphaguyTrading/status/2084192608965062912",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "这个对天才少年Leopold 爆仓的复盘，我觉得说到点子上了。\n\nLeopold 爆掉，不只是因为开了 4 倍杠杆。他多头重仓闪迪、铠侠、AI 基建这些高 Beta 股票，空头却放在 SaaS 和 IT 咨询上。\n\n7 月市场反转，闪存、Neocloud、AI 基建公司一起暴跌；另一边，IT咨询公司Infosys 一个月涨了 20%，SaaS 也在猛拉。这时候已经不是正常的半导体回调了，明显是有人被seqeeze。\n\nLeopold 以为自己做的是多空对冲，结果两边还是同一笔交易：\n\nAI 基建涨，他两边都赚钱；资金一旦从 AI 基建撤出来、回流IT咨询, 软件股，他就是多头暴跌、空头暴涨，两边一起亏。他把同一笔交易，在多头和空头两边各加了一次杠杆。对冲了个寂寞 🤣\n\n空头先被逼仓，只能卖多头补保证金；多头越卖越跌，SaaS 空头又越涨越凶，最后彻底失控。 而且 13F 只披露了部分闪迪仓位。Leopold 很可能还通过 Swap 藏了更大的真实敞口，铠侠仓位也没有完整披露。\n \n更像是 Leopold 根本没搞清楚，自己真正持有的仓位是什么风险。",
+          "createdAt": "Mon Aug 03 08:20:15 +0000 2026",
+          "metrics": {
+            "replies": 4,
+            "retweets": 1,
+            "likes": 12,
+            "quotes": 0,
+            "views": 4226
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOyJ9EYbkAAHkHX.png"
+            }
+          ]
+        },
+        {
+          "id": "2084144323147546889",
+          "url": "https://x.com/AlphaguyTrading/status/2084144323147546889",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "华尔街投资大神 Druckenmiller，已经把 36% 的美股多头仓位压在医疗和生物科技上。\n\n最新 13F 里，基因检测公司 $NTRA   占整个组合约 18%，药企 $INSM   占约 5.6%；一季度又新买了 $NUVB 、Caris Life Sciences 和 $OLMA。\n\n与此同时，制药 ETF $XPH 正在突破横盘近十年的大平台。\n\n别看AI、半导体和存储股天天占据头条，但真正的聪明钱，已经开始布局医药和生物科技。医药和生物科技其实也是 AI 受益者，AI 会加速科研的进步",
+          "createdAt": "Mon Aug 03 05:08:22 +0000 2026",
+          "metrics": {
+            "replies": 3,
+            "retweets": 13,
+            "likes": 83,
+            "quotes": 0,
+            "views": 16610
+          },
+          "media": []
+        },
+        {
+          "id": "2084113049930338399",
+          "url": "https://x.com/AlphaguyTrading/status/2084113049930338399",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "扎克伯格这个人肯定是不甘心掉队的，尤其 AI 这种可能决定下一个十年的东西，Meta 不可能不砸钱。\n\n而且 Meta 本身现金流非常好，利润率也是巨头里最强的一档，确实有资格这么投。\n\n扎克伯格过去的大方向其实也没怎么错过(除了元宇宙)。Instagram、WhatsApp 当年都被嫌买贵了，后来证明都是极其成功的收购。\n\n所以市场现在担心 AI 投入太大可以理解，但扎克伯格如果真把AI做成了，Meta 现在这个市值就显得太便宜了。",
+          "createdAt": "Mon Aug 03 03:04:06 +0000 2026",
+          "metrics": {
+            "replies": 11,
+            "retweets": 0,
+            "likes": 46,
+            "quotes": 1,
+            "views": 18076
+          },
+          "media": []
+        },
+        {
+          "id": "2084109400671924693",
+          "url": "https://x.com/AlphaguyTrading/status/2084109400671924693",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "阿里刚刚发布千问Qwen3.8-Max，参数规模直接干到 2.4 万亿。\n\n这次主打 Coding、办公 Agent、长周期任务和原生多模态。\n\n按阿里公布的自测成绩：\n\nTerminalBench 2.1 达到 86.6，仅次于 GPT-5.6 Sol 的 88.8；PaperBench 93.0、ERQA 77.8、OSWorld 86.1，多项任务已经进入全球第一梯队。\n\n更狠的是价格，每百万 Token：\n\nQwen3.8-Max：输入 $2，输出 $6\nGPT-5.6 Sol：输入 $5，输出 $30\nClaude Opus 5：输入 $5，输出 $25\nDeepSeek V4-Pro：输入 $0.435，输出 $0.87\n\n也就是说，Qwen 的输出价格只有 GPT Sol 的五分之一、Claude Opus 的四分之一左右。没有 DeepSeek 那么便宜. 大模型真的越来越卷了\n\n$BABA",
+          "createdAt": "Mon Aug 03 02:49:36 +0000 2026",
+          "metrics": {
+            "replies": 16,
+            "retweets": 1,
+            "likes": 18,
+            "quotes": 0,
+            "views": 3977
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw-YecagAE7DAu.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084103006229074202",
+          "url": "https://x.com/AlphaguyTrading/status/2084103006229074202",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "贝森特真正想控制的是市场的波动率\n\n因为日本央行保卫日元，最危险的路径卖出美元，买入日元。\n\n问题是，这么多美元从哪里来？最直接的办法，是卖掉日本手里的美债。比如日本准备拿300亿美元买入日元，就可能先卖出300亿美元美债。但这样一来，美债价格会继续下跌，长期美债收益率可能从5.2%冲到5.5%，再引发杠杆资金被迫平仓，最后冲到5.8%。\n\n贝森特现在希望美联储把“美债换美元”的临时通道做大，日本不用真的卖掉美债，只要把美债暂时抵押给美联储，就可以先借到美元，再拿这些美元去买入日元。这样既能稳定日元，又不会因为大规模抛售美债，把美国长期利率砸到失控。\n \n而对美股来说，最可怕的往往不是利率高，而是利率突然失控。只要长端利率和汇率波动率被控制住， $MSFT  、 $AMZN 、 $SAP  (软件股) 都会直接受益。\n\n整体上，对美股大盘明显偏利好。",
+          "createdAt": "Mon Aug 03 02:24:12 +0000 2026",
+          "metrics": {
+            "replies": 6,
+            "retweets": 2,
+            "likes": 36,
+            "quotes": 0,
+            "views": 9006
+          },
+          "media": []
+        },
+        {
+          "id": "2084071946367701421",
+          "url": "https://x.com/AlphaguyTrading/status/2084071946367701421",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "水谷隼这经历，简直就是“日本张继科”。\n\n只不过一个去的是真赌场，一个去的是高杠杆金融赌场。\n\n运动员最强的品质是永不认输，但放在交易里，有时候恰恰是最危险的性格😅",
+          "createdAt": "Mon Aug 03 00:20:46 +0000 2026",
+          "metrics": {
+            "replies": 6,
+            "retweets": 1,
+            "likes": 38,
+            "quotes": 1,
+            "views": 14805
+          },
+          "media": []
+        },
+        {
+          "id": "2084068135444066506",
+          "url": "https://x.com/AlphaguyTrading/status/2084068135444066506",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "高盛的动量因子，7月这轮杀得非常狠。\n\n高 Beta 动量指数 $GSPRHIMO 从高点一度回撤约41%，3个月已实现波动率冲到接近2020年疫情时期的水平。是一次非常典型的拥挤交易踩踏。\n\n高盛统计了1980年以来，动量因子3个月内上涨20%以上的11次历史行情。类似的剧烈回撤发生后，动量因子的平均路径通常会在接下来的几个月出现修复，尤其是 Month +4 到 +6 阶段。\n\n所以从历史统计看，后面出现一轮动量反弹并不奇怪。\n\n但这里有个很容易被忽略的细节：\n\n动量因子反弹，不等于原来那批热门股全部涨回去。动量组合会不断换仓。随着时间推移，新的赢家会被纳入，持续掉队的旧赢家会被剔除。\n\n也就是说，几个月后即使动量因子重新走高，推动它上涨的，可能已经不是7月之前那一批股票了。",
+          "createdAt": "Mon Aug 03 00:05:38 +0000 2026",
+          "metrics": {
+            "replies": 10,
+            "retweets": 6,
+            "likes": 65,
+            "quotes": 1,
+            "views": 10064
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOwY7BLaIAAiy4t.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOwY7BIbkAAQJkY.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084067414808080438",
+          "url": "https://x.com/AlphaguyTrading/status/2084067414808080438",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "天才少年Leopold 的婚礼现场：\n\n牧师：“无论牛市熊市、盈利亏损、Margin Call 还是强平爆仓，你都愿意陪她共度余生吗？”\n\n新郎：“我愿意。”\n\n牧师：“你是否承诺，以后再也不使用杠杆？”\n\n新郎沉默三秒：\n\n“最多两倍”",
+          "createdAt": "Mon Aug 03 00:02:46 +0000 2026",
+          "metrics": {
+            "replies": 10,
+            "retweets": 3,
+            "likes": 71,
+            "quotes": 0,
+            "views": 17484
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "SearchTimeline",
+      "query": "from:AlphaguyTrading -is:retweet",
+      "requested": 20,
+      "returned": 17,
+      "cursorAvailable": false,
+      "posts": [
+        {
+          "id": "2084192608965062912",
+          "url": "https://x.com/AlphaguyTrading/status/2084192608965062912",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "这个对天才少年Leopold 爆仓的复盘，我觉得说到点子上了。\n\nLeopold 爆掉，不只是因为开了 4 倍杠杆。他多头重仓闪迪、铠侠、AI 基建这些高 Beta 股票，空头却放在 SaaS 和 IT 咨询上。\n\n7 月市场反转，闪存、Neocloud、AI 基建公司一起暴跌；另一边，IT咨询公司Infosys 一个月涨了 20%，SaaS 也在猛拉。这时候已经不是正常的半导体回调了，明显是有人被seqeeze。\n\nLeopold 以为自己做的是多空对冲，结果两边还是同一笔交易：\n\nAI 基建涨，他两边都赚钱；资金一旦从 AI 基建撤出来、回流IT咨询, 软件股，他就是多头暴跌、空头暴涨，两边一起亏。他把同一笔交易，在多头和空头两边各加了一次杠杆。对冲了个寂寞 🤣\n\n空头先被逼仓，只能卖多头补保证金；多头越卖越跌，SaaS 空头又越涨越凶，最后彻底失控。 而且 13F 只披露了部分闪迪仓位。Leopold 很可能还通过 Swap 藏了更大的真实敞口，铠侠仓位也没有完整披露。\n \n更像是 Leopold 根本没搞清楚，自己真正持有的仓位是什么风险。",
+          "createdAt": "Mon Aug 03 08:20:15 +0000 2026",
+          "metrics": {
+            "replies": 4,
+            "retweets": 1,
+            "likes": 12,
+            "quotes": 0,
+            "views": 4226
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOyJ9EYbkAAHkHX.png"
+            }
+          ]
+        },
+        {
+          "id": "2084067414808080438",
+          "url": "https://x.com/AlphaguyTrading/status/2084067414808080438",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "天才少年Leopold 的婚礼现场：\n\n牧师：“无论牛市熊市、盈利亏损、Margin Call 还是强平爆仓，你都愿意陪她共度余生吗？”\n\n新郎：“我愿意。”\n\n牧师：“你是否承诺，以后再也不使用杠杆？”\n\n新郎沉默三秒：\n\n“最多两倍”",
+          "createdAt": "Mon Aug 03 00:02:46 +0000 2026",
+          "metrics": {
+            "replies": 10,
+            "retweets": 3,
+            "likes": 71,
+            "quotes": 0,
+            "views": 17484
+          },
+          "media": []
+        },
+        {
+          "id": "2083778743286587750",
+          "url": "https://x.com/AlphaguyTrading/status/2083778743286587750",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "美国总统开始卖发推API 了\n\n特朗普旗下 Truth Social 在 8 月 1 日正式上线 Truth API：最高收费 10 万美元/月，向高频交易、银行和金融数据机构提供特朗普、白宫等十个关键账号的低延迟机器数据流，并附带 2022 年以来的历史帖子。\n\n至少已有五家高频交易机构签约。\n\nTrump经常在 Truth Social 首发关税、战争、政府投资，甚至直接点名上市公司，这些帖子几秒内就可能引发股票、外汇和大宗商品波动。现在，他持股约 41% 的公司，把这种“总统第一手推文信号”正式包装成了高价金融数据产品。\n\n按顶格价格算，五个客户就是 600 万美元年化收入，已经超过 TMTG 去年整个媒体业务约 368 万美元的收入。\n\n在搞钱这一块，Trump真的很有想象力😅",
+          "createdAt": "Sun Aug 02 04:55:41 +0000 2026",
+          "metrics": {
+            "replies": 10,
+            "retweets": 1,
+            "likes": 33,
+            "quotes": 3,
+            "views": 20133
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOsRuGJasAAiZvc.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084144323147546889",
+          "url": "https://x.com/AlphaguyTrading/status/2084144323147546889",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "华尔街投资大神 Druckenmiller，已经把 36% 的美股多头仓位压在医疗和生物科技上。\n\n最新 13F 里，基因检测公司 $NTRA   占整个组合约 18%，药企 $INSM   占约 5.6%；一季度又新买了 $NUVB 、Caris Life Sciences 和 $OLMA。\n\n与此同时，制药 ETF $XPH 正在突破横盘近十年的大平台。\n\n别看AI、半导体和存储股天天占据头条，但真正的聪明钱，已经开始布局医药和生物科技。医药和生物科技其实也是 AI 受益者，AI 会加速科研的进步",
+          "createdAt": "Mon Aug 03 05:08:22 +0000 2026",
+          "metrics": {
+            "replies": 3,
+            "retweets": 13,
+            "likes": 83,
+            "quotes": 0,
+            "views": 16610
+          },
+          "media": []
+        },
+        {
+          "id": "2083916508959592862",
+          "url": "https://x.com/AlphaguyTrading/status/2083916508959592862",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "天才少年Leopold的基金 披露 7 月整体亏损 67%，我算了一下,  回撤二级市场部分的实际，可能接近 86.1% 😅\n\n按 450 亿美元 NAV 计算，其中约 100 亿是 Anthropic 等私募，二级资产约 350 亿。基金整体亏掉约 300 亿，而私募估值没有同步下调，意味着二级部分只剩约 50 亿。\n\n所谓 YTD 仍赚 80%，很大程度上是 Anthropic 私募股份的账面升值在撑。\n\n以下是计算过程: \n\n6 月底：\n\n基金总 NAV：450 亿美元\nAnthropic 等私募资产：100 亿美元\n二级市场净资产：350 亿美元\n\n7 月基金整体跌 67%，也就是亏掉：\n\n450 × 67% = 301.5 亿美元\n\n私募资产Anthropic 的账面估值没有同步暴跌。假设这 100 亿私募仍按原估值计算，那么这 301.5 亿亏损，基本都落在二级账户上。\n\n二级账户原本有 350 亿，亏掉 301.5 亿后，只剩：\n\n350 - 301.5 = 48.5 亿美元\n\n所以二级部分的实际回撤是：\n\n301.5 ÷ 350 = 86.1%\n\n换句话说，媒体看到的是基金整体 -67%，但它的二级市场策略实际上可能已经亏掉了 86%，接近清零。\n\n那为什么 YTD 还能显示 +80%？\n\n因为上半年先涨了 439%：\n\n100亿 涨到 539亿\n\n7 月再亏 67%：\n\n539 × 33% = 178\n\n所以账面上仍然是：\n\n100 亿→ 178亿，YTD收益 +78%，约等于 +80%\n\n不知道算的对不对, 欢迎大家拍砖",
+          "createdAt": "Sun Aug 02 14:03:07 +0000 2026",
+          "metrics": {
+            "replies": 13,
+            "retweets": 2,
+            "likes": 63,
+            "quotes": 0,
+            "views": 13677
+          },
+          "media": []
+        },
+        {
+          "id": "2084068135444066506",
+          "url": "https://x.com/AlphaguyTrading/status/2084068135444066506",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "高盛的动量因子，7月这轮杀得非常狠。\n\n高 Beta 动量指数 $GSPRHIMO 从高点一度回撤约41%，3个月已实现波动率冲到接近2020年疫情时期的水平。是一次非常典型的拥挤交易踩踏。\n\n高盛统计了1980年以来，动量因子3个月内上涨20%以上的11次历史行情。类似的剧烈回撤发生后，动量因子的平均路径通常会在接下来的几个月出现修复，尤其是 Month +4 到 +6 阶段。\n\n所以从历史统计看，后面出现一轮动量反弹并不奇怪。\n\n但这里有个很容易被忽略的细节：\n\n动量因子反弹，不等于原来那批热门股全部涨回去。动量组合会不断换仓。随着时间推移，新的赢家会被纳入，持续掉队的旧赢家会被剔除。\n\n也就是说，几个月后即使动量因子重新走高，推动它上涨的，可能已经不是7月之前那一批股票了。",
+          "createdAt": "Mon Aug 03 00:05:38 +0000 2026",
+          "metrics": {
+            "replies": 10,
+            "retweets": 6,
+            "likes": 65,
+            "quotes": 1,
+            "views": 10064
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOwY7BLaIAAiy4t.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOwY7BIbkAAQJkY.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2075096713258537272",
+          "url": "https://x.com/AlphaguyTrading/status/2075096713258537272",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "周五我比较谨慎，大家对海力士 ADR IPO 的预期还是蛮高的，我感觉不会像 SpaceX 那样爆拉\n\n甚至有可能上市当天或者下周砸一波，砸出个恐慌盘来，感觉现在很多存储多头，尤其是 6 月才进来的，心里在崩溃边缘，但是还没有完全崩溃。 海力士 ADR 上市给大家留了一个念想。万一这个预期落空了，那就崩溃了。",
+          "createdAt": "Thu Jul 09 05:56:24 +0000 2026",
+          "metrics": {
+            "replies": 20,
+            "retweets": 5,
+            "likes": 90,
+            "quotes": 1,
+            "views": 67716
+          },
+          "media": []
+        },
+        {
+          "id": "2072694570635395124",
+          "url": "https://x.com/AlphaguyTrading/status/2072694570635395124",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "存储这波行情结束了。今天Trump 奶了两次，美光都不涨，1000 都不一定守得住\n\n应该是 Smart Money 已经知道了 Anthropic ARR 要出问题。半导体存储去杠杆，可能会超乎大家想象。800 的美光是一定能看到的。",
+          "createdAt": "Thu Jul 02 14:51:09 +0000 2026",
+          "metrics": {
+            "replies": 58,
+            "retweets": 52,
+            "likes": 514,
+            "quotes": 8,
+            "views": 729575
+          },
+          "media": []
+        },
+        {
+          "id": "2083443674462195722",
+          "url": "https://x.com/AlphaguyTrading/status/2083443674462195722",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "很多人把 Citadel 接盘 Situational Awareness，理解成“华尔街抄底 AI”。\nCitadel 不是来 Long AI 的，华尔街这帮人精得很，从Citadel的角度是来做一笔高赔率的大宗交易。\n\n当SA基金被迫快速去杠杆抛售的时候，因为是 block trade，而且卖得比较急，Citadel 很可能以低于当时市价约 10%—15% 的折扣，接下整篮子仓位；同时通过指数、ETF、期权和相关股票做空，把方向风险对冲掉。\n\n等强平结束、空头回补， $SNDK 、NBIS 等股票从低位反弹 15%—35%，Citadel 已经有了非常厚的安全垫。它完全可以一边平掉原有对冲，一边趁成交量恢复逐步卖出，把流动性折价兑现成利润。至于是震荡出售，还是往上拉一拉再出售，那得看大盘和宏观环境来定\n\nCitadel 接盘不等于Ken Griffin 相信 AI 股票被严重低估，准备长期持有。用足够便宜的价格接下别人必须卖的资产，控制风险，再慢慢分销给市场。筹码需要时间消化，重新进入泡沫式上涨，恐怕不会那么快。",
+          "createdAt": "Sat Aug 01 06:44:15 +0000 2026",
+          "metrics": {
+            "replies": 19,
+            "retweets": 17,
+            "likes": 127,
+            "quotes": 2,
+            "views": 31607
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOnfHzhakAA5EOP.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084103006229074202",
+          "url": "https://x.com/AlphaguyTrading/status/2084103006229074202",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "贝森特真正想控制的是市场的波动率\n\n因为日本央行保卫日元，最危险的路径卖出美元，买入日元。\n\n问题是，这么多美元从哪里来？最直接的办法，是卖掉日本手里的美债。比如日本准备拿300亿美元买入日元，就可能先卖出300亿美元美债。但这样一来，美债价格会继续下跌，长期美债收益率可能从5.2%冲到5.5%，再引发杠杆资金被迫平仓，最后冲到5.8%。\n\n贝森特现在希望美联储把“美债换美元”的临时通道做大，日本不用真的卖掉美债，只要把美债暂时抵押给美联储，就可以先借到美元，再拿这些美元去买入日元。这样既能稳定日元，又不会因为大规模抛售美债，把美国长期利率砸到失控。\n \n而对美股来说，最可怕的往往不是利率高，而是利率突然失控。只要长端利率和汇率波动率被控制住， $MSFT  、 $AMZN 、 $SAP  (软件股) 都会直接受益。\n\n整体上，对美股大盘明显偏利好。",
+          "createdAt": "Mon Aug 03 02:24:12 +0000 2026",
+          "metrics": {
+            "replies": 6,
+            "retweets": 2,
+            "likes": 36,
+            "quotes": 0,
+            "views": 9006
+          },
+          "media": []
+        },
+        {
+          "id": "2082876363477053901",
+          "url": "https://x.com/AlphaguyTrading/status/2082876363477053901",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "这次“AI 天才少年”Leopold 爆仓，让我想到当年的Bill Hwang。\n\n2021 年 Archegos 爆仓后，腾讯音乐（TME）从30多美元快速腰斩。强平结束后确实出现过一轮+35%的暴力反弹，但没过多久又继续下跌，最后一路跌到个位数。\n\n原因很简单：\n\n强平结束，只代表那个“不计价格卖出”的人消失了，并不代表股票马上恢复牛市。\n\n更关键的是，市场后来发现，TME此前的高点本身就有大量杠杆资金推动。Bill Hwang 不但爆仓了，那个曾经持续买入、把股价推上去的最大买家也永久消失了。\n\n再叠加TME自身增速放缓、独家音乐版权被监管取消，以及整个中概股进入熊市，第一次反弹最终只是流动性修复，并没有变成趋势反转。\n\n这次 $SNDK 、海力士等股票也可能面临类似的问题：\n\n此前的高价，到底有多少来自真实盈利增长，又有多少是四倍杠杆、看涨期权和基金抱团堆出来的？\n\nLeopold被迫清仓后，最大的强制卖盘可能已经结束，因此出现20%甚至更大的反弹并不奇怪。但原来持续加杠杆的边际买家也没了，想重新回到高点，需要有新的资金接力。\n\nCitadel接走整个股票组合，也不是来做慈善的。\n\n它可能以强平折价买入，同时用指数、期权和其他股票对冲风险；股价反弹后，再逐步减仓，把流动性折价赚走。未必是简单“拉高出货”，但肯定不会无条件替原来的投资者长期扛仓。\n\n当然，今天的SNDK基本面比当年的TME更强，存储利润和现金流确实在增长；现在的中概股环境，也没有2021—2022年那么差。\n所以它未必复制TME后来一路阴跌的走势。\n\n但强平结束只能决定短线反弹，后面能不能重新走牛，最终还是要看AI基本面：\n\n云厂商的Capex能不能继续增长；\n最顶端模型的能力能不能继续突破；\nAnthropic等公司的收入能不能维持高速增长；\n存储需求到底是真缺货，还是此前被重复下单和杠杆资金放大。\n\nBill Hwang之后，TME的问题是杠杆买家消失后，基本面也没有接上。\n\nLeopold之后，$SNDK 能不能重新走牛，就看AI利润和需求能否接替之前momentum基金4x杠杆的买盘。",
+          "createdAt": "Thu Jul 30 17:09:57 +0000 2026",
+          "metrics": {
+            "replies": 32,
+            "retweets": 38,
+            "likes": 196,
+            "quotes": 3,
+            "views": 43953
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOfdAyZbQAAUqYV.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083288455698952409",
+          "url": "https://x.com/AlphaguyTrading/status/2083288455698952409",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "说实话我也没有说 “去杠杠最惨烈的时间是7月底”  判断趋势很难，再加上time the market那就更难了. \n\n我月初说 “半导体存储去杠杆，可能会超乎大家想”  主要有几个原因\n\n1.存储仓位太拥挤，共识太强，一旦有风吹草动，市场很可能发生负循环。\n\n2. 市场开始忽略利好，反而对利空小作文反应挺大(Meta开始出售算力)\n\n3.开源模型coding能力赶上来了，GLM 5.2我感觉用起来和Opus 4.8差不多了，另外coinbase这类美国科技公司开始顶级模型，开源模型混用，效果一样，花费减半\n\n4. 技术面已经几次背离了，都拉回来了，如果这次是真跌，大部分人是不愿意出来的。我自己也因为类似的技术形态，一天交过很大一笔学费(普通人可以躺平过一辈子那种)\n\n结合以上几点做多赔率已经很不划算。至于泡沫破的时间，我也没想到一个月就杀那么猛，那么快。",
+          "createdAt": "Fri Jul 31 20:27:28 +0000 2026",
+          "metrics": {
+            "replies": 24,
+            "retweets": 13,
+            "likes": 135,
+            "quotes": 4,
+            "views": 39916
+          },
+          "media": []
+        },
+        {
+          "id": "2084071946367701421",
+          "url": "https://x.com/AlphaguyTrading/status/2084071946367701421",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "水谷隼这经历，简直就是“日本张继科”。\n\n只不过一个去的是真赌场，一个去的是高杠杆金融赌场。\n\n运动员最强的品质是永不认输，但放在交易里，有时候恰恰是最危险的性格😅",
+          "createdAt": "Mon Aug 03 00:20:46 +0000 2026",
+          "metrics": {
+            "replies": 6,
+            "retweets": 1,
+            "likes": 38,
+            "quotes": 1,
+            "views": 14805
+          },
+          "media": []
+        },
+        {
+          "id": "2080340785887891483",
+          "url": "https://x.com/AlphaguyTrading/status/2080340785887891483",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "一个长期每月在 Google Ads 上花 50 万美元以上的广告主，出来现身说法。\n\n搜索广告收入还在增长，但背后可能不是搜索需求有多强，而是 Google 在扩大关键词匹配、提高点击成本、强行消耗预算，用更差的流量从广告主身上多收钱。\n\n这类增长短期能撑财报，长期却是在透支广告主信任。再叠加 AI 带来的搜索分流和巨额资本开支，我未来对 $GOOG 会保持谨慎，暂时不太想碰。",
+          "createdAt": "Thu Jul 23 17:14:28 +0000 2026",
+          "metrics": {
+            "replies": 22,
+            "retweets": 20,
+            "likes": 178,
+            "quotes": 4,
+            "views": 177400
+          },
+          "media": []
+        },
+        {
+          "id": "2084113049930338399",
+          "url": "https://x.com/AlphaguyTrading/status/2084113049930338399",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "扎克伯格这个人肯定是不甘心掉队的，尤其 AI 这种可能决定下一个十年的东西，Meta 不可能不砸钱。\n\n而且 Meta 本身现金流非常好，利润率也是巨头里最强的一档，确实有资格这么投。\n\n扎克伯格过去的大方向其实也没怎么错过(除了元宇宙)。Instagram、WhatsApp 当年都被嫌买贵了，后来证明都是极其成功的收购。\n\n所以市场现在担心 AI 投入太大可以理解，但扎克伯格如果真把AI做成了，Meta 现在这个市值就显得太便宜了。",
+          "createdAt": "Mon Aug 03 03:04:06 +0000 2026",
+          "metrics": {
+            "replies": 11,
+            "retweets": 0,
+            "likes": 46,
+            "quotes": 1,
+            "views": 18076
+          },
+          "media": []
+        },
+        {
+          "id": "2083291696201429416",
+          "url": "https://x.com/AlphaguyTrading/status/2083291696201429416",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "7月这波行情确实太难了，不只是追高的韭菜被埋，连专业基金都已经跪了好几个。\n\n天才少年 Leopold 并不孤单；据彭博报道，明汯关联的海外基金 Jupiter Tactical Trading Fund。它年初管理规模约 1.86 亿美元，上半年费后收益还超过 90%，结果 7 月前三天只亏不到 7.5%，到 7 月 24 日，亏损已经迅速扩大到约 43%。\n\n最扎眼的是，这还是一只“市场中性”量化基金。\n\n理论上，它不应该太依赖大盘涨跌；但当 AI、小盘股和动量因子同时反转，市场中性也救不了：多头快速崩，空头突然逼空，原本稳定的相关性和对冲关系一起失效，再叠加杠杆和赎回压力，净值几周内就能被打穿。\n\n这轮行情反转速度太快，拥挤交易一起踩踏，连有些最聪明的钱都来不及撤。\n\n7 月，已经变成专业基金大型压力测试现场。",
+          "createdAt": "Fri Jul 31 20:40:20 +0000 2026",
+          "metrics": {
+            "replies": 22,
+            "retweets": 17,
+            "likes": 132,
+            "quotes": 1,
+            "views": 24871
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOlWwAsakAA_9XO.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082722676263837890",
+          "url": "https://x.com/AlphaguyTrading/status/2082722676263837890",
+          "handle": "AlphaguyTrading",
+          "authorName": "Alpha哥AI投资日记 🌴 📈",
+          "verified": true,
+          "text": "很认可这句话：\"玩德州最后输光的，往往都是拿到大牌的人。\"\n\n这两个月存储拿到的牌实在太好了：\n\nHBM、DRAM、NAND 全线涨价，云厂不断上调资本开支，AI 服务器需求爆发；晶圆厂说订单看不到拐点，存储厂说产能已经被锁定，模型公司又一直反馈算力和存储不够用。\n\n连黄仁勋都亲自出来喊缺货：\n\n“We need a lot of memory this year. I think that the entire supply chain is challenging this year because demand is so much more.”\n\n当晶圆厂、云厂、模型公司、设备厂和黄仁勋给出的信息全部指向同一个方向时，想看空、想减仓，确实非常困难。\n\n牌越大，越容易不断加注；行业资讯越多，越容易把逻辑做满，把仓位打满。最后真正决定输赢的，还是价格、仓位和纪律。",
+          "createdAt": "Thu Jul 30 06:59:15 +0000 2026",
+          "metrics": {
+            "replies": 19,
+            "retweets": 18,
+            "likes": 118,
+            "quotes": 4,
+            "views": 23242
+          },
+          "media": []
+        }
+      ]
+    }
+  },
+  "evidenceGaps": [
+    "Fewer than 30 unique public original posts returned; profile is sample-limited."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-02T22:52:21+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-Karpathy长时程Agent/X回复.md",
+    "sha256": "01bf62594f440307ff361bd499d2bf87545a89b2f723873f84201c1322ec22c7"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Agent 成本的人类注意力维度",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "459a99e0bff338515953eb4edfc52e30029522ee85b3d21085803b4953b72afa",
+    "body_start_sentinel": "2 小时、5500 行代码，听起来很强。",
+    "body_end_sentinel": "以后算 Agent 成本，我更想看一个数字：完成一次任务，需要把人叫回来几次。Token 越来越便宜，人类注意力没有。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

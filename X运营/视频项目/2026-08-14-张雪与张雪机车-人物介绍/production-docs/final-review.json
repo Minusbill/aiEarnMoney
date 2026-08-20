@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.3",
+  "verdict": "passed",
+  "humanReviewed": true,
+  "reviewer": "项目用户",
+  "reviewedAt": "2026-08-18T17:12:27+08:00",
+  "video": "final/video.mp4",
+  "videoSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+  "qaFile": "final/qa.json",
+  "qaSha256": "14b64e6d2becc4e9224a7bacff3488dcc4b90cec1d5a856be37d7444d2ee5997",
+  "motionReview": {
+    "reportFile": "final/formal-v10-motion-review/motion-review.json",
+    "reportSha256": "8ce9c3f64941a6d170d03889ea037402c54701d40ef81e672bdb32d32722aaf8",
+    "contactSheetFile": "final/formal-v10-motion-review/contact-sheet.png",
+    "contactSheetSha256": "151b1feaa4893b8588cfc75cb9f257e7aec4aa522ad515bee6ea281ac5ed8fdf",
+    "videoSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+    "reviewStatus": "passed"
+  },
+  "visualFlashReview": {
+    "reportFile": "final/visual-flash-scan.json",
+    "reportSha256": "4ff5916c2d62d2cfaa583295348a19c5a102916656174e46d22496f5dbb0400e",
+    "videoSha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9",
+    "sustainedChanges": [
+      { "startFrame": 72, "endFrame": 72, "midpointFrame": 72, "status": "pass", "narrativeReason": "封面切入 2006 年采访原声，人物愿望开始进入故事。", "handoffMechanism": "封面完整停留后不透明硬切到采访，不叠两层可读文字。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 195, "endFrame": 203, "midpointFrame": 199, "status": "pass", "narrativeReason": "采访原声结束，完整年龄路线开始接管画面。", "handoffMechanism": "用不透明桥接回路线，采访画面和年龄节点不交叉阅读。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 518, "endFrame": 524, "midpointFrame": 521, "status": "pass", "narrativeReason": "路线从提出问题推进到早年行动段。", "handoffMechanism": "同一条路线内完成状态变化，前一阅读状态退出后才显示下一状态。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 949, "endFrame": 952, "midpointFrame": 950, "status": "pass", "narrativeReason": "早年行动段继续推进到下一项可读节点。", "handoffMechanism": "沿同一人物路线切换，不引入第二个角色或叠页。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 1270, "endFrame": 1274, "midpointFrame": 1272, "status": "pass", "narrativeReason": "十四岁独立生活转入十六岁修车的行动节点。", "handoffMechanism": "单一像素角色沿同一路线前进，十四岁阶段不表现为骑车。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 1339, "endFrame": 1343, "midpointFrame": 1341, "status": "pass", "narrativeReason": "十六岁修车继续推进到十七岁开车行。", "handoffMechanism": "同一角色和路线连续前进，不叠加第二个张雪形象。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 2620, "endFrame": 2624, "midpointFrame": 2622, "status": "pass", "narrativeReason": "凯越阶段的资料窗展开，车手团队资料成为主阅读对象。", "handoffMechanism": "路线退为背景，资料窗不透明展开，避免与关系图叠读。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 2781, "endFrame": 2781, "midpointFrame": 2781, "status": "pass", "narrativeReason": "凯越资料段在同一叙事语境内更换可读状态。", "handoffMechanism": "资料窗内不透明切换，前一画面结束后才显示下一段资料。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 2963, "endFrame": 2966, "midpointFrame": 2964, "status": "pass", "narrativeReason": "凯越资料收束为达喀尔结果，路线准备进入新品牌阶段。", "handoffMechanism": "资料窗先完成停留，再回收到路线；不把凯越与 ZXMOTO 混为同一主体。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 3237, "endFrame": 3243, "midpointFrame": 3240, "status": "pass", "narrativeReason": "2024 年重庆张雪机车阶段的车间资料进入画面。", "handoffMechanism": "新品牌节点展开资料窗，路线不覆盖车间资料或本片字幕。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 3528, "endFrame": 3531, "midpointFrame": 3529, "status": "pass", "narrativeReason": "车间资料结束，WorldSSP 车型、车手和车队关系开始建立。", "handoffMechanism": "上一资料窗完全退出后建立赛事关系页，不做透明交叉淡化。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 3545, "endFrame": 3545, "midpointFrame": 3545, "status": "pass", "narrativeReason": "赛事关系页完成从公司阶段到赛场阶段的状态切换。", "handoffMechanism": "不透明节拍切换，先让前一信息状态结束。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4439, "endFrame": 4446, "midpointFrame": 4442, "status": "pass", "narrativeReason": "旁白结束，绿色桥接关闭，为 Race 2 原声留出入口。", "handoffMechanism": "不透明桥覆盖完整画面，不让旁白页与现场原声画面重叠。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4457, "endFrame": 4457, "midpointFrame": 4457, "status": "pass", "narrativeReason": "官方 Race 2 冲线与 pit lane 原声开始接管画面。", "handoffMechanism": "桥接完全覆盖后切入同一安全派生源，不叠本片字幕。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4547, "endFrame": 4567, "midpointFrame": 4557, "status": "pass", "narrativeReason": "Race 2 转播在同一冲线资料段内继续追踪。", "handoffMechanism": "同一官方派生连续播放，不运行时切换到另一解码源。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4571, "endFrame": 4601, "midpointFrame": 4586, "status": "pass", "narrativeReason": "Race 2 原声段继续呈现 pit lane 的转播构图变化。", "handoffMechanism": "同一官方派生连续播放，无编辑叠页、推镜或黑场。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4604, "endFrame": 4604, "midpointFrame": 4604, "status": "pass", "narrativeReason": "赛事源内出现短暂构图变化，仍属于同一现场原声段。", "handoffMechanism": "保持同一派生视频连续播放，不混入其他画面或字幕层。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4675, "endFrame": 4675, "midpointFrame": 4675, "status": "pass", "narrativeReason": "赛事转播继续从冲线推进到赛后反应。", "handoffMechanism": "同一派生文件连续播放，不使用闪白或交叉叠页。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4678, "endFrame": 4686, "midpointFrame": 4682, "status": "pass", "narrativeReason": "赛事源内连续镜位变化保留现场动作节奏。", "handoffMechanism": "同一派生文件连续播放，不切换到另一镜头来源。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4704, "endFrame": 4721, "midpointFrame": 4712, "status": "pass", "narrativeReason": "Race 2 原声段内继续变化到 pit lane 状态。", "handoffMechanism": "同一官方派生连续播放，不叠本片可读状态。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4782, "endFrame": 4782, "midpointFrame": 4782, "status": "pass", "narrativeReason": "赛事原声结束前出现短暂的画面明暗与构图变化。", "handoffMechanism": "仍使用同一官方派生，并在结束前通过不透明桥离场。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4850, "endFrame": 4853, "midpointFrame": 4851, "status": "pass", "narrativeReason": "Race 2 资料结束，庆祝原声段开始建立中心竖画面。", "handoffMechanism": "两段现场资料用不透明桥分隔，中心主体不裁切。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 4969, "endFrame": 4969, "midpointFrame": 4969, "status": "pass", "narrativeReason": "庆祝现场在同一原声资料内发生构图变化。", "handoffMechanism": "同一庆祝派生连续播放，背景延展不承担事实阅读。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 5033, "endFrame": 5035, "midpointFrame": 5034, "status": "pass", "narrativeReason": "庆祝原声的尾部开始退出，为回顾段腾出画面。", "handoffMechanism": "先以不透明桥收束庆祝现场，再重新建立路线。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 5057, "endFrame": 5067, "midpointFrame": 5062, "status": "pass", "narrativeReason": "庆祝桥退出，人物与品牌里程碑回顾重新建立。", "handoffMechanism": "不透明桥揭示路线与回顾卡，卡片按顺序出现后停留。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" },
+      { "startFrame": 5925, "endFrame": 5931, "midpointFrame": 5928, "status": "pass", "narrativeReason": "2026 终点的骑手驶离，2006 年节目片尾准备展开。", "handoffMechanism": "先给回扣标题稳定读时，再由 2006 节点不透明展开原片。", "reviewer": "项目用户", "reviewedAt": "2026-08-18T17:12:27+08:00" }
+    ],
+    "sustainedChangeTemplate": {
+      "startFrame": 0,
+      "endFrame": 0,
+      "midpointFrame": 0,
+      "status": "pending",
+      "narrativeReason": "",
+      "handoffMechanism": "",
+      "reviewer": "",
+      "reviewedAt": ""
+    }
+  },
+  "gates": {
+    "facts": { "status": "pass", "timecode": "00:00-03:25", "note": "项目用户确认当前母版中的人物、凯越、ZXMOTO、赛事和融资边界通过。" },
+    "spoken": { "status": "pass", "timecode": "00:00-03:25", "note": "项目用户确认 A 声线的开头、中段、结尾听感通过。" },
+    "rhythm": { "status": "pass", "timecode": "00:00-03:25", "note": "项目用户确认路线、资料播放和片尾回扣的停留节奏通过。" },
+    "sync": { "status": "pass", "timecode": "00:00-03:25", "note": "项目用户确认旁白、字幕、资料与原声进出场同步通过。" },
+    "visual": { "status": "pass", "timecode": "00:00-03:25", "note": "项目用户确认 26 个持续变化、字幕避让、路线与资料窗画面通过。" },
+    "mix": { "status": "pass", "timecode": "00:00-03:25", "note": "项目用户确认旁白与同期声混音通过；记录保留 -20.6 LUFS / -0.5 dBTP 实测值。" }
+  }
+}

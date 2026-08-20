@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "tasks": {
+    "one::h1": { "status": "abandoned" },
+    "two::h24": { "status": "abandoned" },
+    "three::d7": { "status": "captured" }
+  }
+}

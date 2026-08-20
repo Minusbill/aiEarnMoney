@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T14:23:37+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-DeepSeek-数据中心招聘/post.md",
+    "sha256": "cfb37045e25c6543cf75c566fdb5cdd32623b5af4c93e34042044d288ea72b3e"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "DeepSeek 数据中心招聘",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "858480e0b92694377c5e17f0a75005830ea2a946d7f62ad4cb7fdd3131aa9b41",
+    "body_start_sentinel": "DeepSeek 开始招数据中心的人了。",
+    "body_end_sentinel": "来源：https://x.com/yicaichina/status/2087369744277987522 https://technode.com/2026/08/12/deepseek-expands-hiring-for-ai-data-center-infrastructure/",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-12T06:36:35.559Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

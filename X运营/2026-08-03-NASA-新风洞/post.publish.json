@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T18:43:18+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-NASA-新风洞/post.md",
+    "sha256": "ae85b40e973ef4e09b1c11f0d09e2b6f733e78eaf97ad0005b3430d9f013e875"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "NASA 的新风洞",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "d1706352d129882983e46965e0105e3769889cd152327c3d2f7783efa6e2cb71",
+    "body_start_sentinel": "飞行器翻滚、失速、再入时偏航，这些不好看的画面，NASA 刚多了一处可以先演练的地方。✈️",
+    "body_end_sentinel": "先在风洞里翻几个跟头，总好过上天以后再找原因。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

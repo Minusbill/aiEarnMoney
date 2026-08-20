@@ -1,0 +1,12 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "content_kind": "quote-post",
+  "published_at": "2026-08-03T01:16:52+08:00",
+  "published_url": "https://x.com/memegoai/status/2083965122536763760",
+  "quoted_status_url": "https://x.com/Uniswap/status/2083206518325821615",
+  "official_source_url": "https://blog.uniswap.org/earn-is-now-live-on-uniswap",
+  "attached_media_count": 0,
+  "quoted_official_video_preserved": true,
+  "prepublish_gate": "PASS"
+}

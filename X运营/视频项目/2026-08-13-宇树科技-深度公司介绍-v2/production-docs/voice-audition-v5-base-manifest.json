@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/voice-audition-v4.txt",
+  "audioFile": "audio/auditions/voice-audition-v5/unused.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "performance": {
+    "delivery": "自然、成熟、亲近的成年女性科技讲解者。像一位有准备但不背稿的编辑，把复杂问题讲给坐在旁边的观众听。开头从眼前的反差轻轻落地。每一段先把问题讲清，再顺着因果推进；解释句放松展开，短结论清楚落下，转折时轻收后再推进。产品有对象感，数字有停顿但不播报，边界和风险平静说完。每两三句自然换气，不逐句重新起势。不用播音腔、朗诵腔、带货腔、撒娇和填充口头禅。",
+    "emphasisPhrases": [
+      "真的只会跳秧歌吗",
+      "先说结论",
+      "G1 人形机器人",
+      "Go2 四足机器人",
+      "17 亿元",
+      "经营现金为正"
+    ],
+    "pausePolicy": "问句后留 0.35–0.50 秒；同一观点内句子之间只保留自然呼吸，不做机械等长停顿；产品、数据和事实边界切换处留短气口；关键数字前微停、数字后完整落字；章节结尾留 0.55–0.80 秒。不要为了节奏加快语速，也不要拉长尾音。"
+  }
+}

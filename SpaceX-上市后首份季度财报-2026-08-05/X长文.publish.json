@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T10:08:02+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SpaceX-上市后首份季度财报-2026-08-05/公众号发布稿.md",
+    "sha256": "7b46427277fbf42bcb378a69daeb1190e0a1830a485c1bbd8ee9b4f8c3649a30"
+  },
+  "content": {
+    "kind": "report",
+    "title": "SpaceX首季报：营收暴增92%，资本开支却是收入2.35倍",
+    "summary": "SpaceX上市后首份季报：营收同比增92%，Starlink成利润发动机，AI和火箭仍在重投入。马斯克还给出Starlink、Nvidia算力和Starship的激进目标。公司文件、本人表述与市场推测分开看，答案比“业绩爆表”更复杂。",
+    "body_heading": "公众号正文",
+    "body_sha256": "aa5b02b7e7623ed811dd3304da0d11de651f558d5bb32fed59c1ece91bc11a17",
+    "body_start_sentinel": "8月4日，SpaceX在官方X账号上贴出三组数字：二季度营收78.14亿美元，同比增长92%；净亏损5.41亿美元，比一年前少亏4.67亿美元；调整后EBITDA为35.38亿美元。",
+    "body_end_sentinel": "信息截止：2026年8月5日09:08（Asia/Shanghai）。本文不构成投资建议。",
+    "sections": [
+      "一、“首份财报”首次在哪里",
+      "二、78亿美元收入，18亿美元亏损从哪里来",
+      "三、增长很快，花钱更快",
+      "四、马斯克具体分享了什么",
+      "五、普通读者能从这份财报学到什么",
+      "主要资料"
+    ],
+    "expected_image_count": 6,
+    "images": [
+      {
+        "index": 1,
+        "alt": "SpaceX官方发布的业务进展图",
+        "source": "images/05-SpaceX官方X业绩图.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SpaceX-上市后首份季度财报-2026-08-05/images/05-SpaceX官方X业绩图.jpg",
+        "exists": true,
+        "sha256": "45eb433f95ebd98438b0b04d3a7ee5f215ed07de45dd211cc0d5edd737bcb75b"
+      },
+      {
+        "index": 2,
+        "alt": "SpaceX公开财务信息时间线",
+        "source": "images/08-首次季度财报时间线.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SpaceX-上市后首份季度财报-2026-08-05/images/08-首次季度财报时间线.png",
+        "exists": true,
+        "sha256": "bc21496f74e6c9e79fe6128add0e0d43c37b9fa0ab2a116a8b4ec07a556b2528"
+      },
+      {
+        "index": 3,
+        "alt": "SpaceX三块业务收入、经营利润和资本开支",
+        "source": "images/09-三块业务谁在挣钱.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SpaceX-上市后首份季度财报-2026-08-05/images/09-三块业务谁在挣钱.png",
+        "exists": true,
+        "sha256": "6ca9bc9f0886f2dff7b0b13135159fe351ab43a9989b783128b3c467ba6cf203"
+      },
+      {
+        "index": 4,
+        "alt": "SpaceX营收与资本开支对比",
+        "source": "images/10-营收与资本开支.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SpaceX-上市后首份季度财报-2026-08-05/images/10-营收与资本开支.png",
+        "exists": true,
+        "sha256": "dacf60536f8f4198465914ffbcb173724322604b0d0d0f6893bd07354561cd01"
+      },
+      {
+        "index": 5,
+        "alt": "SpaceX官方二季度分部数据",
+        "source": "images/02-官方分部总览.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SpaceX-上市后首份季度财报-2026-08-05/images/02-官方分部总览.jpg",
+        "exists": true,
+        "sha256": "c1cca50065e14fafdb19d4808c6246bd701cc74c8726718b8b3036b484d3264c"
+      },
+      {
+        "index": 6,
+        "alt": "SpaceX与Nvidia公布的Starmind AI1概念图",
+        "source": "images/06-Starmind官方图-1.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SpaceX-上市后首份季度财报-2026-08-05/images/06-Starmind官方图-1.jpg",
+        "exists": true,
+        "sha256": "9978c105c5c5d92fedde1867acc6cdab488d505120ae90ac1d41c3bdb7b7245b"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "capturedAt": "2026-08-18",
+  "scope": "R06 SuperToken Canvas 独立文生视频尝试",
+  "canvas": {
+    "url": "https://canvas.supertoken.cc/",
+    "officialDocumentation": "https://docs.supertoken.cc/tools/infinite-canvas/"
+  },
+  "input": {
+    "kind": "text_to_video",
+    "promptPurpose": "无人物、无品牌、无文字的令牌与光轨测试动画",
+    "modelLabel": "Seedance 2.0 · Adobe",
+    "resolution": "480p",
+    "aspectRatio": "16:9",
+    "durationSec": 4
+  },
+  "result": {
+    "status": "failed",
+    "displayedError": "No recoverable Adobe video account is available",
+    "errorCode": "fail_to_fetch_task"
+  },
+  "privacy": {
+    "keyShown": false,
+    "credentialSettingsOpened": false,
+    "accountIdentifierShown": false,
+    "taskIdentifierRetained": false
+  },
+  "claimBoundary": "本记录只证明该模型与参数组合在本次画布会话失败。它不证明所有视频模型不可用，也不允许用其他模型的成功结果回写为本次任务成功。"
+}

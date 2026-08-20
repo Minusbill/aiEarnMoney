@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T22:08:18.271Z",
+  "handle": "Tesla",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 10,
+      "returned": 19,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2080087667119898780",
+          "url": "https://x.com/Tesla/status/2080087667119898780",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "FSD Supervised helps save lives https://t.co/3P7URqnQgO",
+          "createdAt": "2026-07-23T00:28:40.000Z",
+          "ageDays": 11,
+          "metrics": {
+            "replies": 762,
+            "retweets": 2243,
+            "likes": 11697,
+            "views": 2971504
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2080083816736313344/vid/avc1/3840x2160/EpNFMUZE747C5P2H.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083659904980832749",
+          "url": "https://x.com/Tesla/status/2083659904980832749",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "FSD Supervised keeps you 7x safer on the road for about $3.33 a day\n\nLess than the avg cost of a coffee in the US https://t.co/K5OtNBDCM1",
+          "createdAt": "2026-08-01T21:03:28.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 517,
+            "retweets": 986,
+            "likes": 7830,
+            "views": 921496
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOgD62ybsAAE45R.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083248862865858620",
+          "url": "https://x.com/Tesla/status/2083248862865858620",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "RT @cybertruck: Work smarter, not harder\n\n📸 @billykyle https://t.co/gx9qgavUTb",
+          "createdAt": "2026-07-31T17:50:08.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 305,
+            "likes": 0,
+            "views": null
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083225155011260416/vid/avc1/1080x1920/8pqhN8J_BvytLJ8P.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082988217830425074",
+          "url": "https://x.com/Tesla/status/2082988217830425074",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "Dooring protection comes standard on every Tesla",
+          "createdAt": "2026-07-31T00:34:25.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 271,
+            "retweets": 712,
+            "likes": 6835,
+            "views": 908676
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2082956537341837461",
+            "url": "https://x.com/niccruzpatane/status/2082956537341837461",
+            "handle": "niccruzpatane",
+            "authorName": "Nic Cruz Patane",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1805666868071391232/1qAqAOng_normal.jpg",
+            "verified": true,
+            "text": "A Tesla protects you in so many ways.\n\nThe vehicles will stop the door from opening on the first button press if a car, cyclist, pedestrian, or other object is approaching in your blind spot. \n\nIt’s the little things. https://t.co/FzdddCTNv3",
+            "createdAt": "2026-07-30T22:28:32.000Z",
+            "ageDays": 3,
+            "metrics": {
+              "replies": 23,
+              "retweets": 80,
+              "likes": 784,
+              "views": 805070
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2082956397965160448/vid/avc1/3840x2160/UHb0wdnQp8r-Udzt.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2082849243799409007",
+          "url": "https://x.com/Tesla/status/2082849243799409007",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "RT @gigafactories: 10 million vehicles produced globally.\nCongrats to all Tesla teams! https://t.co/JkcraR63bs",
+          "createdAt": "2026-07-30T15:22:11.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 0,
+            "retweets": 879,
+            "likes": 0,
+            "views": 51399
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082765380443885568/vid/avc1/3840x2160/zILjq_MbZbzVI7dC.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082707648148099363",
+          "url": "https://x.com/Tesla/status/2082707648148099363",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "Produced our 10 millionth Tesla globally at Fremont Factory this week!\n\nOnly 6 years ago, Fremont Factory made our 1 millionth vehicle https://t.co/ps4H6tFgUQ",
+          "createdAt": "2026-07-30T05:59:32.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 1103,
+            "retweets": 2211,
+            "likes": 19046,
+            "views": 8126385
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082707383021895680/vid/avc1/3840x2160/3TqETmRZOCHc1hNC.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082233791683477659",
+          "url": "https://x.com/Tesla/status/2082233791683477659",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "Life moves pretty fast. If you don't stop and look around once in a while, you could miss it https://t.co/eJUS8FrgYr",
+          "createdAt": "2026-07-28T22:36:36.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 294,
+            "retweets": 784,
+            "likes": 6491,
+            "views": 836250
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082231326124736512/vid/avc1/4096x2160/EKpna1vtG-ymrwoh.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082206450471023096",
+          "url": "https://x.com/Tesla/status/2082206450471023096",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "RT @teslaeurope: In the last 4 months, FSD Supervised has been over 5.2x safer than manual driving – across 65 million kilometers in 5 EU c…",
+          "createdAt": "2026-07-28T20:47:57.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 0,
+            "retweets": 1861,
+            "likes": 0,
+            "views": 53047
+          },
+          "media": []
+        },
+        {
+          "id": "2082177211340410991",
+          "url": "https://x.com/Tesla/status/2082177211340410991",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "https://t.co/7J2222gC40",
+          "createdAt": "2026-07-28T18:51:46.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 35,
+            "retweets": 90,
+            "likes": 850,
+            "views": 100813
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOVhCQ1aEAAg4v4.png"
+            }
+          ]
+        },
+        {
+          "id": "2082177036899270830",
+          "url": "https://x.com/Tesla/status/2082177036899270830",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "Safer mobility for senior citizens https://t.co/f1t1XWkibe",
+          "createdAt": "2026-07-28T18:51:05.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 130,
+            "retweets": 486,
+            "likes": 3576,
+            "views": 813525
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOVg1FDagAAgTjx.png"
+            }
+          ],
+          "quotedPost": {
+            "id": "2081977918000140362",
+            "url": "https://x.com/SawyerMerritt/status/2081977918000140362",
+            "handle": "SawyerMerritt",
+            "authorName": "Sawyer Merritt",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1837744842715082752/xH9vYixL_normal.jpg",
+            "verified": true,
+            "text": "This is a fantastic article about @Tesla's FSD by The Detroit News:\n\n\"Determined to maintain their individual transportation independence, they are using Tesla’s hands-free FSD system as a driver assist. Though by no means exclusive to seniors in its ability to add another set of eyes to the road, FSD helps elderly drivers maintain a cocoon around their car as their confidence in reflexes and eyesight naturally deteriorate.\n\n92-year-old Leonard Kraus uses Tesla FSD (Supervised) for 87% of his miles. He recommended Tesla FSD to his 95-year-old brother-in-law. “I don't think I would be driving without it.”\n\n“It's as good a driver as I am,” said Dick Amacher, 78, a retired General Motors engineer from Rochester Hills who drives his Model Y and Model 3 on FSD 98% of the time. “Here's the thing, it will not go through a red light. It will not go through a stop sign. Every once in a while, I've driven through neighborhoods where stop signs were partially obscured by low hanging branches, for example. . . and (the Tesla) sees them before I do.”\n\nDriving into Detroit, FSD exited the expressway near Wayne State. “All of a sudden the Tesla pulls over to the curb. I'm like: ‘what is going on?’” said the 78-year old. “Turns out there was an emergency vehicle coming from behind. FSD saw that it was an emergency vehicle before I did. It has vision in every direction simultaneously. A human being cannot replicate that.”\n\nFull article: https://t.co/bn099dJ8li",
+            "createdAt": "2026-07-28T05:39:51.000Z",
+            "ageDays": 6,
+            "metrics": {
+              "replies": 348,
+              "retweets": 1311,
+              "likes": 7669,
+              "views": 2526197
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOSrrufWEAAL6uX.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2082167253051859416",
+          "url": "https://x.com/Tesla/status/2082167253051859416",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "RT @SawyerMerritt: This is a fantastic article about @Tesla's FSD by The Detroit News:\n\n\"Determined to maintain their individual transporta…",
+          "createdAt": "2026-07-28T18:12:12.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 0,
+            "retweets": 1311,
+            "likes": 0,
+            "views": 50666
+          },
+          "media": []
+        },
+        {
+          "id": "2082167242238886327",
+          "url": "https://x.com/Tesla/status/2082167242238886327",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "RT @SciGuySpace: This has been my experience as well. I \"drive\" almost exclusively on FSD now, without incident, and it feels remarkable. I…",
+          "createdAt": "2026-07-28T18:12:10.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 0,
+            "retweets": 415,
+            "likes": 0,
+            "views": 48962
+          },
+          "media": []
+        },
+        {
+          "id": "2081868536126005427",
+          "url": "https://x.com/Tesla/status/2081868536126005427",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "Some technologies become so normal that we forget life before them \n\nFSD Supervised is like that",
+          "createdAt": "2026-07-27T22:25:12.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 804,
+            "retweets": 1013,
+            "likes": 12247,
+            "views": 9256039
+          },
+          "media": []
+        },
+        {
+          "id": "2081830086882590943",
+          "url": "https://x.com/Tesla/status/2081830086882590943",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "RT @niccruzpatane: The fact that you can just get in a @Tesla, input your destination, start FSD with a button on your screen, then have th…",
+          "createdAt": "2026-07-27T19:52:25.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 0,
+            "retweets": 257,
+            "likes": 0,
+            "views": 54545
+          },
+          "media": []
+        },
+        {
+          "id": "2081828774078005751",
+          "url": "https://x.com/Tesla/status/2081828774078005751",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "Grok speaks many languages &amp; is now deeper integrated with your Tesla",
+          "createdAt": "2026-07-27T19:47:12.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 214,
+            "retweets": 557,
+            "likes": 4069,
+            "views": 865407
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2081617504414122010",
+            "url": "https://x.com/lotharlindinger/status/2081617504414122010",
+            "handle": "lotharlindinger",
+            "authorName": "Lothar Lindinger",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1787035558314737664/NEY6FZ1c_normal.jpg",
+            "verified": true,
+            "text": "2026.26: Spotify Steuerung im Fahrzeug mit Grok 👇 https://t.co/5MXPPSJD9R",
+            "createdAt": "2026-07-27T05:47:42.000Z",
+            "ageDays": 7,
+            "metrics": {
+              "replies": 15,
+              "retweets": 14,
+              "likes": 362,
+              "views": 810816
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2081617291486134272/vid/avc1/1080x1920/fAl6xPGPBf4ShuMY.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2081811599237779929",
+          "url": "https://x.com/Tesla/status/2081811599237779929",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "FSD Supervised has reached the point where Cannonball records are measured in time, not possibility",
+          "createdAt": "2026-07-27T18:38:58.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 168,
+            "retweets": 490,
+            "likes": 4163,
+            "views": 839167
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2081602001109238147",
+            "url": "https://x.com/DavidMoss/status/2081602001109238147",
+            "handle": "DavidMoss",
+            "authorName": "David Moss",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1952562748203945984/Yu7o-PMk_normal.jpg",
+            "verified": true,
+            "text": "We did it!\n\nA new fastest Autonomous Cannonball Run Record has been set tonight from myself @DavidMoss, @scotsrule08, & @OwenSparks \n\nWe left the Red Ball Garage in Manhattan NYC at precisely 12:38AM this past Saturday morning July 25th 2026 & arrived this evening Sunday July 26th 2026 47 hours 15min & 39 seconds later at the Portofino Hotel in Redondo Beach, CA. \n\nIt was a total distance of 2,886 miles (4,645KM) & beat the previous record team by 2:40:18\n\nThis was done absolutely entirely 100.0% with 0 disengagements using Tesla FSD v14.3.6 \n\nWe’d like to give some thank you’s to the following:\n\n@AlexRoy144 thanks for doing all you do & being the pioneer of this in the modern/autonomous age \n\n@TeslaCharging team; @MdeZegher, @G_Bahadue & the rest. This journey was able to be down exclusively using v3 250kW & 325kW stations. No V2 stations needed!\n\n@Tesla @tesla_na @Tesla_AI thank you for making us the safest drivers on the road & letting personal autonomy be obtainable by the masses\n\n@wholemars Thank you Omar for all you do for myself & the Tesla Community. I truly wouldn’t be here today if it wasn’t for you. I appreciate your FSD database website being able to validate all of these trips",
+            "createdAt": "2026-07-27T04:46:06.000Z",
+            "ageDays": 7,
+            "metrics": {
+              "replies": 206,
+              "retweets": 216,
+              "likes": 2435,
+              "views": 750136
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HONV-mpaUAI2mDC.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2080768993464565994",
+          "url": "https://x.com/Tesla/status/2080768993464565994",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "RT @cybertruck: No need to sprint through the downpour when your Cybertruck can pick you up at the door",
+          "createdAt": "2026-07-24T21:36:01.000Z",
+          "ageDays": 10,
+          "metrics": {
+            "replies": 0,
+            "retweets": 547,
+            "likes": 0,
+            "views": 53864
+          },
+          "media": []
+        },
+        {
+          "id": "2080768965522198583",
+          "url": "https://x.com/Tesla/status/2080768965522198583",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "RT @elonmusk: Just as Tesla made the original Roadster design &amp; software open source, we plan to do the same with Model S &amp; X",
+          "createdAt": "2026-07-24T21:35:54.000Z",
+          "ageDays": 10,
+          "metrics": {
+            "replies": 0,
+            "retweets": 2578,
+            "likes": 0,
+            "views": 21545
+          },
+          "media": []
+        },
+        {
+          "id": "2080087775735677278",
+          "url": "https://x.com/Tesla/status/2080087775735677278",
+          "handle": "Tesla",
+          "authorName": "Tesla",
+          "verified": true,
+          "text": "https://t.co/TPWG5KMlro",
+          "createdAt": "2026-07-23T00:29:06.000Z",
+          "ageDays": 11,
+          "metrics": {
+            "replies": 56,
+            "retweets": 188,
+            "likes": 956,
+            "views": 121013
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "很多人写生图提示词，最后只留下三个词：高级感、电影感、氛围感。\n\n但这些词很难帮模型做决定。真正影响成片的，通常是四件事：主体和动作、构图与留白、光线和材质、明确的禁止项。\n\n这张原创视觉卡的配方很具体：蓝色折叠椅、红色纸鸢、绿釉砖、清晨斜光。成图约束是不出现人物、文字、Logo 或模型伪造水印；配方卡本身保留原创署名。\n\n把“想要什么”拆成可执行条件，废图会少很多。之后我们会持续公开原创配方和失败案例，不只放成图。",
+  "image_count": 1,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

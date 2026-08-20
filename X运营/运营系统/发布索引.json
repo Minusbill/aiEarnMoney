@@ -1,0 +1,2815 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-17T13:37:51.972Z",
+  "workspace": "/Users/bill/Documents/AI赚钱",
+  "roots": [
+    "."
+  ],
+  "stats": {
+    "scannedArtifactFiles": 604,
+    "indexedPublicUrls": 151,
+    "recordsWithBodyText": 139,
+    "unmergedStructuredRecords": 30,
+    "withdrawnUrls": 1,
+    "duplicateFingerprintGroups": 0,
+    "readErrors": 0
+  },
+  "duplicateFingerprints": [],
+  "readErrors": [],
+  "entries": [
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2089345559278874738",
+      "publicUrl": "https://x.com/memegoai/status/2089345559278874738",
+      "publishedAt": "2026-08-17T13:36:14.152Z",
+      "topicKey": "2026-08-17-NVIDIA-OpenAI-PORTS-Pike-LPS",
+      "artifactDirectory": "X运营/草稿候选/2026-08-17-NVIDIA-OpenAI-PORTS-Pike-LPS",
+      "contentKind": "x-post",
+      "bodyText": "AI 的下一张显卡，可能先卡在土地、电力和厂房。\n\n黄仁勋称，NVIDIA 将同 SB Energy 锁定俄亥俄 PORTS-Pike 的 LPS（land, power, shell）容量，OpenAI 作租户；首期预计 4.25GW，另有 3.75GW 的扩展选项。\n\n真正的变化是 NVIDIA 开始用“锁供应链”的方式锁算力园区，承诺范围是部分租金、电费与残值，不是替 OpenAI 买单。文中“2030年前约6000亿美元机会”是公司按约12GW部署计算的机会口径，不是已确认收入。",
+      "quotedPostUrl": "https://x.com/JensenHuang/status/2089331487342829862",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-17-NVIDIA-OpenAI-PORTS-Pike-LPS/post.published.json",
+        "X运营/草稿候选/2026-08-17-NVIDIA-OpenAI-PORTS-Pike-LPS/发布记录.md",
+        "X运营/草稿候选/2026-08-17-NVIDIA-OpenAI-PORTS-Pike-LPS/x.observed.json"
+      ],
+      "fingerprint": "6dd9b65b279ff188"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2089180677266973033",
+      "publicUrl": "https://x.com/memegoai/status/2089180677266973033",
+      "publishedAt": "2026-08-17T02:41:03.217Z",
+      "topicKey": "2026-08-17-Stripe-OpenRouter-收购协议报道",
+      "artifactDirectory": "X运营/草稿候选/2026-08-17-Stripe-OpenRouter-收购协议报道",
+      "contentKind": "x-post",
+      "bodyText": "Bloomberg 援引知情人士称，Stripe 已敲定收购 OpenRouter 的协议，金额超过 70 亿美元。TechCrunch 跟进称，Stripe 发言人没有就此置评。\n\nOpenRouter 是模型路由服务。开发者接入一次 API，可以调用不同公司的模型和推理供应商。\n\n双方还没公布交割时间、付款方式，也没说明产品会如何整合。对现有用户来说，更重要的是接口、定价和路由中立性会不会变。",
+      "quotedPostUrl": "https://x.com/business/status/2089158539260404052",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-17-Stripe-OpenRouter-收购协议报道/post.published.json",
+        "X运营/草稿候选/2026-08-17-Stripe-OpenRouter-收购协议报道/发布记录.md",
+        "X运营/草稿候选/2026-08-17-Stripe-OpenRouter-收购协议报道/x.observed.json"
+      ],
+      "fingerprint": "5f49eb48d5b2c2ad"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2089173567288266817",
+      "publicUrl": "https://x.com/memegoai/status/2089173567288266817",
+      "publishedAt": "2026-08-17T02:12:48.066Z",
+      "topicKey": "2026-08-17-Anthropic-Claude文本水印",
+      "artifactDirectory": "X运营/草稿候选/2026-08-17-Anthropic-Claude文本水印",
+      "contentKind": "x-post",
+      "bodyText": "Anthropic 的文本水印，不是把肉眼看不见的字符塞进输出里。\n\n公司公布的 FAQ 说，这项安排是为遵守 EU AI Act：文本本身不添加字符，读者无法凭肉眼区分，也不需要额外 token；公司称输出的内容和质量不会受到实际影响。\n\n它解决的是生成来源识别，不是给每段文字盖上“真伪认证”。事实核查仍是另一回事。\n\nFAQ：https://www.anthropic.com/news/claude-text-watermark",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-17-Anthropic-Claude文本水印/post.published.json",
+        "X运营/草稿候选/2026-08-17-Anthropic-Claude文本水印/发布记录.md",
+        "X运营/草稿候选/2026-08-17-Anthropic-Claude文本水印/x.observed.json"
+      ],
+      "fingerprint": "c3190cb9c90fdfd1"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2088275860055036385",
+      "publicUrl": "https://x.com/memegoai/status/2088275860055036385",
+      "publishedAt": "2026-08-14T14:45:37.983Z",
+      "topicKey": "2026-08-14-乔丹詹姆斯-GOAT-权重之争",
+      "artifactDirectory": "X运营/草稿候选/2026-08-14-乔丹詹姆斯-GOAT-权重之争",
+      "contentKind": "x-post",
+      "bodyText": "“6 冠对 4 冠，詹姆斯还配谈 GOAT 吗？”\n这句有杀伤力，却把题混成了一道。\n\n乔丹：6 冠、6 次 FMVP、5 次 MVP、10 次得分王，生涯场均 30.1 分。\n詹姆斯：4 冠、4 次 FMVP、4 次 MVP。截至 8 月 14 日，累计 43,440 分、12,095 篮板、12,016 助攻；21 次 All-NBA。\n\n冠军不能替代巅峰、全能和生涯长度。巅峰统治与总决赛偏乔丹；长期顶级、总产出与全能偏詹姆斯。\n\n4 张图只把“权重”摊开，不是官方排名。\n数据：NBA / Basketball-Reference",
+      "quotedPostUrl": null,
+      "imageCount": 4,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-14-乔丹詹姆斯-GOAT-权重之争/post.published.json",
+        "X运营/草稿候选/2026-08-14-乔丹詹姆斯-GOAT-权重之争/发布记录.md",
+        "X运营/草稿候选/2026-08-14-乔丹詹姆斯-GOAT-权重之争/x.observed.json"
+      ],
+      "fingerprint": "87ed4ce219012bc3"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2088160744038957275",
+      "publicUrl": "https://x.com/memegoai/status/2088160744038957275",
+      "publishedAt": "2026-08-14T07:08:12.186Z",
+      "topicKey": "2026-08-14-GLM-5.3-官方发布",
+      "artifactDirectory": "X运营/草稿候选/2026-08-14-GLM-5.3-官方发布",
+      "contentKind": null,
+      "bodyText": "GLM-5.3 首发最该分开看：今天能用的是 GLM Coding Plan 和 ZCode；API 与开放权重仍会分阶段推出，并要先完成严格安全评估。\n\n智谱称，它在 743B 基座上通过后训练强化了编程、Agent 和网络防御能力。性能主张目前都来自官方材料，尚未独立复现。",
+      "quotedPostUrl": "https://x.com/Zai_org/status/2088132965922476159",
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-14-GLM-5.3-官方发布/post.published.json",
+        "X运营/草稿候选/2026-08-14-GLM-5.3-官方发布/发布记录.md"
+      ],
+      "fingerprint": "25b3628036dcc0f3"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2088108934217519137",
+      "publicUrl": "https://x.com/memegoai/status/2088108934217519137",
+      "publishedAt": "2026-08-14T03:42:19.762Z",
+      "topicKey": "2026-08-14-DeepSeek-Harness-多图科普",
+      "artifactDirectory": "X运营/草稿候选/2026-08-14-DeepSeek-Harness-多图科普",
+      "contentKind": "x-post",
+      "bodyText": "DeepSeek 昨晚开源了一套让模型干活的 Agent 底盘。\n\n它叫 DeepSeek Harness（`dsh`）。和模型发布不同，它处理的是 AI 怎么干活：从模型和工具，到会话和权限，再到执行循环和 UI，官方都做成可替换的插件。\n\n\n翻成大白话：做一个能干活的 AI，光有“大脑”不够。模型负责想下一步；工具让它读文件或运行命令；会话保存过程；权限策略决定哪些动作要人点头。\n\n\nHarness 的工作，是把这些零件拆开组合。模型可以换，工具可以换，执行环境也可以换。以后看 Agent，不能只问它用什么模型，还要看它给模型配了什么工具和边界。\n\n\n想试，装好 Node.js 后运行 `npx @deepseek-ai/dsh web`，它会启动本地 Web 页面。填 API Key、选定工作目录后，官方文档称 Agent 可以读写工作区文件、运行命令、委派任务并维护计划；当前权限策略要求确认的操作，界面会先问用户。\n\n\n有两个限制要写在前面。DeepSeek Harness 仍处于 Developer Preview，官方明确后续会有破坏兼容的变动；它也没有公布“用了 Harness 后任务成功率提高多少”的官方数据。\n\n另一个细节：Harness 能添加其他模型提供方和自定义 OpenAI 兼容接口；但当前文档写明，DeepSeek 自己的 Chat Completions 路由是纯文本，图像输入会被界面拒绝。框架灵活，不代表每一条模型路由都有同样能力。\n\n这次发布只说明框架已经公开。它的实际价值，还要由插件、权限策略和真实开发工作流来验证。\n\nhttps://x.com/deepseek_ai/status/2087887408440164663\nhttps://github.com/deepseek-ai/deepseek-harness",
+      "quotedPostUrl": "https://x.com/deepseek_ai/status/2087887408440164663",
+      "imageCount": 4,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-14-DeepSeek-Harness-多图科普/post.published.json",
+        "X运营/草稿候选/2026-08-14-DeepSeek-Harness-多图科普/发布记录.md",
+        "X运营/草稿候选/2026-08-14-DeepSeek-Harness-多图科普/x.observed.json"
+      ],
+      "fingerprint": "bb59f78552a487be"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2088087297476751611",
+      "publicUrl": "https://x.com/memegoai/status/2088087297476751611",
+      "publishedAt": "2026-08-14T02:16:21.161Z",
+      "topicKey": "2026-08-14-币安-HK-EQUITY公司名版",
+      "artifactDirectory": "X运营/草稿候选/2026-08-14-币安-HK-EQUITY公司名版",
+      "contentKind": "x-post",
+      "bodyText": "币安上的是港股类价格永续，不是股票现货。\n\n这 11 个正在交易的 `HK_EQUITY` 合约，实际对应 8 家公司加 2 只日内 2 倍产品。\n\nAI/芯片是 MiniMax、智谱和兆易创新。互联网/消费是腾讯（两组代码）、小米和泡泡玛特；平台还有快手和美团。另有 CSOP 的 SK 海力士和三星电子 2 倍产品。\n\nUSDT 结算，拿到的是价格敞口，不是持股，也不是 A/H 证券代币。\n\n所以“币安上了 11 个港股”并不准确。更准确的说法是：11 个港股类价格合约，覆盖 8 家公司和 2 只杠杆产品。\n\nhttps://fapi.binance.com/fapi/v1/exchangeInfo",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-14-币安-HK-EQUITY公司名版/post.published.json",
+        "X运营/草稿候选/2026-08-14-币安-HK-EQUITY公司名版/发布记录.md",
+        "X运营/草稿候选/2026-08-14-币安-HK-EQUITY公司名版/x.observed.json"
+      ],
+      "fingerprint": "2b3fe165a270ab85"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2088063610455195687",
+      "publicUrl": "https://x.com/memegoai/status/2088063610455195687",
+      "publishedAt": "2026-08-14T00:42:13.735Z",
+      "topicKey": "2026-08-14-SPCX-马斯克绩效股与流通",
+      "artifactDirectory": "X运营/草稿候选/2026-08-14-SPCX-马斯克绩效股与流通",
+      "contentKind": "x-post",
+      "bodyText": "SPCX 给马斯克的 13.02 亿股奖励，即使市值过线，仍需完成其他条件才会归属。\n\n其中 10 亿股分 15 档：市值从 5000 亿美元到 7.5 万亿美元，每档还要同时建成至少 100 万人口的永久火星殖民地。另 3.02 亿股分 12 档：市值从 1.065 万亿到 6.565 万亿美元，还要完成每年 100TW 算力的非地球数据中心。两组都要求他持续任职，并由董事会认证；少一个条件，该档股份就不归属。\n\n以 A 股 8 月 13 日盘后约 142 美元作一对一静态换算，全部满足条件时的理论名义价值约 1849 亿美元；每一档约 95 亿或 36 亿美元。这批股票尚未归属，也尚不可售。\n\n还要把控制权和流通盘拆开看：招股书称马斯克 IPO 后约有 82.4% 投票权，13 亿受限 B 股目前也能投票；B 股通常出售时转为 A 股，他的全部持股没有提前释放，锁定安排到 2027 年 6 月 12 日。届时只是获得出售资格，是否减持仍取决于持有人。\n\n市场供给不能只看“他有多少股”，还得看归属、锁定和 Rule 144 限制。\n\nhttps://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-14-SPCX-马斯克绩效股与流通/post.published.json",
+        "X运营/草稿候选/2026-08-14-SPCX-马斯克绩效股与流通/发布记录.md",
+        "X运营/草稿候选/2026-08-14-SPCX-马斯克绩效股与流通/x.observed.json"
+      ],
+      "fingerprint": "0c44ee2b507c7cb5"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2088032820388327683",
+      "publicUrl": "https://x.com/memegoai/status/2088032820388327683",
+      "publishedAt": "2026-08-13T22:39:52.811Z",
+      "topicKey": "2026-08-13-Gemini-3.7-Flash",
+      "artifactDirectory": "X运营/草稿候选/2026-08-13-Gemini-3.7-Flash",
+      "contentKind": null,
+      "bodyText": "Google 把 Gemini 3.7 Flash 接到了 API、Antigravity 和 Gemini Spark，重点放在编程与 Agent。\n\n距 3.6 Flash 仅三周，新版 API 首发价是每百万输入 0.75 美元、输出 3.75 美元；Google 称这相当于 3.6 Flash 原始价格的一半。\n\n官方价格页写明优惠到 2026 年 12 月 31 日，明年恢复到输入 1.50 美元、输出 7.50 美元。官方基准只是厂商测试，工程团队的成本和工具调用效果还得拿自己的任务核验。",
+      "quotedPostUrl": "https://x.com/GoogleAI/status/2087949042961514983",
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-13-Gemini-3.7-Flash/post.published.json",
+        "X运营/草稿候选/2026-08-13-Gemini-3.7-Flash/发布记录.md"
+      ],
+      "fingerprint": "8bda73b38d185b09"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2087982102142976250",
+      "publicUrl": "https://x.com/memegoai/status/2087982102142976250",
+      "publishedAt": "2026-08-13T19:18:20.639Z",
+      "topicKey": "2026-08-13-X-ForYou算法开源",
+      "artifactDirectory": "X运营/草稿候选/2026-08-13-X-ForYou算法开源",
+      "contentKind": null,
+      "bodyText": "X 开始把“为什么这条会被少推”变成可查的东西。\n\n今天更新的 x-algorithm 仓库，公开了 For You 的推荐流程：关注内外的内容一起召回，再按互动预测打分。这次加入了影响可见性的过滤系统和相关标签代码。\n\n配套的 Under the Hood 工具会展示账号和帖文上可能限制曝光的标签汇总。它不会解释每一次曝光决定，仓库也没有公开所有生产服务、数据和线上配置；但“限流”至少开始有代码和标签可供审计了。",
+      "quotedPostUrl": "https://x.com/XOpenSource/status/2087951962004230428",
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-13-X-ForYou算法开源/post.published.json",
+        "X运营/草稿候选/2026-08-13-X-ForYou算法开源/发布记录.md"
+      ],
+      "fingerprint": "1af4b3978609500d"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087932235559407681",
+      "publicUrl": "https://x.com/memegoai/status/2087932235559407681",
+      "publishedAt": "2026-08-13T16:00:11.519Z",
+      "topicKey": "2026-08-13-闪迪-投资者日-长期合同",
+      "artifactDirectory": "X运营/草稿候选/2026-08-13-闪迪-投资者日-长期合同",
+      "contentKind": "x-post",
+      "bodyText": "闪迪今晚给出的资本回报政策很直白：\n\n先完成业务投资，100% 的剩余现金返还股东。\n\n公司发布的是长期政策：现金返还尚未发生，也不等同于收入全数分配。\n\n支撑它的是闪迪与 8 家客户的新业务模式协议。公司称，采购量、最低财务保障和定价机制都写进合同，覆盖 FY2027 约 50%、FY2028 约三分之二的 bit 出货。\n\n客户名称、合同期限和最低保障金额尚未披露。\n\nhttps://investor.sandisk.com/news-releases/news-release-details/sandisk-details-growth-strategy-and-long-term-financial-model",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-13-闪迪-投资者日-长期合同/post.published.json",
+        "X运营/草稿候选/2026-08-13-闪迪-投资者日-长期合同/x.observed.json"
+      ],
+      "fingerprint": "af7229c9d2d11db3"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087874432459055557",
+      "publicUrl": "https://x.com/memegoai/status/2087874432459055557",
+      "publishedAt": "2026-08-13T12:10:30.186Z",
+      "topicKey": "2026-08-13-DeepSeek-API-峰谷调价",
+      "artifactDirectory": "X运营/草稿候选/2026-08-13-DeepSeek-API-峰谷调价",
+      "contentKind": "x-post",
+      "bodyText": "DeepSeek API 要涨价了。\n\n\n官方价格页显示，8 月 17 日起改为峰谷计费。V4 Pro 的高峰是 9:00-12:00、14:00-18:00：缓存命中输入从 0.025 涨到 0.30 元/百万 token，未命中输入 3→9 元，输出 6→27 元。\n\n\n低谷价减半，分别为 0.15、4.5、13.5 元。\n\n\n“全面涨 12 倍”不准确：12 倍只对应高峰的缓存命中输入；低谷未命中输入和输出分别是当前的 1.5 倍、2.25 倍。\n\n\n长期跑 agent，调度到低谷、提高缓存命中率，开始直接影响账单。\n\n\nhttps://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-13-DeepSeek-API-峰谷调价/x.observed.json",
+        "X运营/草稿候选/2026-08-13-DeepSeek-API-峰谷调价/发布记录.md"
+      ],
+      "fingerprint": "38c6db929210fca1"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087791618514694438",
+      "publicUrl": "https://x.com/memegoai/status/2087791618514694438",
+      "publishedAt": "2026-08-13T06:41:25.803Z",
+      "topicKey": "2026-08-13-威斯布鲁克退役专题",
+      "artifactDirectory": "X运营/草稿候选/2026-08-13-威斯布鲁克退役专题",
+      "contentKind": "report",
+      "bodyText": "“有时你甚至不知道，自己已经看完了结尾。”\n拉塞尔·威斯布鲁克没有在告别视频里讲话。他把旁白交给迈克尔·B·乔丹，只在帖文最后写了一句：\n“你得在现场才懂。现在，一切结束了。”\n37 岁，18 个赛季，1301 场常规赛。NBA 历史三双第一人停下来了。\n威斯布鲁克拿过 MVP，也被笑过“刷数据”；他把不可能打成日常，又把低效、失误和季后赛上限的争论带了很多年。\n他的退役留下一个比荣誉清单更有意思的问题：当一个人把稀有纪录做成日常，我们究竟该怎样评价他？\n丹佛那一夜，数字和戏剧性同时抵达\n威斯布鲁克的故事绕不开 2016-17 赛季。\n杜兰特离开俄克拉荷马城后，他接管了几乎所有球权，也接管了每个夜晚的戏剧性。他场均得到 31.6 分、10.7 个篮板和 10.4 次助攻，成为奥斯卡·罗伯特森之后，第二位单季场均三双的球员。\n2017 年 4 月 9 日，雷霆客场对阵掘金。威斯布鲁克拿到 50 分、16 个篮板和 10 次助攻。那是他当季第 42 次三双，正式打破罗伯特森保持了 55 年的单季纪录。\n比赛还剩最后一回合，雷霆落后两分。他没有把那个历史夜晚停在纪录上，而是在大约 36 英尺外投进压哨三分。106 比 105，雷霆赢球。\n一个赛季的所有东西都挤进了那几秒：夸张的数字、近乎鲁莽的选择，以及最后真的投进。\n很多球星会选择更合理的回合。威斯布鲁克经常选择更像威斯布鲁克的回合。\n当奇迹变成日常\n那一年，他赢下常规赛 MVP。后来，他又三次打出赛季场均三双。\n这里容易记错：四次并非连续四季。他先在雷霆连续三年完成，隔了一个赛季，又在奇才完成第四次。NBA 历史上只有他做到过。\n他退役时把生涯三双纪录停在 209 次。这个纪录带来一种奇怪的后果：他没有让三双显得更稀有，反而让大家逐渐对三双失去惊讶。\n在他以前，场均三双像一张封存在 1960 年代的旧照片。在他以后，一个球员拿到 20 分、12 个篮板和 11 次助攻，观众可能只会扫一眼手机，然后问：“赢了吗？”\n威斯布鲁克改变了我们看数字的方式。三双不再自动等于统治力，大家开始追问回合占有、投篮选择和季后赛兑现。\n因为他把纪录推到了极端，篮球世界才不得不重新检查：这项纪录究竟在测量什么？\n“刷出来的”三个字，解释不了全部\n批评者手里确实有证据。\n威斯布鲁克生涯投篮命中率 43.8%，三分命中率 30.8%，场均 3.9 次失误。他只打进过一次总决赛，2012 年随雷霆输给迈阿密热火，此后再也没有回去。\n巅峰期结束后，他先后效力火箭、奇才、湖人、快船、掘金和国王。投射短板会压缩空间，持球价值和无球价值之间也很难平衡。到了季后赛，对手有时间反复放大同一个弱点，209 次三双不会让这些问题消失。\n但“刷出来的”同样解释不了全部。\nNBA 官方统计显示，在威斯布鲁克取得三双的比赛中，他所在球队取得 153 胜 56 负，胜率 73.2%。这组数字不能证明三双导致胜利，也不能回答每一个篮板是否重要。它至少说明，把他的全部三双概括成无效数据，并不严谨。\n更难复制的是体能和意愿。18 个赛季里，他打了 1301 场常规赛，生涯场均仍有 20.9 分、6.9 个篮板和 8.0 次助攻。这些东西不只靠战术安排就能得到。\n为什么还有人愿意飞 6000 英里看他\nNBA 在威斯布鲁克宣布退役后，重新发了一段 2024-25 赛季的视频：一位韩国球迷飞行超过 6000 英里，只为现场看他打球。行程由 NBA 官方叙述，我们没有独立核对。\n这件事比很多奖杯更能解释他的吸引力。\n球迷未必是在追求一场最合理的篮球。他们想亲眼看见一个人把普通的常规赛回合，打得像再也没有下一场。威斯布鲁克可能会投丢，会冲过头，也可能在一次快攻里突然让整座球馆站起来。\n俄克拉荷马城也很清楚这一点。雷霆官方在退役声明里感谢他为球队、城市和社区留下的影响。那座城市看着他从 20 岁新秀成长为 MVP，也在杜兰特离开后，把球队最困难的一段时间交给了他。\n他没有解决那场争论\n威斯布鲁克没有用一枚总冠军戒指结束争论，也没有在生涯末期突然变成一个稳定射手。\n他的答案并不整齐。\n你可以承认他的投篮选择伤害过球队，同时承认 209 次三双不是偶然；可以认为 2017 年的 MVP 得益于体系和球权，同时承认没有第二个人四次打出赛季场均三双；也可以不喜欢他的篮球，却很难说他没有改变一代观众记忆比赛的方式。\n十八年后，比分会被新的比赛覆盖，纪录也会继续被追赶。\n但当一个后卫抢下篮板，低头把球推到前场，像整个球馆都跟不上他的速度时，很多人还是会想起威斯布鲁克。\n有些球员留下冠军。\n他留下了一种不会减速的篮球。\n来源\n威斯布鲁克本人退役帖：https://x.com/russwest44/status/2087607645540585686\nNBA 官方退役报道：https://www.nba.com/news/russell-westbrook-retires-nba-after-18-seasons\nNBA 官方生涯回顾：https://www.nba.com/news/russell-westbrook-retires-all-time-great\nNBA / 雷霆官方 2016-17 赛季数据：https://www.nba.com/thunder/news/westbrook-allnba-170518\nNBA / 雷霆官方丹佛经典比赛回顾：https://www.nba.com/thunder/feature-westbrook100-180313\nNBA 官方生涯荣誉图：https://x.com/NBA/status/2087658022768406726\nNBA 官方 2016-17 视频：https://x.com/NBA/status/2087690603102629955\nNBA 官方球迷故事：https://x.com/NBA/status/2087709470587560018\n雷霆官方致敬：https://x.com/okcthunder/status/2087705901079691469\nBasketball-Reference 生涯数据：https://www.basketball-reference.com/players/w/westbru01.html",
+      "quotedPostUrl": null,
+      "imageCount": 6,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/发布记录.md",
+        "X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/x.observed.json"
+      ],
+      "fingerprint": "775706addfadffa2"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087591764656038026",
+      "publicUrl": "https://x.com/memegoai/status/2087591764656038026",
+      "publishedAt": "2026-08-12T17:27:16.930Z",
+      "topicKey": "2026-08-13-Intel-xAI算力扩张",
+      "artifactDirectory": "X运营/草稿候选/2026-08-13-Intel-xAI算力扩张",
+      "contentKind": "x-post",
+      "bodyText": "xAI 还在给 Colossus 加机房。\n\n路透 2025 年 12 月报道，xAI 在孟菲斯地区买下第三座建筑，用来扩展 Colossus 超算集群。当地政府此前称，xAI 计划在密西西比州 Southaven 投资超过 200 亿美元；报道把这轮扩建的目标规模指向接近 2 GW。\n\n这里要把两个口径分开：已确认的是新增第三座设施和投资计划；“接近 2 GW”是扩建目标/报道口径，不是已经交付的可用容量。\n\nAI 公司的竞争越来越像基础设施工程：模型发布只是表面，电力、土地、冷却和 GPU 交付才决定训练规模能不能继续往上堆。\n\n来源：https://www.reuters.com/world/us/musks-xai-buys-third-building-expand-ai-compute-power-2025-12-30/\n信息截止：2026 年 8 月 13 日。",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-13-Intel-xAI算力扩张/xai.published.json"
+      ],
+      "fingerprint": "3b5479d3b55ee037"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087591595080364253",
+      "publicUrl": "https://x.com/memegoai/status/2087591595080364253",
+      "publishedAt": "2026-08-12T17:26:36.500Z",
+      "topicKey": "2026-08-13-Intel-xAI算力扩张",
+      "artifactDirectory": "X运营/草稿候选/2026-08-13-Intel-xAI算力扩张",
+      "contentKind": "x-post",
+      "bodyText": "英特尔把一次股票发行，从 150 亿美元上调到了 200 亿美元。\n\n公司公告显示，发行价为每股 95 美元，共发行 2.105 亿股，预计扣除费用后净得约 197 亿美元；承销商还有 30 天内追加购买最多 3157.9 万股的选择权。资金用途写的是一般公司用途，包括资本开支和营运资金。\n\n发行文件没有承诺具体项目。英特尔先把资本弹药补上，接下来要看这笔钱最终流向晶圆厂、先进封装还是 AI 芯片产品，以及能不能换来客户订单。\n\n来源：https://newsroom.intel.com/corporate/intel-announces-upsize-and-pricing-of-20-billion-common-stock-offering\n信息截止：2026 年 8 月 13 日。",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-13-Intel-xAI算力扩张/intel.published.json",
+        "X运营/草稿候选/2026-08-13-Intel-xAI算力扩张/post.published.json"
+      ],
+      "fingerprint": "00e53ab0a7b60f68"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087588493870707134",
+      "publicUrl": "https://x.com/memegoai/status/2087588493870707134",
+      "publishedAt": "2026-08-12T17:14:17.114Z",
+      "topicKey": "2026-08-13-NBIS-AI算力定价",
+      "artifactDirectory": "X运营/草稿候选/2026-08-13-NBIS-AI算力定价",
+      "contentKind": "x-post",
+      "bodyText": "AI 算力真正稀缺的，反而是“现在就能上线”的容量。\n\nNebius 在 8 月 12 日的 Q2 股东信中披露：2026 年基准 ACV 约为 1200 万美元/MW；Q2 新签合同平均超过 2000 万美元/MW，四笔大型 AI Cloud 合同达到 2000–2500 万美元/MW。进入 Q3 后，3–6 个月的短期稀缺容量，价格机会已经达到 4000–5000 万美元/MW，公司称本周已签下第一笔。\n\nNebius 对 Q2 合同给出的预计回本期为 1 年 10 个月。但这个数字基于收入确认和预测成本，且包含尚未建成的容量；不能直接理解成净利润两年回本。70% 的合同包含预付款，可覆盖相关资本开支的 50%–60%。\n\nAI 基础设施的定价权，正在从“堆多少 GPU”转向“能不能在客户最急的时候交付可用算力”。\n\n来源：https://assets.nebius.com/assets/4462517b-ce83-41f2-96ed-f2ac1bc06a05/SHLQ226%20%281%29.pdf\n\n信息截止：2026 年 8 月 13 日。",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-13-NBIS-AI算力定价/post.published.json",
+        "X运营/草稿候选/2026-08-13-NBIS-AI算力定价/x.observed.json"
+      ],
+      "fingerprint": "997974019aef21b4"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087582313228173489",
+      "publicUrl": "https://x.com/memegoai/status/2087582313228173489",
+      "publishedAt": "2026-08-12T16:49:43.534Z",
+      "topicKey": "2026-08-13-DeepSeek-API-峰谷调价",
+      "artifactDirectory": "X运营/草稿候选/2026-08-13-DeepSeek-API-峰谷调价",
+      "contentKind": "x-post",
+      "bodyText": "DeepSeek V4 Pro 0813 已经上到官方 API。\n\n官方文档显示，deepseek-v4-pro 现在对应 0813 版本，支持 1M 上下文、Thinking/Non-Thinking、工具调用、Responses API 和 Anthropic API。价格是输入缓存命中 0.003625 美元、未命中 0.435 美元、输出 0.87 美元/百万 token，并发上限 500。\n\n这次先确认的是 API 版本更新，不等于 App/Web 同步更新。具体效果还要看独立测试，尤其是长上下文和 coding agent 任务。\n\nhttps://api-docs.deepseek.com/quick_start/pricing",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-13-DeepSeek-API-峰谷调价/候选台账.md",
+        "X运营/草稿候选/2026-08-13-DeepSeek-V4-Pro-0813/x.observed.json"
+      ],
+      "fingerprint": "9b3a417660a912c2"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087531581695218160",
+      "publicUrl": "https://x.com/memegoai/status/2087531581695218160",
+      "publishedAt": "2026-08-12T13:28:08.194Z",
+      "topicKey": "2026-08-12-SK海力士-大连NAND二期",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-SK海力士-大连NAND二期",
+      "contentKind": "x-post",
+      "bodyText": "SK 海力士准备重启大连 NAND 二期厂。\n\n报道指，二期厂恢复建设后，整体产能可能提升约 50%，设备计划在今年底进场，目标是 2027 年上半年全面运行。\n\n这条消息的看点不只是“大连有工厂”，而是存储芯片供需变化开始重新影响扩产决策。\n\n目前仍是媒体报道，SK 海力士尚未公开确认最终投资方案。\n\n来源：https://x.com/yicaichina/status/2087353385226027372",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-SK海力士-大连NAND二期/x.observed.json"
+      ],
+      "fingerprint": "6d3bd75f19d65eb6"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087531436547207302",
+      "publicUrl": "https://x.com/memegoai/status/2087531436547207302",
+      "publishedAt": "2026-08-12T13:27:33.588Z",
+      "topicKey": "2026-08-12-中国汽车出口-104万辆",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-中国汽车出口-104万辆",
+      "contentKind": "x-post",
+      "bodyText": "7 月，中国汽车单月出口超过 100 万辆。\n\n按中国汽车工业协会数据，汽车出口约 104 万辆，同比增长 81%；新能源汽车出口 55.3 万辆，同比增长 146%，连续第二个月占出口量一半以上。\n\n这不只是出口更多，出口结构也在快速变化：新能源车已经成为主要增量。\n\n但出口量不等于海外利润、品牌认知和本地化运营能力，这三件事还要分开看。\n\n来源：https://x.com/yicaichina/status/2087440680100810864",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-中国汽车出口-104万辆/x.observed.json"
+      ],
+      "fingerprint": "60748e67490a4125"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087531276081532943",
+      "publicUrl": "https://x.com/memegoai/status/2087531276081532943",
+      "publishedAt": "2026-08-12T13:26:55.330Z",
+      "topicKey": "2026-08-12-Google-AMIE-视频问诊",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-Google-AMIE-视频问诊",
+      "contentKind": "x-post",
+      "bodyText": "医疗 AI 的下一步，不只是听你说什么，还要看你怎么咳嗽、怎么走路、能不能完成一个动作。\n\nGoogle 的 AMIE(Video) 在模拟诊室里实时处理视觉和听觉线索，并指导虚拟体检。研究包含 100 个场景、300 次咨询和 30 名全科医生。\n\nGoogle 称，它在问诊完整度、诊断准确性、处理合理性和沟通质量上获得了与医生相当的评价。\n\n但先别把它当成线上医生：这项研究使用的都是受训演员，真实患者和真实临床环境还没有被验证。\n\n来源：https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations/\n\n信息边界：研究使用的是模拟病例。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-Google-AMIE-视频问诊/x.observed.json"
+      ],
+      "fingerprint": "33b16c204f7159dc"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2087489554538193350",
+      "publicUrl": "https://x.com/memegoai/status/2087489554538193350",
+      "publishedAt": "2026-08-12T10:41:08.139Z",
+      "topicKey": "2026-08-12-Tencent-Q2-AI资本开支",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-Tencent-Q2-AI资本开支",
+      "contentKind": null,
+      "bodyText": "腾讯 Q2 的 AI 投入，先反映在现金流里。\n\n据 NBDPress 对腾讯业绩材料的拆解，资本开支达到 527.8 亿元，同比增加约 176%；经营现金流约 527 亿元，但资本开支、媒体内容付款和租赁负债付款合计约 665 亿元，自由现金流因此为负 138 亿元。\n\n同一份业绩材料显示，现金流中包含大额 AI 算力预付款。剔除这部分后，调整后自由现金流约 376 亿元。\n\n按公司项目拆分粗算，Hy、元宝、CodeBuddy、WorkBuddy 和小微等新 AI 产品本季对应的经营利润差额约 105 亿元。这个数字是计算值，不是腾讯单列的 AI 亏损。\n\n现金还在，但 AI 投入已经先占用了现金流。接下来要看这些预付款多久变成收入和利润。\n\nhttps://x.com/NBDPress/status/2087472041012396329",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-Tencent-Q2-AI资本开支/post.published.json",
+        "X运营/草稿候选/2026-08-12-Tencent-Q2-AI资本开支/发布记录.md"
+      ],
+      "fingerprint": "7c41508f969667d9"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087478547707539675",
+      "publicUrl": "https://x.com/memegoai/status/2087478547707539675",
+      "publishedAt": "2026-08-12T09:57:23.906Z",
+      "topicKey": "2026-08-12-Pragmatik-Labs-Qwen负责人创业",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-Pragmatik-Labs-Qwen负责人创业",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-Pragmatik-Labs-Qwen负责人创业/发布记录.md"
+      ],
+      "fingerprint": "40e524bb8d3a9f85"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2087438659184472472",
+      "publicUrl": "https://x.com/memegoai/status/2087438659184472472",
+      "publishedAt": "2026-08-12T07:18:53.741Z",
+      "topicKey": "2026-08-12-中国人形机器人出货占比",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-中国人形机器人出货占比",
+      "contentKind": null,
+      "bodyText": "今年上半年，全球人形机器人出货约 1.91 万台，中国厂商贡献了 97% 以上。\n\n据 IT之家援引彭博社和 Smart Analytics Global（SAG）的数据，智元机器人出货约 8400 台，占全球约 44%；宇树科技约 5900 台，排在第二位。同期，工业和商业应用占出货量的比例已超过 70%，去年约为 50%。\n\n这组数据说明，中国厂商当前最明显的优势先体现在出货和交付规模。它还不能单独证明技术全面领先，出货口径、客户结构和实际运行效果仍要继续看。\n\n来源：https://www.ithome.com/0/987/989.htm https://technode.com/2026/08/11/chinese-makers-accounted-for-more-than-97-of-global-humanoid-robot-shipments-in-h1-2026/",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-中国人形机器人出货占比/post.published.json"
+      ],
+      "fingerprint": "108014bed8a99e17"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2087432218818039846",
+      "publicUrl": "https://x.com/memegoai/status/2087432218818039846",
+      "publishedAt": "2026-08-12T06:53:18.238Z",
+      "topicKey": "2026-08-12-阿里云-M890-超节点",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-阿里云-M890-超节点",
+      "contentKind": null,
+      "bodyText": "AI 算力竞争开始比交付速度了。\n\nTechNode 报道，阿里云的 Lingjun Zhenwu M890 超节点实例已经在中国投入服务，首个部署区域是乌兰察布；另一篇报道提到，阿里云把模块化数据中心的交付时间压到 100 天。\n\n这两条信息目前都来自媒体报道，不是阿里云正式公告。能确认的是，讨论重点正在从“有多少 GPU”转向“多久能把一套可用的算力基础设施交到客户手里”。\n\n来源：https://technode.com/2026/08/12/alibaba-cloud-makes-its-m890-ai-supernode-available-in-china/ https://technode.com/2026/08/12/the-ai-race-is-moving-into-data-centers-as-alibaba-cloud-cuts-delivery-time-to-100-days/",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-阿里云-M890-超节点/post.published.json",
+        "X运营/草稿候选/2026-08-12-阿里云-M890-超节点/发布记录.md"
+      ],
+      "fingerprint": "8ebb575649ccfca3"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2087432083014926512",
+      "publicUrl": "https://x.com/memegoai/status/2087432083014926512",
+      "publishedAt": "2026-08-12T06:52:45.860Z",
+      "topicKey": "2026-08-12-HONOR-Robot-Phone",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-HONOR-Robot-Phone",
+      "contentKind": null,
+      "bodyText": "荣耀今天发布 Robot Phone，手机开始长出一套会转动的镜头结构。\n\n荣耀官网介绍，这款手机搭载钛合金灵巧云台，镜头拥有 4 个自由度和多种跟随、运镜模式；它还提供 YOYO 机器人模式，可以在播放音乐时舞动、聊天时做出表情。\n\n这条产品线把镜头、机身动作和语音交互放到同一个设备里。价格、首发渠道和实际续航，仍要等发布会和实测。\n\n官网：https://www.honor.com/cn/phones/honor-robot-phone/ 发布会：https://www.honor.com/cn/activity/honor-robotphone-launch/",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-HONOR-Robot-Phone/post.published.json",
+        "X运营/草稿候选/2026-08-12-HONOR-Robot-Phone/发布记录.md"
+      ],
+      "fingerprint": "15323c323129e371"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2087431959480053791",
+      "publicUrl": "https://x.com/memegoai/status/2087431959480053791",
+      "publishedAt": "2026-08-12T06:52:16.407Z",
+      "topicKey": "2026-08-12-C919-北京乌兰巴托",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-C919-北京乌兰巴托",
+      "contentKind": null,
+      "bodyText": "今天，国产 C919 预计首次执行国际商业航线：国航北京—乌兰巴托。\n\n第一财经称，航班计划于今天 15:00 起飞。过去 C919 飞往新加坡、迪拜，主要是静态展示和试飞；这次如果按计划完成，将进入一条真实的国际商业航线。\n\n先不把一次航班写成全球化运营已经成熟，但它确实是国产客机从“能飞”走向“持续运营”的一个节点。实际起飞状态仍以国航和机场信息为准。\n\n来源：https://x.com/yicaichina/status/2087419625629700598",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-C919-北京乌兰巴托/post.published.json",
+        "X运营/草稿候选/2026-08-12-C919-北京乌兰巴托/发布记录.md"
+      ],
+      "fingerprint": "9fb0d958a4f42364"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2087431815741202673",
+      "publicUrl": "https://x.com/memegoai/status/2087431815741202673",
+      "publishedAt": "2026-08-12T06:51:42.137Z",
+      "topicKey": "2026-08-12-DeepSeek-数据中心招聘",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-DeepSeek-数据中心招聘",
+      "contentKind": null,
+      "bodyText": "DeepSeek 开始招数据中心的人了。\n\n第一财经和 TechNode 报道，近期岗位已经覆盖 IDC 规划、建设、测试，以及土建、电气、暖通和环保工程，地点包括北京、杭州和乌兰察布。\n\n这不能证明 DeepSeek 已建成自己的数据中心，但至少说明算力基础设施正在进入它的组织范围。模型之外，下一场竞争还要看谁能把机房、电力和 GPU 组织起来。\n\n来源：https://x.com/yicaichina/status/2087369744277987522 https://technode.com/2026/08/12/deepseek-expands-hiring-for-ai-data-center-infrastructure/",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-DeepSeek-数据中心招聘/post.published.json",
+        "X运营/草稿候选/2026-08-12-DeepSeek-数据中心招聘/发布记录.md"
+      ],
+      "fingerprint": "f9ca7d53f58725c2"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2087431604922875938",
+      "publicUrl": "https://x.com/memegoai/status/2087431604922875938",
+      "publishedAt": "2026-08-12T06:50:51.874Z",
+      "topicKey": "2026-08-12-Manus-独立运营-数据迁移",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-Manus-独立运营-数据迁移",
+      "contentKind": null,
+      "bodyText": "Manus 恢复独立运营后，受影响用户要先备份数据，再处理其他事情。\n\n官方通知称，受影响账号要在新加坡时间 8 月 23 日 7:59 前完成备份，8 月 25 日 8:00 起再进入恢复门户。Manus 会通过邮件和 App 通知受影响用户；没有收到通知的账号不用操作。\n\n这次更新涉及账号归属和数据迁移。对 Agent 产品来说，除了会不会执行任务，还要看服务切换时数据能不能带走、账号能不能继续用。\n\n官方公告：https://x.com/ManusAI/status/2087162893796327868 备份入口：https://manus.im/backup",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-Manus-独立运营-数据迁移/post.published.json",
+        "X运营/草稿候选/2026-08-12-Manus-独立运营-数据迁移/发布记录.md"
+      ],
+      "fingerprint": "ed307f9d9c2dba80"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2087377589077757999",
+      "publicUrl": "https://x.com/memegoai/status/2087377589077757999",
+      "publishedAt": "2026-08-12T03:16:13.493Z",
+      "topicKey": "2026-08-12-Grok-Bot-详细版",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-Grok-Bot-详细版",
+      "contentKind": null,
+      "bodyText": "@bot 的 Grok Bot 刚开放 Early beta。它不是只在聊天框里回答问题，而是给每个 Bot 配一台独立电脑。\n\n官方展示的执行链路是：先让 Bot 在用户已登录的网站和应用里完成任务；一次示范可以保存成 routine，之后按固定流程重复；任务还能定时运行，多个 Bot 也可以并行协作。\n\n这让 Agent 从“给建议”走到“替你操作”。例如，研究资料、后台录入、跨网站的重复流程，都可能交给它跑。\n\n但现在先别把它当成数字员工。Early beta 仍有三个问号：支持哪些服务，权限能细到什么程度，关键动作有没有逐步确认和可回滚机制。官网展示的是产品设计与演示，不是所有任务的成功率承诺。\n\n真正要观察的，不是它会不会点按钮，而是它能不能在出错前停下来。",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-Grok-Bot-详细版/post.published.json",
+        "X运营/草稿候选/2026-08-12-Grok-Bot-详细版/发布记录.md"
+      ],
+      "fingerprint": "8aee4b750b5cec2d"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2087339660100223077",
+      "publicUrl": "https://x.com/memegoai/status/2087339660100223077",
+      "publishedAt": "2026-08-12T00:45:30.520Z",
+      "topicKey": "2026-08-12-Mitsubishi-Electric-卫星产能",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-Mitsubishi-Electric-卫星产能",
+      "contentKind": null,
+      "bodyText": "提高发射频率，卡住的不只是一枚火箭。\n\n据日经报道，H3 火箭近期成功发射后，三菱电机正为提高大型卫星产出做准备。报道把背景放在日本希望提升发射频率的下一阶段。\n\n具体产量、时间表和订单都还没有公开。这不是一款新卫星发布，但卫星能不能持续造出来，决定了更频繁的发射能否变成持续的在轨能力。",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-Mitsubishi-Electric-卫星产能/post.published.json",
+        "X运营/草稿候选/2026-08-12-Mitsubishi-Electric-卫星产能/发布记录.md"
+      ],
+      "fingerprint": "b149661236418922"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087331854798258236",
+      "publicUrl": "https://x.com/memegoai/status/2087331854798258236",
+      "publishedAt": "2026-08-12T00:14:29.591Z",
+      "topicKey": "2026-08-12-Mistral-GLM-5.2-第三方模型平台",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-Mistral-GLM-5.2-第三方模型平台",
+      "contentKind": "quote-post",
+      "bodyText": "Mistral 宣布将把第三方开源模型接入自家平台，首个是智谱的 GLM-5.2。\n\n公司称，GLM-5.2 和后续模型将使用与 Mistral 自家模型相同的基础设施、区域控制和服务承诺。同一篇公告里，Mistral 的欧洲和美国区域端点已转为正式可用，优先级服务仍在公开预览。\n\n看点是模型选择开始和部署地点、服务等级绑在一起。公告没有披露 GLM-5.2 的具体地区、价格或全面上线时间，这些还要等后续产品页确认。",
+      "quotedPostUrl": "https://x.com/MistralAI/status/2087305196841922782",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-Mistral-GLM-5.2-第三方模型平台/post.published.json",
+        "X运营/草稿候选/2026-08-12-Mistral-GLM-5.2-第三方模型平台/x.observed.json",
+        "X运营/草稿候选/2026-08-12-Mistral-GLM-5.2-第三方模型平台/发布记录.md"
+      ],
+      "fingerprint": "6a919acb594683a6"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087325584032690417",
+      "publicUrl": "https://x.com/memegoai/status/2087325584032690417",
+      "publishedAt": "2026-08-11T23:49:34.524Z",
+      "topicKey": "2026-08-12-Google-TV-Freeplay-免费点播",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-Google-TV-Freeplay-免费点播",
+      "contentKind": "x-post",
+      "bodyText": "Google TV Freeplay 在美国把免费内容做成了一个更完整的入口：超过 1 万部点播电影和节目，加上 300 多个直播频道。\n\n不用订阅，但要看广告。\n\n官方说明，免费直播和点播内容由广告支持；片库会全年更新，最近新增了 Bloomberg TV+、Yahoo! Sports Network 等频道。\n\n它目前只适用于美国的 Google TV 设备，还需要 Google 账号和高速网络。\n\n这不是中国市场上线消息。大屏流媒体的免费模式，正在从零散频道往“点播加直播”的内容层走。\n\nhttps://blog.google/products-and-platforms/platforms/google-tv/google-freeplay-free-on-demand-tv-shows-movies/",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-Google-TV-Freeplay-免费点播/post.published.json",
+        "X运营/草稿候选/2026-08-12-Google-TV-Freeplay-免费点播/x.observed.json",
+        "X运营/草稿候选/2026-08-12-Google-TV-Freeplay-免费点播/发布记录.md"
+      ],
+      "fingerprint": "f15d082b0e014065"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087279281915506973",
+      "publicUrl": "https://x.com/memegoai/status/2087279281915506973",
+      "publishedAt": "2026-08-11T20:45:35.239Z",
+      "topicKey": "2026-08-12-Grok-Bot-早期测试",
+      "artifactDirectory": "X运营/草稿候选/2026-08-12-Grok-Bot-早期测试",
+      "contentKind": "quote-post",
+      "bodyText": "@bot 刚上线的 Grok Bot，是 xAI 的早期测试版 Agent 产品。\n\n它给每个 Bot 配一台独立的电脑。官方称，Bot 能在用户已登录的应用和网站里执行流程、定时运行；一次示范的操作还能保存成 routine，之后由 Bot 重复执行。\n\n听起来像雇了一个数字同事。但这类产品真正的门槛在权限：哪些账号能交给它、关键动作如何复核、出错后怎么停。",
+      "quotedPostUrl": "https://x.com/bot/status/2087224798078517251",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-12-Grok-Bot-早期测试/post.published.json",
+        "X运营/草稿候选/2026-08-12-Grok-Bot-早期测试/发布记录.md",
+        "X运营/草稿候选/2026-08-12-Grok-Bot-早期测试/x.observed.json"
+      ],
+      "fingerprint": "e92d11667dced1a8"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087185522783596850",
+      "publicUrl": "https://x.com/memegoai/status/2087185522783596850",
+      "publishedAt": "2026-08-11T14:33:01.320Z",
+      "topicKey": "2026-08-11-NVIDIA-六大机构-AI算力融资",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-NVIDIA-六大机构-AI算力融资",
+      "contentKind": "quote-post",
+      "bodyText": "英伟达开始把 AI 算力拉进华尔街的融资模型了。\n\n8 月 10 日，它与 Apollo、贝莱德、黑石、Brookfield、高盛和 KKR 签署战略合作备忘录，计划建立独立的 AI 算力基础设施融资平台，目标是在未来动员超过 5,000 亿美元第三方资本。\n\n服务对象是 AI 实验室、企业和 AI 云厂商的算力与基础设施建设。\n\n这个数字不是六家机构已经承诺拿出的资金，也不等于直接替客户买 GPU。最终协议仍待签署。\n\n下一阶段比的不只是芯片能跑多快，也是谁能把数据中心这笔账融出来。",
+      "quotedPostUrl": "https://x.com/nvidia/status/2086936400830861440",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-NVIDIA-六大机构-AI算力融资/post.published.json",
+        "X运营/草稿候选/2026-08-11-NVIDIA-六大机构-AI算力融资/发布记录.md",
+        "X运营/草稿候选/2026-08-11-NVIDIA-六大机构-AI算力融资/x.observed.json"
+      ],
+      "fingerprint": "0bf101d8275c67fa"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087178001939316845",
+      "publicUrl": "https://x.com/memegoai/status/2087178001939316845",
+      "publishedAt": "2026-08-11T14:03:08.211Z",
+      "topicKey": "2026-08-11-Sony-TSMC-图像传感器合资",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-Sony-TSMC-图像传感器合资",
+      "contentKind": "x-post",
+      "bodyText": "索尼和台积电把下一代手机图像传感器的合资公司正式签下来了。\n\n新公司落在熊本，由索尼控股。公告称，索尼将投入约 4,650 亿日元，包含现金和已投新工厂的资产移管；台积电投入约 2,820 亿日元现金。两项相加约 7,470 亿日元。\n\n分工也很直白：索尼负责核心技术、产品规划与设计，合资公司结合台积电的先进制程做量产开发和制造，目标是 2029 年量产。\n\n这还不是手机拍照效果马上升级。公司成立和交易完成仍需监管批准，日本政府支持也在另行研究。\n\nhttps://www.sony-semicon.com/ja/news/2026/2026081101.html",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-Sony-TSMC-图像传感器合资/post.published.json",
+        "X运营/草稿候选/2026-08-11-Sony-TSMC-图像传感器合资/发布记录.md",
+        "X运营/草稿候选/2026-08-11-Sony-TSMC-图像传感器合资/x.observed.json"
+      ],
+      "fingerprint": "9e4ed4c07743f43d"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087032496907321819",
+      "publicUrl": "https://x.com/memegoai/status/2087032496907321819",
+      "publishedAt": "2026-08-11T04:24:57.108Z",
+      "topicKey": "2026-08-11-Aptoide-Google-Play",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-Aptoide-Google-Play",
+      "contentKind": "x-post",
+      "bodyText": "Google Play 开始能直接装竞争对手的应用商店了。\n\nAptoide 称，Aptoide Games 已获准通过 Google Play 在美国分发，商店仍由 Aptoide 独立运营。\n\n但别急着说 Android 应用商店完全开放：这项规则只覆盖美国，第三方商店还得单独审核。\n\n少一次侧载，多一个分发入口。\n\nhttps://www.prnewswire.com/news-releases/aptoide-returns-to-google-play-after-more-than-a-decade-opening-a-new-chapter-for-competition-on-android-302847083.html\nhttps://support.google.com/googleplay/android-developer/answer/17117200?hl=en",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-Aptoide-Google-Play/post.published.json",
+        "X运营/草稿候选/2026-08-11-Aptoide-Google-Play/x.observed.json"
+      ],
+      "fingerprint": "6851646291057c7c"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087023824089084146",
+      "publicUrl": "https://x.com/memegoai/status/2087023824089084146",
+      "publishedAt": "2026-08-11T03:50:29.347Z",
+      "topicKey": "2026-08-11-拼多多-最快明日达",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-拼多多-最快明日达",
+      "contentKind": "quote-post",
+      "bodyText": "拼多多把“最快明日达”放进首页了，位置就在“百亿补贴”旁边。\n\n据一财全球报道，它先覆盖生鲜、日用等高频商品：大城市承诺次晨到，其他城市次日到。\n\n首页入口比一句配送承诺更值得看。用户打开 App 时，时效开始和补贴一起争位置了。\n\n具体能不能用，还得看所在城市和商品页；这不是全平台统一次日达的官方公告。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-拼多多-最快明日达/post.published.json",
+        "X运营/草稿候选/2026-08-11-拼多多-最快明日达/x.observed.json"
+      ],
+      "fingerprint": "1763cfd585468a18"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2087009675116187832",
+      "publicUrl": "https://x.com/memegoai/status/2087009675116187832",
+      "publishedAt": "2026-08-11T02:54:15.000Z",
+      "topicKey": "2026-08-11-Anthropic-IPO-WSJ",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-Anthropic-IPO-WSJ",
+      "contentKind": "x-post",
+      "bodyText": "据《华尔街日报》，Anthropic 正与潜在投资者会面，目标是在 9 月下旬或 10 月初启动 IPO。\n\n这个时间窗口来自媒体报道，尚不是公司确认的上市日期。",
+      "quotedPostUrl": "https://x.com/WSJmarkets/status/2086999001371496726",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-Anthropic-IPO-WSJ/post.published.json",
+        "X运营/草稿候选/2026-08-11-Anthropic-IPO-WSJ/发布记录.md"
+      ],
+      "fingerprint": "3900e6a41e7b0db3"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086996029057159527",
+      "publicUrl": "https://x.com/memegoai/status/2086996029057159527",
+      "publishedAt": "2026-08-11T02:00:02.495Z",
+      "topicKey": "2026-08-11-Motif-3-开放权重",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-Motif-3-开放权重",
+      "contentKind": "quote-post",
+      "bodyText": "Motif 刚放出一个 314B 总参数的 MoE 模型，但每个 token 只激活约 13.2B 参数。\n\nMotif 3 原生支持 256K 上下文。这次公开了基础模型、后训练版本和 NVFP4 量化版，三者都是 MIT License；Hugging Face 权重无需申请即可下载。\n\n最实在的部署边界写得很清楚：官方给出的 NVFP4 验证配置仍需要两张 B200。它不是普通 PC 模型，量化把 314B 权重压进了单机双卡的企业级范围。\n\n模型卡和权重已经公开，我还没有独立复跑性能与榜单。\n\nhttps://huggingface.co/Motif-Technologies/Motif-3-NVFP4",
+      "quotedPostUrl": "https://x.com/motif_tech/status/2086985187779649977",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-Motif-3-开放权重/post.published.json",
+        "X运营/草稿候选/2026-08-11-Motif-3-开放权重/发布记录.md",
+        "X运营/草稿候选/2026-08-11-Motif-3-开放权重/x.observed.json"
+      ],
+      "fingerprint": "26076b8c7d14cb1f"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086992323326759346",
+      "publicUrl": "https://x.com/memegoai/status/2086992323326759346",
+      "publishedAt": "2026-08-11T01:45:18.980Z",
+      "topicKey": "2026-08-11-Composio-DeepSeek-V4-Flash-Harness",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-Composio-DeepSeek-V4-Flash-Harness",
+      "contentKind": "quote-post",
+      "bodyText": "Composio 这组 30 项测试里，同一个 DeepSeek V4 Flash 换一套 Agent 运行框架，通过数能从 14 个跳到 20 个。\n\n它一共对比了 8 套 harness。Pi Agent 通过 20 个，Oh My Pi 通过 17 个；Claude Code、Codex 和 Deep Agents 各通过 16 个，OpenCode 通过 14 个。新增的四组里，Pi 每个成功任务约花 0.028 美元，中位耗时 132 秒，也是最省、最快的一套。\n\n工具编排、上下文管理和重试策略，都会改写 Agent 的结果与账单。\n\n样本只有 30 项，Prime Agent 还有 6 次运行未被评分。这张图适合说明 harness 很重要，无法据此宣布谁长期最强。\n\n以后看 Agent 榜单，模型名后面还得再问一句：套的是什么 harness？",
+      "quotedPostUrl": "https://x.com/composio/status/2086814488162972027",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-Composio-DeepSeek-V4-Flash-Harness/post.published.json",
+        "X运营/草稿候选/2026-08-11-Composio-DeepSeek-V4-Flash-Harness/发布记录.md",
+        "X运营/草稿候选/2026-08-11-Composio-DeepSeek-V4-Flash-Harness/x.observed.json"
+      ],
+      "fingerprint": "a92517cd249cb07e"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086946678960185360",
+      "publicUrl": "https://x.com/memegoai/status/2086946678960185360",
+      "publishedAt": "2026-08-10T22:43:56.515Z",
+      "topicKey": "2026-08-11-antirez-H3-Mac推理引擎",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-antirez-H3-Mac推理引擎",
+      "contentKind": "quote-post",
+      "bodyText": "Redis 作者 Salvatore Sanfilippo 这次没写数据库，而是给 MiniMax H3 写了一个原生 Mac 推理引擎。\n\n项目名叫 h3.c，以 C 和 Metal 实现，已经支持文生音视频、首尾帧控制和有序参考输入。README 还给出了 M3 Max、M5 Max 的优化路径与可复跑命令，仓库采用 MIT License。\n\n这正是开放权重很有价值的一面：模型发布几天后，开发者就能把它搬到新的硬件路径上继续优化。它仍需本地 H3 模型快照和 FFmpeg，并不等于所有 Mac 都能轻松跑。\n\nhttps://github.com/antirez/h3.c",
+      "quotedPostUrl": "https://x.com/MiniMax_AI/status/2086940119324565748",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-antirez-H3-Mac推理引擎/post.published.json",
+        "X运营/草稿候选/2026-08-11-antirez-H3-Mac推理引擎/发布记录.md",
+        "X运营/草稿候选/2026-08-11-antirez-H3-Mac推理引擎/x.observed.json"
+      ],
+      "fingerprint": "ba4c5a3d6db04e2c"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2086940898571739437",
+      "publicUrl": "https://x.com/memegoai/status/2086940898571739437",
+      "publishedAt": "2026-08-10T22:20:58.363Z",
+      "topicKey": "2026-08-11-Grok-Voice-Connector",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-Grok-Voice-Connector",
+      "contentKind": null,
+      "bodyText": "Grok 新增 Voice connector：可以把每天发生的事情整理成个性化播客，也能生成语音备忘录，或自动制作每日简报。\n\n官方称它已向所有用户开放，覆盖 iOS、Android 和 Web，不用额外开启设置。Voice 在 Grok 里不再只是对话入口，也开始负责把零散信息整理成一段可以直接听的内容。",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-Grok-Voice-Connector/post.published.json",
+        "X运营/草稿候选/2026-08-11-Grok-Voice-Connector/发布记录.md"
+      ],
+      "fingerprint": "f64ea941b20ac235"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086881702484578460",
+      "publicUrl": "https://x.com/memegoai/status/2086881702484578460",
+      "publishedAt": "2026-08-10T18:25:44.916Z",
+      "topicKey": "2026-08-11-OpenAI-GPT-5.6-Cyber",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-OpenAI-GPT-5.6-Cyber",
+      "contentKind": "x-post",
+      "bodyText": "OpenAI 刚发布 GPT-5.6-Cyber，但普通用户和公开 API 都拿不到。\n\n它只通过 Daybreak Red 提供给获批的安全研究者。最扎眼的数字是：在 OpenAI 内部的 Advanced Cybersecurity Completion Rate 中，它对高级网络安全请求的完成率为 95.0%，GPT-5.6 Sol 只有 1.5%。这里的“完成率”指模型是否响应，不是漏洞利用成功率。\n\nOpenAI 称，GPT-5.6-Cyber 参与发现了 Chrome V8 的两个新漏洞，并完成协调披露；其中 CVE-2026-15903 已由 Google/NVD 记录为 High 严重度，Chrome 150.0.7871.128 已修复。\n\nOpenAI 同时把身份验证、监测和授权范围写进准入条件，个人账号还必须使用硬件安全密钥。能力和门槛一起发布，这条比单看跑分更有信息量。",
+      "quotedPostUrl": "https://x.com/OpenAI/status/2086864365379010729",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-OpenAI-GPT-5.6-Cyber/post.published.json",
+        "X运营/草稿候选/2026-08-11-OpenAI-GPT-5.6-Cyber/发布记录.md",
+        "X运营/草稿候选/2026-08-11-OpenAI-GPT-5.6-Cyber/x.observed.json"
+      ],
+      "fingerprint": "0425ee9b8e5fefc0"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086876724214878449",
+      "publicUrl": "https://x.com/memegoai/status/2086876724214878449",
+      "publishedAt": "2026-08-10T18:05:58.004Z",
+      "topicKey": "2026-08-11-Anthropic-Claude-黎曼ζ函数",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-Anthropic-Claude-黎曼ζ函数",
+      "contentKind": "x-post",
+      "bodyText": "Claude 去挑战黎曼猜想，没解出来，却把一个相关问题的已知下界从 41.6% 推到了 67.2%。\n\n更准确地说，它推进的是“黎曼 ζ 函数有多少零点位于临界线”的最低已知比例。Anthropic 称，一个未发布研究版在两次 Claude Code 会话里用了 3100 万输出 token；论文和 Lean 形式化证明已经公开。\n\n黎曼猜想依然没有被证明。一次看似失败的任务，最后留下了一份可以交给数学家继续检查的新结果。",
+      "quotedPostUrl": "https://x.com/AnthropicAI/status/2086867246073401655",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-Anthropic-Claude-黎曼ζ函数/post.published.json",
+        "X运营/草稿候选/2026-08-11-Anthropic-Claude-黎曼ζ函数/发布记录.md",
+        "X运营/草稿候选/2026-08-11-Anthropic-Claude-黎曼ζ函数/x.observed.json"
+      ],
+      "fingerprint": "cb88f4039ef0c731"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086870078113603940",
+      "publicUrl": "https://x.com/memegoai/status/2086870078113603940",
+      "publishedAt": "2026-08-10T17:39:33.450Z",
+      "topicKey": "2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章",
+      "artifactDirectory": "X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章",
+      "contentKind": "report",
+      "bodyText": "2026 年 8 月 10 日，20VC 主持人 Harry Stebbings 把最直接的问题抛给了 Alex Atallah：\n\n“有报道称，你们正以 100 亿美元的价格卖给 Stripe。这会发生吗？”\n\nAtallah 只回答：“I can't comment.”\n\n他没有确认交易。7 月 23 日，《华尔街日报》援引知情人士称，Stripe 正洽谈收购 OpenRouter，潜在价格约为 100 亿美元。截至本文发稿，Stripe 和 OpenRouter 都没有宣布交易完成，价格、支付方式和最终条款也没有公开。\n\n这条传闻也把一位长期负责产品与基础设施的创始人推到了台前。\n\nAlex Atallah 是 OpenSea 联合创始人、前 CTO，也是 OpenRouter 联合创始人兼 CEO。OpenSea 在 2022 年融资时估值达到 133 亿美元。离开 OpenSea 日常管理不到一年，他又开始搭建 OpenRouter。\n\n\n两家公司看起来分属两个时代：一家交易 NFT，一家连接 AI 模型。它们处理的其实是同一种混乱。\n\n### 成功之前，他先关掉了一家公司\n\nAtallah 的创业履历没有从 OpenSea 开始。\n\n2014 年，他和伙伴做过 Apollo.ai，为对冲基金开发数据整合与自然语言处理工具。四个月后，团队决定关闭公司。Atallah 在复盘中公开写下这段失败，没有把它包装成一次成功退出。\n\n2017 年，他和 Devin Finzer 又在 TechCrunch Disrupt 上做了 Wificoin。这个项目想让人们分享 Wi-Fi，并用加密货币结算。它没有成为大生意，却把两个人带进了加密资产的早期市场。\n\n当时，他们一直在寻找区块链的“杀手级应用”。CryptoPunks、Decentraland 和 CryptoKitties 陆续出现后，一个变化开始变得清楚：链上不再只有同质化代币，还出现了越来越多彼此不同的数字物品。\n\nAtallah 后来回忆，新产业经常先以玩具的样子出现。2017 年的 NFT 就很像玩具。图片、游戏道具和虚拟土地散落在不同合约与社区里，普通人很难在一个地方浏览、比较和交易。\n\n这成了 OpenSea 的机会。\n\n\n### OpenSea 最早的两个月，交易量只有 50 万美元\n\nOpenSea 由 Devin Finzer 和 Alex Atallah 在 2017 年共同创办。Finzer 担任 CEO，Atallah 负责技术与基础设施。\n\n2018 年 3 月获得种子融资时，OpenSea 上大约有 100 个收藏系列，前两个月交易量只有 50 万美元。团队没有发行自己的 NFT，而是把不同项目放进同一个市场，让用户能够搜索、挂单和成交。\n\n随后三年，那个小市场撞上了 NFT 的爆发期。\n\nAtallah 在最新采访中回忆，2020 年 10 月流量突然上升时，OpenSea 的服务器像要“融化”了一样。搜索索引不断膨胀，网站经历过宕机，流量峰值又取决于某个藏品和社区何时走红，几乎无法预报。\n\n他开始要求系统在平时就能承受十倍负载，并通过压力测试提前发现问题。这段经历后来被他直接带进 OpenRouter：热门模型发布时，AI 调用同样会在短时间内冲高。\n\nOpenSea 在 2021 年宣布累计交易额突破 100 亿美元。2022 年 1 月，公司融资 3 亿美元，对应估值 133 亿美元。\n\n\n这个数字属于 NFT 市场高峰期的融资定价，不代表 OpenSea 今天的价值，也不是 Atallah 的个人套现金额。它至少证明了一件事：一个把分散数字物品组织起来的市场，曾经长成加密行业最重要的入口之一。\n\n### 公司进入高峰，他却想重新回到 0 到 1\n\n2022 年 7 月，Atallah 宣布离开 OpenSea 的日常管理岗位，继续留任董事。\n\n他的告别信没有谈退休，也没有宣布下一家公司，只写了一个很具体的理由：他想回到自己最喜欢的事情，重新从 0 到 1 做产品。\n\n这句话解释了后来发生的事。\n\nOpenSea 已经拥有成熟团队和庞大交易规模。Atallah 更想处理一个市场刚出现、规则还没有形成时的混乱。\n\n2023 年初，OpenRouter 启动。此时 ChatGPT 已经让大模型进入主流视野，开发者面对的选择却越来越碎：OpenAI、Anthropic、Google，以及不断出现的开放权重模型，各有接口、价格和限额。即使调用同一个模型，不同推理供应商的速度与可用性也会变化。\n\n模型越来越多，接入模型的工作也跟着变多。\n\n### OpenRouter 不训练模型，它负责让模型变得可选择\n\nOpenRouter 给开发者提供一个统一接口。应用接入一次，便能调用不同公司和供应商提供的模型；平台再处理模型发现、价格比较、请求路由和故障切换。\n\nOpenRouter 要回答一个每天都在变化的问题：这次任务该用哪个模型？当前哪条供应链可用？怎样控制成本？某个供应商出故障时，应用如何继续运行？\n\nOpenRouter 官网当前列出 400 多个模型和 70 多家推理供应商。公司称，平台每月处理超过 200 万亿个 token，全球用户超过 1,000 万。这些数字是公司口径，尚没有一套公开的第三方数据可以完整复核。\n\n2026 年 5 月，OpenRouter 宣布完成 1.13 亿美元 B 轮融资，由 CapitalG 领投。公司在融资公告中称，过去半年每周调用量从 5 万亿 token 增至 25 万亿 token，当时服务超过 800 万开发者。\n\n\n它的商业模式也很直接。按照当前公开定价，按量付费用户充值时支付 5.5% 的平台费。开发者购买的不只是一张模型清单，还包括统一账单、路由能力和供应商故障时的备用路径。\n\n### 两家公司，其实在做同一道题\n\n\nOpenSea 没有创造 CryptoKitties，OpenRouter 也没有训练 Claude 或 Gemini。\n\nAtallah 反复选择的是供给层上面的连接位置。当一个新市场突然涌入大量商品，用户需要知道去哪里找、如何比较和怎样付款。系统出了故障，还要有人接住。\n\n这个位置早期看起来只是工具。供给足够多以后，它会变成分发入口。\n\n### Stripe 为什么会对 OpenRouter 感兴趣\n\nStripe 与 OpenRouter 都没有公开解释潜在交易逻辑，下面只能依据两家公司的公开产品做分析。\n\nStripe 长期处理互联网商业的支付与账单。AI 应用则把另一种计量单位推到台前：token。企业不再只为固定的软件席位付费，还要持续计算每个应用、团队和任务消耗了多少模型调用。\n\nOpenRouter 已经站在调用发生的位置。它知道请求流向哪个模型、由哪家供应商承接，以及这次调用产生多少费用。如果这些能力与支付、账单和企业支出控制结合，Stripe 获得的会是一条更靠近 AI 使用现场的交易基础设施。\n\n\n这条推断很顺，但仍然只是推断。100 亿美元目前是媒体报道的潜在交易价格，不能当作 OpenRouter 的官方估值，更不能当作已经成交的金额。\n\n收购谈判最终是否落地，也不会自动消除 OpenRouter 面临的问题。模型厂商可以强化自己的统一接口，大客户可以自建路由，供应商之间的价格差距还在快速缩小。OpenRouter 必须证明，随着基础路由越来越容易实现，它仍能在可靠性、分发和企业控制上提供足够价值。\n\n### 他两次抓住的，都是“市场形成之前的市场”\n\n把 Atallah 的经历概括成“连续踩中 NFT 和 AI 两个风口”，会漏掉最有价值的部分。\n\n2017 年，他看到数字物品开始增加，却缺少共同市场。2023 年，他看到模型数量和推理供应商开始增加，却缺少共同入口。两次创业都发生在供给已经冒头、用户还不知道怎样选择的阶段。\n\n他从 OpenSea 带走的也不只是一个成功创始人的履历。最新采访里，他首先谈到的是服务器、搜索索引、十倍压力测试和不可预测的流量尖峰。这些不够传奇，却决定一个入口在热潮真正到来时能不能活下来。\n\nOpenSea 后来经历了 NFT 退潮，也说明入口并不能脱离它所服务的市场。OpenRouter 会不会复制 OpenSea 的高峰，答案仍取决于模型供给能否继续繁荣，以及开发者是否愿意长期把调用交给中间层。\n\nAtallah 很少制造市场里最耀眼的商品。他更擅长在商品突然变多时，先修好所有人都要经过的路。\n\n### 来源与信息截止\n\n- Alex Atallah 个人主页：https://alexatallah.com/\n- Alex Atallah 离开 OpenSea 的公开信：https://alexatallah.com/blog/new-beginnings\n- Alex Atallah 对 OpenSea 早期历史的回顾：https://alexatallah.com/blog/opensea-series-b-our-story-so-far\n- Apollo.ai 关闭复盘：https://alexatallah.com/blog/pulling-the-plug-on-a-fintech-startup\n- Wificoin 项目回顾：https://alexatallah.com/blog/wificoin-earn-crypto-by-sharing-your-wifi\n- OpenSea 官方历史与数据：https://opensea.io/about-opensea\n- OpenRouter 官方介绍：https://openrouter.ai/about\n- OpenRouter B 轮融资公告：https://openrouter.ai/blog/announcements/series-b/\n- OpenRouter 定价页：https://openrouter.ai/pricing\n- 《华尔街日报》关于 Stripe 洽谈收购的报道：https://www.wsj.com/tech/ai/stripe-in-talks-to-buy-buzzy-ai-model-marketplace-openrouter-decc6a74\n- 20VC 对 Alex Atallah 的最新采访：https://www.youtube.com/watch?v=K72oZoloA4M\n- 信息截止：2026-08-10（Asia/Shanghai）",
+      "quotedPostUrl": null,
+      "imageCount": 6,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章/post.published.json",
+        "X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章/发布记录.md",
+        "X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章/x.observed.json"
+      ],
+      "fingerprint": "83c23923a5772b46"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086822862103760990",
+      "publicUrl": "https://x.com/memegoai/status/2086822862103760990",
+      "publishedAt": "2026-08-10T14:31:56.276Z",
+      "topicKey": "2026-08-10-Google-Gemini-Omni-Flash",
+      "artifactDirectory": "X运营/草稿候选/2026-08-10-Google-Gemini-Omni-Flash",
+      "contentKind": "x-post",
+      "bodyText": "视频生成的竞争，开始从“做出一段片”转向“能不能反复改一段片”。\n\nGoogle 这次展示 Gemini Omni Flash：用文字、图片、视频或音频作参考，创作或修改视频。演示里，同一位人物和场景可以切换机位、替换环境、改变风格。\n\nOmni 已可在 Gemini、Flow、AI Studio、Gemini API 和 Gemini Enterprise Agent Platform 体验。对做分镜、产品演示或素材改稿的人来说，保留已有镜头再继续编辑，可能比从头生成更有用。",
+      "quotedPostUrl": "https://x.com/Google/status/2086814383582118356",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-10-Google-Gemini-Omni-Flash/post.published.json",
+        "X运营/草稿候选/2026-08-10-Google-Gemini-Omni-Flash/发布记录.md",
+        "X运营/草稿候选/2026-08-10-Google-Gemini-Omni-Flash/x.observed.json"
+      ],
+      "fingerprint": "04a164ed87b75aec"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086806665144471688",
+      "publicUrl": "https://x.com/memegoai/status/2086806665144471688",
+      "publishedAt": "2026-08-10T13:27:34.620Z",
+      "topicKey": "2026-08-10-Meta-Muse-Glimmer",
+      "artifactDirectory": "X运营/草稿候选/2026-08-10-Meta-Muse-Glimmer",
+      "contentKind": "x-post",
+      "bodyText": "Meta 把 30B 的 Muse Glimmer 放进了“常驻本地 Agent”的场景。\n\nMuse Glimmer 面向 Mac 和有性能 GPU 的 PC，权重采用 Apache 2.0 许可证。官方演示里，它会在局域网内发现 Home Assistant、调用设备 API，再生成并部署一个控制面板。\n\n想把个人自动化或私有环境 Agent 留在本地运行，现在多了一个开放权重的候选。",
+      "quotedPostUrl": "https://x.com/AIatMeta/status/2086757844544811485",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-10-Meta-Muse-Glimmer/post.published.json",
+        "X运营/草稿候选/2026-08-10-Meta-Muse-Glimmer/发布记录.md",
+        "X运营/草稿候选/2026-08-10-Meta-Muse-Glimmer/x.observed.json"
+      ],
+      "fingerprint": "5073ad2a9ebdc663"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086789078121689505",
+      "publicUrl": "https://x.com/memegoai/status/2086789078121689505",
+      "publishedAt": "2026-08-10T12:17:41.547Z",
+      "topicKey": "2026-08-10-Apple-Qwen-支持页",
+      "artifactDirectory": "X运营/草稿候选/2026-08-10-Apple-Qwen-支持页",
+      "contentKind": "x-post",
+      "bodyText": "苹果中国支持渠道短暂出现了一份 Qwen 指南，随后被撤下。\n\n据 AppleInsider 8 月 10 日报道，这份指南面向中国 Mac 用户，介绍如何配合 Siri 使用阿里通义千问。页面出现又消失，说明苹果至少准备过一套面向中国用户的具体说明。\n\n这还不是国行 Apple Intelligence 正式上线公告。现在能确认的进展，是 Qwen 已经出现在苹果支持内容里。",
+      "quotedPostUrl": "https://x.com/appleinsider/status/2086773056714793319",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-10-Apple-Qwen-支持页/post.published.json",
+        "X运营/草稿候选/2026-08-10-Apple-Qwen-支持页/x.observed.json"
+      ],
+      "fingerprint": "d8cc1e24ffaccad5"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086788700420342070",
+      "publicUrl": "https://x.com/memegoai/status/2086788700420342070",
+      "publishedAt": "2026-08-10T12:16:11.496Z",
+      "topicKey": "2026-08-10-SK海力士-重庆封测厂回应",
+      "artifactDirectory": "X运营/草稿候选/2026-08-10-SK海力士-重庆封测厂回应",
+      "contentKind": "x-post",
+      "bodyText": "SK 海力士重庆封测厂要卖了？公司今天给出的答案是：方案在研究，交易没定。\n\n韩国交易所要求公司澄清重庆工厂股权出售报道。SK 海力士回应，正在评估提升这座芯片封装工厂竞争力的多种方案，尚未确定具体措施。\n\n媒体所称约 30 亿美元潜在交易仍是报道口径。目前能确认的是公司在评估选项，不能写成已经出售。",
+      "quotedPostUrl": "https://x.com/yicaichina/status/2086725148980191587",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-10-SK海力士-重庆封测厂回应/post.published.json",
+        "X运营/草稿候选/2026-08-10-SK海力士-重庆封测厂回应/x.observed.json"
+      ],
+      "fingerprint": "01f18460a7e25739"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086786863529148424",
+      "publicUrl": "https://x.com/memegoai/status/2086786863529148424",
+      "publishedAt": "2026-08-10T12:08:53.547Z",
+      "topicKey": "2026-08-10-豆包-酒店订单抽佣",
+      "artifactDirectory": "X运营/草稿候选/2026-08-10-豆包-酒店订单抽佣",
+      "contentKind": "x-post",
+      "bodyText": "豆包的商业化，开始进入订单结算。\n\n新浪财经、凤凰网 8 月 10 日报道：通过豆包跳转抖音来客成交的酒店订单，将收取 11.4% 软件服务费和 0.6% 支付手续费，综合约 12%。费用面向酒店商家，不是豆包普通用户的会员费。\n\n报道援引酒店从业者和后台通知，字节跳动尚未公开回应。AI 同时参与推荐和成交后，平台如何区分内容推荐与商业合作，会成为用户需要看清的新规则。",
+      "quotedPostUrl": "https://x.com/TechFlowPost/status/2086765454798856350",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-10-豆包-酒店订单抽佣/post.published.json",
+        "X运营/草稿候选/2026-08-10-豆包-酒店订单抽佣/x.observed.json"
+      ],
+      "fingerprint": "58f486ce88bf80ab"
+    },
+    {
+      "platform": "x",
+      "account": "纯纯AI",
+      "statusId": "2086701118709772673",
+      "publicUrl": "https://x.com/memegoai/status/2086701118709772673",
+      "publishedAt": "2026-08-10T06:28:10.389Z",
+      "topicKey": "2026-08-10-诺兰-奥德赛-观影前导读",
+      "artifactDirectory": "X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读",
+      "contentKind": "report",
+      "bodyText": "一个人离家打了十年仗，又在海上漂了十年。\n\n等奥德修斯（也译作俄底修斯）终于接近家乡，襁褓中的儿子已经长大，妻子佩涅洛佩正被一群求婚者逼着改嫁，他的王宫也快被这些人吃空了。\n\n《奥德赛》有海怪、女巫和众神，也有一连串惊险的海上奇遇。可这趟旅程最难回答的问题很朴素：离开二十年以后，家还是原来的家吗？回来的那个人，又该怎样让家人相信他就是奥德修斯？\n\n下面只介绍荷马原典的背景、结构，以及电影已经公开的信息，不涉及诺兰版的具体情节。\n\n### “荷马史诗”其实是两部作品\n\n人们常说的“荷马史诗”，指《伊利亚特》和《奥德赛》。古希腊人把两部作品都归于荷马。它们共享特洛伊战争的世界，讲述的却是两段不同的故事。\n\n《伊利亚特》发生在战争第十年，篇幅只覆盖最后阶段的几个星期。故事从联军统帅阿伽门农与头号勇士阿喀琉斯的冲突写起，主线是阿喀琉斯的愤怒，以及这场愤怒给双方带来的代价。全诗结束在特洛伊王子赫克托耳的葬礼，没有写到木马破城。\n\n\n《奥德赛》接在战争之后。特洛伊已经陷落，奥德修斯从战场返回伊塔卡，归途却又耗去十年。十年战争加十年漂泊，构成了这个男人离家的二十年。\n\n\n### 荷马是谁？传说比简历多\n\n古代传统常把荷马描绘成一位失明的吟游诗人，但今天没有可靠档案能够证实他的生平。较稳妥的说法是：《伊利亚特》和《奥德赛》在古代就被归于荷马，现存文本大约在公元前 8 世纪前后逐渐成形。\n\n这两部史诗背后还有更古老的口头吟唱传统。歌者继承固定的称号、套语和故事场景，也会在一次次表演中重新组织它们。后来，人们才把这些流传多年的诗篇整理成我们今天读到的文本。\n\n学界把关于作者、创作方式和成书过程的争论称为“荷马问题”。普通观众不必先为它找到唯一答案，只要知道《奥德赛》最初是一部适合被听见的作品，就更容易理解它反复出现的称号、节奏和故事套式。\n\n\n### 故事为什么从“快到家”时讲起\n\n《奥德赛》共 24 卷，故事开始时，奥德修斯的漫长漂泊已经接近尾声。此前发生的冒险，会在后面的对话和回忆中慢慢补齐。整部史诗大致可以分成四段：\n\n- 第 1 至 4 卷留在伊塔卡。忒勒马科斯寻找父亲的消息，也开始面对占据家园的求婚者。\n- 第 5 至 8 卷转向奥德修斯。他离开女神卡吕普索的海岛，来到愿意帮助他的费埃克斯人国度。\n- 第 9 至 12 卷是奥德修斯的回忆。独眼巨人、喀耳刻、冥府和塞壬等著名经历集中在这里。\n- 第 13 至 24 卷回到伊塔卡。身份、试探和辨认逐渐成为故事的重心。\n\n换句话说，那些最有名的海上冒险，大多由奥德修斯亲口讲给陌生人听。他既在回忆自己的遭遇，也在决定别人会怎样认识他。\n\n### 先认清人物，不必背完整族谱\n\n\n**奥德修斯**是伊塔卡之王，也是希腊联军中最善于随机应变的人。他会战斗，更擅长观察、等待、隐藏身份和讲故事。\n\n**佩涅洛佩**是他的妻子。丈夫失踪多年，她没有被动等待，而是用织布与拆线的办法拖延求婚者。她和奥德修斯一样，懂得控制时间与信息。\n\n**忒勒马科斯**是他们的儿子。父亲出征时，他还是婴儿；《奥德赛》开始时，他必须学会保护家园，也要弄清自己要成为怎样的人。\n\n\n**雅典娜与波塞冬**把旅程推向相反的方向。智慧女神雅典娜帮助奥德修斯父子，海神波塞冬的愤怒则让归途一再延长。神明可以改变人的处境，最后的选择仍要由人完成。\n\n**求婚者**长期住在奥德修斯的王宫里，消耗他的牲畜与酒，逼迫佩涅洛佩另选丈夫。他们破坏的不只是一个家庭，也包括伊塔卡的财产与权力秩序。\n\n### 看懂《奥德赛》的三个关键词\n\n**归乡（nostos）**：它不只表示抵达故土。奥德修斯还要重新获得自己的名字、家庭关系和国王身份，回家因此成了一段比航海更复杂的过程。\n\n**机变（metis）**：这是一种灵活的智慧。奥德修斯经常靠观察、伪装、改名和等待脱身。他的聪明能救命，有时也会制造新的麻烦。\n\n**宾主之谊（xenia）**：古希腊人相信，主人应先为陌生来客提供食物和庇护，客人也要尊重主人与房屋。《奥德赛》里的独眼巨人、费埃克斯人和求婚者，恰好展示了这套规则的不同结果。\n\n还要留意“认出”这件事。一个人离家二十年，熟悉的脸已经不足以证明身份。共同记忆、身体痕迹，以及只有两个人知道的细节，才有可能重新确认一段关系。\n\n### 海怪不是彼此孤立的关卡\n\n独眼巨人波吕斐摩斯逼奥德修斯在力量和机变之间作出选择；女神喀耳刻让人的身份和形体变得不再稳定；冥府把旅程短暂带过生死边界；塞壬用无人能抗拒的歌声诱惑过路者。\n\n斯库拉与卡律布狄斯守在同一段海路两侧，逼船员面对无法两全的抉择。今天英语里的“between Scylla and Charybdis”，就用来形容夹在两种危险之间。\n\n\n这些奇遇不断换地点、换怪物，追问的事情却很连贯：奥德修斯怎样介绍自己，能不能相信眼前的主人，什么时候该说出真名，又愿意为回家放弃什么。\n\n### 诺兰版已经公开了什么\n\n电影官网把《奥德赛》称为一部“神话动作史诗”。影片由克里斯托弗·诺兰编剧、执导，艾玛·托马斯与诺兰共同制片，已于 2026 年 7 月 17 日上映。\n\n马特·达蒙饰演奥德修斯，安妮·海瑟薇饰演佩涅洛佩，汤姆·霍兰德饰演忒勒马科斯。罗伯特·帕丁森、露皮塔·尼永奥、赞达亚和查理兹·塞隆也在主演阵容中。\n\n电影的拍摄规格同样值得留意。官网称全片每一帧都使用 IMAX 胶片摄影机拍摄。IMAX 70mm 版本采用 1.43:1 扩展画幅，胶片每格有 15 个齿孔，并以水平方向通过放映机。\n\n\n这类放映只在部分影院提供。购票时可以查看具体影厅与格式，因为普通 IMAX、IMAX 激光和 IMAX 70mm 的呈现条件并不相同，也不是每家影院都能完整显示 1.43:1 画幅。\n\n### 进场前，记住五个问题\n\n1. 奥德修斯做选择时，更在意英雄的声名，还是普通人的生活？\n2. 他的聪明在什么时候救了人，又在什么时候带来麻烦？\n3. 谁遵守了宾主之谊，谁在利用别人的善意？\n4. 每一次“认出”依靠的是面容、语言、记忆，还是共同的秘密？\n5. 一个人踏上故乡的土地，是否就算真正回家？\n\n带着这些问题看《奥德赛》，不会提前拿走电影的悬念。银幕上的海浪、神明和怪物会多出一层分量：奥德修斯绕过半个世界，最后想找回的，仍是自己的名字和家。\n\n### 来源与信息截止\n\n- 《奥德赛》电影官网简介：https://www.odysseymovie.com/synopsis/\n- 《奥德赛》电影官网放映格式说明：https://www.odysseymovie.com/explore-formats/\n- 《奥德赛》电影官网 Gallery：https://www.odysseymovie.com/gallery/\n- Encyclopaedia Britannica，Homer：https://www.britannica.com/biography/Homer-Greek-poet\n- Encyclopaedia Britannica，Iliad：https://www.britannica.com/topic/Iliad-epic-poem-by-Homer\n- Encyclopaedia Britannica，Odyssey：https://www.britannica.com/topic/Odyssey-epic-by-Homer\n- Theoi《奥德赛》英文全文与卷次：https://www.theoi.com/Text/HomerOdyssey1.html\n- Harvard Center for Hellenic Studies，关于《奥德赛》的伪装与辨认：https://www-current.chs.harvard.edu/sheila-murnaghan-disguise-and-recognition-in-the-odyssey-preface/\n- The Met，《Terracotta plaque》：https://www.metmuseum.org/art/collection/search/251812\n- The Met，《Penelope》：https://www.metmuseum.org/art/collection/search/436970\n- The Met，《Ulysses at the Table of Circe》：https://www.metmuseum.org/art/collection/search/705224\n- 信息截止：2026-08-10（Asia/Shanghai）",
+      "quotedPostUrl": null,
+      "imageCount": 7,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/post.published.json",
+        "X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/发布记录.md",
+        "X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/wechat.observed.json",
+        "X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/x.observed.json"
+      ],
+      "fingerprint": "d22afac00575887d"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086680937774100923",
+      "publicUrl": "https://x.com/memegoai/status/2086680937774100923",
+      "publishedAt": "2026-08-10T05:07:58.879Z",
+      "topicKey": "2026-08-10-Fomo-GMGN-X文章",
+      "artifactDirectory": "X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章",
+      "contentKind": "report",
+      "bodyText": "GMGN 最近给 Fomo 钱包单独做了一个追踪入口。\n\n8 月 7 日，GMGN 上线 “FOMO wallet transfer tracking”。用户在 GMGN 搜到带 Fomo 标签的钱包后，可以继续追踪它的转入和转出。\n\n两天后，Fomo 创始人 Seyong 发帖称，平台每周交易者在过去几个月增长了 10 倍。这个数字来自团队公开表态，暂时没有独立仪表盘可以复核。DeFiLlama 的同日快照则显示，Fomo 近 7 日现货交易量约 2.28 亿美元，GMGN 约 6.33 亿美元。\n\nFomo 还没有在规模上超过 GMGN，但它已经让竞争对手开始专门追踪自己的钱包用户。\n\n### Fomo 到底是什么\n\nFomo 把链上交易做成了一条可以直接下单的社交 Feed。\n\n普通交易终端通常从代币、K 线或钱包地址开始。Fomo 先让你发现交易者：关注谁、他买了什么、持有什么，公开帖子里还可以附上交易理由。\n\n\n排行榜把公开交易表现放在一起，方便继续找人。这里展示的是产品里的公开结果，不等于长期胜率，也不能证明某个账号适合跟随。\n\n\n这套产品的使用顺序很直观：先在 Feed 或排行榜里发现交易者，再读他的操作与理由，最后进入交易并继续追踪。\n\n### GMGN 为什么要追踪 Fomo 钱包\n\nGMGN 的新功能支持搜索 Fomo 钱包标签，并在 Wallet Tracker 里查看转入、转出。它解决的是另一个需求：用户在 Fomo 里发现某个交易者后，仍然希望用熟悉的分析工具继续观察钱包动作。\n\n\n这项功能至少说明，Fomo 钱包已经成为 GMGN 愿意单独提供入口的一类对象。它不能证明 Fomo 赢得了市场，却把两种产品路径放到了同一张桌上。\n\n### 同一批用户，两种入口\n\nFomo 偏向“从人开始”：先看交易者和信息流，再进入资产与交易。\n\nGMGN 偏向“从工具开始”：先查钱包、代币和风险数据，再决定是否执行。\n\n\n两边的功能会继续交叉。Fomo 在 8 月 7 日给 Feed 增加链筛选，用户可以按 Solana、Base、BNB Chain、Monad、Ethereum 和 Robinhood Chain 缩小信息流范围。\n\n\nGMGN 开始识别 Fomo 钱包，也是在把“人和关注关系”带回自己的工具体系。\n\n### 数据怎么读：增长很快，距离反超还很远\n\nFomo 创始人披露的“每周交易者增长 10 倍”，讲的是过去几个月的用户增速。DeFiLlama 给出的近 7 日交易量和收入，讲的是当前可比规模。两个数字不能混用。\n\n截至 8 月 10 日，Fomo 近 7 日现货交易量为 228,092,975 美元，GMGN 为 633,260,235 美元；同期收入分别为 2,655,830 美元和 4,833,657 美元。\n\n\n因此，更准确的描述是：Fomo 正在快速增加用户和产品动作，GMGN 仍在当前交易规模上领先。\n\n### 门槛降低了，费用仍要算\n\nFomo 官网展示了 Web 与移动端、多链免 Gas 操作，以及 Apple Pay 入金。它们缩短了从看到一笔交易到实际下单的路径。\n\n\n根据 Fomo 当前服务条款，普通买卖最低收取 0.50%，且每笔最低收费 0.95 美元；第三方交易、网络或协议费用可能另计。永续合约的 Fomo 费率写为每笔 0.05%，同样可能叠加第三方费用。\n\n小额交易尤其需要留意最低收费。一次 20 美元的买入若收取 0.95 美元，平台费本身就相当于 4.75%，还没有算滑点和其他费用。\n\n### 哪类用户会喜欢 Fomo\n\n习惯从“谁在做什么”发现机会的人，会更容易理解 Fomo。Feed 和排行榜负责找人，交易理由再把对方的动作接到下单入口。移动端也更接近日常社交产品。\n\n喜欢先拆钱包、查代币和验证风险的人，GMGN 的工具入口更顺手。即使从 Fomo 发现交易者，也可以把钱包交给独立工具继续观察。\n\n把排行榜当成交易建议的人，两款产品都解决不了问题。公开收益容易放大阶段赢家，交易理由也只是发布者的说法；合约、滑点、流动性和私钥风险仍然由用户承担。\n\n### 这场竞争接下来该看什么\n\nGMGN 追踪 Fomo 钱包之后，链上交易产品的竞争多了一层：除了数据和执行速度，谁能建立更有用的交易者关系、让用户持续回来，也会影响产品黏性。\n\n接下来可以观察三件事：Fomo 的每周交易者增长能否持续，GMGN 是否继续增加社交与身份入口，以及两边的近 7 日交易量差距是否缩小。\n\nFomo 的增长故事值得跟踪，现阶段的数据仍支持一个克制的结论：它找到了“交易朋友圈”这个入口，GMGN 仍然掌握更大的当前交易规模。\n\n### 推广说明\n\n下面是我们的 Fomo 推广链接。通过该链接注册并产生合格交易后，我们可能获得平台佣金；这不构成收益承诺或交易建议。\n\nhttps://fomo.family/r/bill\n\n### 来源与信息截止\n\n- Fomo 官网：https://fomo.family/\n- Fomo 服务条款：https://fomo.family/terms\n- GMGN 钱包追踪公告：https://x.com/gmgnai/status/2085733804489220402\n- Fomo 交易理由演示：https://x.com/fomo/status/2085109405415063668\n- Fomo 链筛选公告：https://x.com/fomo/status/2085845797141107088\n- Fomo 创始人近期表态：https://x.com/seyong/status/2086441394403414502\n- DeFiLlama Fomo 数据：https://defillama.com/protocol/fomo\n- DeFiLlama GMGN 数据：https://defillama.com/protocol/gmgn\n- 信息截止：2026-08-10（Asia/Shanghai）",
+      "quotedPostUrl": null,
+      "imageCount": 7,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/post.published.json",
+        "X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/发布记录.md",
+        "X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/x.observed.json"
+      ],
+      "fingerprint": "d571a17effc30a34"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086653281787633751",
+      "publicUrl": "https://x.com/memegoai/status/2086653281787633751",
+      "publishedAt": "2026-08-10T03:18:05.178Z",
+      "topicKey": "2026-08-10-Cloudflare-非人类流量超过人类",
+      "artifactDirectory": "X运营/草稿候选/2026-08-10-Cloudflare-非人类流量超过人类",
+      "contentKind": "x-post",
+      "bodyText": "人类已经丢掉了互联网流量第一名，但“机器”不等于 AI Agent。\n\nCloudflare Q2 电话会确认：2026 年 5 月，非人类流量首次超过人类。CFO 给出的“五年后 1000 倍”是附带条件的预测，他还坦承，此前每次都低估了增速。\n\n图里的 53% 来自 Thales，其中 40% 是恶意 Bot。更值得盯的是机器请求的角色变化：不再只有爬虫，还出现了能调用 API、执行任务、付款的 Agent。网站以后要同时服务人和机器。",
+      "quotedPostUrl": "https://x.com/jacky_huu/status/2086646830167974297",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-10-Cloudflare-非人类流量超过人类/post.published.json",
+        "X运营/草稿候选/2026-08-10-Cloudflare-非人类流量超过人类/发布记录.md",
+        "X运营/草稿候选/2026-08-10-Cloudflare-非人类流量超过人类/x.observed.json"
+      ],
+      "fingerprint": "d78475ac7f699874"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086611098325934192",
+      "publicUrl": "https://x.com/memegoai/status/2086611098325934192",
+      "publishedAt": "2026-08-10T00:30:27.857Z",
+      "topicKey": "2026-08-09-三版蜘蛛侠-电影史",
+      "artifactDirectory": "X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史",
+      "contentKind": "report",
+      "bodyText": "三代蜘蛛侠，九部真人独立电影。\n\n托比·马奎尔、安德鲁·加菲尔德、汤姆·赫兰德，三个人都穿过那套红蓝战衣，但他们面对的彼得·帕克并不一样：一个在学会承担，一个在学会面对失去，一个在学会离开庇护。\n\n如果把这些电影放回各自的年代看，会发现“重启”不只是换演员。同一位彼得·帕克走到 2026 年，仍在回答一个问题：普通人突然得到力量之后，究竟要用什么代价换来成长？\n\n本文包含《蜘蛛侠：英雄无归》的关键剧情剧透。\n\n### 先把时间线放在桌面上\n\n**托比·马奎尔｜山姆·雷米三部曲**\n\n- 2002：《蜘蛛侠》\n- 2004：《蜘蛛侠 2》\n- 2007：《蜘蛛侠 3》\n\n**安德鲁·加菲尔德｜马克·韦布两部曲**\n\n- 2012：《超凡蜘蛛侠》\n- 2014：《超凡蜘蛛侠 2》\n\n**汤姆·赫兰德｜四部个人电影（另有《内战》首登场）**\n\n- 2016：《美国队长 3：内战》首次登场\n- 2017：《蜘蛛侠：英雄归来》\n- 2019：《蜘蛛侠：英雄远征》\n- 2021：《蜘蛛侠：英雄无归》\n- 2026：《蜘蛛侠：崭新的一天》\n\n这里有个容易漏掉的节点：汤姆版的彼得不是从个人电影开始的，他先在《内战》里以“被前辈发现的高中生”亮相。这个入口，已经决定了他的成长路线和前两代不同。\n\n### 第一代：托比·马奎尔，把责任拍成一件沉重的事\n\n#### 2002｜能力出现之前，彼得只是一个被忽略的高中生\n\n山姆·雷米的第一部《蜘蛛侠》没有急着把彼得拍成成熟英雄。托比版的彼得腼腆、拮据、成绩不错，却总是站在人群边缘。一次意外让他获得能力，真正改变他的却是随后发生的选择。\n\n\n这部电影给三代真人版定下了最重要的底色：力量不能只用来解决自己的麻烦。彼得知道自己可以阻止危险，却在最初选择了袖手旁观；等他意识到后果，英雄身份就不再是表演，而是一笔必须偿还的债。\n\n托比版的蜘蛛侠动作并不追求炫技。镜头更愿意停在彼得的犹豫、梅姨的生活和玛丽·简的距离上。蜘蛛侠从天而降之前，观众先看见的是一个普通年轻人怎样被迫长大。\n\n#### 2004｜《蜘蛛侠 2》：最接近“成年人困境”的一部\n\n《蜘蛛侠 2》把问题推进了一步。彼得已经知道责任是什么，却开始怀疑自己能否一直承受它。他要在学业、工作、感情和城市安全之间来回切换，每一次迟到和失约，都在提醒他：英雄身份不会替他处理私人生活。\n\n\n章鱼博士是这部电影里很重要的镜像人物。他原本想用科学造福城市，失控之后却被自己的机械臂反过来支配。彼得看到的是一条自己也可能走上的岔路：善意失去边界，天才也会变成威胁。\n\n所以《蜘蛛侠 2》的高潮不只是一场列车大战。更重要的是，彼得最终承认自己无法把普通生活和英雄责任彻底分开。他选择重新穿上战衣，也接受这会继续带来失去。\n\n#### 2007｜《蜘蛛侠 3》：力量越多，内心越容易失控\n\n《蜘蛛侠 3》同时放入了沙人、毒液和哈利·奥斯本，故事比前两部更拥挤，却也把“能力会放大人的缺点”拍到了台前。\n\n\n黑色战衣让彼得变得更自信，也更容易被虚荣和愤怒牵着走。哈利的复仇、沙人的秘密、埃迪·布洛克的嫉妒，最后都指向同一个问题：彼得能不能承认自己也会犯错？\n\n这一部的完成度有争议，但它让托比三部曲形成了清晰的闭环。彼得经历了获得力量、逃避责任、重新承担，也终于明白赢下战斗并不能自动化解内心的仇恨。\n\n**托比版速写**\n\n- 彼得的起点：被忽略的普通学生\n- 故事最关心的事：责任会怎样侵入私人生活\n- 画面与动作：厚重、戏剧化，带有漫画连环画般的夸张\n- 三部曲的终点：学会原谅，也学会继续承担\n\n### 第二代：安德鲁·加菲尔德，把蜘蛛侠拍成会失去的人\n\n#### 2012｜《超凡蜘蛛侠》：轻盈的动作，带刺的青春期\n\n马克·韦布重新启动这个系列时，彼得的性格明显变了。安德鲁·加菲尔德版的彼得更会开玩笑，也更擅长用讽刺保护自己。他在学校里不再只是沉默的书呆子，而是一个带着怒气、急于寻找答案的年轻人。\n\n\n这套电影把彼得父母的失踪、奥斯本家族和康纳斯博士的实验绑在一起。蜘蛛侠的诞生因此带有调查色彩：彼得不只是在学习使用能力，也在追问自己从哪里来。\n\n安德鲁版的动作更轻快，蛛丝摆荡更像城市里的即兴舞蹈；但情感线更直接。彼得和格温的关系让“秘密身份”变成真实生活里的负担，面具不再只是保护，也会制造距离。\n\n#### 2014｜《超凡蜘蛛侠 2》：承诺不等于能保护所有人\n\n《超凡蜘蛛侠 2》把爱情和责任的冲突推到最前面。彼得试图守住与格温的承诺，同时面对电光人、哈利·奥斯本以及父母留下的谜团。\n\n\n两人的感情因此一直带着倒计时。彼得想守住对格温父亲的承诺，又无法真正离开格温；格温则有自己的选择，她不会只站在原地等待英雄回来。\n\n\n钟楼把这段关系推到终点。格温被卷进齿轮之间，彼得的蛛丝已经追上她，结果仍慢了一步。安德鲁没有靠台词解释伤痛；他抱住格温的那个镜头，直接把这代蜘蛛侠从青春片推入悲剧。\n\n\n这也是两部电影之间最明显的转折。第一部在寻找答案，第二部开始处理答案带来的伤口。七年后，《英雄无归》让安德鲁版彼得接住坠落的 MJ，才给这条成长线补上迟到的一笔。\n\n**安德鲁版速写**\n\n- 彼得的起点：带着疑问和怒气的少年\n- 故事最关心的事：爱一个人，是否仍能承担英雄责任\n- 画面与动作：更轻、更快，强调城市穿梭和身体感\n- 两部电影的终点：失去之后，重新决定要不要站起来\n\n### 第三代：汤姆·赫兰德，从被照顾的少年走向独立\n\n#### 2017｜《英雄归来》：蜘蛛侠第一次像一个真正的高中生\n\n汤姆·赫兰德版的彼得从一开始就处在更大的世界里。他见过复仇者，得到过高科技装备，也有一个会指点他的钢铁侠前辈；可在学校里，他仍然要面对作业、同学和不被允许参加的大事件。\n\n\n《英雄归来》的有趣之处，是它把超级英雄故事拉回校园。彼得最想证明自己有资格加入更大的战场，真正的考验却发生在城市街区和同学身边。\n\n秃鹫也因此显得特别：他就是一个把普通城市生活变成生意的人，危险感来自身边而非远方。彼得必须学会判断，什么叫“做大事”，什么又是眼前必须救的人。\n\n#### 2019｜《英雄远征》：逃避责任的愿望，最后还是会回来\n\n《英雄远征》开头的彼得很累。他刚经历过宇宙级别的战斗，只想和同学去欧洲旅行，暂时把蜘蛛侠放在一边。\n\n\n但尼克·弗瑞、神秘客和一连串灾难，让他没有办法保持旁观。电影把“继承前辈的位置”变成心理压力：彼得害怕自己达不到钢铁侠的标准，也害怕别人发现他其实还没有准备好。\n\n这一部的关键不在幻境有多复杂，而在彼得最终学会分辨真实和操控。装备可以被拿走，前辈的评价也会消失，剩下的判断必须由他自己完成。\n\n#### 2021｜《英雄无归》：三位彼得相遇，三条成长线合上\n\n《英雄无归》把多元宇宙变成了一次角色回访。托比、安德鲁和汤姆三位彼得·帕克在同一部电影中相遇，回来的不只是演员，也包括各自电影里留下的伤口和选择。\n\n\n托比版的彼得已经学会与责任共处；安德鲁版的彼得仍然背着格温的失去；汤姆版的彼得则必须承担一次更彻底的代价：当所有人都不再记得他，他终于失去了被庇护的生活。\n\n三位彼得互相补上了对方缺少的那一课。安德鲁的彼得在救下 MJ 的瞬间完成了迟来的弥补；托比的彼得让汤姆看见，痛苦不会自动消失，但人可以继续生活；汤姆的彼得最后选择独自承担后果，把“成长”从一句口号变成了日常。\n\n这张来自 Sony Pictures 官方 YouTube 的《英雄无归》特别预览缩略图，正好对应电影里最具漫威意味的交汇：三套战衣、三条时间线，最后被放进同一个空间里。\n\n\n#### 2026｜《蜘蛛侠：崭新的一天》：目前最新的真人蜘蛛侠电影\n\n《英雄无归》把汤姆版的彼得推向独自承担后果的起点，《崭新的一天》则继续追问：当世界已经不再记得彼得·帕克，他要怎样重新安排自己的生活？\n\nSony Pictures 官方页面目前将影片列为 2026 年上映作品，并给出一个很明确的设定：彼得在一个没有人记得他的世界里全职打击犯罪，旧朋友继续向前生活的压力，让他发生了难以控制的变化。官方简介还提到，城市将面对一个“看不见的强大威胁”。\n\n\n这部电影和前三部的关系很有意思。它仍然属于汤姆·赫兰德这一代，却不再依赖三人同框的怀旧高潮；视觉上也从“超级英雄团队里的少年”转向“没有旧身份可依靠的成年人”。Sony 官方页面目前确认了 2026 年档期、主演和故事简介；至于完整剧情和新反派细节，本文只采用官方简介与预告公开信息，不把猜测写成事实。\n\n\n**汤姆版速写**\n\n- 彼得的起点：拥有前辈和装备的高中生\n- 故事最关心的事：没有导师和系统保护后，能否独立做决定\n- 画面与动作：更接近漫威团队叙事，规模逐部扩大\n- 四部电影的最新阶段：在失去外部支撑后，继续成为自己的蜘蛛侠\n\n### 三代放在一起，差别可以这样看\n\n**托比｜先学会扛住**\n\n他的故事像一部古典成长寓言：力量带来责任，责任会压缩私人生活，但仍然值得承担。\n\n**安德鲁｜先学会面对失去**\n\n他的故事更像青春爱情片和超级英雄片的交叉点：你可以很认真，也可能救不回最想保护的人。\n\n**汤姆｜先被照顾，再学会独立**\n\n他的故事从漫威宇宙的团队入口出发，最后落在一个没有人替他兜底的选择上。\n\n三代的动作设计也对应了这种差异。托比版强调落地的重量，安德鲁版强调摆荡的速度，汤姆版强调城市与宇宙之间的尺度变化。战衣和特效在升级，彼得真正要解决的难题却一直没变：如何把力量放进普通人的生活里。\n\n### 为什么蜘蛛侠可以一次次重启\n\n因为蜘蛛侠最稳定的部分从来不只是蛛丝、面具和反派名单。\n\n他可以是 2002 年那个刚开始学会负责的年轻人，也可以是 2012 年那个试图追查身世的少年，还可以是 2017 年被前辈带进超级英雄世界的高中生。时代改变了城市、装备和叙事规模，但“普通生活与英雄责任之间的拉扯”始终成立。\n\n所以问题不必停在“谁才是最好的蜘蛛侠”。更值得讨论的是：你第一次看蜘蛛侠时，自己正处在哪一段成长里？\n\n### 来源与图片说明\n\n- Sony Pictures：《Spider-Man》（2002）：https://www.sonypictures.com/movies/spiderman\n- Sony Pictures：《Spider-Man 2》（2004）：https://www.sonypictures.com/movies/spiderman2\n- Sony Pictures：《Spider-Man 3》（2007）：https://www.sonypictures.com/movies/spiderman3\n- Sony Pictures：《The Amazing Spider-Man》（2012）：https://www.sonypictures.com/movies/theamazingspiderman\n- Sony Pictures：《The Amazing Spider-Man 2》（2014）：https://www.sonypictures.com/movies/theamazingspiderman2\n- Sony Pictures：《Spider-Man: Homecoming》（2017）：https://www.sonypictures.com/movies/spidermanhomecoming\n- Sony Pictures：《Spider-Man: Far From Home》（2019）：https://www.sonypictures.com/movies/spidermanfarfromhome\n- Sony Pictures：《Spider-Man: No Way Home》（2021）：https://www.sonypictures.com/movies/spidermannowayhome\n- Sony Pictures：《Spider-Man: Brand New Day》（2026）：https://www.sonypictures.com/movies/spidermanbrandnewday\n- Sony Pictures 官方《The Amazing Spider-Man 2》Peter 与 Gwen 特辑：https://www.youtube.com/watch?v=JWKBIOZSG0g\n- Sony Pictures 官方《The Amazing Spider-Man 2》Super Bowl Ad Part 2：https://www.youtube.com/watch?v=mwDmOUM078o\n- Sony Pictures 官方《Spider-Man: No Way Home》特别预览：https://www.youtube.com/watch?v=19pkBDAWPE8\n- Sony Pictures 官方《Spider-Man: Brand New Day》终极预告：https://www.youtube.com/watch?v=P3uI5sLosKU\n- 封面和正文海报均为 Sony Pictures 官方电影页面的宣传素材，版权归 Columbia Pictures、Marvel Studios 及相关权利方；页面没有把它们标注为自由版权素材。\n- 预告缩略图来自 Sony Pictures 官方 YouTube 视频页面，属于官方宣传素材；没有把第三方截图当作片方剧照使用。\n- Sony Pictures 另提供影片片段与剧照授权入口：https://www.sonypicturesstudios.com/filmclipandstilllicensing.php\n- 信息截止：2026-08-10（Asia/Shanghai）。",
+      "quotedPostUrl": null,
+      "imageCount": 13,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/post.published.json",
+        "X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/发布记录.md",
+        "X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/x.correction.prepublish.observed.json",
+        "X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/x.prepublish.observed.json"
+      ],
+      "fingerprint": "1b4ecff79be7d91c"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086341477286699265",
+      "publicUrl": "https://x.com/memegoai/status/2086341477286699265",
+      "publishedAt": "2026-08-09T06:39:05.192Z",
+      "topicKey": "2026-08-09-Grok-Imagine-Image-2.0-详解",
+      "artifactDirectory": "X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解",
+      "contentKind": "report",
+      "bodyText": "这次 Grok Imagine Image 2.0 的变化，入口里就能看见：Quality Mode 把 Image 2.0 放在新路径，Speed Mode 继续保留旧模型。\n\n如果只看一句“画质更好”，很容易漏掉重点。官方页面展示的是一条连续流程：先上传原图、做选区修改，再加入参考图。接着换比例、去背景，最后输出广告或电商素材。下面按官方截图拆开。\n\n\n图 1：Grok 官方账号在 X 上展示的 Image 2.0 示例。原帖：https://x.com/grok/status/2086286875300381007。图片保留原生水印，本文不把这张示例当作独立评测结果。\n\n先看官方更新：功能和证据\n\n8 月 8 日，Grok 官方账号发布 Imagine Image 2.0，原帖先提到 precision editing 与 crisp text rendering。另两项是 improved factuality 和 real-world usefulness。\n\n后续官方回复把入口说得更具体：Image 2.0 以 Quality Mode 上线，网页和 Grok 应用都能使用；原来的 Imagine 模型对应 Speed Mode。官方还列出 Magic Wand、Segmentation 和最多 5 张参考图。背景移除与 Smart Resize 也在同一组更新说明里。\n\n\n图 2：把官方功能名称、页面说明和对应工作放在一张表里。来源：Grok 官方公开帖与 https://grok.com/imagine；纯纯AI原创制图。\n\n\n图 3：把官方公开功能串成一条工作流的纯纯AI原创流程图。正文后续的官网示例按这条路径展开。\n\n官网示例：它想解决哪些工作\n\ngrok.com/imagine 的公开页面把 Image 工具拆成多个可直接尝试的模板。下面几张图来自官网，展示的是产品提供的功能样例；它们可以帮助我们看懂工作流长什么样。\n\n\n图 4：官网 Smart Resize 示例。页面说明它会在保留主体和风格的前提下重构比例，其中包括 16:9、3:2、1:1。页面还列出 2:3 和 9:16。来源：https://grok.com/imagine。\n\n\n图 5：官网 BG Removal & Change 示例。页面把输出分为透明 PNG、白色背景和自定义场景。来源：https://grok.com/imagine。\n\n\n图 6：官网 E-Commerce Photos 示例。页面描述的是一组 6 张电商图，内容覆盖白底主图、卖点信息图和生活方式图；另外还有使用场景、细节近景与手持比例图。来源：https://grok.com/imagine。\n\n\n图 7：官网 Editorial Product Poster 示例。它把单张产品图转成带排版的海报，适合先做广告视觉草案。来源：https://grok.com/imagine。\n\n从这些样例可以看出，Image 2.0 的产品叙事已经从“输入一句话，得到一张图”扩展到“上传素材、选区域，再换比例”。最后还可以做成套输出。这是产品方向的变化，至于每个模板在真实任务中的返工次数，公开资料没有统一数字。\n\nQuality Mode 和 Speed Mode 怎么选\n\n官方回复把两条路径的差异说得很直白：Quality Mode 是 Image 2.0，偏精确指令和局部编辑，也面向真实工作素材。Speed Mode 保留早期模型，适合喜欢旧版创作风格的人。\n\n\n图 8：纯纯AI原创模式对照图。对比依据：Grok 官方回复 https://x.com/grok/status/2086292152531771795、https://x.com/grok/status/2086286875300381007、https://x.com/grok/status/2086295172468326595。\n\n目前公开资料只确认 Speed Mode 连接早期模型，速度、稳定性和单次成本还没有同口径对照表。\n\nArena 数据：官方说法和页面快照出现差异\n\nGrok 官方回复曾称 Image 2.0 在文生图和图像编辑两个 Arena 都排第 2。Arena 公开页面在 2026 年 8 月 7 日的快照显示：图像编辑第 2，文生图第 3，而且两条记录都带有 Preliminary 标记。\n\n\n图 9：Arena 页面快照的原始名次、分数和票数。来源：https://arena.ai/leaderboard/image-edit、https://arena.ai/leaderboard/text-to-image。数据会随投票和榜单更新变化。\n\n这组数字只对应榜单当时的排名。编辑榜和文生图榜任务不同，分数也不能互换；模型刚上线时，样本量和版本状态还会继续变化。\n\nAPI 现在是什么状态\n\nGrok 官方在早期回复里写过“Image 2.0 API coming soon”。xAI 文档页面已经列出 grok-imagine-image-quality 模型，实际账号能否调用还要以控制台和地区权限为准。文档给出的输入模态是 TEXT、IMAGE，输出模态是 IMAGE；页面还列出 1K 和 2K 两档输出。\n\n\n图 10：xAI 文档当前列出的两个 Imagine API 条目、输入输出价格和页面速率信息。来源：https://docs.x.ai/developers/models/grok-imagine-image-quality；纯纯AI原创制图。\n\n价格来自 xAI 模型文档当前页面，区域、批量折扣和套餐路径以定价页为准。第二行是文档单列的标准 Imagine API 模型；网页 Speed Mode 与它的对应关系，xAI 尚未明确说明。\n\nAPI 这件事还有一个现实区别：网页的 Magic Wand、Segmentation，以及模板交互步骤，与 API 的 TEXT + IMAGE 输入输出是两层产品。文档列出模型和价格，并不自动代表网页上的每一个按钮都已经有同名 API 参数。\n\n一套可复用的上手流程\n\n1. 打开 grok.com/imagine 或 Grok 应用，先确认选择的是 Quality Mode。\n2. 上传原图。若目标是局部修改，把“只改哪一块、其余保持什么”写在同一句里。\n3. 使用 Magic Wand 或 Segmentation 指定区域，再输入单一改动，例如“只把外套改成深灰色”。\n4. 需要锁定人物、风格或产品时，补充参考图；官方回复称最多可放 5 张。\n5. 用 Smart Resize 生成目标比例，再检查文字、边缘和主体位置。\n6. 电商或广告素材可以继续接背景移除和模板流程，最后再决定是否进入批量生产。\n\n这套流程的重点是把“生成”和“整理”分开。先让模型把主体和局部关系处理好，再做比例、背景与版式，返工更容易定位。\n\n结论：它卖的是一条工作流\n\nImage 2.0 最清楚的更新，是把质量模式定义成一条编辑工作流：局部区域和参考图先处理，文字与比例随后调整。交付模板也被放进同一套产品叙事里。\n\n想快速试图，可以从 Speed Mode 开始；手上有产品图、广告草稿或需要反复改局部的素材，Quality Mode 更值得先看。公开榜单提供时间点信号，xAI 文档提供 API 价格与入口；要不要用它，拿同一组提示词和素材跑一轮，看返工记录即可。\n\n来源与信息截止\n\n- Grok 官方公告：https://x.com/grok/status/2085931542262526102\n- Grok 官方功能回复：https://x.com/grok/status/2086295172468326595、https://x.com/grok/status/2086271924494090255、https://x.com/grok/status/2086292152531771795\n- Grok 官方模式说明：https://x.com/grok/status/2086286875300381007、https://x.com/grok/status/2086299573043986632\n- Grok Imagine 官网：https://grok.com/imagine\n- xAI 模型文档：https://docs.x.ai/developers/models/grok-imagine-image-quality\n- Arena 图像编辑榜：https://arena.ai/leaderboard/image-edit\n- Arena 文生图榜：https://arena.ai/leaderboard/text-to-image\n- 信息截止：2026-08-09（Asia/Shanghai）",
+      "quotedPostUrl": null,
+      "imageCount": 10,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/post.published.json",
+        "X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/发布记录.md",
+        "X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/x.observed.json"
+      ],
+      "fingerprint": "3070c33761fb3587"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086286970003575201",
+      "publicUrl": "https://x.com/memegoai/status/2086286970003575201",
+      "publishedAt": "2026-08-09T03:02:29.643Z",
+      "topicKey": "2026-08-09-Grok-Imagine-Image-2.0",
+      "artifactDirectory": "X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0",
+      "contentKind": "x-post",
+      "bodyText": "8 月 8 日，Grok 官方宣布 Imagine Image 2.0。\n\n官方列出的卖点是精确编辑、清晰文字渲染、更好的事实准确性，以及“用于真实工作”。这次更新的切入点，不再只是生成新图：它把改现有素材、处理图片文字和交付工作流放进了同一组产品卖点里。\n\n目前公开确认的是这组功能方向，具体入口和可用范围以官方产品页为准。\n\nhttps://x.com/grok/status/2085931542262526102",
+      "quotedPostUrl": "https://x.com/grok/status/2085931542262526102",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0/post.published.json",
+        "X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0/发布记录.md"
+      ],
+      "fingerprint": "650a18c97663f5f6"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086116323629691375",
+      "publicUrl": "https://x.com/memegoai/status/2086116323629691375",
+      "publishedAt": "2026-08-08T15:44:24.377Z",
+      "topicKey": "2026-08-08-DGX-Spark-DeepSeek-V4-Flash双机部署",
+      "artifactDirectory": "X运营/草稿候选/2026-08-08-DGX-Spark-DeepSeek-V4-Flash双机部署",
+      "contentKind": "report",
+      "bodyText": "想在家里跑 DeepSeek-V4-Flash，先算清一笔内存账，再决定要不要买机器。\n\n\n图源：DeepSeek-V4-Flash 官方模型卡 performance 图，访问时间：2026 年 8 月 9 日。图中为官方评测口径，不能视作 DGX Spark 家用实测。\n\nGitHub 上出现了多套双 DGX Spark 的公开配方，最容易误读的一句话是“13B 激活，所以 13B 内存就够了”。这篇先把参数讲清，再给一条从 API、家用量化到双机部署的选择路径。\n\nDeepSeek 官方模型卡给出的口径是：284B 总参数、13B 激活参数、1M token 上下文，DeepSeek-V4-Flash 使用 FP4 + FP8 Mixed。激活参数描述每个 token 参与计算的专家规模，不能代替完整权重、KV cache 和运行时内存的估算。\n\n### 一、先看模型卡：四个数字分别代表什么\n\n先把参数、内存和上下文拆开看。\n\n表格 1｜模型参数的家用读法\n\n参数\n官方口径\n家用读法\n总参数\n284B\n内存先看完整权重\n激活参数\n13B\n只说明每 token 参与计算的专家规模\n上下文\n1M token\n上限，家用请求仍要实测\n精度\nFP4 + FP8 Mixed\n还要核对运行时格式\n\n读完这张表，先记住一句：激活参数影响计算路径，完整权重决定能不能装下；两者是一笔不同的账。\n\n### 二、家用路线怎么选\n\n先从目标选路线，不要先从机器型号选路线。\n\n表格 2｜家用路线选择\n\n路线\n适合谁\n先做什么\nAPI / 托管\n想马上用\n先测任务与额度\n家用量化\n想学本地推理\n锁定权重、许可证、引擎\n单 DGX Spark\n本地 Agent 实验\n先跑小模型与压测\n双 DGX Spark\n复现分布式部署\n先配网络与版本\n混合部署\n家庭长期使用\n先做网关鉴权与回退\n\n对大多数家庭用户，API 或“本地小模型 + 云端大模型”的混合路线更省时间。双 Spark 更接近一项需要持续维护的工程。\n\n### 三、两台 DGX Spark 怎么部署：一条能复现的流程\n\n下面按“准备 → 缓存 → 网络 → 引擎 → 启动 → 压测”的顺序走。跳过前面的检查，后面的报错通常很难定位。\n\n表格 3｜双机部署检查清单\n\n步骤\n检查项\n通过标准\n1. 准备\n两台 GB10、磁盘、系统\n资源与版本记录完成\n2. 缓存\n两台都有完整权重\n离线启动不下载\n3. 单机\nCUDA、驱动、引擎\n单机请求先跑通\n4. 网络\nIP、NCCL、GLOO、TP\n节点能互相发现\n5. 启动\nTP=2、上下文上限\n短上下文稳定返回\n6. 压测\n并发、TTFT、tok/s\n条件与结果一起记录\n\n第 1 步：准备两台 GB10 节点，确认每台统一内存、磁盘余量和系统版本。\n第 2 步：在两台机器准备同一份模型缓存。社区配方建议缓存完整后再启用离线模式，避免 worker 启动时临时下载。\n第 3 步：先单独验证每台机器的 CUDA、驱动、vLLM 和 FlashInfer，再做跨节点联调。\n第 4 步：配置 TP=2、节点 IP、NCCL_SOCKET_IFNAME、GLOO_SOCKET_IFNAME 和 TP_SOCKET_IFNAME；双机通信也要完成网卡和节点发现。\n第 5 步：先用较短的 max_model_len 启动，确认服务能完成一轮请求，再逐步上调上下文。\n第 6 步：压测时同时记录上下文长度、并发、冷启动或 warm 状态、TTFT、单流 tok/s 和聚合 tok/s。\n\n一篇具名实战记录写到：两台 GB10 每台 128GB，约 149GB 的权重目录单机放不下，因此用 TP=2 分片，并通过 200Gbps CX7 / RoCE 做跨节点通信。这个数字属于该作者的权重与环境记录，不是 NVIDIA 的统一承诺。\n\n### 四、1M 上下文和吞吐，应该怎样读\n\n“1M”更接近配置上限。实际请求是否能稳定塞满 1M，取决于 KV 池、并发和运行时；并发一变，速度也会变。\n\n表格 4｜公开记录中的数字\n\n指标\n公开记录\n怎么读\n上下文上限\n1,048,576 token\n配置上限，满载能力仍需实测\n长请求验收\n约 900K prompt\n只说明该 profile 跑通过一次\n聚合 decode\n约 134.6 tok/s\n3 路并发的聚合数\n单流 decode\n约 82.4 tok/s\n该测试条件下的单流数\n\n同一仓库把测试条件写在结果页里：不同 checkpoint、容器、并发和 warm 状态不能直接横向排名。把数字连同条件一起读，才不会把演示当成产品承诺。\n\n### 五、常见故障排查：先看表象，再查版本\n\n双机部署最容易浪费时间的地方，是把版本不匹配误判成内存不够。OOM 或 KV 不够时，先核对权重、缓存和上下文上限，再调低 max_model_len；遇到缺少 .so，先锁定 CUDA wheel 与镜像；NCCL 超时则检查 IP、网卡变量和节点发现。速度忽高忽低时，固定并发、warm 状态和网络条件再比较 tok/s。\n\n### 六、家用决策建议：别把两台机器当成入场券\n\n只想体验模型：先用 API 或托管服务；想学本地推理：从现有电脑和明确标注的量化版开始；想做 Agent 实验室：先用单 DGX Spark；只有准备复现分布式推理工程，才考虑 2× DGX Spark。\n给家人长期用时，混合部署更容易控制成本和隐私。入口做鉴权、队列、超时与回退，不要把未鉴权的兼容 API 端口暴露到公网。\n两台 DGX Spark 跑 DeepSeek-V4-Flash的价值，在于你愿意维护一套自己的模型基础设施。对普通家庭，持续处理版本、网络和故障的时间，往往比机器本身更容易被低估。\n\n信息截止：2026 年 8 月 9 日（Asia/Shanghai）。\n来源：DeepSeek-V4-Flash 官方模型卡：https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash\nNVIDIA DGX Spark 官方产品页：https://www.nvidia.com/en-us/products/workstations/dgx-spark/\n双机公开配方：https://github.com/MiaAI-Lab/DeepSeek-v4-Flash-DSpark-2x-DGX-Spark\n具名实战记录：https://meirong.dev/posts/deepseek-v4-flash-dual-gb10/\n\n仓库结果、吞吐数字和权重大小均保留原始来源口径，不代表普遍采用或生产性能。",
+      "quotedPostUrl": null,
+      "imageCount": 2,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-08-DGX-Spark-DeepSeek-V4-Flash双机部署/post.published.json",
+        "X运营/草稿候选/2026-08-08-DGX-Spark-DeepSeek-V4-Flash双机部署/发布记录.md"
+      ],
+      "fingerprint": "09ca2a4f1d086718"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086086293067309522",
+      "publicUrl": "https://x.com/memegoai/status/2086086293067309522",
+      "publishedAt": "2026-08-08T13:45:04.533Z",
+      "topicKey": "2026-08-08-程序化工具调用-BFCLv4",
+      "artifactDirectory": "X运营/草稿候选/2026-08-08-程序化工具调用-BFCLv4",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-08-程序化工具调用-BFCLv4/发布记录.md"
+      ],
+      "fingerprint": "cab1d346c0e55ff9"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2086058542444720577",
+      "publicUrl": "https://x.com/memegoai/status/2086058542444720577",
+      "publishedAt": "2026-08-08T11:54:48.269Z",
+      "topicKey": "2026-08-08-X-原创内容奖励计划",
+      "artifactDirectory": "X运营/草稿候选/2026-08-08-X-原创内容奖励计划",
+      "contentKind": "report",
+      "bodyText": "图：X Help Center 官方 Eligibility Requirements 页面截图，访问时间：2026 年 8 月 8 日。\nX 的创作者变现，今天换了一块计分板。\n旧的 Creator Revenue Sharing 已在 8 月 7 日停止新报名，现有成员最多获得覆盖至 9 月 7 日的收入；新的 Original Content Rewards 从 9 月 8 日开始向现有 Revenue Sharing 成员分批开放申请。\n新计划的关键变化，是把“原创内容带来的合格曝光”写进了规则。先别把 50 万次曝光直接理解成更容易赚钱：新旧计划的统计口径不同，而且达到门槛也不等于一定获批。\n先看结论\n旧计划在退场：8 月 14 日、8 月 28 日各有一次最后付款；覆盖至 9 月 7 日的最后一期，官方预计在 9 月 11 日左右支付。\n新计划看什么：Premium Basic、Premium、Premium+ 或 Premium Business 用户，在 Home Timeline 产生的合格曝光；帖子至少要有 50% 可见。\n申请门槛：近 90 天至少 50 万次已验证用户的 Home Timeline 曝光，回复曝光不计入；还要有 500 个已验证粉丝、符合地区和账号要求，并持有指定 Premium 订阅。\n金额仍不能倒推：官方公开了合格曝光、付款周期和最低支付额，但没有公布每次曝光对应的单价或完整 payout 公式。\n时间线：旧钱什么时候停，新申请什么时候来\n2026 年 8 月 7 日｜旧计划停止新报名\nX Help Center 明确写明，Creator Revenue Sharing 不再接受新报名。\n2026 年 8 月 14 日、8 月 28 日｜旧计划最后两次常规付款\n仍在旧计划中的创作者，按原来的双周节奏获得两次付款。\n2026 年 9 月 7 日｜旧计划收入截止\n官方写的是继续 earning through September 7，不等于每个账号会在同一天到账。\n2026 年 9 月 8 日起｜新计划开始分批开放申请\nX 会先向现有 Revenue Sharing 成员 rollout 申请权限。满足条件也不保证通过，官方称审核结果通常在 3 个工作日内通知。\n约 2026 年 9 月 11 日｜旧计划最后一期预计付款\n这笔付款覆盖截至 9 月 7 日的收入，具体到账仍以平台结算为准。\n对比卡 1：申请门槛到底变了什么\n曝光门槛\n旧计划：最近 3 个月至少 500 万次 organic impressions。\n新计划：最近 90 天至少 50 万次已验证用户的 Home Timeline impressions，回复曝光不计入。\n读法：数字从 500 万变成 50 万，但分母已经换了。新计划只认特定用户、特定时间线和可见度，不是把任意播放量打九折。\n粉丝门槛\n旧计划：至少 500 个 verified followers。\n新计划：至少 500 个 verified followers。\n读法：这一项没有变化。\n订阅门槛\n旧计划：Premium、Premium Business 或 Premium Organizations。\n新计划：Premium、Premium+ 或 Premium Business。\n读法：新计划的公开资格列表没有沿用旧计划的 Organizations 表述，具体账号类型仍以 Creator Studio 的资格检查为准。\n地区门槛\n旧计划：帮助页写的是 globally available，付款处理器另有支持国家清单。\n新计划：直接给出可用国家清单。当前清单列出香港和台湾，未列出中国大陆；这不是对单个账号资格的预审，最终仍以 Creator Studio 显示为准。\n对比卡 2：平台现在把什么算作“合格曝光”\n新计划的合格曝光必须同时满足：\n来自 Premium Basic、Premium、Premium+ 或 Premium Business 用户。\n出现在 Home Timeline。\n帖子至少有 50% 可见。\n同一账号对同一帖的重复曝光只计一次。\n以下曝光不计入：付费或推广曝光、人工制造的曝光、欺诈曝光。\n旧计划的帮助页只写“收益会受已验证 Home Timeline 曝光、观看者类型和内容格式等因素影响”，没有公开同样细的合格曝光定义。两套规则不能拿一个“每万次浏览”直接换算。\n对比卡 3：什么才叫原创\n会被认可的方向\n自己写、拍摄、设计或制作，并且能看出自己的声音、观点、专业知识或创造力。\n对新闻、文化事件或公共话题做分析、评论，补充别人没有的背景。\n使用他人素材时，拥有必要的权利、许可或授权；原创资格和版权合规是两件事。\n明确不算原创的方向\n把别人的文字、图片或视频完整复制后重新上传。\n只改一两个词、加滤镜、调速或盖一层文字。\n主要把别人的内容拼在一起，自己的解释很少。\n从其他平台搬运后发布，且发布者不是原作者。\n所以“评论新闻”并不会自动失去资格；真正危险的是只换包装、不增加信息。对做 AI 内容的账号，这条比追逐某个爆款模板更重要。\n这次变化对创作者的实际影响\n第一，平台奖金不能写进固定预算。\n新计划的支付仍是每两周一次，最低支付额为 30 美元。但 X 保留调整或取消计划的权利，也没有公布曝光到金额的换算公式。把这笔收入当作上行空间，比把它写进工资和服务器预算稳妥。\n第二，内容记录要从“发过”升级成“怎么做的”。\n保留选题记录、原始素材、授权信息、脚本版本和首发时间。新计划强调原创定义，编辑过程本身就是以后解释内容来源的证据。\n第三，不要把所有数据都压成展示量。\n可以按四层做一张周报：\n触达：合格曝光、总曝光、完读或停留（若后台提供）。\n兴趣：主页访问、收藏、有效回复。\n转化：链接点击、私信、订阅或下单。\n留存：复访、续订、复购。\n这样做的好处，是等官方以后公布更细的 payout 数据时，能看出奖励到底和哪一层相关，而不是拿一次爆款反推“每万浏览能赚多少钱”。\n三个最容易误读的地方\n误读一：50 万次就是任意 50 万次浏览。\n不是。官方要求的是已验证用户的 Home Timeline 曝光，回复曝光排除，帖子还要至少 50% 可见。\n误读二：达标就一定能拿钱。\n不是。官方写明，满足条件不保证 admission；审核通过后，还要持续满足 Premium、原创、账号状态和反欺诈要求。\n误读三：讨论变现本身一定违规。\n也不能这么说。官方列出的限制是“内容主要专注于变现教学、变现讨论或最大化收益”时不符合资格。偶尔解释规则，和把账号做成收益攻略频道，不是同一件事。\n结论：门槛看似降低，计量方式其实更窄\n从 500 万 organic impressions 到 50 万 verified Home Timeline impressions，表面上是数字下降，实际上是统计对象、可见度、地区和原创要求一起收紧。\n这次更新值得看的地方，不是“以后发什么一定更赚钱”，而是 X 正在把奖励对象说得更具体：有自己观点和产出的内容，面对特定用户产生的真实时间线曝光。具体单价、账号迁移细则和地区可用性，仍然要以 Creator Studio 和后续条款为准。\n来源与信息边界\nX Help：Original Content Rewards Program：原创定义、合格曝光、申请门槛、付款周期、国家清单和限制条款。\nX Help：Creator Revenue Sharing：旧计划的结束时间线、旧资格门槛和旧计量说明。\nX Original Content Rewards Terms：官方条款入口；计划规则可能继续调整。\n信息截至：2026 年 8 月 8 日 19:00（Asia/Shanghai）。本文是规则解读，不构成收入承诺或投资建议。",
+      "quotedPostUrl": null,
+      "imageCount": 3,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-08-X-原创内容奖励计划/发布记录.md",
+        "X运营/草稿候选/2026-08-08-X-原创内容奖励计划/x.observed.json"
+      ],
+      "fingerprint": "6446ff6171e65667"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085929657765896682",
+      "publicUrl": "https://x.com/memegoai/status/2085929657765896682",
+      "publishedAt": "2026-08-08T03:22:39.767Z",
+      "topicKey": "2026-08-08-Noa-Claude-转行程序员-修订版",
+      "artifactDirectory": "X运营/草稿候选/2026-08-08-Noa-Claude-转行程序员-修订版",
+      "contentKind": "report",
+      "bodyText": "Noa 的职业介绍变了。\n\n据日刊体育与中时新闻网 8 月 7 日报道，这位日本前 AV 女优去年退圈后，开始以程序员身份工作。她称自己用 Claude 做网页制作和自动化，也接受这两类咨询。\n\n她的原帖把“网页、自动化、Claude”写进了新的工作介绍。职业反差让这条自述传开，服务内容倒是说得很具体。\n\n公开报道能确认的是她的这段职业介绍。项目、客户和收入均未见公开资料；也不能仅凭这条自述断言她已成为 AI 工程师，或已经靠 AI 获得稳定业务。\n\n### 来源\n\n- 日刊体育，经 Yahoo News 发布，2026-08-07：https://news.yahoo.co.jp/articles/d6442f6d64d0ecc989af7aef82f0745dacaae871\n- 中时新闻网，2026-08-07：https://www.chinatimes.com/realtimenews/20260807004271-260408\n\n信息截至：2026-08-08（北京时间）。文中将原生嵌入 Noa 于 2026-08-06 发布的 X 帖： https://x.com/noa_onlyonly/status/2085363886317072410；不下载、裁剪或重传其中任何媒体。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-08-Noa-Claude-转行程序员-修订版/发布记录.md",
+        "X运营/草稿候选/2026-08-08-Noa-Claude-转行程序员-修订版/x.observed.json"
+      ],
+      "fingerprint": "0402b5da9a5fcf22"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085727607602204717",
+      "publicUrl": "https://x.com/memegoai/status/2085727607602204717",
+      "publishedAt": "2026-08-07T13:59:47.254Z",
+      "topicKey": "2026-08-07-美国7月非农-美股反应",
+      "artifactDirectory": "X运营/草稿候选/2026-08-07-美国7月非农-美股反应",
+      "contentKind": "x-post",
+      "bodyText": "7 月美国非农就业少了 2.3 万人。\n\n不是看错：BLS 初值显示，7 月非农就业总量比 6 月减少 2.3 万；市场此前预期增加约 8 万。失业率反而从 4.2% 降到 4.1%，平均时薪同比约增长 3.2%。\n\n美股开盘反而上涨：纳指约涨 0.8%，标普 500 约涨 0.3%。市场先交易的是“就业变弱，联储继续加息的压力更小”，不等于经济突然变好了。\n\n这条逻辑有期限：如果后续就业继续转弱并拖累企业盈利，利率利好也可能变成增长担忧。\n\n数据：BLS https://www.bls.gov/news.release/empsit.nr0.htm；预期口径：Reuters（Google News 收录） https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1B4WTMtdXVhNDJJNjJ2Sjl5dm14MXI4M3FUc2dYUDN5blRtOTBXQVZqX0ZaUWNQTFpZMDdlU24tY1BLWHVORE03Y0p3ekNQM0RHQjZJWEhpckhfLXl1QWFlVlV2UU9OWFhkWDZZNXA1eHdFVmlkQVlVUWdaQWVKUl9NMC1QcW8zT09NRks4eGViOXpESU82MmpuaWYydkljM1Fv?oc=5；行情：标普 500 https://finance.yahoo.com/quote/%5EGSPC/、纳斯达克综合指数 https://finance.yahoo.com/quote/%5EIXIC/，均为 2026-08-07 13:31 UTC 左右快照。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-07-美国7月非农-美股反应/发布记录.md",
+        "X运营/草稿候选/2026-08-07-美国7月非农-美股反应/x.observed.json"
+      ],
+      "fingerprint": "0a7851ebd5bc532f"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085648540995579951",
+      "publicUrl": "https://x.com/memegoai/status/2085648540995579951",
+      "publishedAt": "2026-08-07T08:45:36.306Z",
+      "topicKey": "2026-08-07-ByteDance-10T模型",
+      "artifactDirectory": "X运营/草稿候选/2026-08-07-ByteDance-10T模型",
+      "contentKind": "x-post",
+      "bodyText": "《金融时报》报道称，字节跳动正在训练一个最高约 10 万亿参数的 AI 模型，规模约是 Kimi K3 的 3 倍，接近 Anthropic Mythos 5。\n\n对照已经公开的参数口径：\n\n• Kimi K3：官方披露 2.8T 总参数\n• DeepSeek-V4 Pro：官方披露 1.6T 总参数、49B 激活参数\n\n如果这个 10T 目标落地，竞争焦点就不只是模型效果，还包括训练集群、芯片供给、能源和推理成本。\n\n来源：《金融时报》：https://www.ft.com/content/9b8383b1-a28d-4940-8c4e-2f0cd21556ef\n\nKimi K3 官方：https://www.kimi.com/blog/kimi-k3\nDeepSeek-V4 Pro 模型卡：https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro\n\n参数按各官方页面口径引用。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-07-ByteDance-10T模型/发布记录.md",
+        "X运营/草稿候选/2026-08-07-ByteDance-10T模型/x.observed.json"
+      ],
+      "fingerprint": "4de8342291a61e66"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085616695734096301",
+      "publicUrl": "https://x.com/memegoai/status/2085616695734096301",
+      "publishedAt": "2026-08-07T06:39:03.804Z",
+      "topicKey": "2026-08-07-宇树-UNITREE-Hyperliquid-盘前价格",
+      "artifactDirectory": "X运营/草稿候选/2026-08-07-宇树-UNITREE-Hyperliquid-盘前价格",
+      "contentKind": "x-post",
+      "bodyText": "宇树还没开始上市交易，Hyperliquid 上的 `xyz:UNITREE` 盘前永续合约先给了一个很热的价格：截至 14:33（北京时间），中间价约 88.13 美元。\n\n盘面很热。\n\n按 @HumanoidInvest 的口径，81 美元盘价对应约 320 亿美元。按同一口径机械外推，88.13 美元约对应 348 亿美元，约合人民币 2360 亿元（按 1 美元≈6.79 元人民币）。\n\n第一财经报道，宇树 IPO 发行价为 150.80 元/股，对应发行后估值约 610 亿元人民币、约 90 亿美元。这样算，盘面给出的“情绪估值”约是 IPO 发行估值的 3.9 倍。\n\n要看清口径：`xyz:UNITREE` 是第三方部署的盘前永续合约，不是宇树股票；348 亿美元是按一条 X 帖口径做的机械推算，属于非官方、非独立确认的市场情绪参考，不构成投资建议。\n\n盘口数据：Hyperliquid 官方 API https://api.hyperliquid.xyz/info\nIPO 口径：第一财经 https://x.com/yicaichina/status/2085540817645736338",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-07-宇树-UNITREE-Hyperliquid-盘前价格/post.published.json",
+        "X运营/草稿候选/2026-08-07-宇树-UNITREE-Hyperliquid-盘前价格/发布记录.md",
+        "X运营/草稿候选/2026-08-07-宇树-UNITREE-Hyperliquid-盘前价格/x.observed.json"
+      ],
+      "fingerprint": "6cf2ea057253690e"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085607224374898705",
+      "publicUrl": "https://x.com/memegoai/status/2085607224374898705",
+      "publishedAt": "2026-08-07T06:01:25.656Z",
+      "topicKey": "2026-08-07-Kimi-K3-GitHub-Copilot",
+      "artifactDirectory": "X运营/草稿候选/2026-08-07-Kimi-K3-GitHub-Copilot",
+      "contentKind": "x-post",
+      "bodyText": "Kimi K3 开始进入 GitHub Copilot。\n\nKimi 官方转发 GitHub 公告称，这款开放权重模型已正式开放使用，并开始在 GitHub Copilot 中逐步上线。\n\n对开发者来说，模型入口又往前走了一步：开放权重模型不只在模型平台里调用，也开始进入日常编码工具。具体覆盖范围和上线节奏，原帖没有展开。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-07-Kimi-K3-GitHub-Copilot/post.published.json",
+        "X运营/草稿候选/2026-08-07-Kimi-K3-GitHub-Copilot/发布记录.md",
+        "X运营/草稿候选/2026-08-07-Kimi-K3-GitHub-Copilot/x.observed.json"
+      ],
+      "fingerprint": "22d0cb802fedc970"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085574148861096341",
+      "publicUrl": "https://x.com/memegoai/status/2085574148861096341",
+      "publishedAt": "2026-08-07T03:49:59.839Z",
+      "topicKey": "2026-08-07-Google-WeatherNext开放权重",
+      "artifactDirectory": "X运营/草稿候选/2026-08-07-Google-WeatherNext开放权重",
+      "contentKind": "x-post",
+      "bodyText": "Google DeepMind 把 WeatherNext 的代码和模型权重公开了。\n\n官方博客称，它会为每场热带气旋生成 1,000 种概率预测，平均提前约 24 小时判断路径、强度和风场；公司还举例称，WeatherNext 曾提前 5 天预测飓风 Melissa 五级登陆，置信度为 80%。\n\n这条的价值，不只是“AI 会看天气”。权重开放后，研究机构和地方气象部门可以继续做区域校准和专门模型。上面的数字来自 Google DeepMind 与论文口径，后续仍要看独立复现。\n\n来源：DeepMind 官方博客 https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/\n代码与权重：https://github.com/google-deepmind/weathernext",
+      "quotedPostUrl": "https://x.com/GoogleDeepMind/status/2085395452657049735",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-07-Google-WeatherNext开放权重/post.published.json",
+        "X运营/草稿候选/2026-08-07-Google-WeatherNext开放权重/发布记录.md",
+        "X运营/草稿候选/2026-08-07-Google-WeatherNext开放权重/x.observed.json"
+      ],
+      "fingerprint": "c57b2a879c3fe563"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085546581886140517",
+      "publicUrl": "https://x.com/memegoai/status/2085546581886140517",
+      "publishedAt": "2026-08-07T02:00:27.360Z",
+      "topicKey": "2026-08-07-NVIDIA-Vera-Rubin-Compute-Tray",
+      "artifactDirectory": "X运营/草稿候选/2026-08-07-NVIDIA-Vera-Rubin-Compute-Tray",
+      "contentKind": null,
+      "bodyText": "英伟达把 AI 机柜里的 Compute Tray 做到 1 分钟装配。\n\nVera Rubin NVL72 的这块部件，英伟达称取消了线缆、软管和风扇，并实现全自动装配。\n\n数据中心扩容拼的不只是芯片速度，上架速度和连接复杂度同样重要。量产可靠性与实际交付节奏，官方这条还没有给出。",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-07-NVIDIA-Vera-Rubin-Compute-Tray/post.published.json",
+        "X运营/草稿候选/2026-08-07-NVIDIA-Vera-Rubin-Compute-Tray/发布记录.md"
+      ],
+      "fingerprint": "2f447fb8fe9b2414"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085513753848852692",
+      "publicUrl": "https://x.com/memegoai/status/2085513753848852692",
+      "publishedAt": "2026-08-06T23:50:00.546Z",
+      "topicKey": "2026-08-07-Codex-付费重置线索",
+      "artifactDirectory": "X运营/草稿候选/2026-08-07-Codex-付费重置线索",
+      "contentKind": null,
+      "bodyText": "Ananth 称，他在 OpenAI 的公开结账配置和 ChatGPT 网页资源中发现了 Codex 的付费重置线索：额度用完后或可直接购买重置。目前尚未上线。",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-07-Codex-付费重置线索/post.published.json",
+        "X运营/草稿候选/2026-08-07-Codex-付费重置线索/发布记录.md"
+      ],
+      "fingerprint": "0c33a0edfe929ed0"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085456127052099621",
+      "publicUrl": "https://x.com/memegoai/status/2085456127052099621",
+      "publishedAt": "2026-08-06T20:01:01.247Z",
+      "topicKey": "2026-08-07-OpenAI-ChatGPT-Think按钮",
+      "artifactDirectory": "X运营/草稿候选/2026-08-07-OpenAI-ChatGPT-Think按钮",
+      "contentKind": null,
+      "bodyText": "ChatGPT 免费版和 Go 现在也能自己点 Think 了。\n\n复杂问题需要多想一会儿时，不必只交给自动路由；用户可以手动决定。",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-07-OpenAI-ChatGPT-Think按钮/post.published.json",
+        "X运营/草稿候选/2026-08-07-OpenAI-ChatGPT-Think按钮/发布记录.md"
+      ],
+      "fingerprint": "160474fc3ce885fd"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085405925498925374",
+      "publicUrl": "https://x.com/memegoai/status/2085405925498925374",
+      "publishedAt": "2026-08-06T16:41:32.264Z",
+      "topicKey": "2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版",
+      "contentKind": null,
+      "bodyText": "先纠正一个称呼：Terafab 不是一家独立公司\n\nTerafab 目前更准确的身份是一个芯片制造项目和工程计划，尚未成为一家有独立公开业务的芯片公司，也还没有进入量产。\n\n\n图：Terafab 官方规划概念图，来源：terafab.ai。\n\nSpaceX 官方更新明确写的是 SpaceX 与 Tesla；Terafab 官方网站则把 Tesla、SpaceX 和 xAI 的标志放在一起。公开材料没有披露独立法人、股权比例或对外销售安排，所以现在把它叫作“马斯克的芯片项目”更准确，叫“Terafab 公司”就过头了。\n\nIntel 的参与已有一手公开确认。Intel 官方账号在 4 月 7 日写明加入 Terafab，并称会在芯片设计、制造和封装环节提供支持；Tesla 和 SpaceX 当天也分别发帖确认。公开材料仍没有说明股权、合同金额、具体工艺节点或各方的产能分工，因此不能把它写成 Intel 与 Tesla、SpaceX 已经披露完整合资结构。\n\n它准备做什么？\n\nSpaceX 官方把 Terafab 描述为先进半导体 fab，计划把先进逻辑和存储器的制造、封装、测试放在同一体系里。\n\n它覆盖的不只是晶圆生产。官方还把芯片用途写得很具体：边缘计算和推理芯片面向 Tesla Optimus、人形机器人和 Cybercab；高功率芯片面向 SpaceX 的空间数据中心。这些仍是项目方规划，暂时没有对应的量产型号。\n\n\n图：Terafab 官网展示的 AI5 应用概念视觉，来源：terafab.ai。\n\n\n图：Terafab 官网展示的 AI6 应用概念视觉，来源：terafab.ai。\n\n项目地点和前置阶段\n\nTerafab 将建在美国得州 Grimes County。Tesla 说，今年 4 月已经在 Giga Texas 北校区为研究 fab 破土，这个研究 fab 被定义为 Terafab 的前置阶段。\n\nSpaceX 官方网站还直接挂出了 terafab.ai，并把它和 Tesla 官网、SpaceX 官网并列。这个站点提供项目介绍、公开主视觉和招聘入口，说明项目已经进入对外展示和招募阶段。\n\n为什么一个芯片项目会和机器人、火箭放在一起？\n\nTesla 和 SpaceX 的公开说法是，未来芯片需求会超过当前全球供给。Tesla 给出的目标是每年生产超过 1 太瓦的算力，SpaceX 更新也使用了“超过 1 太瓦的计算需求”这一表述。\n\n这个数字要谨慎读。1 太瓦来自公司原文“1 terawatt of compute”，并非工厂功耗，也不代表已经部署了同等规模的 AI 集群。官方没有公开对应的计算口径、制程节点、晶圆数量或 FLOPS 换算，暂时应把它看成项目方用来表达规模的目标值。\n\n公开口径里的规模\n\nTerafab 官方网站把规划面积写成超过 1 亿平方英尺，并用 Tesla Gigafactory Texas 的 1000 万平方英尺作对照。按官网自己的口径，规划面积约为后者的 10 倍；这仍然是规划面积。\n\n\n图：Terafab 官方面积对比视觉，来源：terafab.ai。\n\nSpaceX 官方更新给出首期约 168 亿美元的投资估算和至少 3000 个岗位。这是公司估算，尚未兑现为实际投资和就业数据。\n\nElon Musk 在 X 上称 Terafab 会成为“地球上最大、最有价值的建筑”，并配了一段概念视频。这属于他的公开愿景，项目进度仍要看土地和许可文件、设备、招聘与试产时间。\n\n现在可以怎样向别人介绍 Terafab？\n\n一句话版本：Terafab 是 Tesla 和 SpaceX 在得州规划的先进芯片制造项目，目标把逻辑芯片、存储器、先进封装和测试放进一条工程链，服务机器人、自动驾驶和空间计算。\n\n\n图：Terafab 官网展示的 D3 空间计算概念视觉，来源：terafab.ai。\n\n更准确的补充是：Terafab 还不是一家独立公司，也不是已经投产的芯片厂。它有官方网页、建设地点和规模目标，但制程、设备和试产时间都还没有完整公开。法人结构与对外供货范围也还未说明。\n\n目前最稳妥的介绍是：Tesla 与 SpaceX 推动项目，xAI 出现在项目官方视觉中，Intel 已公开表示参与；各方具体股权和生产合同仍未披露。\n\nCB_Doge 的帖子补充了当地会议、JETI 协议和施工节奏等线索；这些信息值得继续追踪，关键事实仍以 SpaceX 官方更新、Terafab 官网和县政府文件为准。\n\n信息来源：SpaceX 官方更新、Terafab 官方网站、Tesla、SpaceX、Intel 官方 X 帖；Elon Musk 和 CB_Doge 只用于补充公开语境与发现线索。\n\n本文中的五张图均来自 Terafab 官方网站公开的项目规划视觉，展示的是设想与规模口径，不是已建成工厂的实拍。",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版/post.published.json",
+        "X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版/发布记录.md"
+      ],
+      "fingerprint": "8f831d403f772580"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085377024202555769",
+      "publicUrl": "https://x.com/memegoai/status/2085377024202555769",
+      "publishedAt": "2026-08-06T14:46:41.658Z",
+      "topicKey": "2026-08-06-Qwen-Wan3.0-公测",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Qwen-Wan3.0-公测",
+      "contentKind": "x-post-quote",
+      "bodyText": "万相 Wan3.0 开始公测，先看它到底给了什么。\n\nQwen Cloud 官方模型页列出的能力是：最长 30 秒视频，支持文字、图片和音视频输入；还能解析常见文件与网页。API 价格也已经公开：480P 每秒 0.05 美元、720P 每秒 0.10 美元、1080P 每秒 0.20 美元；并发 2，RPM 30。\n\n这更像把视频创作入口做成全模态工作流。效果和稳定性我还没实测，公测申请：https://www.qwencloud.com/models/wan3.0-video",
+      "quotedPostUrl": "https://x.com/qwen_cloud/status/2085355445850439799",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Qwen-Wan3.0-公测/post.published.json",
+        "X运营/草稿候选/2026-08-06-Qwen-Wan3.0-公测/发布记录.md"
+      ],
+      "fingerprint": "7b2d6bad6a69a112"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085371176717840677",
+      "publicUrl": "https://x.com/memegoai/status/2085371176717840677",
+      "publishedAt": "2026-08-06T14:23:27.509Z",
+      "topicKey": "2026-08-06-Tesla-SpaceX-Terafab",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab",
+      "contentKind": null,
+      "bodyText": "汽车公司和火箭公司，开始把芯片厂写进同一张路线图了。\n\nTesla 宣布将在德州 Grimes County 建 Terafab，目标每年生产超过 1 太瓦的算力；SpaceX 随后跟帖确认，Terafab 是“下一步”。\n\n目前公开的是建设目标，还没有投产时间和芯片型号。",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab/post.published.json",
+        "X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab/发布记录.md"
+      ],
+      "fingerprint": "6a18153b2211fe78"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085367804740698594",
+      "publicUrl": "https://x.com/memegoai/status/2085367804740698594",
+      "publishedAt": "2026-08-06T14:10:03.567Z",
+      "topicKey": "2026-08-06-Shaquille-ONeal-Google投资回忆",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Shaquille-ONeal-Google投资回忆",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Shaquille-ONeal-Google投资回忆/post.published.json",
+        "X运营/草稿候选/2026-08-06-Shaquille-ONeal-Google投资回忆/发布记录.md"
+      ],
+      "fingerprint": "53f1b03f46d3a3ec"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085342871381832011",
+      "publicUrl": "https://x.com/memegoai/status/2085342871381832011",
+      "publishedAt": "2026-08-06T12:30:58.991Z",
+      "topicKey": "2026-08-06-PokeBot-PreA融资",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-PokeBot-PreA融资",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-PokeBot-PreA融资/post.published.json"
+      ],
+      "fingerprint": "1442396a2fe26a03"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085342402060165178",
+      "publicUrl": "https://x.com/memegoai/status/2085342402060165178",
+      "publishedAt": "2026-08-06T12:29:07.096Z",
+      "topicKey": "2026-08-06-宇树IPO-发行定价",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-宇树IPO-发行定价",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-宇树IPO-发行定价/post.published.json"
+      ],
+      "fingerprint": "aa24c5f449bca240"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085297388957344096",
+      "publicUrl": "https://x.com/memegoai/status/2085297388957344096",
+      "publishedAt": "2026-08-06T09:30:15.136Z",
+      "topicKey": "MiniMax-H3-视频大模型-公众号-2026-08-06",
+      "artifactDirectory": "MiniMax-H3-视频大模型-公众号-2026-08-06",
+      "contentKind": "report",
+      "bodyText": "封面底图：可灵官网“AI漫剧”栏目；纯纯AI编辑制图。\n\n一部漫剧，过去是动画工作室的活。现在，角色图和分镜先被拆开，动作、声音与剪辑也逐步进入普通创作者的工作流。\n\nMiniMax H3、字节 Seedance 和可灵，恰好代表了视频大模型走向普及的三条路：一条让开发者把能力拿到本地研究，一条把复杂的叙事生成封装到云端，一条把“先做出一段能看”的门槛继续压低。\n\n这不意味着人人已经能稳定量产一部漫剧。但它意味着，做出第一集的门槛正在下降。\n\n图源：MiniMax官网 H3 页面。官方展示，非独立实测。\n\n一、MiniMax H3：把音画生成带到开放权重路线\n\nH3最吸引人的地方，不只是“能生成视频”。文字和图片可以一起输入，视频与音频也进入同一套生成流程。角色参考与场景图负责定调，上一镜头的关键帧和旁白也能成为输入；输出则同时包含画面和声音。\n\n这很适合漫剧。漫剧最怕镜头之间失去连续性：角色换脸、镜头断裂，声音也和画面脱节。H3至少把这些材料拉进了一条链路里，创作者可以开始搭自己的工作流。\n\n但 H3 不是“一张家用显卡下载即用”的代名词。MiniMax本次开放的主要是 H3-Base 相关权重和推理组件，默认面向768p音画生成；官方完整2K流程仍包含托管模块。官方SGLang部署示例也使用4张GPU。社区量化版本能降低门槛，但和官方原始部署不是一回事。\n\n一句话理解：H3让愿意折腾的开发者能把音画生成带回本地研究，但它还不是一键量产漫剧的家电。\n\n图源：MiniMax H3官方文章。官方展示，非独立实测。\n\n二、Seedance和可灵：把“会用”放在“会部署”前面\n\n多数创作者只关心两个问题：今天能否做出一段角色短片，明天能否把它剪进内容里。\n\nSeedance代表的是云端叙事生成路线。官方把多模态参考、音视频生成和编辑能力放进产品里，适合把角色、场景、动作和故事要求直接交给云端工作流处理。它的价值在于少搭环境，先把镜头做出来。\n\n可灵走得更像一套面向创作者的工具入口：视频、图像与画布被放在同一个产品里。对于想先试角色片段、宣传短片或漫剧样片的人，它的意义很直接：不用先解决多卡部署，先解决“第一条能不能出”。\n\n图源：字节Seed官网 Seedance 2.0 页面。官方示例，非独立实测。\n\n图源：可灵官网“AI漫剧”栏目。官方案例，非本文生成。\n\n它们不是同一道选择题里的“谁更强”。更实用的分法是：\n\n想研究部署、参考输入和可控工作流，先看 H3；\n想把一个故事、角色和镜头要求尽快变成视频，先试 Seedance；\n想低门槛做试镜、样片和社媒内容，可灵更适合作为起点。\n三、为什么我相信漫剧会成为大趋势\n\n真正的变化发生在内容生产线：模型开始接住的不只是一张会动的海报。\n\n以前做一分钟动画，角色和场景要先确定。分镜与动作需要设计，配音和剪辑还要大量协作。现在这些环节没有消失，但可以被拆得更细：一个人先做角色设定和几个关键镜头，小团队再把最好的版本拼成故事。\n\n图：纯纯AI原创制图。完整流程包含角色资产与分镜，生成后还要筛选和后期。\n\n所以，漫剧真正的生产单位不会是一条提示词，而是一套可以重复使用的资产。角色参考图与服装设定组成角色资产，场景库和镜头编号负责组织拍摄；台词、失败样本与最终选片继续沉淀。模型每次升级，都会让其中几个环节更便宜、更快。\n\n这也是为什么漫剧比单条炫技视频更值得关注：同一套角色和世界观，可以先做预告、正片和番外，也能扩展成互动内容或不同语言版本。只要资产沉淀下来，下一集就不必从零开始。\n\n四、离“稳定出剧”，还差什么\n\n现在的模型已经能让很多人做出好看的单镜头，但连续内容仍有三个硬问题：\n\n角色一致性\n：第1镜和第8镜，人物是否还是同一个人；\n镜头连续性\n：人物走出画面后，下一镜能不能从正确方向回来；\n成片责任\n：口型和台词要过关，音乐、素材版权与平台规则也需要人工确认。\n\n这些问题没有一个靠“换一个模型”就自动解决。真正开始做漫剧的人，会越来越重视分镜、角色资产、镜头编号和选片流程，而不只是不断换提示词。\n\n结语：先做出第一集\n\nH3的开放权重，是一个很强的信号：视频与声音、参考角色和镜头控制，正在从演示走向可被开发者改造的能力。Seedance和可灵则说明，另一批创作者不必等会部署，已经可以开始试镜、试故事、试一套角色。\n\n“全民漫剧”不会在某一天突然到来。它会从更多人做出第一条角色片段开始，从更多小团队把几段镜头剪成第一集开始。\n\n我相信它会成为大趋势。模型离完美还很远，但每一次工具进步，都在把“我也能做一部故事”变成更具体的现实。",
+      "quotedPostUrl": null,
+      "imageCount": 6,
+      "sourceFiles": [
+        "MiniMax-H3-视频大模型-公众号-2026-08-06/发布记录.md",
+        "MiniMax-H3-视频大模型-公众号-2026-08-06/wechat.observed.json",
+        "MiniMax-H3-视频大模型-公众号-2026-08-06/x.observed.json"
+      ],
+      "fingerprint": "90edb4f4e1b49741"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085236350123655457",
+      "publicUrl": "https://x.com/memegoai/status/2085236350123655457",
+      "publishedAt": "2026-08-06T05:27:42.344Z",
+      "topicKey": "2026-08-06-Kimi-K3-Harvey-LAB-AA",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Kimi-K3-Harvey-LAB-AA",
+      "contentKind": null,
+      "bodyText": "Kimi 官方转发的一条结果：Kimi K3 在 Harvey LAB-AA 的“高难度自主法律任务”上，得分接近 Claude Fable 5 的两倍。\n\n来源：Kimi 官方转发：https://x.com/Kimi_Moonshot/status/2085232673807794219",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Kimi-K3-Harvey-LAB-AA/post.published.json",
+        "X运营/草稿候选/2026-08-06-Kimi-K3-Harvey-LAB-AA/发布记录.md"
+      ],
+      "fingerprint": "d6a8492d7181934b"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085233405558755527",
+      "publicUrl": "https://x.com/memegoai/status/2085233405558755527",
+      "publishedAt": "2026-08-06T05:16:00.305Z",
+      "topicKey": "2026-08-06-Lucid-Cosmos-EV延期",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Lucid-Cosmos-EV延期",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Lucid-Cosmos-EV延期/post.published.json",
+        "X运营/草稿候选/2026-08-06-Lucid-Cosmos-EV延期/发布记录.md"
+      ],
+      "fingerprint": "91a6e41e511a00fb"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085230207456452728",
+      "publicUrl": "https://x.com/memegoai/status/2085230207456452728",
+      "publishedAt": "2026-08-06T05:03:17.818Z",
+      "topicKey": "2026-08-06-Kimi-Code-0.33.0",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Kimi-Code-0.33.0",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Kimi-Code-0.33.0/post.published.json",
+        "X运营/草稿候选/2026-08-06-Kimi-Code-0.33.0/发布记录.md"
+      ],
+      "fingerprint": "8da9f64ef3a8d467"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085228033410248974",
+      "publicUrl": "https://x.com/memegoai/status/2085228033410248974",
+      "publishedAt": "2026-08-06T04:54:39.485Z",
+      "topicKey": "2026-08-06-Apple-CEO交接",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Apple-CEO交接",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Apple-CEO交接/post.published.json",
+        "X运营/草稿候选/2026-08-06-Apple-CEO交接/发布记录.md"
+      ],
+      "fingerprint": "862683801df61c9f"
+    },
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2085223529558286805",
+      "publicUrl": "https://x.com/memegoai/status/2085223529558286805",
+      "publishedAt": "2026-08-06T04:36:45.683Z",
+      "topicKey": "2026-08-06-SpaceX-Q2-2026-results",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-SpaceX-Q2-2026-results",
+      "contentKind": null,
+      "bodyText": "SpaceX 的 Q2 披露，把航天、云服务和 AI 放进了一张成绩单。\n\n公司公开称：Space、Connectivity 和 AI 业务收入同比增长 92%；已签署的 Cloud Services Agreements 带来 141 亿美元合同销售额；同时宣布以 600 亿美元收购 Cursor 的协议。\n\n先把两个口径钉住：141 亿美元是 contracted sales，不能直接当作已确认收入；600 亿美元仍是收购协议，交易状态要看后续文件。完整财报和交易文件仍需逐项核对，这条先按 SpaceX 官方披露转发。\n\n官方财报：https://ir.spacex.com/files/doc_financials/2026/q2/SpaceX-Reports-Second-Quarter-2026-Results.pdf",
+      "quotedPostUrl": "https://x.com/SpaceX/status/2084737174709403899",
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-SpaceX-Q2-2026-results/post.published.json",
+        "X运营/草稿候选/2026-08-06-SpaceX-Q2-2026-results/发布记录.md"
+      ],
+      "fingerprint": "9916f0eef0f51ce8"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085206405682958633",
+      "publicUrl": "https://x.com/memegoai/status/2085206405682958633",
+      "publishedAt": "2026-08-06T03:28:43.033Z",
+      "topicKey": "2026-08-06-NASA-Falcon9-月球撞击确认",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-NASA-Falcon9-月球撞击确认",
+      "contentKind": "x-post",
+      "bodyText": "这次不是登月，是 Falcon 9 上面级撞上了月球。\n\nNASA 已确认：8 月 5 日凌晨，一部分 SpaceX 火箭撞击月面。对应的是 2025 年 Blue Ghost 1 任务留下的 Falcon 9 上面级；NASA 称，太阳活动和引力让它发生了非计划回返。\n\nNASA 估计会留下约 60 英尺宽、12 英尺深的撞击坑。撞击点的后续成像，还要等地面望远镜和轨道器的观测条件。\n\nNASA 说明：https://www.nasa.gov/humans-in-space/commercial-space/nasa-will-attempt-to-observe-rocket-parts-lunar-impact/",
+      "quotedPostUrl": "https://x.com/NASA/status/2085101081260904717",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-NASA-Falcon9-月球撞击确认/post.published.json",
+        "X运营/草稿候选/2026-08-06-NASA-Falcon9-月球撞击确认/发布记录.md"
+      ],
+      "fingerprint": "d9236b0944f3d1fc"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085201572653564178",
+      "publicUrl": "https://x.com/memegoai/status/2085201572653564178",
+      "publishedAt": "2026-08-06T03:09:30.749Z",
+      "topicKey": "2026-08-06-Cloudflare-Wallets-x402",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Cloudflare-Wallets-x402",
+      "contentKind": "x-post",
+      "bodyText": "互联网头号保安，开始给 AI Agent 设计“零花钱”了。\n\nCloudflare 的方案拆成两层：Account Wallet 管资金，Virtual Wallet 给 Agent 单独设额度、白名单和单笔上限；x402 负责把微支付挂到 HTTP 请求上。设计目标是让 Agent 去试 API、MCP 工具和内容，超出边界再找人接管。\n\n现在能做的第一步是认领 Wallet handle。官方博客写得很清楚：充值和支付功能是后续上线，不是今天注册完就能让 Agent 自动花钱。",
+      "quotedPostUrl": "https://x.com/CloudflareDev/status/2084703103333654765",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Cloudflare-Wallets-x402/post.published.json",
+        "X运营/草稿候选/2026-08-06-Cloudflare-Wallets-x402/发布记录.md"
+      ],
+      "fingerprint": "e172d696615dc8bc"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085197843942519223",
+      "publicUrl": "https://x.com/memegoai/status/2085197843942519223",
+      "publishedAt": "2026-08-06T02:54:41.755Z",
+      "topicKey": "2026-08-06-Nikita-Bier-X产品交棒",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Nikita-Bier-X产品交棒",
+      "contentKind": "x-post",
+      "bodyText": "X 的产品负责人要退到顾问位了。\n\nNikita Bier 宣布不再负责 X 的产品日常。接下来，他点名的三位负责人分别负责设计、核心产品工程和移动工程：Benji Taylor、Singhai、Dinkin Flickaa。\n\nX 的产品日常，接下来会由设计、核心产品工程和移动工程三条线一起往前推。",
+      "quotedPostUrl": "https://x.com/nikitabier/status/2085105586966827343",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Nikita-Bier-X产品交棒/post.published.json",
+        "X运营/草稿候选/2026-08-06-Nikita-Bier-X产品交棒/发布记录.md",
+        "X运营/草稿候选/2026-08-06-Nikita-Bier-X产品交棒/x.observed.json"
+      ],
+      "fingerprint": "ccc4b9b69c9fbf4e"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085171755535196243",
+      "publicUrl": "https://x.com/memegoai/status/2085171755535196243",
+      "publishedAt": "2026-08-06T01:11:01.794Z",
+      "topicKey": "2026-08-06-SpaceX-Falcon9-月球转移轨道",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-SpaceX-Falcon9-月球转移轨道",
+      "contentKind": "x-post",
+      "bodyText": "去月球的火箭，上面级不一定能“收尾”。\n\nSpaceX 解释：高能量月球转移轨道会吃掉几乎全部性能，受控处置并不总是可行；常规任务则通常让 Falcon 9 二级受控再入海洋。\n\n“发射成功”和“上面级最终怎么处理”，是两件事。\n\nhttps://x.com/SpaceX/status/2085121782315446613",
+      "quotedPostUrl": "https://x.com/SpaceX/status/2085121782315446613",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-SpaceX-Falcon9-月球转移轨道/post.published.json",
+        "X运营/草稿候选/2026-08-06-SpaceX-Falcon9-月球转移轨道/发布记录.md"
+      ],
+      "fingerprint": "b917a3cc0f814c37"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085135835100598289",
+      "publicUrl": "https://x.com/memegoai/status/2085135835100598289",
+      "publishedAt": "2026-08-05T22:48:17.695Z",
+      "topicKey": "2026-08-06-Google-DeepMind-领导调整",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Google-DeepMind-领导调整",
+      "contentKind": "x-post",
+      "bodyText": "Google DeepMind 这次不是简单“换帅”。\n\nGoogle 官方确认：Demis Hassabis 转任 Google DeepMind 主席和 Alphabet 首席科学家；Koray Kavukcuoglu 接手日常运营，负责模型、前沿研究、Gemini 应用与开发者团队。\n\nJeff Dean 则宣布在 Google 工作 27 年后离开，并与 Sanjay Ghemawat、Oriol Vinyals、Quoc Le 创办 Discovery Loop。\n\n公开行情数据显示，Alphabet 股价当日收盘跌约 4%，盘中低点跌幅超过 5%；这只能说明时间上同日发生，不能单独证明跌幅由人事变动造成。真正值得看的是：Google 把 DeepMind 的日常执行与 AGI/科学战略拆成了两条线。\n\nGoogle 公告：https://t.co/pAFSMxjqGk\nJeff Dean 原帖：https://t.co/rKkfgsQjEQ\n行情：https://t.co/BKV6HBjCLi\n\n先看清组织图，再讨论市场给出的答案。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Google-DeepMind-领导调整/post.published.json",
+        "X运营/草稿候选/2026-08-06-Google-DeepMind-领导调整/x.published.observed.json",
+        "X运营/草稿候选/2026-08-06-Google-DeepMind-领导调整/候选台账.md",
+        "X运营/草稿候选/2026-08-06-Google-DeepMind-领导调整/发布记录.md",
+        "X运营/草稿候选/2026-08-06-Google-DeepMind-领导调整/x.observed.json"
+      ],
+      "fingerprint": "802c1057112b07d9"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085134872633630977",
+      "publicUrl": "https://x.com/memegoai/status/2085134872633630977",
+      "publishedAt": "2026-08-05T22:44:28.225Z",
+      "topicKey": "2026-08-06-张一鸣-AI蒸馏与TikTok监管",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-张一鸣-AI蒸馏与TikTok监管",
+      "contentKind": "x-post",
+      "bodyText": "据《The Information》，字节创始人张一鸣告诉员工：即使短期落后，字节也不会用 AI 蒸馏追赶对手，部分原因是避免 TikTok 再触发华盛顿审查。\n\n如果报道属实，字节是在把“模型追赶速度”和 TikTok 的监管风险放在同一张账上。\n\n目前这是媒体报道，不是字节公开公告。\n\n原帖：https://t.co/5cQQo9uCjy",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-张一鸣-AI蒸馏与TikTok监管/post.published.json",
+        "X运营/草稿候选/2026-08-06-张一鸣-AI蒸馏与TikTok监管/x.published.observed.json",
+        "X运营/草稿候选/2026-08-06-张一鸣-AI蒸馏与TikTok监管/候选台账.md",
+        "X运营/草稿候选/2026-08-06-张一鸣-AI蒸馏与TikTok监管/发布记录.md",
+        "X运营/草稿候选/2026-08-06-张一鸣-AI蒸馏与TikTok监管/x.observed.json"
+      ],
+      "fingerprint": "249f2586a122f000"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085127613614534929",
+      "publicUrl": "https://x.com/memegoai/status/2085127613614534929",
+      "publishedAt": "2026-08-05T22:15:37.000Z",
+      "topicKey": "2026-08-06-Meta-Muse-Code",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-Meta-Muse-Code",
+      "contentKind": "x-post",
+      "bodyText": "Meta 发布了 Muse Code beta：一个在终端里处理长任务的软件工程 Agent，官方描述是能规划、实现并验证大型仓库的多文件改动。\n\n同一轮，Muse Spark 1.2 进入 Muse Code 和 Meta Model API，并扩大“全球可用”范围。\n\n这更像是在把“会写一段代码”推向“接住一整个工程任务”。但我还没安装或调用过；官方没有在这组帖子里给出价格、额度、完整地区表或仓库权限边界，先别把 beta 宣传当成生产环境结论。\n\n来源：https://t.co/c87fulfzK9",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-Meta-Muse-Code/post.published.json",
+        "X运营/草稿候选/2026-08-06-Meta-Muse-Code/x.published.observed.json",
+        "X运营/草稿候选/2026-08-06-Meta-Muse-Code/候选台账.md",
+        "X运营/草稿候选/2026-08-06-Meta-Muse-Code/发布记录.md",
+        "X运营/草稿候选/2026-08-06-Meta-Muse-Code/x.observed.json"
+      ],
+      "fingerprint": "109d10e5dea03f9c"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084998537084043391",
+      "publicUrl": "https://x.com/memegoai/status/2084998537084043391",
+      "publishedAt": "2026-08-05T21:42:00+08:00",
+      "topicKey": "2026-08-05-Xiaomi-Robotics-1-开源具身模型",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-Xiaomi-Robotics-1-开源具身模型",
+      "contentKind": "x-post",
+      "bodyText": "小米机器人团队公开了一个具身模型，项目页展示的任务包括收拾沙发、整理厨房用品和给手机装盒子。\n\n官方项目页和仓库将它命名为 Xiaomi-Robotics-1（XR-1），并写明模型用超过 10 万小时的真实操作轨迹做预训练，再用跨形态数据做后训练；代码、推理和评测仓库以及模型检查点已公开。\n\n项目页列出的 benchmark 和演示是团队结果；公开代码和检查点不等于家用机器人开箱即用。\n\n原文：https://robotics.xiaomi.com/xiaomi-robotics-1.html\n\n来源：小米机器人官方项目页。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-Xiaomi-Robotics-1-开源具身模型/post.published.json",
+        "X运营/草稿候选/2026-08-05-Xiaomi-Robotics-1-开源具身模型/x.published.observed.json",
+        "X运营/草稿候选/2026-08-05-Xiaomi-Robotics-1-开源具身模型/候选台账.md",
+        "X运营/草稿候选/2026-08-05-Xiaomi-Robotics-1-开源具身模型/发布记录.md",
+        "X运营/草稿候选/2026-08-05-Xiaomi-Robotics-1-开源具身模型/x.observed.json"
+      ],
+      "fingerprint": "2ca7c7804806a4c5"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085076730780537246",
+      "publicUrl": "https://x.com/memegoai/status/2085076730780537246",
+      "publishedAt": "2026-08-05T18:53:26.000Z",
+      "topicKey": "2026-08-06-OpenAI-Custom-GPT-Actions-状态更正",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-OpenAI-Custom-GPT-Actions-状态更正",
+      "contentKind": "x-reply",
+      "bodyText": "更新（北京时间 02:28）：OpenAI 状态页已把 Custom GPT Actions 从 investigating 更新为 identified，官方说仍在实施缓解，尚未宣布恢复。原帖中的“仍在 investigating”已过时。\nhttps://status.openai.com/incidents/01KZ9DMQD2GJ8JJWDN7572RH78",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-OpenAI-Custom-GPT-Actions-状态更正/post.published.json",
+        "X运营/草稿候选/2026-08-06-OpenAI-Custom-GPT-Actions-状态更正/x.observed.json",
+        "X运营/草稿候选/2026-08-06-OpenAI-Custom-GPT-Actions-状态更正/发布记录.md"
+      ],
+      "fingerprint": "aae0c10dc5559d59"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085056848999379020",
+      "publicUrl": "https://x.com/memegoai/status/2085056848999379020",
+      "publishedAt": "2026-08-05T17:34:25.000Z",
+      "topicKey": "2026-08-06-OpenAI-文件对话与GPT-Actions状态",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-OpenAI-文件对话与GPT-Actions状态",
+      "contentKind": "x-post",
+      "bodyText": "OpenAI 状态页刚新增两起服务事件：\n\n使用文件和图片的 ChatGPT 对话，错误率已改善，状态是 monitoring；Custom GPT Actions 仍在 investigating。\n\n先别把它们概括成“ChatGPT 全面宕机”。前一项在观察恢复，后一项的影响范围和恢复时间还没有官方结论。\n\n文件/图片对话：https://status.openai.com/incidents/01KZ9E7QD8WFJD5DMF73QGVYH8  \nCustom GPT Actions：https://status.openai.com/incidents/01KZ9DMQD2GJ8JJWDN7572RH78",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-OpenAI-文件对话与GPT-Actions状态/post.published.json",
+        "X运营/草稿候选/2026-08-06-OpenAI-文件对话与GPT-Actions状态/发布记录.md",
+        "X运营/草稿候选/2026-08-06-OpenAI-文件对话与GPT-Actions状态/x.observed.json"
+      ],
+      "fingerprint": "53835ac7fbd012c7"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084920368125681846",
+      "publicUrl": "https://x.com/memegoai/status/2084920368125681846",
+      "publishedAt": "2026-08-05T16:32:06+08:00",
+      "topicKey": "2026-08-05-MiniMax-H3-社区硬件验证",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-MiniMax-H3-社区硬件验证",
+      "contentKind": "quote-post",
+      "bodyText": "这次真正有用的不是 “SOTA”，是本地运行的硬件门槛被社区往下拽了。\n\nMiniMax 官方转发的公开说明称，H3 在他们没测试过的游戏显卡和 MacBook 上跑通；原帖列出的例子包括 RTX 3060 12GB、16GB 显存卡，以及完全离线的 MacBook。\n\n这里的“跑通”是社区验证，不是官方硬件支持承诺。速度、分辨率、显存占用和完整工作流，还得看各自的量化与设置。",
+      "quotedPostUrl": "https://x.com/RyanLeeMiniMax/status/2084827810661793983",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-MiniMax-H3-社区硬件验证/post.published.json",
+        "X运营/草稿候选/2026-08-05-MiniMax-H3-社区硬件验证/x.observed.json",
+        "X运营/草稿候选/2026-08-05-MiniMax-H3-社区硬件验证/候选台账.md",
+        "X运营/草稿候选/2026-08-05-MiniMax-H3-社区硬件验证/发布记录.md"
+      ],
+      "fingerprint": "8d68cb0b89e4b5c2"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2085036285761294715",
+      "publicUrl": "https://x.com/memegoai/status/2085036285761294715",
+      "publishedAt": "2026-08-05T16:12:43.000Z",
+      "topicKey": "2026-08-06-OpenAI-图像生成状态",
+      "artifactDirectory": "X运营/草稿候选/2026-08-06-OpenAI-图像生成状态",
+      "contentKind": "x-post",
+      "bodyText": "OpenAI 状态页显示：图像生成错误已从“调查”进入“监控恢复”。\n\n官方记录显示事件于 14:55 UTC 开始，15:28 UTC 已实施缓解；当前状态仍是 monitoring，不等于所有用户都已恢复。\n\n需要赶工的先看状态页：https://status.openai.com/incidents/01KZ96S5HEWX0CX26W2WFYFKE6",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-06-OpenAI-图像生成状态/post.published.json",
+        "X运营/草稿候选/2026-08-06-OpenAI-图像生成状态/发布记录.md"
+      ],
+      "fingerprint": "4c2bcd992a7dd9e1"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084908589031034977",
+      "publicUrl": "https://x.com/memegoai/status/2084908589031034977",
+      "publishedAt": "2026-08-05T15:45:18+08:00",
+      "topicKey": "2026-08-05-Signal-Linked-Devices",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-Signal-Linked-Devices",
+      "contentKind": "x-post",
+      "bodyText": "Signal 的多设备支持又往前一步：Android 现在可以把另一部 Android 手机或 Android 平板链接到同一账号，iOS 也开始支持把 iPhone 作为链接设备。\n\n官方说明写的是 Android v8.20、iOS v8.22 正在分批推送；可选同步完整消息历史和最近 45 天保存的媒体，端到端加密。\n\n这不是“所有设备同时上线”的保证，商店里是否已推到你，要看分批发布。原文：https://signal.org/blog/linked-devices-and-android-tablets/\n\n这是版本 rollout，不是每个地区的到达时间承诺。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-Signal-Linked-Devices/post.published.json",
+        "X运营/草稿候选/2026-08-05-Signal-Linked-Devices/候选台账.md",
+        "X运营/草稿候选/2026-08-05-Signal-Linked-Devices/发布记录.md",
+        "X运营/草稿候选/2026-08-05-Signal-Linked-Devices/x.observed.json"
+      ],
+      "fingerprint": "b3472f654f2d9a9f"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084800650840535117",
+      "publicUrl": "https://x.com/memegoai/status/2084800650840535117",
+      "publishedAt": "2026-08-05T08:36:00+08:00",
+      "topicKey": "2026-08-04-Mistral-Shieldstral-开放权重",
+      "artifactDirectory": "X运营/草稿候选/2026-08-04-Mistral-Shieldstral-开放权重",
+      "contentKind": "x-post",
+      "bodyText": "审核规则改了，先别急着重训。\n\nShieldstral 把审核策略做成自然语言问题：文本、图片和图文都能判断，Apache 2.0 开放权重。\n\n做 Agent 或社区工具，先改策略和阈值再复验。",
+      "quotedPostUrl": "https://x.com/MistralAI/status/2084684735725379637",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-04-Mistral-Shieldstral-开放权重/post.published.json",
+        "X运营/草稿候选/2026-08-04-Mistral-Shieldstral-开放权重/候选台账.md",
+        "X运营/草稿候选/2026-08-04-Mistral-Shieldstral-开放权重/发布记录.md",
+        "X运营/草稿候选/2026-08-04-Mistral-Shieldstral-开放权重/x.observed.json"
+      ],
+      "fingerprint": "c81660c0dbf32cc8"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084894098838978894",
+      "publicUrl": "https://x.com/memegoai/status/2084894098838978894",
+      "publishedAt": "2026-08-05T06:47:43.000Z",
+      "topicKey": "2026-08-05-Ling-3.0-flash",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-Ling-3.0-flash",
+      "contentKind": "x-post",
+      "bodyText": "Ling-3.0-flash 的权重已经落到 Hugging Face。\n\n模型卡写的是总 124B、每 token 激活 5.1B，MIT 许可；但官方 SGLang/vLLM 示例都是 4 GPU，不能把“5.1B 激活”理解成单卡 5B 模型。模型卡里的 benchmark 和 Agent 体验，先按发布方口径看。\n\n我还没跑过：https://huggingface.co/inclusionAI/Ling-3.0-flash",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-Ling-3.0-flash/post.published.json",
+        "X运营/草稿候选/2026-08-05-Ling-3.0-flash/x.published.observed.json",
+        "X运营/草稿候选/2026-08-05-Ling-3.0-flash/发布记录.md"
+      ],
+      "fingerprint": "3d7adf5e383270fb"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084887338107519428",
+      "publicUrl": "https://x.com/memegoai/status/2084887338107519428",
+      "publishedAt": "2026-08-05T06:20:51.395Z",
+      "topicKey": "2026-08-05-OpenAI-Codex-ClaudeCode插件",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-OpenAI-Codex-ClaudeCode插件",
+      "contentKind": "x-post",
+      "bodyText": "OpenAI 官方仓库刚更新了一个 Claude Code 插件：可以在 Claude Code 里调用 Codex 做代码审查，或把任务委托到后台。\n\nhttps://github.com/openai/codex-plugin-cc\n\nREADME 写明了前置条件：ChatGPT 订阅或 OpenAI API Key、Node.js 18.18+，用量会计入 Codex 限额。插件命令和流程我还没实际跑过，先把它看成一个新的工作流入口。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-OpenAI-Codex-ClaudeCode插件/x.published.observed.json",
+        "X运营/草稿候选/2026-08-05-OpenAI-Codex-ClaudeCode插件/发布记录.md",
+        "X运营/草稿候选/2026-08-05-OpenAI-Codex-ClaudeCode插件/x.observed.json"
+      ],
+      "fingerprint": "07bb1b4d37cf256d"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084884657586549153",
+      "publicUrl": "https://x.com/memegoai/status/2084884657586549153",
+      "publishedAt": "2026-08-05T06:10:12.309Z",
+      "topicKey": "2026-08-05-NASA-PUNCH-太阳风暴预报",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-NASA-PUNCH-太阳风暴预报",
+      "contentKind": "x-post",
+      "bodyText": "太阳喷发什么时候抵达地球附近？NASA 的 PUNCH 任务在一次初步验证里，把预测做到“约 30 分钟以内”。\n\nhttps://science.nasa.gov/science-research/heliophysics/nasas-punch-sharpens-solar-storm-forecasting-in-first-test/\n\n这还不是成熟的业务预报系统：NASA 说结果已在 COSPAR 会议介绍，但论文仍在《Space Weather》审阅中。先把它看成一次很具体的技术验证。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-NASA-PUNCH-太阳风暴预报/x.published.observed.json",
+        "X运营/草稿候选/2026-08-05-NASA-PUNCH-太阳风暴预报/发布记录.md",
+        "X运营/草稿候选/2026-08-05-NASA-PUNCH-太阳风暴预报/x.observed.json"
+      ],
+      "fingerprint": "e188eefa63193a92"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084869322703598033",
+      "publicUrl": "https://x.com/memegoai/status/2084869322703598033",
+      "publishedAt": "2026-08-05T05:09:16.188Z",
+      "topicKey": "2026-08-05-Qwen-Image-3.0-Pro-fal",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-Qwen-Image-3.0-Pro-fal",
+      "contentKind": "x-post",
+      "bodyText": "Qwen-Image-3.0-Pro 又多了一条可直接试的入口：fal。\n\nQwen 官方刚转发 fal 的上线帖。fal 帖称它已可用，并列出复杂排版、文字渲染和局部编辑等能力；这是平台方描述，不是我的实测结论。\n\n对开发者更实在的是入口变了：可以从 Qwen Cloud 之外比较 fal 的 API、价格和限额。当前我还没跑这条链路，先把“能在哪调用”和“效果到底怎样”分开。",
+      "quotedPostUrl": "https://x.com/Alibaba_Qwen/status/2084856462434807977",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-Qwen-Image-3.0-Pro-fal/候选台账.md",
+        "X运营/草稿候选/2026-08-05-Qwen-Image-3.0-Pro-fal/发布记录.md",
+        "X运营/草稿候选/2026-08-05-Qwen-Image-3.0-Pro-fal/post.draft.observed.json",
+        "X运营/草稿候选/2026-08-05-Qwen-Image-3.0-Pro-fal/x.observed.json"
+      ],
+      "fingerprint": "1b7999023d43cb34"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084853933110157809",
+      "publicUrl": "https://x.com/memegoai/status/2084853933110157809",
+      "publishedAt": "2026-08-05T04:08:07.023Z",
+      "topicKey": "2026-08-05-AI数据中心租赁负担",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-AI数据中心租赁负担",
+      "contentKind": "x-post",
+      "bodyText": "AI 数据中心的账，可能不只在 GPU 和电费。\n\n路透社这篇报道的标题称，Big Tech 的竞赛已形成“1 万亿美元租赁负担”。但这个数字目前只能按 Reuters 报道口径理解：覆盖哪些公司、租期、合同类型和计算方法都还无法核对。\n\n所以，别把它直接读成“大厂已确认欠下 1 万亿美元”。它更像一条该继续追的线索：长期机房租约，可能是 AI 基建投入里另一条单独的账。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-AI数据中心租赁负担/发布记录.md",
+        "X运营/草稿候选/2026-08-05-AI数据中心租赁负担/x.observed.json"
+      ],
+      "fingerprint": "3cb01dfff31a35b4"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084691489125490704",
+      "publicUrl": "https://x.com/memegoai/status/2084691489125490704",
+      "publishedAt": "2026-08-05T01:22:00+08:00",
+      "topicKey": "2026-08-05-Waymo-达拉斯公众开放",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-Waymo-达拉斯公众开放",
+      "contentKind": "quote-post",
+      "bodyText": "Waymo 把达拉斯从“候补名单”开到了“谁都能叫”。\n\n官方说，2 月开放以来，已有近 15 万名兴趣名单用户坐过车；今天起，任何人下载 App 都能叫到全无人驾驶的 Waymo。\n\n但别把城市开放理解成全场景已通关：Love Field 机场和高速路段还在全无人测试。",
+      "quotedPostUrl": "https://x.com/Waymo/status/2084670885391208709",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-Waymo-达拉斯公众开放/post.published.json",
+        "X运营/草稿候选/2026-08-05-Waymo-达拉斯公众开放/候选台账.md",
+        "X运营/草稿候选/2026-08-05-Waymo-达拉斯公众开放/x.observed.json"
+      ],
+      "fingerprint": "c62d014508041d0f"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084687922713010685",
+      "publicUrl": "https://x.com/memegoai/status/2084687922713010685",
+      "publishedAt": "2026-08-05T01:08:00+08:00",
+      "topicKey": "2026-08-05-蜘蛛侠Brand-New-Day-首周短视频",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-蜘蛛侠Brand-New-Day-首周短视频",
+      "contentKind": "x-post",
+      "bodyText": "新《蜘蛛侠》可以放进周末片单。\n\n烂番茄给出的数据：影评人 90%（230 篇），观众 98%（Verified Hot）。一部暑期大片两边都过 90%，口碑不是只靠一股热度撑着。\n\n不保证每个人都爱，但大银幕动作片想少踩雷，这部值得优先选。",
+      "quotedPostUrl": "https://x.com/RottenTomatoes/status/2082939321460441494",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-蜘蛛侠Brand-New-Day-首周短视频/post.published.json",
+        "X运营/草稿候选/2026-08-05-蜘蛛侠Brand-New-Day-首周短视频/候选台账.md",
+        "X运营/草稿候选/2026-08-05-蜘蛛侠Brand-New-Day-首周短视频/x.observed.json"
+      ],
+      "fingerprint": "5ade36ccbb38e97f"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084682926202208426",
+      "publicUrl": "https://x.com/memegoai/status/2084682926202208426",
+      "publishedAt": "2026-08-05T00:48:00+08:00",
+      "topicKey": "2026-08-05-SK海力士-Marvell-CMM-Ax",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-SK海力士-Marvell-CMM-Ax",
+      "contentKind": "x-post",
+      "bodyText": "长上下文推理，开始从 GPU 的活变成内存架构题了。\n\nSK hynix 和 Marvell 推出 CMM-Ax。公司称，这套 CXL 内存处理方案在长上下文 LLM 推理中，吞吐最高可达纯 GPU 系统的 5.5 倍。\n\n具体模型、上下文长度和测试配置还没公开，先别把它当通用加速比。但长上下文的瓶颈，确实正在往内存搬。",
+      "quotedPostUrl": "https://x.com/SKhynix/status/2084621476691689852",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-SK海力士-Marvell-CMM-Ax/post.published.json",
+        "X运营/草稿候选/2026-08-05-SK海力士-Marvell-CMM-Ax/候选台账.md",
+        "X运营/草稿候选/2026-08-05-SK海力士-Marvell-CMM-Ax/x.observed.json"
+      ],
+      "fingerprint": "b05ba8e57be8aeae"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084675244321808701",
+      "publicUrl": "https://x.com/memegoai/status/2084675244321808701",
+      "publishedAt": "2026-08-05T00:18:00+08:00",
+      "topicKey": "2026-08-05-Tesla-中国制造销量",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-Tesla-中国制造销量",
+      "contentKind": "x-post",
+      "bodyText": "特斯拉中国制造电动车 7 月销量同比涨了 37.8%。\n\nReuters 转引中国乘联会数据。这个指标说的是中国制造车的销量，别直接读成中国消费者多买了 37.8%。\n\n国内零售和出口拆分，才是下一步要看的。",
+      "quotedPostUrl": "https://x.com/Reuters/status/2084664453778296933",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-Tesla-中国制造销量/post.published.json",
+        "X运营/草稿候选/2026-08-05-Tesla-中国制造销量/x.observed.json"
+      ],
+      "fingerprint": "78c9fa5441649d63"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084666698460999741",
+      "publicUrl": "https://x.com/memegoai/status/2084666698460999741",
+      "publishedAt": "2026-08-04T23:44:06+08:00",
+      "topicKey": "2026-08-04-NVIDIA-Alpamayo2-Super",
+      "artifactDirectory": "X运营/草稿候选/2026-08-04-NVIDIA-Alpamayo2-Super",
+      "contentKind": "x-post",
+      "bodyText": "NVIDIA 的新自动驾驶推理模型，开始把“为什么这么开”交出来。\n\nAlpamayo 2 Super 面向 Robotaxi 和自动驾驶，官方称它覆盖 360° 感知、高层驾驶决策和自动推理标注。\n\n能商用不等于已量产。接下来要看推理链能否被压进车端模型。",
+      "quotedPostUrl": "https://x.com/JensenHuang/status/2084656303046332747",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-04-NVIDIA-Alpamayo2-Super/post.published.json",
+        "X运营/草稿候选/2026-08-04-NVIDIA-Alpamayo2-Super/候选台账.md",
+        "X运营/草稿候选/2026-08-04-NVIDIA-Alpamayo2-Super/x.observed.json"
+      ],
+      "fingerprint": "8318708566b875cd"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084661741393473783",
+      "publicUrl": "https://x.com/memegoai/status/2084661741393473783",
+      "publishedAt": "2026-08-04T23:24:00+08:00",
+      "topicKey": "2026-08-04-Anthropic-Volta算力合同",
+      "artifactDirectory": "X运营/草稿候选/2026-08-04-Anthropic-Volta算力合同",
+      "contentKind": "x-post",
+      "bodyText": "这不是 Anthropic 再融资。\n\n据帖中转述的报道，Anthropic 签的是一份 6 年、约 100 亿美元的算力合同；融到 3 亿美元、估值 24 亿美元的是 Volta。\n\n钱的方向变了：模型公司先锁机房和芯片。",
+      "quotedPostUrl": "https://x.com/KobeissiLetter/status/2084623916744544484",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-04-Anthropic-Volta算力合同/post.published.json",
+        "X运营/草稿候选/2026-08-04-Anthropic-Volta算力合同/候选台账.md",
+        "X运营/草稿候选/2026-08-04-Anthropic-Volta算力合同/x.observed.json"
+      ],
+      "fingerprint": "62f0b0dc5a99518f"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084632203586416705",
+      "publicUrl": "https://x.com/memegoai/status/2084632203586416705",
+      "publishedAt": "2026-08-04T21:27:00+08:00",
+      "topicKey": "2026-08-04-美国拟限制中国数据中心光模块",
+      "artifactDirectory": "X运营/草稿候选/2026-08-04-美国拟限制中国数据中心光模块",
+      "contentKind": "x-post",
+      "bodyText": "美国 AI 数据中心，可能先少掉一条“中国光模块”供应线。⚙️\n\nReuters 报道，特朗普政府正起草限制中国数据中心设备的规则；StratNews 转述的具体目标包括光模块。报道同时提到，美国 Coherent、Lumentum 现有产能还接不住全部替代需求。\n\nReuters：https://www.reuters.com/world/us/exclusive-trump-administration-drafting-ban-chinese-data-center-devices-sources-say-2026-08-04/\n细节：https://stratnewsglobal.com/world-news/trump-eyes-ban-on-chinese-data-centre-components/\n\n这是拟议规则，型号、豁免和落地时间都还没公开。AI 供应链的瓶颈，不一定总在 GPU。",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-04-美国拟限制中国数据中心光模块/post.published.json",
+        "X运营/草稿候选/2026-08-04-美国拟限制中国数据中心光模块/候选台账.md",
+        "X运营/草稿候选/2026-08-04-美国拟限制中国数据中心光模块/x.observed.json"
+      ],
+      "fingerprint": "09c59e0920b51d1e"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084729721573773765",
+      "publicUrl": "https://x.com/memegoai/status/2084729721573773765",
+      "publishedAt": "2026-08-04T19:54:32.000Z",
+      "topicKey": "2026-08-05-SpaceX-NVIDIA-Starmind-AI1",
+      "artifactDirectory": "X运营/草稿候选/2026-08-05-SpaceX-NVIDIA-Starmind-AI1",
+      "contentKind": "quote-post",
+      "bodyText": "太空数据中心还没上天，GPU 和 CPU 的位置先定了。\n\nSpaceX 说，正与 NVIDIA 为 Starmind AI1 设计卫星计算载荷：每颗计划采用 Rubin GPU 和 Vera CPU。\n\n公开信息目前只到“合作与载荷设计”。发射时间、星座规模和算力怎么对外提供，都还没有答案。",
+      "quotedPostUrl": "https://x.com/SpaceX/status/2084723854534951218",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-05-SpaceX-NVIDIA-Starmind-AI1/post.published.json",
+        "X运营/草稿候选/2026-08-05-SpaceX-NVIDIA-Starmind-AI1/候选台账.md",
+        "X运营/草稿候选/2026-08-05-SpaceX-NVIDIA-Starmind-AI1/x.observed.json"
+      ],
+      "fingerprint": "2c1e45df166ffecc"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084554032975364562",
+      "publicUrl": "https://x.com/memegoai/status/2084554032975364562",
+      "publishedAt": "2026-08-04T16:16:34+08:00",
+      "topicKey": "AI虚拟角色方桃子-公众号草稿-2026-08-04",
+      "artifactDirectory": "AI虚拟角色方桃子-公众号草稿-2026-08-04",
+      "contentKind": "report",
+      "bodyText": "一张 AI 虚拟角色的广告报价单，今天把不少人看愣了。\n\n公开流传的版本里，“方桃子”一条 60 秒以上视频的报价是 25.8 万元。X 上很快出现两种反应：一边在感叹 AI 演员开始按真人网红的方式接商单，另一边在问，这个数字究竟是报价、成交价，还是一轮为了测试市场的开场价。\n\n这两个问题要分开。\n\n报价单已经是一个信号。它说明运营方愿意把虚拟角色放进商业合作的货架里。可一张报价单还不能证明品牌已经按这个价买过单，也不能直接推成行业均价。\n\n今天更值得讨论的，是 AI 虚拟角色的生意究竟卖什么。\n\n先把已知和未知分开\n\n8 月 4 日，多家媒体报道方桃子的分档广告报价：1 至 20 秒为 16.8 万元，21 至 60 秒为 20.8 万元，60 秒以上为 25.8 万元。新浪财经转载的微博财经内容，将它描述为 AI 短剧《被裁掉的女孩》中的角色走向社交账号运营；流媒体网则把这组报价归为巨量星图数据。\n\n同一天，X 上的讨论把这组三档数字扩散得很快。@_FORAB 的帖子带着演示视频；@CryptoSociety42 则把重点放在角色如何被持续写进作品、番外和账号日常里。\n\n这些公开材料能支持的结论是：方桃子确实正在被当作一个可商务合作的虚拟角色来传播，且该报价正在成为讨论焦点。\n\n它们还不能支持三件事：\n\n1. 是否已有品牌按公开价成交。\n2. 公开价背后有没有套餐、折扣、排他期或内容使用范围等条件。\n3. 一次合作能带来多少转化，更不用说复投。\n\n这一层边界很重要。X 上转述同一组数字的人再多，也可能都来自同一张报价图。信息被反复引用，不能自动变成多份独立证据。\n\n生成视频越来越便宜，为什么角色反而可能更贵\n\nX 上另一类讨论指向了供给端。\n\n有人展示 AI UGC 工具：给一张产品图和几句口播，就能产出竖屏口播视频。这个演示不等于所有工具或所有效果都已经稳定可用，却足以说明一件事：一条“有人拿着产品说话”的视频，正在变成更容易复制的产能。\n\n当生产一条广告素材更容易，稀缺的东西就往别处移动。\n\n对虚拟角色来说，可能是这四件事：\n\n- 观众能不能一眼认出她是谁。\n- 她在不同内容里能不能保持性格、关系和记忆点。\n- 她能不能把短剧里的注意力带到日常内容里。\n- 品牌露出后，观众会不会觉得它仍然属于这个角色的生活，而不是硬塞进来的贴片。\n\n@CryptoSociety42 的观点接近这一层：角色先在多部内容里被不断强化，再以独立账号承接日常更新。另一位讨论者 @ponyodong 把它概括为，AI 角色开始被当作 IP 资产来理解。\n\n这是观点，不是已经验证的商业事实。但它比“AI 演员比真人便宜还是贵”更接近问题本身。工具可以批量生成脸和镜头，角色关系、更新节奏和观众记忆不能靠一次生成完成。\n\nX 上其实有三种相反的判断\n\n第一种判断最乐观：这意味着 AI 角色已经进入品牌预算。\n\n这类观点看重的是新媒介入口。角色没有固定档期，内容可以持续迭代，品牌也能围绕既有世界观做创意。对营销方来说，它像一个同时具备短剧传播和账号分发能力的新型合作对象。\n\n第二种判断更急：热度窗口不长，应该尽快变现。\n\n原帖下的部分讨论就是这个方向。它们担心 AI 工具进步太快，角色的视觉优势很快会被新的供给追平。这个判断有合理部分：技术门槛下降会压缩“画面新鲜感”的寿命。可如果把所有收入都押在第一波商单上，角色也很容易从一个可持续内容资产变回一次性广告素材。\n\n第三种判断最冷静：先确认价格是否能成交。\n\nX 上也有人在转述报价时直接加上“若属实”的保留。这个提醒应该保留。报价本身可以是营销信号，成交、续单和公开客户案例才是市场信号。\n\n三种判断并不冲突。新媒介入口可能存在，热度窗口也可能很短，报价真实性和商业效果仍然需要验证。\n\n别盯着 25.8 万，盯这四个后续信号\n\n一位 AI 虚拟角色是否从热点走向长期生意，接下来要看四件很具体的事。\n\n第一，品牌是谁。\n\n出现公开合作时，品牌是否在自己的官方渠道同步披露，合作内容是一次试投还是系列投放。这能区分“运营方挂牌”与“广告主真的下单”。\n\n第二，内容能不能自然融进去。\n\n如果每条商单都像换了一张海报，角色很难累积信任。更有价值的合作，会让产品、剧情、日常内容和角色设定彼此说得通。\n\n第三，会不会复投。\n\n单条价格会受新鲜感、档期和话题影响。复投比首单更难伪装，它能反映品牌方是否认为效果和制作流程值得再来一次。\n\n第四，权利边界有没有讲清。\n\n品牌需要知道形象、声音、脚本、二创和投放素材分别由谁控制，是否有使用期限和排他条件。AI 角色表面上比真人更可控，权利链条却未必更简单。角色设定、生成工具、训练素材、配音和运营团队都可能带来新的授权问题。\n\n对品牌和创作者，动作并不一样\n\n品牌方把 AI 虚拟角色当作一次媒介实验更合适，不要把一张价目表直接当作效果承诺。第一次合作可以把目标压缩到一个可复盘的场景：新品种草、剧情联动、内容素材测试，提前约定公开披露、素材使用范围和复盘指标。\n\n创作者和运营团队也别只想着“做一个 AI 演员”。更难的工作在后面：角色设定能否写成长线内容，视觉与声音能否稳定，更新频率能否维持，商务植入会不会损耗角色感，以及出现争议时谁来回应。\n\n视频生成让“一个人拍一条广告”的成本变低。把一个角色经营到有人愿意持续观看，仍然是一门内容、运营和信任的生意。\n\n方桃子的报价单未必会成为行业定价标准。但它已经把一个问题推到台前：当镜头、演员和剪辑都能被模型参与生产时，观众最终会为哪一部分付费？\n\n答案可能不在生成速度里，而在一个角色能否被长期记住，以及品牌是否愿意一次又一次和她一起出现。\n\n信息截止：2026 年 8 月 4 日 13:10（北京时间）。文中报价、粉丝和播放等数字来自 X 公开帖及媒体报道；尚未取得广告主、运营方或可核对的实际订单材料。本文不构成商业合作、投资或法律建议。",
+      "quotedPostUrl": null,
+      "imageCount": 4,
+      "sourceFiles": [
+        "AI虚拟角色方桃子-公众号草稿-2026-08-04/x.published.json",
+        "AI虚拟角色方桃子-公众号草稿-2026-08-04/x.observed.json"
+      ],
+      "fingerprint": "30d4f370fad6f98c"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084501141052891516",
+      "publicUrl": "https://x.com/memegoai/status/2084501141052891516",
+      "publishedAt": "2026-08-04T12:46:00+08:00",
+      "topicKey": "2026-08-04-AI演员方桃子-报价与成交边界",
+      "artifactDirectory": "X运营/草稿候选/2026-08-04-AI演员方桃子-报价与成交边界",
+      "contentKind": "x-post",
+      "bodyText": "报价能不能落地另说。\n\nAI 角色被持续写进作品和日常内容，才会积累成长线 IP。接下来盯两件事：哪个品牌公开买单、会不会复投。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-04-AI演员方桃子-报价与成交边界/post.published.json",
+        "X运营/草稿候选/2026-08-04-AI演员方桃子-报价与成交边界/候选台账.md",
+        "X运营/草稿候选/2026-08-04-AI演员方桃子-报价与成交边界/x.observed.json"
+      ],
+      "fingerprint": "56fe5b27e3c5fc5d"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084492317403341099",
+      "publicUrl": "https://x.com/memegoai/status/2084492317403341099",
+      "publishedAt": "2026-08-04T12:11:00+08:00",
+      "topicKey": "2026-08-04-Claude-Code-zsh权限绕过修复",
+      "artifactDirectory": "X运营/草稿候选/2026-08-04-Claude-Code-zsh权限绕过修复",
+      "contentKind": "x-post",
+      "bodyText": "Claude Code 修了一个会把“该确认”跳过去的边角。🧯\n\nAnthropic 今早发布 v2.1.221：在 zsh 的 `[[ ... ]]` 正则条件里，Bash 工具的权限检查可能被隐藏命令绕过。更新后，受影响命令会重新要求确认。\n\n这只描述 Claude Code 的 Bash 权限检查，不等于终端本身有通用漏洞；但给 Agent 放终端权限的人，今天的动作很简单：更新。\n\nRelease：\nhttps://github.com/anthropics/claude-code/releases/tag/v2.1.221\n\n范围：仅适用于 Claude Code 的 Bash 工具权限检查。",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-04-Claude-Code-zsh权限绕过修复/post.published.json",
+        "X运营/草稿候选/2026-08-04-Claude-Code-zsh权限绕过修复/候选台账.md",
+        "X运营/草稿候选/2026-08-04-Claude-Code-zsh权限绕过修复/x.observed.json"
+      ],
+      "fingerprint": "26c0bb4cb783c943"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084456661549527477",
+      "publicUrl": "https://x.com/memegoai/status/2084456661549527477",
+      "publishedAt": "2026-08-04T09:49:00+08:00",
+      "topicKey": "2026-08-04-Gemini-Spark-Chrome-auto-browse",
+      "artifactDirectory": "X运营/2026-08-04-Gemini-Spark-Chrome-auto-browse",
+      "contentKind": "x-post",
+      "bodyText": "会逛网页的 Gemini，到了付款前得踩刹车。🛑\n\nGoogle 刚把 Gemini Spark 接进 Chrome 的自动浏览：在你授权后，它能用已登录账号约看房、查航班并启动预订；但付款等敏感操作会交回给用户确认。\n\n这项自动浏览功能先在美国为 Google AI Pro 和 Ultra 用户推出，后续再扩地区。\n\n网页 Agent 真正难的不是会点按钮，而是知道哪一颗不能替你点。",
+      "quotedPostUrl": "https://x.com/Google/status/2084306026577244627",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-04-Gemini-Spark-Chrome-auto-browse/post.published.json",
+        "X运营/2026-08-04-Gemini-Spark-Chrome-auto-browse/候选台账.md",
+        "X运营/2026-08-04-Gemini-Spark-Chrome-auto-browse/post.observed.json"
+      ],
+      "fingerprint": "76a7990007fa754a"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084454847869583648",
+      "publicUrl": "https://x.com/memegoai/status/2084454847869583648",
+      "publishedAt": "2026-08-04T09:42:00+08:00",
+      "topicKey": "2026-08-04-Palantir-Q2-美国商业加速",
+      "artifactDirectory": "X运营/2026-08-04-Palantir-Q2-美国商业加速",
+      "contentKind": "x-post",
+      "bodyText": "Palantir Q2 的数出来了：美国商业收入 7.64 亿美元，同比 +149%，环比还涨了 28%。\n\n公司披露，单季总营收 19 亿美元，同比 +93%；美国收入 16 亿美元，同比 +115%。\n\n昨天还在等财报，今天看最陡的一条线就够了：美国商业。\n\n图表按 Palantir 8 月 3 日股东信整理。\nhttps://www.palantir.com/q2-2026-letter/en/\n\n上述均为公司披露口径。",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "X运营/2026-08-04-Palantir-Q2-美国商业加速/post.published.json",
+        "X运营/2026-08-04-Palantir-Q2-美国商业加速/候选台账.md",
+        "X运营/2026-08-04-Palantir-Q2-美国商业加速/post.observed.json"
+      ],
+      "fingerprint": "16b853080470a952"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084451896547328406",
+      "publicUrl": "https://x.com/memegoai/status/2084451896547328406",
+      "publishedAt": "2026-08-04T09:30:00+08:00",
+      "topicKey": "2026-08-04-NASA-月球导航接收器",
+      "artifactDirectory": "X运营/2026-08-04-NASA-月球导航接收器",
+      "contentKind": "x-post",
+      "bodyText": "月球也要“蹭”GPS 了。\n\n\nNASA 刚交付一颗半个鞋盒大、约 1.6 公斤的导航接收器；它功耗不到 20 瓦，准备搭载 Intuitive Machines 的首颗月球中继卫星，测试在月球距离接收地球 GPS 和欧洲 Galileo 的信号。\n\n\n它面向未来绕月器、着陆器和月球南极任务提供导航数据。月球上还没有完整定位网，这先是一项技术验证；但“月球版 GPS”的第一批设备，已经开始装机了。\n\n\n官方：https://www.nasa.gov/technology/space-comms/nasa-delivers-navigation-system-for-commercial-lunar-relay/\n\n\n月球导航，先从把地球的信号听清开始。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-04-NASA-月球导航接收器/post.published.json",
+        "X运营/2026-08-04-NASA-月球导航接收器/候选台账.md",
+        "X运营/2026-08-04-NASA-月球导航接收器/post.observed.json"
+      ],
+      "fingerprint": "fcfa21e297344ca7"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084447049953734796",
+      "publicUrl": "https://x.com/memegoai/status/2084447049953734796",
+      "publishedAt": "2026-08-04T09:11:35+08:00",
+      "topicKey": "2026-08-04-OpenAI-GPT-Live-连续语音",
+      "artifactDirectory": "X运营/2026-08-04-OpenAI-GPT-Live-连续语音",
+      "contentKind": "quote-post",
+      "bodyText": "语音 AI 最怕工具调用时突然哑火。\n\nOpenAI 把 GPT-Live 的音频改成持续流动：快速通道负责声音，复杂推理和工具调用异步跑；语音会话启动从 6 次网络往返压到 1 次。\n\n对语音 Agent，这种改造比“声音更像人”更管用。查资料、跑工具时对话还能接着走。官方公布的是架构思路，实际延迟仍看设备和网络。",
+      "quotedPostUrl": "https://x.com/OpenAI/status/2084378415818579975",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-04-OpenAI-GPT-Live-连续语音/post.published.json",
+        "X运营/2026-08-04-OpenAI-GPT-Live-连续语音/候选台账.md",
+        "X运营/2026-08-04-OpenAI-GPT-Live-连续语音/post.observed.json"
+      ],
+      "fingerprint": "00469a942dde2709"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084379236807344543",
+      "publicUrl": "https://x.com/memegoai/status/2084379236807344543",
+      "publishedAt": "2026-08-04T04:41:00+08:00",
+      "topicKey": "2026-08-04-OpenAI-数学新结果",
+      "artifactDirectory": "X运营/2026-08-04-OpenAI-数学新结果",
+      "contentKind": "quote-post",
+      "bodyText": "OpenAI 这次没只晒分数。\n\n他们称，下一代主力模型的内部版本，在数学和理论计算机科学的长期未解问题上产出 10 项新结果；按 GPT-5.6 Sol API 费率折算，这轮推理约花了 2000 美元。\n\n论文、Lean 形式化证书和推理过程也一并放出来了。结论还要过同行审，但至少不是让大家只看一张榜单。",
+      "quotedPostUrl": "https://x.com/OpenAI/status/2084352161404920316",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-04-OpenAI-数学新结果/post.published.json",
+        "X运营/2026-08-04-OpenAI-数学新结果/候选台账.md",
+        "X运营/2026-08-04-OpenAI-数学新结果/post.observed.json"
+      ],
+      "fingerprint": "51c19c05e8eea69c"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084308063918678470",
+      "publicUrl": "https://x.com/memegoai/status/2084308063918678470",
+      "publishedAt": "2026-08-03T23:59:00+08:00",
+      "topicKey": "2026-08-03-Grok-视频分析公开说法",
+      "artifactDirectory": "X运营/2026-08-03-Grok-视频分析公开说法",
+      "contentKind": "quote-post",
+      "bodyText": "以后看长视频，可能不用先截几十张图了。\n\n马斯克称，Grok 可以分析视频。你可以理解为，视频也开始变成聊天里的输入。\n\n但时长、格式和地区范围都没公开。先别把它当成所有账户、所有视频都已能用。\n\n聊天机器人，现在也想看视频了。",
+      "quotedPostUrl": "https://x.com/elonmusk/status/2083800942927839307",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-Grok-视频分析公开说法/post.published.json",
+        "X运营/2026-08-03-Grok-视频分析公开说法/候选台账.md",
+        "X运营/2026-08-03-Grok-视频分析公开说法/x.observed.json"
+      ],
+      "fingerprint": "986a74f65589e7fe"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084271557921346005",
+      "publicUrl": "https://x.com/memegoai/status/2084271557921346005",
+      "publishedAt": "2026-08-03T21:21:00+08:00",
+      "topicKey": "2026-08-03-三星电视小游戏网络中转",
+      "artifactDirectory": "X运营/2026-08-03-三星电视小游戏网络中转",
+      "contentKind": "x-post",
+      "bodyText": "吃豆人负责吃豆子，没想到还可能顺手把你家宽带借给陌生人。📺\n\n安全公司 Mnemonic 拆三星电视时发现，商店里有些小游戏藏着一个开关：一打开，别人的网页访问会从你家网络出去。连进过“编辑精选”的吃豆人游戏，也带着这套功能。\n\n好在研究者测试时，开关是关着的。三星也说，新 App 已经不许带这类功能，旧的在清。\n\n电视上装个小游戏，本来想消磨时间，没想到还得防它兼职“租网”。\n\n研究原文：https://www.mnemonic.io/resources/blog/samsungs-recommendation-rent-out-your-tvs-internet-connection/\n三星回应报道：https://techcrunch.com/2026/08/03/samsung-bans-smart-tv-apps-that-share-users-internet-connections-with-strangers/\n\n原文就放这儿，想看细节再点开。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-三星电视小游戏网络中转/post.published.json",
+        "X运营/2026-08-03-三星电视小游戏网络中转/候选台账.md",
+        "X运营/2026-08-03-三星电视小游戏网络中转/post.observed.json"
+      ],
+      "fingerprint": "9481fe6ca2f46bad"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084264948251910577",
+      "publicUrl": "https://x.com/memegoai/status/2084264948251910577",
+      "publishedAt": "2026-08-03T21:07:00+08:00",
+      "topicKey": "2026-08-03-SQLite-CVE-疑似AI公告",
+      "artifactDirectory": "X运营/2026-08-03-SQLite-CVE-疑似AI公告",
+      "contentKind": "x-post",
+      "bodyText": "一批指向 SQLite 的 CVE，已经被 MITRE 打回。🧯\n\n以 CVE-2026-51302 为例，MITRE 的公开记录显示它 7 月 31 日被标为 `REJECTED`。同一批中，CVE-2026-51300、51303、51304 和 51297 也都是这个状态。\n\nJFrog 的技术复核称，其中多份公告引用了 SQLite 中不存在的函数或不相干代码行，PoC 也未复现崩溃；其研究者认为这些说明疑似混入 AI 批量生成内容。这是 JFrog 的审计判断，MITRE 的记录只确认编号已被拒绝。\n\n对开发团队来说，扫描器弹出 CVE 后，还要看状态、受影响版本和复现条件。编号是线索，不能当结论。\n\nCVE 记录：https://cveawg.mitre.org/api/cve/CVE-2026-51302\nJFrog 复核：https://research.jfrog.com/post/sqlite-critical-cves-or-llm-slops/\n\n安全工单里，复现条件比一个编号更值钱。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-SQLite-CVE-疑似AI公告/post.published.json",
+        "X运营/2026-08-03-SQLite-CVE-疑似AI公告/候选台账.md",
+        "X运营/2026-08-03-SQLite-CVE-疑似AI公告/post.observed.json"
+      ],
+      "fingerprint": "84f1dbe7cc0c4f95"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084262133865558196",
+      "publicUrl": "https://x.com/memegoai/status/2084262133865558196",
+      "publishedAt": "2026-08-03T20:49:00+08:00",
+      "topicKey": "2026-08-03-Palantir-Q2财报前瞻",
+      "artifactDirectory": "X运营/2026-08-03-Palantir-Q2财报前瞻",
+      "contentKind": "x-post",
+      "bodyText": "今晚美股盘后，Palantir 要交二季度成绩单。👀\n\n上一季，Palantir 向美国企业客户确认的收入为 5.95 亿美元，同比增 133%；向美国政府客户（含国防、情报机构）确认的收入为 6.87 亿美元，同比增 84%。这次企业端还能不能维持快增，比单看 EPS 更能检验 AI 软件的收入质量。\n\nNasdaq 财报日历显示，PLTR 今晚盘后发布 Q2；10 位分析师的当前 EPS 共识是 0.28 美元。这个数字是市场预期，不是公司指引。\n\n上季股东信：https://www.palantir.com/q1-2026-letter/en/\n财报日历：https://www.nasdaq.com/market-activity/earnings\n\n实际数字，等盘后再看。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-Palantir-Q2财报前瞻/post.published.json",
+        "X运营/2026-08-03-Palantir-Q2财报前瞻/候选台账.md",
+        "X运营/2026-08-03-Palantir-Q2财报前瞻/post.observed.json"
+      ],
+      "fingerprint": "dcdfd3d746452c83"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084239361823097257",
+      "publicUrl": "https://x.com/memegoai/status/2084239361823097257",
+      "publishedAt": "2026-08-03T19:26:24+08:00",
+      "topicKey": "2026-08-03-MiniMax-H3开放权重落地",
+      "artifactDirectory": "X运营/2026-08-03-MiniMax-H3开放权重落地",
+      "contentKind": "quote-post",
+      "bodyText": "昨晚还写着 “soon”，今天 Hugging Face 仓库已经落地了 👀\n\nMiniMax H3 这次放出的是 H3-Base 权重：本地可复现 768p 音画生成；复杂提示的 Context-IR 和 2K regeneration 仍是官方托管模块，完整 2K 工作流还要接 API。\n\n许可证也别跳过：它采用 MiniMax H3 Community License，把美国、欧盟、英国、韩国列为排除地区；年收入超过 2,000 万美元的商业产品或服务，需要另取书面授权。\n\n对开发者来说，H3 Base 已能拿来本地验证和二次开发；要上全球生产环境，模块和许可证都得先过一遍。",
+      "quotedPostUrl": "https://x.com/MiniMax_AI/status/2084106804032872591",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-MiniMax-H3开放权重落地/post.published.json",
+        "X运营/2026-08-03-MiniMax-H3开放权重落地/候选台账.md",
+        "X运营/2026-08-03-MiniMax-H3开放权重落地/post.observed.json"
+      ],
+      "fingerprint": "054b7444bad8339c"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084228817959399761",
+      "publicUrl": "https://x.com/memegoai/status/2084228817959399761",
+      "publishedAt": "2026-08-03T18:44:00+08:00",
+      "topicKey": "2026-08-03-NASA-新风洞",
+      "artifactDirectory": "X运营/2026-08-03-NASA-新风洞",
+      "contentKind": "x-post",
+      "bodyText": "飞行器翻滚、失速、再入时偏航，这些不好看的画面，NASA 刚多了一处可以先演练的地方。✈️\n\nNASA 7 月 31 日在弗吉尼亚启用飞行动力学研究设施。这是它 40 多年来首座大型新风洞：25,000 平方英尺、20 英尺直径试验舱，最高风速 117 mph，是旧设施的两倍。更重、更细的缩比模型可以在气流里自由飞行。\n\n飞机、无人机、X-plane 和返回舱都能先在里面“翻车”。从能飞到敢飞，往往差着一堆这种不那么上镜的数据。\n\nNASA 公告：https://www.nasa.gov/news-release/nasa-opens-new-flight-dynamics-research-facility-in-virginia/\n\n先在风洞里翻几个跟头，总好过上天以后再找原因。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-NASA-新风洞/post.published.json",
+        "X运营/2026-08-03-NASA-新风洞/post.observed.json"
+      ],
+      "fingerprint": "b974c8bf224127b0"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084222195379618225",
+      "publicUrl": "https://x.com/memegoai/status/2084222195379618225",
+      "publishedAt": "2026-08-03T18:17:00+08:00",
+      "topicKey": "2026-08-03-马斯克-Grok-Build-v0.2.119",
+      "artifactDirectory": "X运营/2026-08-03-马斯克-Grok-Build-v0.2.119",
+      "contentKind": "x-post",
+      "bodyText": "马斯克转了 Grok Build v0.2.119 🛠️\n\n\nBash 权限现在能按 glob 规则放行；Auto 模式会多放过一些只读 Git 命令；长回答能一键回开头，`/btw` 还能复用主会话缓存。\n\n\nAgent 好不好用，很多时候就卡在这些小地方。",
+      "quotedPostUrl": "https://x.com/elonmusk/status/2084156097405849727",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-马斯克-Grok-Build-v0.2.119/post.published.json",
+        "X运营/2026-08-03-马斯克-Grok-Build-v0.2.119/候选台账.md",
+        "X运营/2026-08-03-马斯克-Grok-Build-v0.2.119/发布记录.md",
+        "X运营/2026-08-03-马斯克-Grok-Build-v0.2.119/post.observed.json"
+      ],
+      "fingerprint": "8cd370d71dc28e1e"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084217252409426213",
+      "publicUrl": "https://x.com/memegoai/status/2084217252409426213",
+      "publishedAt": "2026-08-03T18:16:00+08:00",
+      "topicKey": "2026-08-03-NASA-八月天象",
+      "artifactDirectory": "X运营/2026-08-03-NASA-八月天象",
+      "contentKind": "x-post",
+      "bodyText": "8 月夜空可以先存个提醒 🌙\n\nNASA 列了四件事：月食、日食、英仙座流星雨，还有金星达到最亮。日食能不能在国内看到，要看地点和时间；英仙座和金星，可以先写进日历。\n\n这种天象，错过一晚的云，就得等下一年。",
+      "quotedPostUrl": "https://x.com/NASA/status/2083296052283613303",
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-NASA-八月天象/post.published.json",
+        "X运营/2026-08-03-NASA-八月天象/候选台账.md",
+        "X运营/2026-08-03-NASA-八月天象/发布记录.md",
+        "X运营/2026-08-03-NASA-八月天象/post.observed.json"
+      ],
+      "fingerprint": "6c04fa01b99b35f8"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084140528799809539",
+      "publicUrl": "https://x.com/memegoai/status/2084140528799809539",
+      "publishedAt": "2026-08-03T12:53:00+08:00",
+      "topicKey": "2026-08-03-Nature智利木乃伊天花DNA",
+      "artifactDirectory": "X运营/2026-08-03-Nature智利木乃伊天花DNA",
+      "contentKind": "quote-post",
+      "bodyText": "两具智利木乃伊，替一段殖民史补上了病毒 DNA 证据。\n\n研究者在生活于 1492—1631 年间的两人遗骸中，意外找到天花病毒序列。7 月 30 日发表于《Science》的研究比较古今基因组后，确认这一变体来自欧洲分支，支持天花由欧洲殖民者带入当地的历史记录。\n\n最妙的一点：团队原本只是在测试人类 DNA 分析软件。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-Nature智利木乃伊天花DNA/post.published.json",
+        "X运营/2026-08-03-Nature智利木乃伊天花DNA/候选台账.md",
+        "X运营/2026-08-03-Nature智利木乃伊天花DNA/x.observed.json"
+      ],
+      "fingerprint": "3e7632df9f3c0222"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084140159520706643",
+      "publicUrl": "https://x.com/memegoai/status/2084140159520706643",
+      "publishedAt": "2026-08-03T12:51:00+08:00",
+      "topicKey": "2026-08-03-宇树科创板申购快讯",
+      "artifactDirectory": "X运营/2026-08-03-宇树科创板申购快讯",
+      "contentKind": "x-post",
+      "bodyText": "宇树科技这周走到 A 股定价环节。\n\n7 月 31 日发行文件给出日程：8 月 5 日初步询价，8 月 10 日申购。2025 年人形机器人卖出 5215 台、收入 8.68 亿元，公司全年营收 16.99 亿元。\n\n上交所文件：https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf\n\n动作视频以后还会刷屏。更适合长期追踪的，是交付量、复购和毛利率。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-宇树科创板申购快讯/post.published.json",
+        "X运营/2026-08-03-宇树科创板申购快讯/候选台账.md",
+        "X运营/2026-08-03-宇树科创板申购快讯/x.observed.json"
+      ],
+      "fingerprint": "3d2b68b4a2bef6c0"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084254355495010668",
+      "publicUrl": "https://x.com/memegoai/status/2084254355495010668",
+      "publishedAt": "2026-08-03T12:25:36.580Z",
+      "topicKey": "2026-08-03-Kakehashi-macos-linux-arm",
+      "artifactDirectory": "X运营/2026-08-03-Kakehashi-macos-linux-arm",
+      "contentKind": "x-post",
+      "bodyText": "一段 Darwin 版 7 Zip，正在 Linux ARM 的容器里跑。🔧\n\n开源项目 Kakehashi 在 Linux aarch64 用户态加载 macOS ARM64 的 Mach-O、翻译 BSD syscall。README 列出的已验证范围包括 Darwin 版 7-Zip、curl 和多线程；没有虚拟机，也没有 JIT。\n\n作者给的基准也没有藏着：约 8,000 个文件、240MiB 的压缩任务，原生 Linux 7zz 约 22.5 秒，Darwin 版 7zz 经 Kakehashi 约 118 秒，慢约 5.2 倍。\n\nGUI、codesign、完整 curl 功能、git 和 Xcode 工具链都不在支持范围。它的用途不是追性能，而是某些只依赖 Darwin CLI 的 ARM CI，能不能用 Linux runner 的低分钟价换掉一部分 macOS runner 成本。这个账要按自己的任务实测，不能照搬 README 的示意。\n\n项目：https://github.com/wie-project/kakehashi\n\n来源：Kakehashi GitHub README",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-Kakehashi-macos-linux-arm/候选台账.md",
+        "X运营/2026-08-03-Kakehashi-macos-linux-arm/x.observed.json"
+      ],
+      "fingerprint": "3a5ddb1f22770966"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084113291291562111",
+      "publicUrl": "https://x.com/memegoai/status/2084113291291562111",
+      "publishedAt": "2026-08-03T11:05:00+08:00",
+      "topicKey": "LHAASO-天鹅座X3-2026-08-03",
+      "artifactDirectory": "X运营/LHAASO-天鹅座X3-2026-08-03",
+      "contentKind": "quote-post",
+      "bodyText": "中国“拉索”这次抓到的，不只是高能量，而是“会变”的高能量。🌌\n\n论文报告，天鹅座 X-3 发出的伽马射线延伸到 3.7 PeV；信号约 10σ，月尺度变化为 8.6σ，并出现轨道调制迹象。几组时间线索把发射区域压到双星系统内部或附近。\n\n这让黑洞或中子星附近的粒子加速过程，多了一个能按时间追踪的窗口。它是基础科学进展，不等于宇宙线来源之谜已经解开。\n\n论文 7 月 22 日在线发表：https://doi.org/10.1093/nsr/nwag435",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/LHAASO-天鹅座X3-2026-08-03/X正文.published.json",
+        "X运营/LHAASO-天鹅座X3-2026-08-03/X正文.observed.json"
+      ],
+      "fingerprint": "e4472e40207fd43b"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084091154434490541",
+      "publicUrl": "https://x.com/memegoai/status/2084091154434490541",
+      "publishedAt": "2026-08-03T09:37:00+08:00",
+      "topicKey": "Sakana-Namazu-API-2026-08-03",
+      "artifactDirectory": "X运营/Sakana-Namazu-API-2026-08-03",
+      "contentKind": "x-post",
+      "bodyText": "Sakana AI 刚把 Namazu API 放出来了。🐟\n\n它不是简单换个日文界面：官方产品页称，Namazu 基于 Kimi K2.6，用内部数据针对日语和日本业务场景调优，并把 Web 搜索、代码执行接进同一套 OpenAI SDK 兼容接口。官方列出的价格是输入 $0.95/百万 tokens、输出 $4/百万 tokens，搜索和代码执行另计。\n\n对中文开发者来说，值得看的不是“又一个模型”，而是区域语言模型开始从翻译和对话，走向工具调用与工作流入口。边界也要留着：目前公开材料主要是 Sakana 的产品说明和自测，不能直接当成通用能力榜单。\n\n官方原帖：https://x.com/SakanaAILabs/status/2084078649062641773\n产品页：https://sakana.ai/namazu/\n\n来源：Sakana AI 官方公告与产品页；模型基础、工具能力和价格按官方口径，独立评测与实际使用体验仍待补充。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/Sakana-Namazu-API-2026-08-03/X正文.observed.json",
+        "X运营/Sakana-Namazu-API-2026-08-03/X正文.published.json"
+      ],
+      "fingerprint": "6bcfa6e584c52550"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084205512372207976",
+      "publicUrl": "https://x.com/memegoai/status/2084205512372207976",
+      "publishedAt": "2026-08-03T09:11:31.472Z",
+      "topicKey": "2026-08-03-赛博蟑螂潜水服",
+      "artifactDirectory": "X运营/2026-08-03-赛博蟑螂潜水服",
+      "contentKind": "x-post",
+      "bodyText": "给一只蟑螂背上约 6 克的“潜水服”，它能在水下活动 3 小时。\n\n日经报道，这套装置来自南洋理工大学和早稻田大学团队，目标是让“赛博昆虫”能进低氧、积水和狭窄空间做探查，之后再和无线通信、传感器配合。\n\n人进不去的缝里，先让它钻一圈。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-赛博蟑螂潜水服/候选台账.md",
+        "X运营/2026-08-03-赛博蟑螂潜水服/post.observed.json"
+      ],
+      "fingerprint": "fceefdc7877609e3"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084074644722839994",
+      "publicUrl": "https://x.com/memegoai/status/2084074644722839994",
+      "publishedAt": "2026-08-03T08:31:51+08:00",
+      "topicKey": "2026-08-03-Mu工具箱",
+      "artifactDirectory": "SuperToken-X运营/2026-08-03-Mu工具箱",
+      "contentKind": "x-post",
+      "bodyText": "一个挺实用的开源项目刚在 Hacker News 出现：Mu，想把“日常互联网”直接做成 Agent 的工具箱。\n\n仓库 README 写明，它把新闻、搜索、邮件、市场、天气、视频、地点、图片、文件、日历等 67 个工具，放到一个 MCP endpoint 里；可以直接连接 https://micro.mu/mcp，也能自托管成一个 Go 二进制。项目采用 AGPL-3.0。\n\n我觉得它有意思的点不只是工具多，而是把搜索、存储、邮件这类有副作用的能力放进同一套授权边界里。对做 Agent 的人来说，下一步要看的其实是：权限、审计和成本控制能不能跟上。\n\n项目：https://github.com/micro/mu\n\n来源：Mu 官方仓库 README 与 GitHub 页面；工具数量和能力以当前版本为准。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-03-Mu工具箱/X正文.published.json",
+        "SuperToken-X运营/2026-08-03-Mu工具箱/发布记录.md",
+        "SuperToken-X运营/2026-08-03-Mu工具箱/X正文.observed.json"
+      ],
+      "fingerprint": "b5d6d6e4480b3f16"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084069119343882727",
+      "publicUrl": "https://x.com/memegoai/status/2084069119343882727",
+      "publishedAt": "2026-08-03T08:09:54+08:00",
+      "topicKey": "2026-08-03-Xbox涨价",
+      "artifactDirectory": "SuperToken-X运营/2026-08-03-Xbox涨价",
+      "contentKind": "x-post",
+      "bodyText": "AI 产业的内存需求，已经传到游戏机价格了？\n\nThe Verge 报道，Xbox 在英国和欧洲的多款机型将涨价：\n\n512GB Xbox Series S：€349.99 / £299.99 → €499.99 / £429.99，涨幅超过 43%；\n\n1TB Xbox Series X 光驱版：€599.99 / £499.99 → €799.99 / £669.99，单台多 €200 / £170。\n\n报道把这轮涨价放在 RAM 和存储成本上升的背景里，并称这是 Xbox 第三轮涨价。先留个边界：微软官方价格公告和供应链成本数据还要单独核对，但 AI 服务器需求外溢到消费电子，已经不只是芯片公司的故事了。\n\n原文：https://www.theverge.com/games/974253/xbox-prices-increasing-200-euros\n\n来源：The Verge，2026 年 8 月 2 日；价格与因果背景均按报道口径表述",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-03-Xbox涨价/X正文.published.json",
+        "SuperToken-X运营/2026-08-03-Xbox涨价/发布记录.md",
+        "SuperToken-X运营/2026-08-03-Xbox涨价/X正文.observed.json"
+      ],
+      "fingerprint": "cab6000106baf960"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084064674564485217",
+      "publicUrl": "https://x.com/memegoai/status/2084064674564485217",
+      "publishedAt": "2026-08-03T07:53:05+08:00",
+      "topicKey": "2026-08-03-俄亥俄州博览会AI海报规则",
+      "artifactDirectory": "SuperToken-X运营/2026-08-03-俄亥俄州博览会AI海报规则",
+      "contentKind": "x-post",
+      "bodyText": "俄亥俄州博览会今年的海报比赛，允许申报时使用 AI；明年要禁用了。\n\n官网写得很直白：比赛最初在 2024 年设立时，AI 可以使用，但参赛者要在申请中说明。官方现在承认，生成式 AI 这几年变化太快，2027 年的规则将改为禁止 AI。\n\n2026 年比赛共有 38 件作品，第一名是 Christin Billips。官网没有说获奖作品就是 AI 生成的，所以别把“允许使用”和“冠军用了 AI”混成一件事。\n\n这类争议最后都会落到同一个问题：比赛要评的是成品，还是作者的创作过程？\n\n来源：https://www.ohiostatefair.com/p/get-involved/arts/poster-contest\n\n来源：Ohio State Fair 官方 Poster Contest 页面；规则调整与获奖信息以官网为准",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-03-俄亥俄州博览会AI海报规则/X正文.published.json",
+        "SuperToken-X运营/2026-08-03-俄亥俄州博览会AI海报规则/发布记录.md",
+        "SuperToken-X运营/2026-08-03-俄亥俄州博览会AI海报规则/X正文.observed.json"
+      ],
+      "fingerprint": "ddb1494e8b018413"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084019095469699555",
+      "publicUrl": "https://x.com/memegoai/status/2084019095469699555",
+      "publishedAt": "2026-08-03T04:50:26+08:00",
+      "topicKey": "2026-08-03-明州AI裸照禁令",
+      "artifactDirectory": "SuperToken-X运营/2026-08-03-明州AI裸照禁令",
+      "contentKind": "x-post",
+      "bodyText": "明尼苏达州针对“AI 裸照”应用的禁令，已经先执行了。\n\n据 TechCrunch，联邦法官拒绝了 xAI 暂时阻止禁令的请求。理由很现实：xAI 到 7 月 29 日才申请，而法律 8 月 1 日就要生效，法官认为伤害并不紧迫。\n\n这不等于 xAI 输掉整场官司，只是禁令先落地，诉讼继续。xAI 认为法律范围过宽；州方则希望先限制利用 AI 制作和传播非自愿性色情图片的应用。\n\nAI 监管开始进入很具体的阶段：模型能不能生成，和平台现在能不能提供，可能要分开看了。\n\n来源：https://techcrunch.com/2026/08/01/judge-denies-xais-request-to-block-minnesota-ban-on-nudify-apps/\n\n来源：TechCrunch，援引美国联邦地区法院裁定；诉讼后续与法律最终范围仍待继续审理",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-03-明州AI裸照禁令/X正文.published.json",
+        "SuperToken-X运营/2026-08-03-明州AI裸照禁令/发布记录.md",
+        "SuperToken-X运营/2026-08-03-明州AI裸照禁令/X正文.observed.json"
+      ],
+      "fingerprint": "71c86a851a1294e0"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084135932224241764",
+      "publicUrl": "https://x.com/memegoai/status/2084135932224241764",
+      "publishedAt": "2026-08-03T04:35:02.272Z",
+      "topicKey": "2026-08-03-Qwen3.8-Max开权重候选",
+      "artifactDirectory": "X运营/2026-08-03-Qwen3.8-Max开权重候选",
+      "contentKind": "x-post",
+      "bodyText": "这次不只是又多了一个“Max”，而是 Max 也要开权重了。\n\nQwen 刚发布 3.8-Max。官方称它有 2.4T 参数，并表示下周将放出 3.8-Max 和 27B 的开放权重。\n\n对开发者，先别急着拿几张榜单判胜负。许可证、推理成本、工具链，以及长任务能否稳定复现，才决定它会不会真的进生产。\n\n模型发得很快；能让团队用起来，才是下一场竞争。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-Qwen3.8-Max开权重候选/候选台账.md",
+        "X运营/2026-08-03-Qwen3.8-Max开权重候选/x.observed.json"
+      ],
+      "fingerprint": "70bea906a7e8dacc"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084134035086078296",
+      "publicUrl": "https://x.com/memegoai/status/2084134035086078296",
+      "publishedAt": "2026-08-03T04:27:29.959Z",
+      "topicKey": "2026-08-03-DeepSeek-Kill-Zone观点",
+      "artifactDirectory": "X运营/2026-08-03-DeepSeek-Kill-Zone观点",
+      "contentKind": "x-post",
+      "bodyText": "这张图有道理，但“DeepSeek Kill Zone”更像竞争格局草图，不是一条能直接量化的“斩杀线”。\n\n便宜且够用，确实最先挤压同质 API 和只靠模型转售的产品。但一家模型公司会不会被淘汰，不能只看价格和单个 benchmark：生态入口、私有数据、企业交付、合规、地域可用性和推理系统效率，都会改写答案。\n\n真正危险的组合是：贵、弱、没有迁移成本，还讲不清在替谁解决什么问题。\n\n对中国团队也一样，降成本是第一步；能不能留住用户，才是第二条曲线。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/2026-08-03-DeepSeek-Kill-Zone观点/候选台账.md",
+        "X运营/2026-08-03-DeepSeek-Kill-Zone观点/x.observed.json"
+      ],
+      "fingerprint": "29758dc7d710aa59"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2084000327792226748",
+      "publicUrl": "https://x.com/memegoai/status/2084000327792226748",
+      "publishedAt": "2026-08-03T03:36:18+08:00",
+      "topicKey": "2026-08-03-Coldcard安全公告",
+      "artifactDirectory": "SuperToken-X运营/2026-08-03-Coldcard安全公告",
+      "contentKind": "x-post",
+      "bodyText": "Coldcard 官方目前置顶着一条安全公告：部分固件生成的 Bitcoin 种子，可能存在熵不足风险。\n\n官方列出的受影响范围包括：Mk2/Mk3 的 4.0.1（2021 年 3 月）至 4.1.9；Mk4/Mk5 的标准固件 5.6.0、Edge 6.6.0X 之前；Q 的标准固件 1.5.0Q、Edge 6.6.0QX 之前。\n\n最容易被忽略的一句是：更新固件不能修复已经生成的旧种子。符合条件的钱包要按官方指引迁移到新种子；“冷钱包离线”也不等于种子生成过程一定安全。\n\n官方公告还列出独立、私密的骰子熵和强唯一 BIP-39 passphrase 等风险例外，但不建议把“我应该没事”当安全策略。先核固件版本，再按官方迁移流程处理，别把助记词输入任何网站。\n\n官方公告：https://blog.coinkite.com/coldcard-mk3-seed-generation-warning/\n\n来源：Coinkite / Coldcard Security Advisory；盗币规模与攻击仍在进行的说法来自 Decrypt 对 Galaxy Research 的转述",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-03-Coldcard安全公告/X正文.observed.json",
+        "SuperToken-X运营/2026-08-03-Coldcard安全公告/X正文.published.json",
+        "SuperToken-X运营/2026-08-03-Coldcard安全公告/发布记录.md"
+      ],
+      "fingerprint": "d4fe1810f3bddd03"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083994215592374507",
+      "publicUrl": "https://x.com/memegoai/status/2083994215592374507",
+      "publishedAt": "2026-08-03T03:12:03+08:00",
+      "topicKey": "2026-08-03-OpenAI数学进展",
+      "artifactDirectory": "SuperToken-X运营/2026-08-03-OpenAI数学进展",
+      "contentKind": "x-post",
+      "bodyText": "OpenAI 8 月 1 日发布了一篇很不寻常的研究更新：官方称，内部版本 Astra 在数学和理论计算机科学上，对 10 个长期未解决问题给出了新结果，涉及高维几何、编码理论、群论、量子复杂性和后量子密码。\n\n这次它把证据链也一起放出来了：人类整理成论文，用 Lean 做形式化证书，还公开了模型的推理讲解。OpenAI 称，整批求解的成本估算约 2,000 美元（按 Sol API 费率）。\n\n边界也要写清：这是 OpenAI 的发布，不等于数学界已经完成独立验证。接下来更值得看的，是这些证明能不能被同行复核、引用，并催生后续研究。🤔\n\n原文：https://openai.com/index/ten-advances-in-mathematics\nLean 证书：https://github.com/openai/ten-proofs\n\n来源：OpenAI 官方研究文章与 GitHub",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-03-OpenAI数学进展/X正文.observed.json",
+        "SuperToken-X运营/2026-08-03-OpenAI数学进展/X正文.published.json",
+        "SuperToken-X运营/2026-08-03-OpenAI数学进展/发布记录.md"
+      ],
+      "fingerprint": "6f2e52f4e793eee1"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083985632674951487",
+      "publicUrl": "https://x.com/memegoai/status/2083985632674951487",
+      "publishedAt": "2026-08-03T02:37:56+08:00",
+      "topicKey": "2026-08-03-Gemini-Spark",
+      "artifactDirectory": "SuperToken-X运营/2026-08-03-Gemini-Spark",
+      "contentKind": "x-post",
+      "bodyText": "Google 7 月 30 日更新 Gemini Spark：它开始直接接入 Chrome，替你处理一些网页差事。\n\n官方给的例子很具体：在你授权后，Spark 可以调用已登录账号和保存的密码，帮你预约看房、查航班，甚至走到预订流程；涉及付款等敏感动作，会交回用户确认。Chrome 自动浏览先在美国推出。\n\n同一篇公告还说，Spark 已向 160 多个国家的 Google AI Pro 用户开放。对中文用户来说，真正值得看的不是“又多了一个 Agent”，而是 AI 开始进入真实账号和真实流程了：权限、误操作和责任边界，才是接下来最难的产品题。👀\n\n官方原文：https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/\n\n来源：Google Blog，2026 年 7 月 30 日",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-03-Gemini-Spark/X正文.observed.json",
+        "SuperToken-X运营/2026-08-03-Gemini-Spark/X正文.published.json",
+        "SuperToken-X运营/2026-08-03-Gemini-Spark/发布记录.md"
+      ],
+      "fingerprint": "736ae2f111c47864"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083975974367183122",
+      "publicUrl": "https://x.com/memegoai/status/2083975974367183122",
+      "publishedAt": "2026-08-03T01:59:00+08:00",
+      "topicKey": "2026-08-03-BSC股币",
+      "artifactDirectory": "SuperToken-X运营/2026-08-03-BSC股币",
+      "contentKind": "x-post",
+      "bodyText": "BSC 这两天冒出的“股币”，已经玩到下一层了。\n\n一边是 NVDAB、SPYB 这样的代币化证券；另一边是 GPU、RTX、NVDA6900 这样的股票 Meme。\n\nGMGN 数据里，GPU 和 RTX 的报价地址都指向 NVDAB。股票刚搬上链，Meme 已经开始拿它当流动性底座了。👀\n\n但别混在一起看：bStocks 不等于直接持有股票，股票 Meme 更不代表获得英伟达背书。\n\n官方说明：\nhttps://www.binance.com/en-IN/square/post/332986647950738\n\n来源：Binance bStocks 公告",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-03-BSC股币/X正文.published.json",
+        "SuperToken-X运营/2026-08-03-BSC股币/X正文.observed.json"
+      ],
+      "fingerprint": "02edb241171ee69b"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083965122536763760",
+      "publicUrl": "https://x.com/memegoai/status/2083965122536763760",
+      "publishedAt": "2026-08-03T01:16:52+08:00",
+      "topicKey": "Web3-Uniswap-Earn-2026-08-03",
+      "artifactDirectory": "X运营/Web3-Uniswap-Earn-2026-08-03",
+      "contentKind": "quote-post",
+      "bodyText": "Uniswap 又往“链上金融 App”走了一步 👀\n\n新上线的 Earn，把 USDC、USDT 和 ETH 的借贷收益直接放进 Web App 与钱包。底层由 Morpho 提供金库基础设施、Gauntlet 负责策略策展；首批支持以太坊主网。\n\n用户少跳一个页面，Uniswap 多拿一层分发入口。DEX 的竞争已经从换币，扩到钱包、收益和资产看板。\n\n不过，随时可提不等于无风险：收益会变，合约和借贷市场风险也还在。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "X运营/Web3-Uniswap-Earn-2026-08-03/X正文.published.json",
+        "X运营/Web3-Uniswap-Earn-2026-08-03/X正文.observed.json"
+      ],
+      "fingerprint": "66d52973b6e1e156"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083960259090305138",
+      "publicUrl": "https://x.com/memegoai/status/2083960259090305138",
+      "publishedAt": "2026-08-02T16:56:58.533Z",
+      "topicKey": "DeepSeek-V4-Flash-公众号与X-2026-08-02",
+      "artifactDirectory": "DeepSeek-V4-Flash-公众号与X-2026-08-02",
+      "contentKind": "x-post",
+      "bodyText": "DeepSeek 这次新 Flash，我更在意的不是 82.7，而是它先接到了 Codex。👀\n\n\n官方文档里，这个 Flash 版本同时给出：\n• 1M 上下文\n• Responses API + Codex 接入\n• 官方并发上限 2,500\n• 缓存未命中输入/输出 $0.14 / $0.28 / 百万 token\n\n\n这不等于真实项目已经稳赢。代码库里的完成率、返工次数和账单，还得自己跑。\n\n\n但产品方向很清楚：先把 Agent 高频任务跑起来。\n\n\nhttps://api-docs.deepseek.com/updates/\n\n\n官方来源 DeepSeek API Change Log",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "DeepSeek-V4-Flash-公众号与X-2026-08-02/X正文.published.json",
+        "DeepSeek-V4-Flash-公众号与X-2026-08-02/X正文.observed.json"
+      ],
+      "fingerprint": "21eb295bed452848"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083939305152716925",
+      "publicUrl": "https://x.com/memegoai/status/2083939305152716925",
+      "publishedAt": "2026-08-02T15:33:42.725Z",
+      "topicKey": "2026-08-02-MiniMax-H3开放权重",
+      "artifactDirectory": "SuperToken-X运营/2026-08-02-MiniMax-H3开放权重",
+      "contentKind": "x-post",
+      "bodyText": "国产视频模型这回真要卷到开放权重了 👀\n\nMiniMax 昨天说 H3 会在几天内开放给开发者，今天又补了一句：Open weights soon。\n\n视频能不能打，下面这段 7 分钟评测自己看。对开发者更实在的，还是权重什么时候落地、许可证怎么写。\n\n先别急着翻仓库，官方目前只说了 soon；这两条帖子里，发布日期和许可证都没写 😄",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-02-MiniMax-H3开放权重/发布记录.md",
+        "SuperToken-X运营/2026-08-02-MiniMax-H3开放权重/X正文.observed.json"
+      ],
+      "fingerprint": "e960e13e2d1b8bb8"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083936815162233213",
+      "publicUrl": "https://x.com/memegoai/status/2083936815162233213",
+      "publishedAt": "2026-08-02T15:23:49.065Z",
+      "topicKey": "2026-08-02-北京AGI-Bar-Token",
+      "artifactDirectory": "SuperToken-X运营/2026-08-02-北京AGI-Bar-Token",
+      "contentKind": "x-post",
+      "bodyText": "北京一家酒吧，开始把 DeepSeek Token 当成到店权益了。\n\n据原帖，顾客连上 AGI Bar 店内 Wi-Fi，就能免费调用 V4-Flash API；目前只说“店内不限量”，服务方、并发和限速规则没有披露。\n\n有意思的是，Token 正在变成实体空间的会员权益。对 AI 场子来说，送调用额度可能比送饮料更精准；能否长期成立，还得看并发、限速和成本。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-02-北京AGI-Bar-Token/发布记录.md",
+        "SuperToken-X运营/2026-08-02-北京AGI-Bar-Token/X正文.observed.json"
+      ],
+      "fingerprint": "014959b8d5c30d37"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083934786448752703",
+      "publicUrl": "https://x.com/memegoai/status/2083934786448752703",
+      "publishedAt": "2026-08-02T15:15:45.382Z",
+      "topicKey": "2026-08-02-欧盟AI透明度规则",
+      "artifactDirectory": "SuperToken-X运营/2026-08-02-欧盟AI透明度规则",
+      "contentKind": "x-post",
+      "bodyText": "从今天起，欧洲的聊天机器人要先“报身份”了。\n\n欧盟 AI 法案的新透明度规则 8 月 2 日开始适用：聊天机器人要说明用户正在与 AI 互动，AI 生成或修改的内容要加机器可读标记，深度伪造也要标注。\n\n对面向欧盟用户的中国团队，这会直接变成一张产品改造清单：身份提示、内容标记和投诉处理，都要重新核对。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-02-欧盟AI透明度规则/发布记录.md",
+        "SuperToken-X运营/2026-08-02-欧盟AI透明度规则/X正文.observed.json"
+      ],
+      "fingerprint": "35b51f8c7bd55b0d"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083930545130750379",
+      "publicUrl": "https://x.com/memegoai/status/2083930545130750379",
+      "publishedAt": "2026-08-02T14:58:54.173Z",
+      "topicKey": "2026-08-02-DeepSeek-V4-Flash热点",
+      "artifactDirectory": "SuperToken-X运营/2026-08-02-DeepSeek-V4-Flash热点",
+      "contentKind": "x-post",
+      "bodyText": "这条值得注意，但别只看 82.7。\n\nDeepSeek 官方更新页确认了这个 Terminal-Bench 2.1 分数，同时注明测试使用尚未发布的 DeepSeek Harness minimal、max effort、top_p 0.95 和 temperature 1.0。\n\n所以它更接近“模型 + Harness + 设置”的系统成绩，不能直接当成裸模型的通用胜负。\n\n当前边界也很清楚：V4-Flash API 已进入公测，APP/WEB 与 V4-Pro 没变。\n\n官方更新：https://api-docs.deepseek.com/updates/\n\n看分数，也要把测试系统一起看。",
+      "quotedPostUrl": null,
+      "imageCount": 0,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-02-DeepSeek-V4-Flash热点/发布记录.md",
+        "SuperToken-X运营/2026-08-02-DeepSeek-V4-Flash热点/X正文.observed.json"
+      ],
+      "fingerprint": "36d42665dd5fc7b5"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083929259526283743",
+      "publicUrl": "https://x.com/memegoai/status/2083929259526283743",
+      "publishedAt": "2026-08-02T14:53:47.661Z",
+      "topicKey": "2026-08-02-Karpathy长时程Agent",
+      "artifactDirectory": "SuperToken-X运营/2026-08-02-Karpathy长时程Agent",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-02-Karpathy长时程Agent/发布记录.md"
+      ],
+      "fingerprint": "58e5f27517df78d2"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083928458359669007",
+      "publicUrl": "https://x.com/memegoai/status/2083928458359669007",
+      "publishedAt": "2026-08-02T14:50:36.648Z",
+      "topicKey": "2026-08-02-Karpathy长时程Agent",
+      "artifactDirectory": "SuperToken-X运营/2026-08-02-Karpathy长时程Agent",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-02-Karpathy长时程Agent/发布记录.md"
+      ],
+      "fingerprint": "9a1a843bf14338eb"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083924141053550685",
+      "publicUrl": "https://x.com/memegoai/status/2083924141053550685",
+      "publishedAt": "2026-08-02T14:33:27.322Z",
+      "topicKey": "2026-08-02-Image2配方",
+      "artifactDirectory": "SuperToken-X运营/2026-08-02-Image2配方",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-02-Image2配方/发布记录.md"
+      ],
+      "fingerprint": "317281351ce2db69"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083922881650868471",
+      "publicUrl": "https://x.com/memegoai/status/2083922881650868471",
+      "publishedAt": "2026-08-02T14:28:27.057Z",
+      "topicKey": "2026-08-02-Image2配方",
+      "artifactDirectory": "SuperToken-X运营/2026-08-02-Image2配方",
+      "contentKind": null,
+      "bodyText": null,
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-02-Image2配方/发布记录.md"
+      ],
+      "fingerprint": "e72b97ffd210c6cf"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": "2083919489448763456",
+      "publicUrl": "https://x.com/memegoai/status/2083919489448763456",
+      "publishedAt": "2026-08-02T14:14:58.293Z",
+      "topicKey": "2026-08-02-模型评测内容定位",
+      "artifactDirectory": "SuperToken-X运营/2026-08-02-模型评测内容定位",
+      "contentKind": "x-post",
+      "bodyText": "AI 评测最容易误导人的地方：同一个模型，只跑一遍，就开始排座次。\n\n但用户真正关心的从来不是“谁总分第一”。而是：这份中文会议纪要、30 页 PDF、要改的图，交给谁返工更少？\n\nSuperToken 之后的模型观察会把同一输入、版本和设置、复跑次数、成功与失败样例都摆出来。\n\n不急着说谁最强。先把每个任务该从谁开始试，说清楚。",
+      "quotedPostUrl": null,
+      "imageCount": 1,
+      "sourceFiles": [
+        "SuperToken-X运营/2026-08-02-模型评测内容定位/发布观察.md",
+        "SuperToken-X运营/2026-08-02-模型评测内容定位/X正文.observed.json"
+      ],
+      "fingerprint": "fe691d50fca0e48b"
+    },
+    {
+      "platform": "x",
+      "account": "@memegoai",
+      "statusId": null,
+      "publicUrl": "https://x.com/memegoai/article/2087067607451193701",
+      "publishedAt": null,
+      "topicKey": "2026-08-11-Pi-Agent-科普-X文章",
+      "artifactDirectory": "X运营/草稿候选/2026-08-11-Pi-Agent-科普-X文章",
+      "contentKind": "report",
+      "bodyText": "同一个模型，放进不同的 coding agent，结果能差多少？\n\nComposio 最近让 8 套 agent 工具调用同一个 DeepSeek V4 Flash，完成 30 项任务。Pi Agent 做对 20 项，Oh My Pi 做对 17 项，Claude Code、Codex 和 Deep Agents 各做对 16 项，OpenCode 做对 14 项。\n\n这只是 Composio 的一组测试。模型路由、重复次数和每套工具的详细配置没有全部公开，不能据此宣布 Pi 已经“全面超过”其他产品。但 14/30 到 20/30 的差距，足以提醒我们一件事：决定 agent 表现的，不只有模型。\n\n模型负责理解和推理，agent 外壳负责把项目文件交给模型，提供可调用的工具，保存会话，再把模型的决定变成真实操作。同一个“大脑”装进不同的工作台，能看到什么、能做什么、上下文如何整理，都会改变最终结果。\n\nPi 正好把这个工作台做到了很小。\n\nPi 到底是什么\n\nPi 的官方定义是“minimal terminal coding harness”，可以理解为一套运行在终端里的极简编程 agent 外壳。\n\n它位于模型之外，也不绑定某一家模型公司。Pi 由 Mario Zechner 发起，采用 MIT 许可证，当前代码库位于 Earendil 组织。截至 2026 年 8 月 11 日，npm 上的 @earendil-works/pi-coding-agent 最新版本是 0.84.1。\n\n第一次启动时，Pi 默认给模型四件工具：\n\nread：读取文件\nwrite：创建或覆写文件\nedit：对现有文件做局部修改\nbash：运行终端命令\n\nCLI 还提供 grep、find 和 ls，用户可以按任务决定是否启用。工具数量不多，模型面对的选择也更明确：先看文件，再改代码，最后运行测试或命令验证结果。\n\n这也是 Pi 最容易被误解的地方。它的“少”来自主动选择。官方没有把子 Agent、计划模式、MCP、权限弹窗、待办系统和后台 Bash 固定进核心。需要这些能力的人，可以安装 Pi Package、写 TypeScript Extension，或者用容器与 tmux 组合自己的工作流。\n\nPi 最特别的五个地方\n\n1. 模型可以随时换\n\nPi 内置支持多家模型提供商。用户可以通过订阅登录，也可以配置 API Key；OpenAI、Anthropic、Google、DeepSeek、xAI、OpenRouter 等都在官方列表中。\n\n它也支持本地和兼容接口，包括 llama.cpp，以及通过自定义 provider 接入 Ollama、LM Studio、vLLM 一类服务。一个项目可以先用速度快、成本低的模型浏览代码，遇到复杂重构时再切换模型，不必换掉整个 agent 工具。\n\n2. 会话不是一条只能向下滚动的聊天记录\n\nPi 把会话保存在 JSONL 文件中，每条记录都有父子关系。输入 /tree，可以回到任意节点，从那里继续另一条路线；原来的分支仍然保留。\n\n例如，你可以让 agent 分别尝试“最小修复”和“完整重构”，然后回到分叉点比较两条方案。/fork 会从过去的一条用户消息创建新会话，/clone 则复制当前分支。长对话接近上下文上限时，Pi 会自动压缩较早内容，也允许用户用 /compact 手动整理。\n\n3. 项目规则能跟着仓库走\n\nPi 启动时会读取项目中的 AGENTS.md 或 CLAUDE.md。团队可以把代码规范、测试命令、禁止修改的路径和交付要求放在仓库里，让每次新会话都从同一套边界开始。\n\nSkills 负责按需加载一套专业流程，Prompt Templates 用来保存常用提示词。两者都是普通文件，适合放进 Git 一起维护。\n\n4. 扩展构成了主要设计\n\nPi 的 Extension 是 TypeScript 模块，可以增加工具、命令、快捷键和界面，也能拦截工具调用。\n\n团队可以自己做一个部署工具，限制 agent 修改 .env，在危险命令前增加确认，或者把公司内部的代码检索接进来。Pi Package 再把 Extension、Skill、Prompt 和主题打包，便于跨项目安装。\n\n这给了高级用户很大自由，也把责任交给了用户。第三方 Package 可以执行任意代码，Extension 拥有完整系统权限。安装前必须查看源码和版本，不能把来源不明的包直接放进日常开发机。\n\n5. 它不只是一块终端聊天框\n\nPi 有四种运行方式：\n\n交互模式：日常在终端中边聊边改\nPrint / JSON：执行一次任务后输出结果，适合脚本和 CI\nRPC：通过标准输入输出接入其他进程\nSDK：把 Pi 的会话能力嵌入自己的 Node.js 应用\n\n这意味着同一套 agent 可以从个人工具逐步进入自动化流程。你不必为了做一个小型代码助手，重新实现模型选择、工具调用、会话保存和上下文压缩。\n\n五分钟装好并完成第一次任务\n\nPi 当前要求 Node.js 22.19.0 或更高版本。确认环境后，可以通过 npm 安装：\n\nnpm install -g --ignore-scripts @earendil-works/pi-coding-agent\n\n官方也提供安装脚本：\n\ncurl -fsSL https://pi.dev/install.sh | sh\n\n进入一个测试仓库后启动：\n\ncd your-project\npi\n\n第一次使用可以依次输入：\n\n/login\n/model\n\n/login 用于选择并登录模型提供商，/model 用于选择当前模型。也可以通过环境变量提供 API Key，但不要把真实密钥写进仓库、提示词或终端历史。\n\n第一条任务不要直接写“帮我优化整个项目”。给它一个边界清楚、可以验证的目标：\n\n先阅读这个仓库的 AGENTS.md、README 和测试配置。\n找出用户注册接口失败的原因，只修改直接相关文件。\n完成后运行对应测试，并说明改动和仍未覆盖的风险。\n\n这种写法给出入口、范围、验收和停止条件，任何 coding agent 都更容易稳定执行。\n\n三种最实用的用法\n\n阅读陌生仓库\n\n先让 Pi 只读不改：\n\npi --tools read,grep,find,ls \\\n  \"阅读项目入口、核心模块和测试，画出请求链路，不要修改文件\"\n\n这适合接手旧项目、审查开源仓库，也适合在授权改动前先确认 agent 是否理解了边界。\n\n修复一个可以复现的问题\n\n把错误日志、复现步骤和预期行为放在同一条任务里。要求它先复现，再修改，最后重新运行同一项测试。问题越具体，结果越容易检查。\n\n如果第一条路线不理想，可以回到 /tree 的分叉点，保留现场后尝试另一种实现，而不是把越来越长的纠正信息堆进同一条聊天。\n\n接进脚本或自己的产品\n\n一次性任务可以使用 Print 模式：\n\ncat README.md | pi -p \"提取安装、测试和发布命令\"\n\n需要结构化事件时使用 JSON 模式；非 Node.js 程序可以通过 RPC 通信；Node.js 产品则可以直接调用 SDK。Pi 在这里更像一个可嵌入的 agent 运行时，而不是只能由人操作的终端应用。\n\nPi、Oh My Pi、Claude Code、Codex 怎么选\n\n这些工具没有一条适合所有人的总排名。选择取决于你想要“现成工作台”，还是“可以自己改造的底座”。\n\nPi：适合想控制外壳的人\n\nPi 核心小、模型选择广，会话树和扩展能力突出。它适合愿意维护配置、希望自己定义工具与安全边界的开发者，也适合把 agent 嵌进内部流程的团队。\n\n代价同样明确：许多别人内置的能力要自己组合。原生 Pi 没有默认权限弹窗，第一次使用不该直接指向装有重要资料的主目录。\n\nOh My Pi：Pi 的重装备分支\n\nOh My Pi 不是 Pi 的新版本，而是 can1357/oh-my-pi 维护的独立 fork。它走“开箱即用”路线，内置 LSP、调试器、子 Agent、浏览器、桌面控制和记忆等更多能力。\n\n希望直接获得丰富工具的人会更省时间。与此同时，系统更复杂，工具更多，用户要理解的权限面也更大。\n\nClaude Code：完整的 Claude 工作流\n\nClaude Code 提供终端、IDE、桌面和 Web 入口，也内置权限模式、MCP、Skills、Hooks 与子 Agent。它适合重度使用 Claude，希望官方把主要能力整合好的人。\n\nPi 的优势在于模型与工作流更容易替换；Claude Code 的优势是产品体验和 Claude 生态更统一。\n\nCodex CLI：更强调执行、审查与权限控制\n\nCodex CLI 可以在终端中阅读、修改和运行代码，也覆盖自动化、代码审查与任务委派。OpenAI 官方提供模型、推理强度、权限和 sandbox 控制。\n\n如果团队已经使用 Codex 或 OpenAI 的开发工作流，整合成本通常更低。Pi 更像一套可以拆开重组的基础部件，Codex 则提供较完整的官方执行环境。\n\nOpenCode：开源、多模型，又比 Pi 更完整\n\nOpenCode 同样强调开源和多模型选择，内置 build、plan agent 与通用 subagent。它处在 Pi 的极简底座和商业产品的完整体验之间，适合想保留模型自由，又不想从头组装常用功能的人。\n\nHermes Agent：目标已经超出写代码\n\nNous Research 的 Hermes Agent 更接近长期个人 Agent。它强调持久记忆、技能学习、消息平台、定时任务、远程环境和子 Agent。\n\n如果目标是持续运行的个人助理，Hermes 覆盖面更大；如果主要任务是在仓库内读写代码，Pi 的边界更清楚。\n\n如何理解那组 20/30 测试\n\nComposio 的 30 题测试里，Pi 取得 20 次通过。该机构还估算，在当次新增的四套 harness 中，Pi 每个成功任务的成本约为 0.028 美元，中位耗时约 132.2 秒。\n\n这些数字适合用来提出问题，不适合写成永久排名。测试只覆盖一组任务、一个模型和当时的工具版本。Prime Agent 虽然有 15 次通过，却有 6 次未评分，也不能把它简单换算成比例后与完整 30 次运行横比。\n\n更有价值的结论是：模型能力要经过工具定义、系统提示、上下文管理和错误恢复才能落到任务上。Pi 的小工具集在这组题里表现很好，说明精简的执行环境有时会减少模型的选择负担。换成需要浏览器、多人协作或长时间后台运行的任务，丰富工具也可能更合适。\n\n使用 Pi 前，先守住三个边界\n\n第一，先在测试仓库、容器或受限账号中使用。原生 Pi 不会替你弹出一套固定的命令权限确认流程。\n\n第二，第三方 Package 和 Extension 先审源码再安装。它们能读取文件、执行命令，也可能接触环境变量中的凭证。\n\n第三，给自动化任务设置可验证的停止条件。测试通过只证明那组测试覆盖的行为，agent 自己说“完成”也不是验收证据。\n\nPi 最有意思的地方，在于它把 coding agent 的外壳变成了用户可以修改的软件层。一张榜单带来了关注，这个软件层才是它可以长期留下的价值。\n\n模型还会继续换，今天好用的榜首也会变化。工具、上下文、权限和验证流程却会留在团队里。愿意自己搭工作台的人，值得试试 Pi；更在意开箱即用的人，Claude Code、Codex、OpenCode 或 Oh My Pi 可能更合适。\n\n选择 agent 之前，先问清楚自己要的是一辆整车，还是一套可以不断改装的底盘。\n\n来源与信息截止\n\nPi 官网与文档：https://pi.dev/ 、https://pi.dev/docs/latest\nPi coding agent 官方 README：https://github.com/earendil-works/pi/tree/main/packages/coding-agent\nPi npm 包：https://www.npmjs.com/package/@earendil-works/pi-coding-agent\nPi 许可证：https://github.com/earendil-works/pi/blob/main/LICENSE\nOh My Pi 仓库：https://github.com/can1357/oh-my-pi\nComposio 测试原帖：https://x.com/composio/status/2086814488162972027\nClaude Code 官方文档：https://code.claude.com/docs/en/overview\nCodex CLI 官方文档：https://developers.openai.com/codex/cli\nOpenCode 仓库：https://github.com/anomalyco/opencode\nHermes Agent 仓库：https://github.com/NousResearch/hermes agent\n信息截止：2026 08 11（Asia/Shanghai）",
+      "quotedPostUrl": null,
+      "imageCount": 2,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-11-Pi-Agent-科普-X文章/发布记录.md",
+        "X运营/草稿候选/2026-08-11-Pi-Agent-科普-X文章/x.observed.json"
+      ],
+      "fingerprint": "acf8cff60a17d4e4"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.3",
+  "status": "candidate_pending_human_review",
+  "renderer": "hyperframes:motion/full-v2-threejs-hyperframes",
+  "durationSec": 187.008,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "timingAuthority": "audio/narration.mp3 (2026-08-20 current xiaohe2 / pitch 0 / speed -3)",
+  "audio": {
+    "file": "audio/narration.mp3",
+    "sha256": "9f79ec22b8ca7fc9414c076b2d2578d5361a74709d255edd4679a816aca3b755",
+    "durationSec": 187.008,
+    "voice": "xiaohe2",
+    "pitch": 0,
+    "speed": -3
+  },
+  "chapters": [
+    {
+      "id": "opening",
+      "label": "01 / DEEPSEEK 时刻",
+      "start": null,
+      "motion": "签收封面建立人物与对象；市场反应由自制三维事件场收束到人物问题。",
+      "startSec": 0,
+      "endSec": 26.08
+    },
+    {
+      "id": "person",
+      "label": "02 / 从机器视觉出发",
+      "motion": "真实人物照片停稳；机器视觉网格在三维路线中变成数据流。",
+      "startSec": 26.08,
+      "endSec": 46.635
+    },
+    {
+      "id": "highflyer",
+      "label": "03 / 幻方积累",
+      "motion": "年份钉与资源总线由左至右积累，关系图替代官网历史截图。",
+      "startSec": 46.635,
+      "endSec": 70.284
+    },
+    {
+      "id": "branch",
+      "label": "04 / 2023 的选择",
+      "motion": "量化主线继续，金色决定节点将一部分资源引到独立蓝色研究支线。",
+      "startSec": 70.284,
+      "endSec": 95.923
+    },
+    {
+      "id": "team",
+      "label": "05 / 年轻团队与开源",
+      "motion": "研究节点聚集成团队网络，再打开论文、代码与权重三个出口。",
+      "startSec": 95.923,
+      "endSec": 128.413
+    },
+    {
+      "id": "models",
+      "label": "06 / V2、V3、R1",
+      "motion": "三个版本节点沿同一空间路线依次点亮，不用模型网页或参数截图。",
+      "startSec": 128.413,
+      "endSec": 144.93
+    },
+    {
+      "id": "impact",
+      "label": "07 / 世界如何回应",
+      "motion": "Nature、Artificial Analysis 与 Vals AI 三项成果按旁白逐项聚焦，落定为路线钉；资本状态只作为较弱的外部反馈，最后退回论文、代码和持续向右的路线。",
+      "startSec": 144.93,
+      "endSec": 187.008
+    }
+  ],
+  "captionContract": {
+    "authoritativeText": "production-docs/narration.txt",
+    "captions": "production-docs/rebuild-v8-threejs/captions.json",
+    "displayRule": "白字深色底部安全带；不与任何资料、路线标签、图表或人物照片共用阅读区。"
+  }
+}

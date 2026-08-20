@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "AI 数据中心的账，可能不只在 GPU 和电费。\n\n路透社这篇报道的标题称，Big Tech 的竞赛已形成“1 万亿美元租赁负担”。但这个数字目前只能按 Reuters 报道口径理解：覆盖哪些公司、租期、合同类型和计算方法都还无法核对。\n\n所以，别把它直接读成“大厂已确认欠下 1 万亿美元”。它更像一条该继续追的线索：长期机房租约，可能是 AI 基建投入里另一条单独的账。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

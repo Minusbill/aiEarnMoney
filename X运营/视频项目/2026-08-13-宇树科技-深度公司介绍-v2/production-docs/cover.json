@@ -1,0 +1,535 @@
+{
+  "schemaVersion": "1.3",
+  "channel": "video",
+  "topicClass": "serious_fact",
+  "headline": "宇树，真的只会跳舞？",
+  "subtitle": "从春晚印象出发，拆开产品、创始人和经营数据",
+  "layout": {
+    "kind": "product_explainer",
+    "presentation": "cutout_group",
+    "presenterMode": "background",
+    "backgroundConceptId": "chunchun-landscape-image2-20260816",
+    "headlineLines": [
+      "宇树，",
+      "真的只会跳舞？"
+    ],
+    "eyebrow": "机器人公司深度介绍",
+    "factLabel": "宇树官网公开 G1 / Go2 产品"
+  },
+  "visualMetaphor": "纯纯主持人与 Unitree 官网真实 G1、Go2 产品主体在右侧自然同框；左侧只保留标题与叙事空间，表达由纯纯带观众认识宇树，而不是暂停或网页卡片。",
+  "verifiedClaims": [
+    {
+      "claim": "宇树在招股意向书中披露，2025 年初春晚演出使公司在全国范围内的品牌知名度与关注度持续提升。",
+      "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+      "sourceType": "primary"
+    },
+    {
+      "claim": "宇树官网公开展示 G1 人形机器人产品。",
+      "source": "https://www.unitree.com/g1",
+      "sourceType": "official"
+    },
+    {
+      "claim": "宇树官网公开展示 Go2 四足机器人产品。",
+      "source": "https://www.unitree.com/go2",
+      "sourceType": "official"
+    }
+  ],
+  "characterMode": "chunchun",
+  "characterException": {
+    "authorizedByUser": true,
+    "presenterOnly": true,
+    "factAndConceptSeparated": true,
+    "noFinancialOrTradingCopy": true,
+    "scope": "仅本项目封面；用户于 2026-08-13 明确要求纯纯与宇树机器人共同出现。"
+  },
+  "officialAssets": [
+    {
+      "file": "assets/official-g1-hero-cutout.png",
+      "source": "https://www.unitree.com/g1",
+      "role": "从 Unitree 官网 G1 首屏原图确定性抠出的完整产品主体，只证明官网公开产品呈现。",
+      "fit": "contain",
+      "evidenceRole": "factual_subject",
+      "subjectId": "unitree-g1",
+      "subject": "Unitree G1 人形机器人",
+      "sourceAuthenticity": "official_public",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "1e4e836033c12b8fb7705f05fb58f8cf6d0943852d539d71c97c35c8ddc5eec4",
+      "derivedFrom": {
+        "file": "assets/official-g1-hero-original.jpg",
+        "fileSha256": "3c00dbc254aadbd3b713d41c586d35dbd306e5c06f61c63f941e07b6cfeceaf7",
+        "source": "https://www.unitree.com/images/1b4845e7443b407b825edd8e9e6cf0ab_3840x2160.jpg",
+        "operation": "仅移除原图背景并裁去透明外边距，不重绘、不补全、不改变产品像素。"
+      }
+    },
+    {
+      "file": "assets/official-go2-product.png",
+      "source": "https://www.unitree.com/go2",
+      "role": "Unitree 官网公开的 Go2 透明产品主体，只证明官网公开产品呈现。",
+      "fit": "contain",
+      "evidenceRole": "factual_subject",
+      "subjectId": "unitree-go2",
+      "subject": "Unitree Go2 四足机器人",
+      "sourceAuthenticity": "official_public",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "28b0759b7f21783b7d218cce0b2c28e7ace0b971baaf81d7930dacebee01e700",
+      "sourceArtifact": "https://www.unitree.com/images/0346d990abc14513b33356a6eeb4ced7_312x318.png"
+    }
+  ],
+  "conceptAssets": [
+    {
+      "id": "chunchun-cutout-v4",
+      "file": "assets/chunchun-presenter-cutout-v4.png",
+      "role": "从已登记的 Image2 纯纯主持人原图确定性移除连通纸色背景，只保留完整主持人主体。",
+      "evidenceRole": "nonfactual_concept",
+      "subject": "纯纯品牌主持人介绍动作",
+      "sourceAuthenticity": "editorial",
+      "depictsClaimedObject": false,
+      "containsNamedFactualSubject": false,
+      "placeholder": false,
+      "fileSha256": "a0065da582665f7e6c2bc8967368d172c7f741cdf197055e08c5018f2f5309e4",
+      "model": "Image2 原始角色层 + ImageMagick 连通背景移除",
+      "nativeDimensions": "624x918",
+      "sha256": "a0065da582665f7e6c2bc8967368d172c7f741cdf197055e08c5018f2f5309e4",
+      "derivedFrom": {
+        "file": "assets/chunchun-presenter-image2-v3.png",
+        "sha256": "fd5d7e0fdf7b4fe11523649a4eb0224ce56bd25f4c80211888d1dee639820411",
+        "operation": "从画布边缘按纸色容差移除连通背景并裁去透明外边距；保留被线稿包围的衣袖、手脚与发丝，不生成新像素。"
+      },
+      "characterReference": {
+        "file": "小红书运营/品牌资产/纯纯角色参考.png",
+        "sha256": "4e9fa6456595962957ed98cdab3b294c3243c98c58bb8d9822b40a36173c3b0b"
+      },
+      "sourceArtifact": "Image2 登录工作台生成的已登记纯纯主持人原图；临时签名 URL 未保留为长期来源合同。"
+    },
+    {
+      "id": "chunchun-landscape-image2-20260816",
+      "file": "assets/chunchun-presenter-landscape-image2-20260816.png",
+      "role": "Image2 生成的无字纯纯横版主持人概念底图，只作为视觉主持人层。",
+      "evidenceRole": "nonfactual_concept",
+      "subject": "纯纯品牌主持人无字横版底图",
+      "sourceAuthenticity": "generated",
+      "depictsClaimedObject": false,
+      "containsNamedFactualSubject": false,
+      "placeholder": false,
+      "fileSha256": "16dbd852606440a7d38c539df35e40c3894b863724175bfd6512e749d1e664f8",
+      "model": "Image2（SuperToken 登录工作台人工生成）",
+      "nativeDimensions": "2048x1152",
+      "characterReference": {
+        "file": "小红书运营/品牌资产/纯纯角色参考.png",
+        "sha256": "4e9fa6456595962957ed98cdab3b294c3243c98c58bb8d9822b40a36173c3b0b"
+      },
+      "sourceArtifact": "Image2 登录工作台生成；没有包含宇树产品、产品文字或其他具名事实对象。"
+    },
+    {
+      "id": "chunchun-classic-image2-20260816",
+      "file": "assets/chunchun-presenter-classic-image2-20260816.png",
+      "role": "Image2 生成的无字纯纯 4:3 重构概念底图，只作为视觉主持人层。",
+      "evidenceRole": "nonfactual_concept",
+      "subject": "纯纯品牌主持人无字经典画幅底图",
+      "sourceAuthenticity": "generated",
+      "depictsClaimedObject": false,
+      "containsNamedFactualSubject": false,
+      "placeholder": false,
+      "fileSha256": "42c8d635eac277e0515732c64a53ce2ac2cb2995b48eb6d86478f722644dae5d",
+      "model": "Image2（SuperToken 登录工作台人工生成）",
+      "nativeDimensions": "1536x1024",
+      "characterReference": {
+        "file": "小红书运营/品牌资产/纯纯角色参考.png",
+        "sha256": "4e9fa6456595962957ed98cdab3b294c3243c98c58bb8d9822b40a36173c3b0b"
+      },
+      "sourceArtifact": "Image2 登录工作台生成；没有包含宇树产品、产品文字或其他具名事实对象。"
+    },
+    {
+      "id": "chunchun-portrait-image2-20260816",
+      "file": "assets/chunchun-presenter-portrait-image2-20260816.png",
+      "role": "Image2 生成的无字纯纯竖版主持人概念底图，只作为视觉主持人层。",
+      "evidenceRole": "nonfactual_concept",
+      "subject": "纯纯品牌主持人无字竖版底图",
+      "sourceAuthenticity": "generated",
+      "depictsClaimedObject": false,
+      "containsNamedFactualSubject": false,
+      "placeholder": false,
+      "fileSha256": "8957036bb55cf909df7f4068716430455127a2886afc3311df108b6d3ca5d6ce",
+      "model": "Image2（SuperToken 登录工作台人工生成）",
+      "nativeDimensions": "1024x1536",
+      "characterReference": {
+        "file": "小红书运营/品牌资产/纯纯角色参考.png",
+        "sha256": "4e9fa6456595962957ed98cdab3b294c3243c98c58bb8d9822b40a36173c3b0b"
+      },
+      "sourceArtifact": "Image2 登录工作台生成；没有包含宇树产品、产品文字或其他具名事实对象。"
+    }
+  ],
+  "evidenceBoundary": "问题式标题只纠正单一印象，不声称所有观众第一次在春晚认识宇树，也不声称公众普遍长期认为宇树只会跳舞。右侧纯纯只承担主持人角色；G1 与 Go2 均来自 Unitree 官网真实产品素材，透明派生只移除背景，不改变产品形态。封面不证明功能、现场、客户结果，也不表达 IPO 阶段、估值、申购、股价、投资或交易建议。",
+  "output": {
+    "file": "assets/cover-video-1920x1080.png",
+    "width": 1920,
+    "height": 1080
+  },
+  "qa": {
+    "sha256": "f8b81c379ca7ab6c91dfe4db31fecade8ce9b477169eb97a82e162fe0686b486",
+    "status": "pending_human_review"
+  },
+  "platformVariants": {
+    "youtube_thumbnail_16_9": {
+      "placement": "YouTube 自定义缩略图",
+      "layout": {
+        "kind": "product_explainer",
+        "presentation": "cutout_group",
+        "presenterMode": "background",
+        "backgroundConceptId": "chunchun-landscape-image2-20260816",
+        "headlineLines": [
+          "宇树，",
+          "真的只会跳舞？"
+        ],
+        "eyebrow": "机器人公司深度介绍",
+        "factLabel": "宇树官网公开 G1 / Go2 产品"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "titleSafeArea": {
+          "x": 0.052,
+          "y": 0.18,
+          "width": 0.36,
+          "height": 0.42
+        },
+        "factSafeArea": {
+          "x": 0.43,
+          "y": 0.1,
+          "width": 0.3,
+          "height": 0.76
+        },
+        "subjectSafeArea": {
+          "x": 0.76,
+          "y": 0.14,
+          "width": 0.22,
+          "height": 0.72
+        }
+      },
+      "output": {
+        "file": "assets/cover-youtube-thumbnail-1280x720.png",
+        "width": 1280,
+        "height": 720
+      },
+      "qa": {
+        "sha256": "8f6700cf96486a994dbf086c5ea1cedc541623e12a59c2edcee48bd8630e10bd",
+        "status": "pending_human_review"
+      }
+    },
+    "x_video_first_frame_16_9": {
+      "placement": "X 视频首帧预览",
+      "layout": {
+        "kind": "product_explainer",
+        "presentation": "cutout_group",
+        "presenterMode": "background",
+        "backgroundConceptId": "chunchun-landscape-image2-20260816",
+        "headlineLines": [
+          "宇树，",
+          "真的只会跳舞？"
+        ],
+        "eyebrow": "机器人公司深度介绍",
+        "factLabel": "宇树官网公开 G1 / Go2 产品"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "titleSafeArea": {
+          "x": 0.052,
+          "y": 0.18,
+          "width": 0.36,
+          "height": 0.42
+        },
+        "factSafeArea": {
+          "x": 0.43,
+          "y": 0.1,
+          "width": 0.3,
+          "height": 0.76
+        },
+        "subjectSafeArea": {
+          "x": 0.76,
+          "y": 0.14,
+          "width": 0.22,
+          "height": 0.72
+        }
+      },
+      "output": {
+        "file": "assets/cover-x-first-frame-1920x1080.png",
+        "width": 1920,
+        "height": 1080
+      },
+      "qa": {
+        "sha256": "f8b81c379ca7ab6c91dfe4db31fecade8ce9b477169eb97a82e162fe0686b486",
+        "status": "pending_human_review"
+      }
+    },
+    "bilibili_home_4_3": {
+      "placement": "B站首页推荐封面",
+      "layout": {
+        "kind": "product_explainer",
+        "presentation": "cutout_group",
+        "presenterMode": "background",
+        "backgroundConceptId": "chunchun-classic-image2-20260816",
+        "headlineLines": [
+          "宇树，",
+          "真的只会跳舞？"
+        ],
+        "eyebrow": "机器人公司深度介绍",
+        "factLabel": "宇树官网公开 G1 / Go2 产品"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "titleSafeArea": {
+          "x": 0.055,
+          "y": 0.18,
+          "width": 0.37,
+          "height": 0.42
+        },
+        "factSafeArea": {
+          "x": 0.43,
+          "y": 0.14,
+          "width": 0.29,
+          "height": 0.69
+        },
+        "subjectSafeArea": {
+          "x": 0.76,
+          "y": 0.15,
+          "width": 0.22,
+          "height": 0.7
+        }
+      },
+      "output": {
+        "file": "assets/cover-bilibili-home-1440x1080.png",
+        "width": 1440,
+        "height": 1080
+      },
+      "qa": {
+        "sha256": "a438526fad10f5984248918cebe2be69cab1ad474042728ec563de7d6aca29f6",
+        "status": "pending_human_review"
+      }
+    },
+    "bilibili_profile_16_9": {
+      "placement": "B站个人空间封面",
+      "layout": {
+        "kind": "product_explainer",
+        "presentation": "cutout_group",
+        "presenterMode": "background",
+        "backgroundConceptId": "chunchun-landscape-image2-20260816",
+        "headlineLines": [
+          "宇树，",
+          "真的只会跳舞？"
+        ],
+        "eyebrow": "机器人公司深度介绍",
+        "factLabel": "宇树官网公开 G1 / Go2 产品"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "titleSafeArea": {
+          "x": 0.052,
+          "y": 0.18,
+          "width": 0.36,
+          "height": 0.42
+        },
+        "factSafeArea": {
+          "x": 0.43,
+          "y": 0.1,
+          "width": 0.3,
+          "height": 0.76
+        },
+        "subjectSafeArea": {
+          "x": 0.76,
+          "y": 0.14,
+          "width": 0.22,
+          "height": 0.72
+        }
+      },
+      "output": {
+        "file": "assets/cover-bilibili-profile-1920x1080.png",
+        "width": 1920,
+        "height": 1080
+      },
+      "qa": {
+        "sha256": "f8b81c379ca7ab6c91dfe4db31fecade8ce9b477169eb97a82e162fe0686b486",
+        "status": "pending_human_review"
+      }
+    },
+    "douyin_horizontal_4_3": {
+      "placement": "抖音横封面",
+      "layout": {
+        "kind": "product_explainer",
+        "presentation": "cutout_group",
+        "presenterMode": "background",
+        "backgroundConceptId": "chunchun-classic-image2-20260816",
+        "headlineLines": [
+          "宇树，",
+          "真的只会跳舞？"
+        ],
+        "eyebrow": "机器人公司深度介绍",
+        "factLabel": "宇树官网公开 G1 / Go2 产品"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "titleSafeArea": {
+          "x": 0.055,
+          "y": 0.18,
+          "width": 0.37,
+          "height": 0.42
+        },
+        "factSafeArea": {
+          "x": 0.43,
+          "y": 0.14,
+          "width": 0.29,
+          "height": 0.69
+        },
+        "subjectSafeArea": {
+          "x": 0.76,
+          "y": 0.15,
+          "width": 0.22,
+          "height": 0.7
+        }
+      },
+      "output": {
+        "file": "assets/cover-douyin-horizontal-1440x1080.png",
+        "width": 1440,
+        "height": 1080
+      },
+      "qa": {
+        "sha256": "a438526fad10f5984248918cebe2be69cab1ad474042728ec563de7d6aca29f6",
+        "status": "pending_human_review"
+      }
+    },
+    "douyin_vertical_3_4": {
+      "placement": "抖音竖封面",
+      "layout": {
+        "kind": "product_explainer",
+        "presentation": "cutout_group",
+        "presenterMode": "background",
+        "backgroundConceptId": "chunchun-portrait-image2-20260816",
+        "headlineLines": [
+          "宇树，",
+          "真的只会跳舞？"
+        ],
+        "eyebrow": "机器人公司深度介绍",
+        "factLabel": "宇树官网公开 G1 / Go2 产品"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "titleSafeArea": {
+          "x": 0.07,
+          "y": 0.105,
+          "width": 0.86,
+          "height": 0.255
+        },
+        "factSafeArea": {
+          "x": 0.06,
+          "y": 0.45,
+          "width": 0.54,
+          "height": 0.52
+        },
+        "subjectSafeArea": {
+          "x": 0.62,
+          "y": 0.45,
+          "width": 0.36,
+          "height": 0.52
+        }
+      },
+      "output": {
+        "file": "assets/cover-douyin-vertical-1080x1440.png",
+        "width": 1080,
+        "height": 1440
+      },
+      "qa": {
+        "sha256": "baee29866f1e81302dd8053f092f7e7fb32e93319da58e2b61e25390a2017d78",
+        "status": "pending_human_review"
+      }
+    },
+    "wechat_channels_vertical_preview_9_16": {
+      "placement": "视频号竖版正片首帧预览候选",
+      "layout": {
+        "kind": "product_explainer",
+        "presentation": "cutout_group",
+        "presenterMode": "cutout",
+        "headlineLines": [
+          "宇树，",
+          "真的只会跳舞？"
+        ],
+        "eyebrow": "机器人公司深度介绍",
+        "factLabel": "宇树官网公开 G1 / Go2 产品"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "titleSafeArea": {
+          "x": 0.07,
+          "y": 0.1,
+          "width": 0.86,
+          "height": 0.27
+        },
+        "factSafeArea": {
+          "x": 0.06,
+          "y": 0.46,
+          "width": 0.54,
+          "height": 0.45
+        },
+        "subjectSafeArea": {
+          "x": 0.62,
+          "y": 0.46,
+          "width": 0.36,
+          "height": 0.45
+        }
+      },
+      "output": {
+        "file": "assets/cover-wechat-channels-1080x1920.png",
+        "width": 1080,
+        "height": 1920
+      },
+      "qa": {
+        "sha256": "f56506c6a1705921632628a4e0ed67638f8ecd5e16055b9dc703c89d080cb8bd",
+        "status": "pending_human_review"
+      }
+    },
+    "xiaohongshu_feed_preview_3_4": {
+      "placement": "小红书信息流预览候选",
+      "layout": {
+        "kind": "product_explainer",
+        "presentation": "cutout_group",
+        "presenterMode": "background",
+        "backgroundConceptId": "chunchun-portrait-image2-20260816",
+        "headlineLines": [
+          "宇树，",
+          "真的只会跳舞？"
+        ],
+        "eyebrow": "机器人公司深度介绍",
+        "factLabel": "宇树官网公开 G1 / Go2 产品"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "titleSafeArea": {
+          "x": 0.07,
+          "y": 0.105,
+          "width": 0.86,
+          "height": 0.255
+        },
+        "factSafeArea": {
+          "x": 0.06,
+          "y": 0.45,
+          "width": 0.54,
+          "height": 0.52
+        },
+        "subjectSafeArea": {
+          "x": 0.62,
+          "y": 0.45,
+          "width": 0.36,
+          "height": 0.52
+        }
+      },
+      "output": {
+        "file": "assets/cover-xiaohongshu-preview-1080x1440.png",
+        "width": 1080,
+        "height": 1440
+      },
+      "qa": {
+        "sha256": "baee29866f1e81302dd8053f092f7e7fb32e93319da58e2b61e25390a2017d78",
+        "status": "pending_human_review"
+      }
+    }
+  }
+}

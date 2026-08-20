@@ -1,0 +1,286 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "caption-source-proof@1",
+  "generatedBy": "build-captions-from-asr.mjs",
+  "timingMethod": "ASR timing_only: ASR 文本只按字符密度分配句群时间，所有显示文字逐字来自审核旁白。",
+  "authoritativeText": "production-docs/narration.txt",
+  "authoritativeTextSha256": "5586c162a878664a8bbafd2078ea07cb04fce9e6d4391d812427f873633e23a6",
+  "asrTimingFile": "production-docs/alignment/timing-with-cover-prelude-v7.json",
+  "asrTimingSha256": "768f1ef4c6df47445b3faf3a95a2d41b955bcdf37704d3c86d1e2653e4cc698f",
+  "maxChars": 26,
+  "segments": [
+    {
+      "startSec": 1.2,
+      "endSec": 3.009,
+      "text": "AI 工具越来越多。",
+      "sourceTextStart": 0,
+      "sourceTextEnd": 10
+    },
+    {
+      "startSec": 3.009,
+      "endSec": 5.018,
+      "text": "麻烦不是少一个模型。",
+      "sourceTextStart": 12,
+      "sourceTextEnd": 22
+    },
+    {
+      "startSec": 5.018,
+      "endSec": 6.205,
+      "text": "而是模型多到，",
+      "sourceTextStart": 24,
+      "sourceTextEnd": 31
+    },
+    {
+      "startSec": 6.205,
+      "endSec": 8.047,
+      "text": "不知道该从哪里开始用。",
+      "sourceTextStart": 33,
+      "sourceTextEnd": 44
+    },
+    {
+      "startSec": 8.047,
+      "endSec": 10.787,
+      "text": "写代码、做图、做视频。",
+      "sourceTextStart": 46,
+      "sourceTextEnd": 57
+    },
+    {
+      "startSec": 10.787,
+      "endSec": 13.365,
+      "text": "每种任务，都可能换一次入口。",
+      "sourceTextStart": 59,
+      "sourceTextEnd": 73
+    },
+    {
+      "startSec": 13.365,
+      "endSec": 14.872,
+      "text": "SuperToken，",
+      "sourceTextStart": 80,
+      "sourceTextEnd": 91
+    },
+    {
+      "startSec": 14.872,
+      "endSec": 16.675,
+      "text": "把多家模型集中到一个平台。",
+      "sourceTextStart": 93,
+      "sourceTextEnd": 106
+    },
+    {
+      "startSec": 16.675,
+      "endSec": 17.262,
+      "text": "现在，",
+      "sourceTextStart": 108,
+      "sourceTextEnd": 111
+    },
+    {
+      "startSec": 17.262,
+      "endSec": 19.024,
+      "text": "已经服务多家企业，",
+      "sourceTextStart": 113,
+      "sourceTextEnd": 122
+    },
+    {
+      "startSec": 19.024,
+      "endSec": 20.599,
+      "text": "也有上千名用户。",
+      "sourceTextStart": 124,
+      "sourceTextEnd": 132
+    },
+    {
+      "startSec": 20.599,
+      "endSec": 22.847,
+      "text": "开发、创作和团队使用，",
+      "sourceTextStart": 134,
+      "sourceTextEnd": 145
+    },
+    {
+      "startSec": 22.847,
+      "endSec": 24.857,
+      "text": "都从同一个地方开始。",
+      "sourceTextStart": 147,
+      "sourceTextEnd": 157
+    },
+    {
+      "startSec": 24.857,
+      "endSec": 27.022,
+      "text": "不必先记住一长串模型名。",
+      "sourceTextStart": 159,
+      "sourceTextEnd": 171
+    },
+    {
+      "startSec": 27.022,
+      "endSec": 28.84,
+      "text": "先把手上的事做出来。",
+      "sourceTextStart": 173,
+      "sourceTextEnd": 183
+    },
+    {
+      "startSec": 28.84,
+      "endSec": 31.251,
+      "text": "模型多，不是为了堆选择。",
+      "sourceTextStart": 190,
+      "sourceTextEnd": 202
+    },
+    {
+      "startSec": 31.251,
+      "endSec": 32.504,
+      "text": "是让不同任务，",
+      "sourceTextStart": 204,
+      "sourceTextEnd": 211
+    },
+    {
+      "startSec": 32.504,
+      "endSec": 34.843,
+      "text": "可以用更合适的能力来完成。",
+      "sourceTextStart": 213,
+      "sourceTextEnd": 226
+    },
+    {
+      "startSec": 34.843,
+      "endSec": 37.603,
+      "text": "不用每件事，都上最重的工具。",
+      "sourceTextStart": 228,
+      "sourceTextEnd": 242
+    },
+    {
+      "startSec": 37.603,
+      "endSec": 39.349,
+      "text": "选择更贴近任务，",
+      "sourceTextStart": 244,
+      "sourceTextEnd": 252
+    },
+    {
+      "startSec": 39.349,
+      "endSec": 40.855,
+      "text": "成本才更可控。",
+      "sourceTextStart": 254,
+      "sourceTextEnd": 261
+    },
+    {
+      "startSec": 40.855,
+      "endSec": 41.84,
+      "text": "写代码时，",
+      "sourceTextStart": 268,
+      "sourceTextEnd": 273
+    },
+    {
+      "startSec": 41.84,
+      "endSec": 44.391,
+      "text": "把模型接进常用的开发工具。",
+      "sourceTextStart": 275,
+      "sourceTextEnd": 288
+    },
+    {
+      "startSec": 44.391,
+      "endSec": 45.858,
+      "text": "做图和做视频时，",
+      "sourceTextStart": 290,
+      "sourceTextEnd": 298
+    },
+    {
+      "startSec": 45.858,
+      "endSec": 47.875,
+      "text": "再切到对应的创作能力。",
+      "sourceTextStart": 300,
+      "sourceTextEnd": 311
+    },
+    {
+      "startSec": 47.875,
+      "endSec": 48.778,
+      "text": "一套平台，",
+      "sourceTextStart": 313,
+      "sourceTextEnd": 318
+    },
+    {
+      "startSec": 48.778,
+      "endSec": 50.586,
+      "text": "接住不同的工作方式。",
+      "sourceTextStart": 320,
+      "sourceTextEnd": 330
+    },
+    {
+      "startSec": 50.586,
+      "endSec": 53.009,
+      "text": "一个人，可以先把工作跑通。",
+      "sourceTextStart": 337,
+      "sourceTextEnd": 350
+    },
+    {
+      "startSec": 53.009,
+      "endSec": 54.243,
+      "text": "团队使用时，",
+      "sourceTextStart": 352,
+      "sourceTextEnd": 358
+    },
+    {
+      "startSec": 54.243,
+      "endSec": 56.643,
+      "text": "再管理权限、额度和费用。",
+      "sourceTextStart": 360,
+      "sourceTextEnd": 372
+    },
+    {
+      "startSec": 56.643,
+      "endSec": 58.01,
+      "text": "业务量继续增长，",
+      "sourceTextStart": 374,
+      "sourceTextEnd": 382
+    },
+    {
+      "startSec": 58.01,
+      "endSec": 59.765,
+      "text": "也可以进入企业方案。",
+      "sourceTextStart": 384,
+      "sourceTextEnd": 394
+    },
+    {
+      "startSec": 59.765,
+      "endSec": 62.72,
+      "text": "高并发场景、私有化和专属线路，",
+      "sourceTextStart": 396,
+      "sourceTextEnd": 411
+    },
+    {
+      "startSec": 62.72,
+      "endSec": 64.514,
+      "text": "按业务需要继续扩展。",
+      "sourceTextStart": 413,
+      "sourceTextEnd": 423
+    },
+    {
+      "startSec": 64.514,
+      "endSec": 65.96,
+      "text": "模型会继续变多。",
+      "sourceTextStart": 430,
+      "sourceTextEnd": 438
+    },
+    {
+      "startSec": 65.96,
+      "endSec": 67.045,
+      "text": "真正重要的，",
+      "sourceTextStart": 440,
+      "sourceTextEnd": 446
+    },
+    {
+      "startSec": 67.045,
+      "endSec": 69.535,
+      "text": "是你能不能更快把它们用起来。",
+      "sourceTextStart": 448,
+      "sourceTextEnd": 462
+    },
+    {
+      "startSec": 69.535,
+      "endSec": 71.058,
+      "text": "SuperToken，",
+      "sourceTextStart": 464,
+      "sourceTextEnd": 475
+    },
+    {
+      "startSec": 71.058,
+      "endSec": 72.72,
+      "text": "让多模型不再是一堆名字。",
+      "sourceTextStart": 477,
+      "sourceTextEnd": 489
+    }
+  ]
+}

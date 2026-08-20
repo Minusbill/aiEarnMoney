@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T09:07:55+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-04-OpenAI-GPT-Live-连续语音/post.md",
+    "sha256": "01c5b4080f73efc48f56cecf0fbd5e1251cc314d7637c1eb1e24cb4657bf32fa"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "GPT-Live 把语音链路改成持续流动",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "cd2117bcd09c674ebf0e1926a5995348f48154df9193b8daed5d1c055da15ca3",
+    "body_start_sentinel": "语音 AI 最怕工具调用时突然哑火。",
+    "body_end_sentinel": "对语音 Agent，这种改造比“声音更像人”更管用。查资料、跑工具时对话还能接着走。官方公布的是架构思路，实际延迟仍看设备和网络。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

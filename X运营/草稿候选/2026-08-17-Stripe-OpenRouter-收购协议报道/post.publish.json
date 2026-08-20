@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-17T10:34:49+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-17-Stripe-OpenRouter-收购协议报道/post.md",
+    "sha256": "5250dd1d2daf58f74a2bdd42b2612bfd14584429f3c69ad5abaca96e0a16989c"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Stripe 据报敲定收购 OpenRouter 协议",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "2af15a49a09968c13abe2095c1903a712869f02622d105938977ba13294f45a6",
+    "body_start_sentinel": "Bloomberg 援引知情人士称，Stripe 已敲定收购 OpenRouter 的协议，金额超过 70 亿美元。TechCrunch 跟进称，Stripe 发言人没有就此置评。\n\nOpenRouter 是模型路由服务。开发者接入一次 API，可以调用不同公司的模型和推理供应商。\n\n双方还没公布交割时间、付款方式，也没说明产品会如何整合。对现有用户来说，更",
+    "body_end_sentinel": "ripe 已敲定收购 OpenRouter 的协议，金额超过 70 亿美元。TechCrunch 跟进称，Stripe 发言人没有就此置评。\n\nOpenRouter 是模型路由服务。开发者接入一次 API，可以调用不同公司的模型和推理供应商。\n\n双方还没公布交割时间、付款方式，也没说明产品会如何整合。对现有用户来说，更重要的是接口、定价和路由中立性会不会变。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/business/status/2089158539260404052",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-17T02:40:51.612Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

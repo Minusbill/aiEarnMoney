@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.3",
+  "title": "张雪人物片代表段：横向像素成长路线 V2",
+  "status": "candidate_pending_human_review",
+  "timingAuthority": "production-docs/pilot/timeline-pixel-rider-v2.json",
+  "captionMapFile": "production-docs/pilot/captions-pixel-rider-v2.json",
+  "audioFile": "audio/pilot/pixel-rider-v2-xiaohe2.mp3",
+  "audioSha256": "8a9b2f5be9abc2e901d6df1af95cd3afda213adb3061c4b57eaabba164f257e0",
+  "durationSec": 31.08,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "visualContract": {
+    "mainMotion": "一条严格水平的像素路线从 2006 年起向右推进。六个小型人物和无品牌通用车在检查点后依次升级，画面不使用镜头推拉、斜向道路或抖动。",
+    "conceptBoundary": "六组人物、服装和通用车是基于成年张雪外貌参考绘制的概念年龄层和概念车型，不表示张雪在对应年份的真实外貌、体型、车辆或活动。",
+    "factualBoundary": "2006、2009 至 2013、2017、2023、2024.04 和 2026.03 的节点只由 claim-ledger 所列来源建立。820RR 与 WorldSSP 只在路线淡出后的资料窗中由 WorldSBK 官方图片和赛报建立，驾驶者是 Debise。",
+    "captionBoundary": "本片字幕固定在路线下方。资料窗的照片停在上半部，右侧事实说明与底部字幕互不相交；不调用未获转载授权的 Race 2 转播片段。"
+  },
+  "beats": [
+    {
+      "id": "pixel-rider-2006",
+      "startSec": 0,
+      "endSec": 4.165,
+      "caption": "2006 年，十九岁的张雪想进摩托车队。",
+      "visual": "少年修车概念角色把小排量通勤车推上路线，19 岁骑手在 2006 检查点后接力。",
+      "evidence": "C01、C02；19 岁和车队愿望来自 2006 年原始采访。"
+    },
+    {
+      "id": "pixel-rider-2009-2013",
+      "startSec": 4.165,
+      "endSec": 10.932,
+      "caption": "后来，他进过职业车队，在浙江工厂从事摩托车工作，又到重庆造车。",
+      "visual": "青年概念角色骑通用街车穿过车队、工厂和重庆造车节点。",
+      "evidence": "C11；具体个人车型未核实。"
+    },
+    {
+      "id": "pixel-rider-2017",
+      "startSec": 10.932,
+      "endSec": 14.805,
+      "caption": "2017 年，他和合伙人共同创立凯越。",
+      "visual": "创业阶段概念角色骑过 2017 检查点；节点保留共同创业关系。",
+      "evidence": "C12；凯越成绩不归为张雪个人。"
+    },
+    {
+      "id": "pixel-rider-2023",
+      "startSec": 14.805,
+      "endSec": 18.695,
+      "caption": "2023 年，凯越三辆赛车完成达喀尔。",
+      "visual": "通用越野车概念角色经过达喀尔节点；不显示或暗示张雪本人驾驶。",
+      "evidence": "C30；这是凯越与车手的团队结果。"
+    },
+    {
+      "id": "pixel-rider-2024",
+      "startSec": 18.695,
+      "endSec": 22.848,
+      "caption": "2024 年 4 月，他在重庆创立张雪机车。",
+      "visual": "当前阶段的概念街车经过重庆和 ZXMOTO 节点，路线持续向右。",
+      "evidence": "C14、C27；不裁定离开原企业原因。"
+    },
+    {
+      "id": "pixel-rider-2026",
+      "startSec": 22.848,
+      "endSec": 31.08,
+      "caption": "2026 年 3 月，法国车手德比斯驾驶 ZXMOTO 820RR，在葡萄牙站赢下两场比赛。",
+      "visual": "概念运动型通用车到达 2026 终点后，路线降权，WorldSSP 官方资料窗展开。",
+      "evidence": "C17、C18、C28；820RR 是三缸运动车型，Debise 是驾驶者。"
+    }
+  ],
+  "reviewFrames": [
+    0,
+    126,
+    245,
+    328,
+    445,
+    560,
+    685,
+    720,
+    780,
+    932
+  ]
+}

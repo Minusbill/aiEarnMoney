@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T10:47:14+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Nikita-Bier-X产品交棒/post.md",
+    "sha256": "ceea06bc5275982f85317a8a85a50e3ed57880634e69e4b403143b4924bbd4cc"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Nikita Bier 退出 X 产品日常",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "d97059c9e2d84ac8ab1a9b4e7f3fa8bd7068d71034e1b2ba79f04ac5a7e7ea14",
+    "body_start_sentinel": "X 的产品负责人要退到顾问位了。",
+    "body_end_sentinel": "X 的产品日常，接下来会由设计、核心产品工程和移动工程三条线一起往前推。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T02:53:45.771Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

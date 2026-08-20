@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T11:04:59+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-申菱环境-10亿可转债液冷扩产/post.md",
+    "sha256": "634352bf1a557071fb0220aa67dfae91260d623376c9ad95341370ac613a6fa4"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "申菱环境拟募 10 亿元扩液冷产能",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "4281a0b379ab26572edb253be0274cb3440f5ea2d00676d83fb0a88b27158e8b",
+    "body_start_sentinel": "液冷设备厂商要募 10 亿元，8 亿元打给新基地。",
+    "body_end_sentinel": "数据：申菱环境 8 月 4 日可转债募集说明书（申报稿） https://static.cninfo.com.cn/finalpage/2026 08 04/1225456467.PDF",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "申菱环境液冷扩产信息图",
+        "source": "images/shenling-liquid-cooling-convertible-bond.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-申菱环境-10亿可转债液冷扩产/images/shenling-liquid-cooling-convertible-bond.png",
+        "exists": true,
+        "sha256": "004590fa1f439fb8389fb21ade07a4f212cbacc7e2b05bbe9bda8e03b72d53cc"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "body_end_present",
+        "detail": "body does not end with body_end_sentinel"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:55.701Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

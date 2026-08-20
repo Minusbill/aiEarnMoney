@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "title": "OpenRouter：模型调用的入口为什么值钱",
+  "language": "zh-CN",
+  "targetDurationSec": 60,
+  "aspectRatio": "16:9",
+  "audio": {
+    "provider": "volcengine_seed",
+    "voice": "zhixingnv2",
+    "speedRatio": -8,
+    "selectionReason": "现有受控火山 Seed-TTS 允许池中的成年知性女声，适合技术讲解；不修改 AI 美女模块的女声安全策略。"
+  },
+  "blocks": [
+    {
+      "id": "01",
+      "slide": 1,
+      "durationSec": 10,
+      "text": "模型越多，调用反而更复杂。OpenRouter 想把选择和路由收进一个入口。",
+      "sourceStatus": "解释"
+    },
+    {
+      "id": "02",
+      "slide": 2,
+      "durationSec": 10,
+      "text": "创始人 Alex Atallah 做过 OpenSea。二零二三年，他把聚合思路带到模型调用。",
+      "sourceStatus": "已确认事实"
+    },
+    {
+      "id": "03",
+      "slide": 3,
+      "durationSec": 10,
+      "text": "官网列出四百多个模型和七十多家供应商。它统一接口、计费和故障切换。",
+      "sourceStatus": "公司产品说明"
+    },
+    {
+      "id": "04",
+      "slide": 5,
+      "durationSec": 10,
+      "text": "五月，OpenRouter 宣布完成一点一三亿美元 B 轮融资。统一入口开始被当成基础设施。",
+      "sourceStatus": "公司公告加编辑解释"
+    },
+    {
+      "id": "05",
+      "slide": 6,
+      "durationSec": 10,
+      "text": "《华尔街日报》称，Stripe 正洽谈收购，价格约一百亿美元。双方尚未宣布成交。",
+      "sourceStatus": "媒体报道，未确认交易"
+    },
+    {
+      "id": "06",
+      "slide": 8,
+      "durationSec": 10,
+      "text": "关键不在收购传闻。入口仍要面对厂商直连和客户自建。能否长期可靠，才是答案。",
+      "sourceStatus": "编辑结论"
+    }
+  ]
+}

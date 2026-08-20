@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "Bill-纯纯的爸爸",
+  "mode": "publish",
+  "state": "published",
+  "title": "SpaceX首季报：营收翻倍，钱花哪了？",
+  "body_file": "post.md",
+  "images": [
+    {
+      "path": "images/01-official-summary.jpg",
+      "origin": "official",
+      "label": "SpaceX Q2 2026 official results summary"
+    },
+    {
+      "path": "images/02-official-segments.jpg",
+      "origin": "official",
+      "label": "SpaceX Q2 2026 official segment overview"
+    },
+    {
+      "path": "images/03-official-connectivity.jpg",
+      "origin": "official",
+      "label": "SpaceX Q2 2026 official Connectivity material"
+    },
+    {
+      "path": "images/04-official-ai.jpg",
+      "origin": "official",
+      "label": "SpaceX Q2 2026 official AI material"
+    },
+    {
+      "path": "images/05-official-starmind.jpg",
+      "origin": "official",
+      "label": "SpaceX official Starmind material"
+    }
+  ],
+  "sources": [
+    "https://s21.q4cdn.com/184289198/files/doc_financials/2026/q2/SpaceX-Reports-Second-Quarter-2026-Results.pdf",
+    "https://ir.spacex.com/events/event-details/2026/SpaceX-Q2-2026-Earnings/default.aspx"
+  ],
+  "claim_boundary": "Current-quarter company disclosures only; no investment recommendation, valuation, stock-price, or forward-target claim.",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_path_in_body": false,
+  "base64_in_body": false,
+  "editor_check": {
+    "checked_at": "2026-08-06T11:16:22+08:00",
+    "result": "blocked",
+    "reason": "Xiaohongshu creator portal presented SMS login; no authenticated creator session was available."
+  },
+  "published_at_observed": "2026-08-05T10:32:00+08:00",
+  "public_url": null,
+  "publication_note": "2026-08-06 11:27（北京时间）在小红书创作服务平台的“已发布”列表中核对。平台未暴露公开笔记 URL，因此保留为空。",
+  "metrics_observed_at": "2026-08-06T11:27:00+08:00",
+  "metrics_observed": {
+    "views": 46,
+    "likes": 0,
+    "saves": 0,
+    "comments": 1,
+    "shares": 0
+  }
+}

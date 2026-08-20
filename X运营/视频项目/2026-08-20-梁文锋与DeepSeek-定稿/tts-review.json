@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "verdict": "pending",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "audioFile": "audio/narration.mp3",
+  "audioSha256": "9f79ec22b8ca7fc9414c076b2d2578d5361a74709d255edd4679a816aca3b755",
+  "selection": {
+    "auditionReviewFile": "audio/auditions/2026-08-19-final-2way/listener-package/listener-review.json",
+    "auditionReviewSha256": "446a96fad008f66ad7437b20f404de19a3521dcb0e11fc376b5bd05b44a5a2f6",
+    "selectedLabel": "A",
+    "selectedVoice": {
+      "id": "xiaohe2",
+      "label": "小何 2.0",
+      "adultConfirmed": false
+    },
+    "sameTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223"
+  },
+  "performance": {
+    "delivery": "自然、有力量的成年女性中文讲解。开场从结果切入，干脆利落；人物经历平稳清晰；2023 年的决定处放慢；V2、V3、R1 逐步抬起；讲到 DeepSeek 时刻是全片最高点，语速稍快、力度最强；结尾回到中国 AI，坚定收束。不喊口号，不播音腔。",
+    "emphasisPhrases": [
+      "DeepSeek 时刻",
+      "做研究，做探索",
+      "首先是敢",
+      "R1",
+      "AI 的 Sputnik moment",
+      "不可能永远处在跟随的位置",
+      "中国 AI 的崛起"
+    ],
+    "pausePolicy": "每个时间节点后稍作停顿；DeepSeek 时刻前后留白半拍；句号后自然停顿；结尾最后一句放缓。"
+  },
+  "samples": {
+    "opening": {
+      "status": "pending",
+      "timecode": "00:00",
+      "note": ""
+    },
+    "middle": {
+      "status": "pending",
+      "timecode": "01:30",
+      "note": ""
+    },
+    "ending": {
+      "status": "pending",
+      "timecode": "02:34",
+      "note": ""
+    }
+  }
+}

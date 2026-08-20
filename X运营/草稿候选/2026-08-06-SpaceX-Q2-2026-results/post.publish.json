@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T12:36:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-SpaceX-Q2-2026-results/post.md",
+    "sha256": "6b5465a5a61fd82069c7794788c8bcb8c3f58cc6e79daf472a57e0cc9687e1db"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "SpaceX 2026 年第二季度业绩与 Cursor 收购协议",
+    "summary": "引用 SpaceX 官方 Q2 披露，保留营收、合同销售额和收购协议的口径边界。",
+    "body_heading": "X正文",
+    "body_sha256": "6bbbdb2f6fca200c6936817b9e89f53ae1dbf6ecaf6a1274767a948ce683907f",
+    "body_start_sentinel": "SpaceX 的 Q2 披露，把航天、云服务和 AI 放进了一张成绩单。",
+    "body_end_sentinel": "官方财报：https://ir.spacex.com/files/doc_financials/2026/q2/SpaceX-Reports-Second-Quarter-2026-Results.pdf",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/SpaceX/status/2084737174709403899",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2085223529558286805 2026-08-06-SpaceX-Q2-2026-results SIMILAR 1 https://x.com/memegoai/status/2085223529558286805 2026-08-06-SpaceX-Q2-2026-results SIMILAR 0.0162 https://x.com/memegoai/status/2085206405682958633 2026-08-06-NASA-"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T04:39:09.485Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

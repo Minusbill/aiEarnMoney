@@ -1,0 +1,16 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "Sakana AI 刚把 Namazu API 放出来了。🐟\n\n它不是简单换个日文界面：官方产品页称，Namazu 基于 Kimi K2.6，用内部数据针对日语和日本业务场景调优，并把 Web 搜索、代码执行接进同一套 OpenAI SDK 兼容接口。官方列出的价格是输入 $0.95/百万 tokens、输出 $4/百万 tokens，搜索和代码执行另计。\n\n对中文开发者来说，值得看的不是“又一个模型”，而是区域语言模型开始从翻译和对话，走向工具调用与工作流入口。边界也要留着：目前公开材料主要是 Sakana 的产品说明和自测，不能直接当成通用能力榜单。\n\n官方原帖：https://x.com/SakanaAILabs/status/2084078649062641773\n产品页：https://sakana.ai/namazu/\n\n来源：Sakana AI 官方公告与产品页；模型基础、工具能力和价格按官方口径，独立评测与实际使用体验仍待补充。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "published",
+  "public_url": "https://x.com/memegoai/status/2084091154434490541",
+  "quoted_status_url": "https://x.com/SakanaAILabs/status/2084078649062641773",
+  "verified_at": "2026-08-03T09:37:00+08:00"
+}

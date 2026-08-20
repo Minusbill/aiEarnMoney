@@ -1,0 +1,51 @@
+{
+  "source": {
+    "markdown": "post.md",
+    "sha256": "7624cc75a3eab19f172319d480c14cb012cd8679850a650bd426a56c048d432e"
+  },
+  "content": {
+    "body_heading": "X正文",
+    "body_sha256": "a52c77b36355fec5706254b32f57b2a413c4b4d37f20cf00ba44dee96ea56661",
+    "body_start_sentinel": "这不是 A 而是 B。",
+    "body_end_sentinel": "这不是 A 而是 B。",
+    "sections": [
+      "文风失败夹具",
+      "X正文"
+    ],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "style_check",
+        "detail": "✗ X运营/运营系统/fixtures/gate/style-violation/post.md (正文 8 字) 套句 1 处（上限 0） 例：不是 A 而是 → 运营方法论-v1.md:38 已禁用 1 篇，1 篇需改写。 Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/运营系统/文风检查.mjs /Users/bill/Documents/AI赚钱/X运营/运营系统/fixtures/gate/style-violation/post.md"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T02:43:37.761Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

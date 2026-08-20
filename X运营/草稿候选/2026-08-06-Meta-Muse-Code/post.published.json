@@ -1,0 +1,33 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-05T22:15:37.000Z",
+  "public_url": "https://x.com/memegoai/status/2085127613614534929",
+  "body_text_match": true,
+  "image_count": 0,
+  "source_urls": [
+    "https://x.com/AIatMeta/status/2085084709277565213",
+    "https://x.com/AIatMeta/status/2085084720266641755"
+  ],
+  "publish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "body_matches_post_md": true,
+    "visible_self_uploaded_media_count": 0,
+    "apidance_endpoint": "UserTweets",
+    "apidance_raw_count": 21,
+    "apidance_captured_at": "2026-08-05T22:19:14.300Z",
+    "apidance_metrics": {
+      "views": 32,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "bookmarks": null,
+      "follows": null
+    },
+    "note": "发布约 4 分钟后的初始观测；未到 1 小时，不计入 h1 指标。书签和关注数据未由该接口提供。"
+  }
+}

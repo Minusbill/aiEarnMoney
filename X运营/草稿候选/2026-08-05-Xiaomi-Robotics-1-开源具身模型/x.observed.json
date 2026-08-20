@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "draft",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "小米开源了一个机器人模型，训练数据超过 10 万小时；最后展示的不是刷榜，而是收拾沙发、整理厨房用品、给手机装盒子。\n\nXiaomi-Robotics-1（XR-1）先用 100,000+ 小时的真实操作轨迹做预训练，再用真实机器人数据对齐语言指令。代码、推理和评测仓库已经放出，模型检查点也有入口。\n\n这个路线很像把大模型的“先学广，再对齐”搬进机器人：先看足够多的动作，再学会把“整理鞋柜”变成一串具体动作。官方 benchmark 和演示仍是团队口径，公开代码也不等于家用机器人开箱即用。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "draft_saved"
+}

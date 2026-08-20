@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-07T11:44:47+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-Google-WeatherNext开放权重/post.md",
+    "sha256": "95b9b8f16867daab270802b0afa81f7a0c989cd9a05f04fac73bf9036a043324"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "0ff3ee5e88cfd4593c904e7357b5aa6ed8f5da31ada573491db197309e67e4c4",
+    "body_start_sentinel": "Google DeepMind 把 WeatherNext 的代码和模型权重公开了。",
+    "body_end_sentinel": "径，后续仍要看独立复现。\n\n来源：DeepMind 官方博客 https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/\n代码与权重：https://github.com/google-deepmind/weathernext",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/GoogleDeepMind/status/2085395452657049735",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-07T03:52:38.985Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

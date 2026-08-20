@@ -1,0 +1,8 @@
+{
+  "ok": false,
+  "failures": 2,
+  "items": [
+    { "path": "fixture/a.md" },
+    { "path": "fixture/b.md" }
+  ]
+}

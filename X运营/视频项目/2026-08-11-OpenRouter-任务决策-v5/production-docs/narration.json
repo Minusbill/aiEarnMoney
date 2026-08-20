@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/narration.txt",
+  "audioFile": "audio/narration.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "speedRatio": -3,
+  "audioSampleRate": 48000,
+  "performance": {
+    "contextTexts": [
+      "自然、有判断力的成年女性科技创作者，在和朋友面对面讲一件值得弄懂的产品逻辑。开头问题带一点好奇，短句干脆。讲“适配接口、核算账单、备用路线”时逐项推进，保持清楚而不是拖字。讲官方数字时冷静、不过度兴奋。讲“值得用”和“仍然不够”时像给朋友做取舍，不像推销。融资和媒体报道段降低情绪并明确边界。最后两项核对留自然气口后收束。不要播音腔、逐句重启、刻意煽情或赶拍。"
+    ],
+    "sectionId": "openrouter-v5-full-film-female-natural-v1"
+  },
+  "continuity": {
+    "selectedVoiceEvidence": "2026-08-11-OpenRouter-统一入口-v6/audio/performance-auditions/index.json",
+    "userSelectionBoundary": "用户确认过 E/F 女声候选可用；本片沿用 F 对应的邻家女孩 2.0。C 候选曾被反馈为男声，不得复用。",
+    "reason": "全片使用一次火山单轨，避免分段拼接改变音色；技术生成不替代开头、中段、结尾人工试听。"
+  },
+  "reviewStatus": "pending_human_listening",
+  "measured": {
+    "durationSec": 101.112,
+    "sha256": "9c645ad81ee461eb28784bfbe563e8aac3ee21f6e685aa0f8c7aeeb57a89091d",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-12T04:11:32.430Z",
+  "ttsChars": 531
+}

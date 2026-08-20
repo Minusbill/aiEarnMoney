@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "美国 AI 数据中心，可能先少掉一条“中国光模块”供应线。⚙️\n\nReuters 报道，特朗普政府正起草限制中国数据中心设备的规则；StratNews 转述的具体目标包括光模块。报道同时提到，美国 Coherent、Lumentum 现有产能还接不住全部替代需求。\n\nReuters：https://www.reuters.com/world/us/exclusive-trump-administration-drafting-ban-chinese-data-center-devices-sources-say-2026-08-04/\n细节：https://stratnewsglobal.com/world-news/trump-eyes-ban-on-chinese-data-centre-components/\n\n这是拟议规则，型号、豁免和落地时间都还没公开。AI 供应链的瓶颈，不一定总在 GPU。",
+  "image_count": 1,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

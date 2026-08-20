@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.3",
+  "title": "张雪人物片 V9｜完整年龄节点骑行时间线",
+  "compositionId": "ZhangXueStoryPilotV9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationFrames": 6275,
+  "durationSec": 209.167,
+  "timingAuthority": "本文件的帧号与实测 V9 临时旁白；原声资料插入时旁白暂停，关闭段从同一音轨的 4345 帧继续。",
+  "storyContract": "production-docs/pilot/story-spine-v9-plan.md",
+  "audio": {
+    "narrationFile": "audio/pilot/v9-story-spine-xiaohe2.mp3",
+    "narrationManifest": "production-docs/pilot/narration-v9-story-spine.json",
+    "narrationDurationSec": 169.656,
+    "narrationSha256": "582d19005de1c89759aab923acb5f5fb1e759dbedd02e183ccd7813ee96a87fd",
+    "segments": [
+      {"sourceStartFrame": 0, "sourceEndFrame": 4345, "deliveryStartFrame": 219, "deliveryEndFrame": 4564},
+      {"sourceStartFrame": 4345, "sourceEndFrame": 5090, "deliveryStartFrame": 5218, "deliveryEndFrame": 5963}
+    ],
+    "boundary": "内部候选；不覆盖正式 audio/narration.mp3，不替代同稿盲听和三段人工试听。"
+  },
+  "captionContract": {
+    "authoritativeText": "production-docs/narration.txt",
+    "captionsFile": "production-docs/pilot/captions-story-documentary-v9.json",
+    "display": "白色字芯、深色描边、底部安全区；2006 开场原声、WorldSBK 原声、庆祝与节目片尾不显示本片字幕。",
+    "asr": {
+      "role": "timing_only",
+      "file": "production-docs/alignment/v9-story-spine-whisper-small-20260818.json"
+    }
+  },
+  "beats": [
+    {"id": "v9-cover", "startFrame": 0, "endFrame": 72, "startSec": 0, "endSec": 2.4, "stateChange": "用户确认的标题概念封面稳定建立。"},
+    {"id": "v9-2006-original", "startFrame": 72, "endFrame": 195, "startSec": 2.4, "endSec": 6.5, "stateChange": "2006 年采访原声建立十九岁张雪和车队愿望。"},
+    {"id": "v9-opaque-bridge-in", "startFrame": 195, "endFrame": 219, "startSec": 6.5, "endSec": 7.3, "stateChange": "不透明纸白/墨绿桥接后回到同一条像素路线。"},
+    {"id": "v9-hook-route", "startFrame": 219, "endFrame": 1177, "startSec": 7.3, "endSec": 39.233, "stateChange": "完整九节点路线建立；2006 只作为十九岁目标锚点，2026 820RR 资料从终点节点展开后收回，不让人物提前进入时间线。"},
+    {"id": "v9-early-years", "startFrame": 1177, "endFrame": 1816, "startSec": 39.233, "endSec": 60.533, "stateChange": "路线从 14 岁独立生活开始；16 岁节点亮起时推车形象出现，17 岁推到车行节点，2006 年在同一位置完成像素式上车。"},
+    {"id": "v9-skill-route", "startFrame": 1816, "endFrame": 2521, "startSec": 60.533, "endSec": 84.033, "stateChange": "职业车队段把骑手从 2006 推到 2009–2013 节点；“2009 年到 2012 年”起句时已落在该节点，浙江工厂、2013 重庆造车和造车理解再分段向 2017 推进；72.108 秒抵达 2017 节点并稳定停留。"},
+    {"id": "v9-kove", "startFrame": 2521, "endFrame": 3075, "startSec": 84.033, "endSec": 102.5, "stateChange": "2017 双主体汇入凯越；骑手到 2023 停车，凯越团队资料展开，收回后三车完赛结果落稳。"},
+    {"id": "v9-zxmoto-branch", "startFrame": 3075, "endFrame": 3587, "startSec": 102.5, "endSec": 119.567, "stateChange": "凯越铜色线停住，ZXMOTO 墨绿线从重庆分叉；2026.01 A 轮融资以公司次级里程碑落位；2026 工厂回访资料从 2024 节点展开并收回，明确不冒充成立现场。"},
+    {"id": "v9-race-setup", "startFrame": 3587, "endFrame": 4564, "startSec": 119.567, "endSec": 152.133, "stateChange": "骑手抵达 2026；Debise、820RR、Evan Bros、Race 1 和 Race 2 各就其位。"},
+    {"id": "v9-race-original", "startFrame": 4564, "endFrame": 4978, "startSec": 152.133, "endSec": 165.933, "stateChange": "不透明深绿桥接后，WorldSBK 冲线与 pit lane 原声接管全画面。"},
+    {"id": "v9-celebration", "startFrame": 4978, "endFrame": 5182, "startSec": 165.933, "endSec": 172.733, "stateChange": "官方发布的双胜庆祝竖版资料在中心稳定播放，不叠本片字幕。"},
+    {"id": "v9-route-return", "startFrame": 5182, "endFrame": 5218, "startSec": 172.733, "endSec": 173.933, "stateChange": "完整不透明桥接清除赛事画面，已完成路线和停在 2026 终点的骑手重新建立。"},
+    {"id": "v9-recap", "startFrame": 5218, "endFrame": 5963, "startSec": 173.933, "endSec": 198.767, "stateChange": "骑手始终停在 2026 终点；人物路径与公司、赛事里程碑按日期依次亮起，不再重跑或反向回看时间线。"},
+    {"id": "v9-closing-original", "startFrame": 5963, "endFrame": 6275, "startSec": 198.767, "endSec": 209.167, "stateChange": "2006 节点先亮白脉冲，片尾标题稳定停留约 1.6 秒；随后骑手从 2026 终点向右驶离画布，路线仍保持正向且不新增年份。骑手离场后，原始音画从 2006 节点慢起慢落地展开，成为主阅读状态前路线退出。有梦想就去追只作为节目字幕，不归因为张雪语录。原声结束后，同一派生文件的安全末帧继续停留。"}
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T12:25:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Grok-VoiceMode-Connectors/post.md",
+    "sha256": "5b6686c9fdadfc81092868f9d1d78845d79f149c4ab0aa3170167516a951547e"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Grok Voice Mode 调用 Connectors",
+    "summary": "Grok 官方宣布语音模式可调用邮件、日历和已有 Connectors，但支持范围与权限未公开。",
+    "body_heading": "X正文",
+    "body_sha256": "15f3ac0a661d3cf69c9548fe2a94b45cb8808c445805ecef86301b03d94eb998",
+    "body_start_sentinel": "Grok 的语音模式，现在可以直接调用 Connectors 了。",
+    "body_end_sentinel": "但官方帖没有列支持的连接器、地区、账号权限或推出范围；我也没实测，先把它看成已宣布的产品更新。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/grok/status/2085083115488260175",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T04:29:52.049Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

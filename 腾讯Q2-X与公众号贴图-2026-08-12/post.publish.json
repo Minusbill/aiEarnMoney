@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T19:41:55+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/腾讯Q2-X与公众号贴图-2026-08-12/post.md",
+    "sha256": "ea60cb2ddee39b657725f7aa77cf73e67a3ab199625bd143aaf73ebb8c639a27"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "腾讯Q2：AI先占用现金流",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "090dd07f7f316f6f438d261d7fd681d9e3154620e8c97a46889f2a3ea227e05b",
+    "body_start_sentinel": "腾讯 Q2，先重在现金流。",
+    "body_end_sentinel": "数据来源：Reuters、NBDPress。",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "腾讯 Q2 现金流与 AI 投入口径",
+        "source": "images/01-cashflow-chart.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/腾讯Q2-X与公众号贴图-2026-08-12/images/01-cashflow-chart.png",
+        "exists": true,
+        "sha256": "193153766896e9dbcf2960381c8a07468fdbb6cc9788b71817517c3350897dba"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

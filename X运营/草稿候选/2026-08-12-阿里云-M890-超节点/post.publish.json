@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T14:23:37+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-阿里云-M890-超节点/post.md",
+    "sha256": "9415da49e0d5a50db1bbde7f430a985810c3f5e4e628a061c90a023a4bb74f41"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "阿里云 M890 超节点",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "fddfc0609b5215f252562634b6059dc2bde277148faa56d70b98463c34dff6e7",
+    "body_start_sentinel": "AI 算力竞争开始比交付速度了。",
+    "body_end_sentinel": "来源：https://technode.com/2026/08/12/alibaba-cloud-makes-its-m890-ai-supernode-available-in-china/ https://technode.com/2026/08/12/the-ai-race-is-moving-into-data-centers-as-alibaba-cloud-cuts-delivery-time-to-100-days/",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-12T06:36:36.059Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

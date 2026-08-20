@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T11:41:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-拼多多-最快明日达/post.md",
+    "sha256": "afa2b878315ae2bf0dea83c0252cf20c31aad1763e40f28886b874c2c90945e0"
+  },
+  "content": {
+    "kind": "quote-post",
+    "title": "拼多多把\"最快明日达\"放进首页",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "43cf478666d6f0a96a74eb5b868b3360a493fb3853c2db58a64aeea8cda69e84",
+    "body_start_sentinel": "拼多多把“最快明日达”放进首页了，位置就在“百亿补贴”旁边。",
+    "body_end_sentinel": "具体能不能用，还得看所在城市和商品页；这不是全平台统一次日达的官方公告。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/yicaichina/status/2087012918474736028",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2087023824089084146 2026-08-11-拼多多-最快明日达 SIMILAR 1 https://x.com/memegoai/status/2087023824089084146 2026-08-11-拼多多-最快明日达 SIMILAR 0.0146 https://x.com/memegoai/status/2087339660100223077 2026-08-12-Mitsubishi-Electric-卫星产能 SIMILA"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-12T06:24:05.027Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

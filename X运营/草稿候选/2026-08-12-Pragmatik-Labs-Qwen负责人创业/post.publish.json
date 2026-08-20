@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T17:52:58+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Pragmatik-Labs-Qwen负责人创业/post.md",
+    "sha256": "3494000603a650fe2ae5d3b9712d2bb87a2f0a3ac5edbd6f4b72a9b66b57718b"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "aa5b110a316b9f66e570aef7166cf7f21a20ae5bab0d75c6398d134cd55168fe",
+    "body_start_sentinel": "前 Qwen 技术负责人林俊阳创办了新公司 Pragmatik Labs。",
+    "body_end_sentinel": "https://x.com/yicaichina/status/2087445906178109727",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-12T09:57:12.724Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

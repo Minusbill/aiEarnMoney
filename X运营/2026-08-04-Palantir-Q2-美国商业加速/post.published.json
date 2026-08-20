@@ -1,0 +1,20 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T09:42:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084454847869583648",
+  "official_source_url": "https://www.palantir.com/q2-2026-letter/en/",
+  "attached_media_count": 1,
+  "media_provenance": "纯纯AI｜原创制图；仅整理 Palantir 2026-08-03 股东信披露数字。",
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "SuperToken @memegoai",
+    "visible_body_start": "Palantir Q2 的数出来了：美国商业收入 7.64 亿美元，同比 +149%，环比还涨了 28%。",
+    "visible_body_end": "上述均为公司披露口径。",
+    "visible_link_card_domain": "palantir.com",
+    "visible_self_uploaded_media_count": 1
+  }
+}

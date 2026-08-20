@@ -1,0 +1,10 @@
+{
+  "sourceCharacters": 907,
+  "transcriptCharacters": 910,
+  "exactCharacterMatches": 874,
+  "exactMatchRate": 0.9636,
+  "editDistance": 69,
+  "audioSha256": "9f79ec22b8ca7fc9414c076b2d2578d5361a74709d255edd4679a816aca3b755",
+  "audioDurationSec": 187.008,
+  "note": "This is candidate timing. ASR token/segment output is used only to locate approved narration text and still requires human subtitle review."
+}

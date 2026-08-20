@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2087185522783596850",
+  "body_text": "英伟达开始把 AI 算力拉进华尔街的融资模型了。\n\n8 月 10 日，它与 Apollo、贝莱德、黑石、Brookfield、高盛和 KKR 签署战略合作备忘录，计划建立独立的 AI 算力基础设施融资平台，目标是在未来动员超过 5,000 亿美元第三方资本。\n\n服务对象是 AI 实验室、企业和 AI 云厂商的算力与基础设施建设。\n\n这个数字不是六家机构已经承诺拿出的资金，也不等于直接替客户买 GPU。最终协议仍待签署。\n\n下一阶段比的不只是芯片能跑多快，也是谁能把数据中心这笔账融出来。",
+  "verifiedAt": "2026-08-11T14:33:58.635Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

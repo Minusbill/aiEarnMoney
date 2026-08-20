@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T12:49:53+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-宇树科创板申购快讯/post.md",
+    "sha256": "96d15465a5529c0342792d7a3dce8ec29d24791b7ee112cd01426ab69d06a3bf"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "宇树科技进入科创板发行定价：纯纯AI X帖",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "8f2bf366713140b7494e23224d55cc63d2717c06ff7b413cdb76f54d79a58721",
+    "body_start_sentinel": "宇树科技这周走到 A 股定价环节。",
+    "body_end_sentinel": "动作视频以后还会刷屏。更适合长期追踪的，是交付量、复购和毛利率。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

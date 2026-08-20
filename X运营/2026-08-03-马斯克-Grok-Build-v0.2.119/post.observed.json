@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "马斯克转了 Grok Build v0.2.119 🛠️\n\n\nBash 权限现在能按 glob 规则放行；Auto 模式会多放过一些只读 Git 命令；长回答能一键回开头，`/btw` 还能复用主会话缓存。\n\n\nAgent 好不好用，很多时候就卡在这些小地方。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

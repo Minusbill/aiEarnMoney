@@ -1,0 +1,6 @@
+{
+  "passes": false,
+  "sourceCount": 3,
+  "routeCount": 3,
+  "errors": ["self_operations coverage is missing"]
+}

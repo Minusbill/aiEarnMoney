@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.3",
+  "id": "zhangxue-story-documentary-v7",
+  "scope": "internal_candidate_only",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 124.633,
+  "timingAuthority": "五段 V7 临时 TTS 的实测时长与原声资料派生文件实测时长；章节之间以不透明直接切换保持连续，不替代正式母版时轴。",
+  "captionContract": {
+    "authoritativeText": "production-docs/pilot/narration-v7-voice-*.txt",
+    "policy": "只有临时旁白段显示本片白色字幕。2006、达喀尔、WorldSBK 和节目片尾原声资料均不叠本片字幕；凯越临时旁白固定在顶部，避开源片底部文字。"
+  },
+  "beats": [
+    {"id": "v7-cover", "startSec": 0, "endSec": 1.6, "mode": "editorial_cover", "asset": "assets/cover-video-1920x1080.png"},
+    {"id": "v7-2006-wish", "startSec": 1.6, "endSec": 5.7, "mode": "source_audio_only", "text": "2006 张雪本人关于进入摩托车队的同期原话"},
+    {"id": "v7-2006-practice", "startSec": 5.7, "endSec": 8.6, "mode": "source_audio_only", "text": "2006 张雪雨中练车的同期资料"},
+    {"id": "v7-origin", "startSec": 8.6, "endSec": 26.767, "mode": "temporary_tts", "audio": "audio/pilot/v7-voice-a.mp3"},
+    {"id": "v7-craft", "startSec": 26.767, "endSec": 44.1, "mode": "temporary_tts", "audio": "audio/pilot/v7-voice-b.mp3"},
+    {"id": "v7-kove", "startSec": 44.1, "endSec": 56.367, "mode": "temporary_tts", "audio": "audio/pilot/v7-voice-c.mp3"},
+    {"id": "v7-zxmoto", "startSec": 56.367, "endSec": 73.3, "mode": "temporary_tts", "audio": "audio/pilot/v7-voice-d.mp3"},
+    {"id": "v7-worldssp-setup", "startSec": 73.3, "endSec": 95.533, "mode": "temporary_tts", "audio": "audio/pilot/v7-voice-e.mp3"},
+    {"id": "v7-worldssp-race2", "startSec": 95.533, "endSec": 108.733, "mode": "source_audio_only", "text": "WorldSBK Race 2 冲线与 pit lane 原声"},
+    {"id": "v7-worldssp-celebration", "startSec": 108.733, "endSec": 118.933, "mode": "source_audio_only", "text": "WorldSBK 官方 ZXMOTO double 庆祝原声"},
+    {"id": "v7-2006-closing", "startSec": 118.933, "endSec": 124.633, "mode": "source_audio_only", "text": "2006 年张雪的同期原话：有梦想就去追"}
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot/timeline-cartoon-rider-v1.json",
+  "methodBoundary": "本代表段只验证二维人物传记路线、资料边界、字幕避让和稳定资料窗，不构成完整片视觉、转载权利或正式声线通过。",
+  "shots": [
+    {
+      "id": "cartoon-rider-route",
+      "timelineBeatIds": ["cartoon-rider-kove", "cartoon-rider-dakar", "cartoon-rider-chongqing"],
+      "renderer": "remotion-2d",
+      "narrativeAction": "一条道路把修车、共同创业、达喀尔和重庆重新造车连成可见的向前动作。",
+      "mainMotion": "少年、青年、当前阶段三张无名概念切图依次接力，沿同一程序路径前进；旗标每次只落定一个事实节点。",
+      "sourceAssets": [
+        {
+          "file": "assets/concept-zhangxue-stage-teen-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "3a9d3b73bd9a8bbb012ed8b66785980455b056a6fb41be87f22151b77bc06235"
+        },
+        {
+          "file": "assets/concept-zhangxue-stage-young-adult-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "2f5fe215aa7ee5db2e664cd5fc2d24c86bdce6463cb93ad7be07e36659704fd0"
+        },
+        {
+          "file": "assets/concept-zhangxue-stage-current-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "173ca19338001e2c18d886dc81a7c1c0d88a263928472226e970e22481cf8db8"
+        }
+      ],
+      "startState": "少年概念骑手已经在道路起点，2017 旗标尚未读出。",
+      "endState": "当前阶段概念骑手抵达 2026 终点节点，路线和五个旗标完整可读。",
+      "transitionOut": { "mechanism": "single_state_expand", "reason": "路线和旗标淡出后才让赛事资料窗成为唯一主要可读状态。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [48, 175, 318, 412] }
+    },
+    {
+      "id": "cartoon-rider-race-window",
+      "timelineBeatIds": ["cartoon-rider-worldssp"],
+      "renderer": "remotion-video-window",
+      "narrativeAction": "从 WorldSSP 节点打开必要的 Race 2 资料窗，并给出车手、车队、品牌和张雪的身份边界。",
+      "mainMotion": "资料窗从终点节点扩展到左侧，抵达完整可读尺寸后稳定播放；本片字幕固定在右侧安全区。",
+      "sourceAssets": [
+        {
+          "file": "assets/safe/worldssp-race2-8.0-15.4-left-anchor-safe-hold.mp4",
+          "evidenceRole": "factual_subject",
+          "subject": "WorldSSP 葡萄牙站 Race 2 中 Debise 驾驶的 ZXMOTO 820RR 与同场竞赛车辆",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9dff87cbab9e517bd3106accd230d161763324e3d7039554a2a266800bd2013d",
+          "rightsBoundary": "只限内部必要短引；未取得转播整段转载或转授权。"
+        }
+      ],
+      "startState": "资料窗缩在终点节点，路线仍可辨认但不再承载可读文字。",
+      "endState": "左侧 Race 2 原始排名和底部字幕完整可读；右侧显示本片字幕和身份边界。",
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段在事实窗口稳定阅读后结束。" },
+      "hold": { "minSec": 1, "reviewFrames": [470, 548] }
+    }
+  ]
+}

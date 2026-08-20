@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0",
+  "title": "宇树科技产品介绍 - 代表段",
+  "audioFile": "audio/pilot-narration.mp3",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "renderer": "remotion:UnitreeMotionPilot",
+  "transition": { "type": "object_handoff_and_causal_cut", "durationSec": 0 },
+  "beats": [
+    {
+      "id": "pilot-01-cover-question",
+      "startSec": 0,
+      "endSec": 3.884,
+      "caption": "宇树科技，到底是一家什么公司？",
+      "captionTheme": "light",
+      "captionBottom": 68,
+      "sourceStatus": "本项目 16:9 首帧；纯纯概念层与宇树官网公开 Go2 小窗分层，2026-08-12。",
+      "visual": { "kind": "image", "src": "assets/cover-video-1920x1080.png", "fit": "cover", "motion": { "type": "semantic_focus", "target": "official-go2-evidence-window" } }
+    },
+    {
+      "id": "pilot-02-product-pair",
+      "startSec": 3.884,
+      "endSec": 7.626,
+      "caption": "官网公开的两种机器人，先给出一个答案。",
+      "captionTheme": "dark",
+      "captionBottom": 68,
+      "sourceStatus": "Unitree Go2 与 G1 公开产品页面的双栏编辑呈现；运行时分别使用 Go2 公开全页截图派生纹理与 G1 公开首屏，2026-08-12 无认证采集。",
+      "visual": {
+        "kind": "layered_image_pair",
+        "sources": ["motion-runtime/public/unitree-pilot-go2-strip.png", "motion-runtime/public/unitree-pilot-g1.png"],
+        "layout": "two-column-evidence-wall",
+        "motion": { "type": "reticle_lock", "target": "unitree-go2", "recipe": "fui-hud-moves/reticle-lock-on" }
+      }
+    },
+    {
+      "id": "pilot-03-g1-form-switch",
+      "startSec": 7.626,
+      "endSec": 11.073,
+      "caption": "四足的 Go2，和人形的 G1。",
+      "captionTheme": "dark",
+      "captionBottom": 68,
+      "sourceStatus": "沿用同一 Go2/G1 双栏真实页面对象，只把焦点框从 Go2 接力到 G1；2026-08-12 无认证采集。",
+      "visual": {
+        "kind": "layered_image_pair",
+        "sources": ["motion-runtime/public/unitree-pilot-go2-strip.png", "motion-runtime/public/unitree-pilot-g1.png"],
+        "layout": "two-column-evidence-wall",
+        "motion": { "type": "focus_relay", "from": "unitree-go2", "to": "unitree-g1" }
+      }
+    },
+    {
+      "id": "pilot-04-go2-public-scroll",
+      "startSec": 11.073,
+      "endSec": 15.806,
+      "caption": "先看 Go2，宇树公开的四足产品。",
+      "captionTheme": "dark",
+      "captionBottom": 68,
+      "sourceStatus": "Unitree Go2 公开无认证全页采集；使用同一次真实页面纹理做确定性纵向运镜，避免加载白屏、录屏帧率重采样与错误滚动落点，2026-08-12。",
+      "visual": { "kind": "page_texture", "src": "ui-capture/unitree-go2-fullpage-v2-2026-08-12/full.png", "derivedSrc": "motion-runtime/public/unitree-pilot-go2-strip.png", "fit": "page", "motion": { "type": "deterministic_page_scroll", "startY": 0, "endY": 1050, "holdEnd": true } }
+    },
+    {
+      "id": "pilot-05-g1-product-line",
+      "startSec": 15.806,
+      "endSec": 19.632,
+      "caption": "再看 G1，宇树也把人形机器人放进产品线。",
+      "captionTheme": "dark",
+      "captionBottom": 68,
+      "sourceStatus": "Unitree G1 公开产品页面，2026-08-12 无认证采集。",
+      "visual": {
+        "kind": "image",
+        "src": "ui-capture/unitree-g1-2026-08-12/full.png",
+        "fit": "cover",
+        "motion": { "type": "causal_wipe_and_reticle_lock", "target": "unitree-g1", "recipe": "fui-hud-moves/reticle-lock-on" }
+      }
+    }
+  ]
+}

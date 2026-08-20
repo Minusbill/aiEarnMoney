@@ -1,0 +1,16 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085201572653564178",
+  "account": "@memegoai",
+  "quotedPostUrl": "https://x.com/CloudflareDev/status/2084703103333654765",
+  "content_kind": "x-post",
+  "body_text": "互联网头号保安，开始给 AI Agent 设计“零花钱”了。\n\nCloudflare 的方案拆成两层：Account Wallet 管资金，Virtual Wallet 给 Agent 单独设额度、白名单和单笔上限；x402 负责把微支付挂到 HTTP 请求上。设计目标是让 Agent 去试 API、MCP 工具和内容，超出边界再找人接管。\n\n现在能做的第一步是认领 Wallet handle。官方博客写得很清楚：充值和支付功能是后续上线，不是今天注册完就能让 Agent 自动花钱。",
+  "image_count": 0,
+  "verifiedAt": "2026-08-06T03:09:53.921Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

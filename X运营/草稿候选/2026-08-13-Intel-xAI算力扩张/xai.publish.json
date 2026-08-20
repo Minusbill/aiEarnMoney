@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T01:24:25+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-Intel-xAI算力扩张/xai.md",
+    "sha256": "1a7141385988ef7de344d1d8a808df08c818d792bf103d533fb06446e4f583ef"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "xAI Colossus 再添第三座设施",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "0037db5645c92ab5b7cf3e2f3b6eb5269e74d3124db87736df7e3c05d5f36650",
+    "body_start_sentinel": "xAI 还在给 Colossus 加机房。",
+    "body_end_sentinel": "来源：https://www.reuters.com/world/us/musks xai buys third building expand ai compute power 2025 12 30/ 信息截止：2026 年 8 月 13 日。",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "xAI Colossus 扩建数据图",
+        "source": "images/xai-card-cn.jpg",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-Intel-xAI算力扩张/images/xai-card-cn.jpg",
+        "exists": true,
+        "sha256": "971f3b7c1051926f45babe0e50867311fe2a95525122023201bd0d0bf6e3e5e2"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

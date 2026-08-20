@@ -1,0 +1,18 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085230207456452728",
+  "verifiedAt": "2026-08-06T05:03:35.104Z",
+  "textMatch": true,
+  "linkMap": [
+    {
+      "placeholder": "<URL_1>",
+      "sourceUrl": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%400.33.0",
+      "publishedUrl": "https://t.co/JkSXXgkEAN",
+      "platformRewritten": true
+    }
+  ],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

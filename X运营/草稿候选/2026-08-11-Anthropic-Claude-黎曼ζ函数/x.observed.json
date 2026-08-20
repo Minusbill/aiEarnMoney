@@ -1,0 +1,14 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "Claude 去挑战黎曼猜想，没解出来，却把一个相关问题的已知下界从 41.6% 推到了 67.2%。\n\n更准确地说，它推进的是“黎曼 ζ 函数有多少零点位于临界线”的最低已知比例。Anthropic 称，一个未发布研究版在两次 Claude Code 会话里用了 3100 万输出 token；论文和 Lean 形式化证明已经公开。\n\n黎曼猜想依然没有被证明。一次看似失败的任务，最后留下了一份可以交给数学家继续检查的新结果。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish",
+  "quoted_post_url": "https://x.com/AnthropicAI/status/2086867246073401655"
+}

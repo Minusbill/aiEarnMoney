@@ -1,0 +1,15 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "小米机器人团队公开了一个具身模型，项目页展示的任务包括收拾沙发、整理厨房用品和给手机装盒子。\n\n官方项目页和仓库将它命名为 Xiaomi-Robotics-1（XR-1），并写明模型用超过 10 万小时的真实操作轨迹做预训练，再用跨形态数据做后训练；代码、推理和评测仓库以及模型检查点已公开。\n\n项目页列出的 benchmark 和演示是团队结果；公开代码和检查点不等于家用机器人开箱即用。\n\n原文：https://robotics.xiaomi.com/xiaomi-robotics-1.html\n\n来源：小米机器人官方项目页。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "published",
+  "public_url": "https://x.com/memegoai/status/2084998537084043391",
+  "published_at": "2026-08-05T21:42:00+08:00"
+}

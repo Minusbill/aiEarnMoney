@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T23:43:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-NVIDIA-Alpamayo2-Super/post.md",
+    "sha256": "0b350514435d4bc84b2ee34feed052615df20b2eb3b7a6d0aa3c77cff1d98d71"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "NVIDIA Alpamayo 2 Super",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "71512293ddde512e78ba98706812ef644959791da2b849c68b70d184ee79f227",
+    "body_start_sentinel": "NVIDIA 的新自动驾驶推理模型，开始把“为什么这么开”交出来。",
+    "body_end_sentinel": "能商用不等于已量产。接下来要看推理链能否被压进车端模型。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:55.979Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

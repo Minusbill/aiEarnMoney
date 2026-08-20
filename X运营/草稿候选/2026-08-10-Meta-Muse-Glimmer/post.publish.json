@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T21:22:35+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Meta-Muse-Glimmer/post.md",
+    "sha256": "f953ede9bae79bc122f7903d87ab1bcfcc5b5826d19d5136d4bc8cb019b226a2"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Meta Muse Glimmer：30B 本地常驻 Agent 模型",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "d9d8fc9d9629f0606cb594f947f935081a70a70a8131e375b35884e71b8610cb",
+    "body_start_sentinel": "Meta 把 30B 的 Muse Glimmer 放进了“常驻本地 Agent”的场景。",
+    "body_end_sentinel": "想把个人自动化或私有环境 Agent 留在本地运行，现在多了一个开放权重的候选。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/AIatMeta/status/2086757844544811485",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T13:27:24.138Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

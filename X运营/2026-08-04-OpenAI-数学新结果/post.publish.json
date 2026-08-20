@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T04:39:43+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-04-OpenAI-数学新结果/post.md",
+    "sha256": "63addfd4df7f0e31c73e8cd4ec6738b5feab3cefb5bf416b6d3cc331cb5420d7"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "OpenAI 称下一代模型产出 10 项数学新结果",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "4108fa0ff190e0d96f32f60448343072412ee28d85aa209e21944d725fe586cf",
+    "body_start_sentinel": "OpenAI 这次没只晒分数。",
+    "body_end_sentinel": "论文、Lean 形式化证书和推理过程也一并放出来了。结论还要过同行审，但至少不是让大家只看一张榜单。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

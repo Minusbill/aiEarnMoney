@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T10:25:11+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/post.md",
+    "sha256": "04e3b52794acf0c2d6cede0f3f01d516741c6eba4a94568b6b0b51d2af66dc03"
+  },
+  "content": {
+    "kind": "report",
+    "title": "三代蜘蛛侠，九部真人独立电影：从托比·马奎尔走到《崭新的一天》",
+    "summary": "从托比·马奎尔、安德鲁·加菲尔德到汤姆·赫兰德，沿九部真人独立电影重看三代彼得·帕克怎样理解责任、失去与独立。",
+    "body_heading": "X正文",
+    "body_sha256": "1fdce0ec4fd5831153cd92928f9f08990906af77b0630bd8986065cb41ae49ee",
+    "body_start_sentinel": "三代蜘蛛侠，九部真人独立电影。",
+    "body_end_sentinel": "信息截止：2026-08-10（Asia/Shanghai）。",
+    "sections": [
+      "先把时间线放在桌面上",
+      "第一代：托比·马奎尔，把责任拍成一件沉重的事",
+      "第二代：安德鲁·加菲尔德，把蜘蛛侠拍成会失去的人",
+      "第三代：汤姆·赫兰德，从被照顾的少年走向独立",
+      "三代放在一起，差别可以这样看",
+      "为什么蜘蛛侠可以一次次重启",
+      "来源与图片说明"
+    ],
+    "expected_image_count": 13,
+    "images": [
+      {
+        "index": 1,
+        "alt": "2002 年《蜘蛛侠》官方海报，Sony Pictures",
+        "source": "images/01-tobey-2002.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/01-tobey-2002.jpg",
+        "exists": true,
+        "sha256": "8c2a1459f161431fdcfc710777e5ea20d59218583ee2da57ef55c26f2a08e3fe"
+      },
+      {
+        "index": 2,
+        "alt": "2004 年《蜘蛛侠 2》官方海报，Sony Pictures",
+        "source": "images/02-tobey-spiderman2-2004.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/02-tobey-spiderman2-2004.jpg",
+        "exists": true,
+        "sha256": "a75ae56080e01a7ff2084c18f80c761a80b19281c2d392a767946f69fbae58d7"
+      },
+      {
+        "index": 3,
+        "alt": "2007 年《蜘蛛侠 3》官方海报，Sony Pictures",
+        "source": "images/03-tobey-spiderman3-2007.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/03-tobey-spiderman3-2007.jpg",
+        "exists": true,
+        "sha256": "183a0792432d47f20874185fda74c9d72caf69a240b87d7c46d51ff9ccbc2437"
+      },
+      {
+        "index": 4,
+        "alt": "2012 年《超凡蜘蛛侠》官方海报，Sony Pictures",
+        "source": "images/04-andrew-amazing-2012.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/04-andrew-amazing-2012.jpg",
+        "exists": true,
+        "sha256": "0cef44a790e2276836fa5d13c86c53dfaa02902d3fee49973ac721265526f1ed"
+      },
+      {
+        "index": 5,
+        "alt": "2014 年《超凡蜘蛛侠 2》官方海报，Sony Pictures",
+        "source": "images/05-andrew-amazing2-2014.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/05-andrew-amazing2-2014.jpg",
+        "exists": true,
+        "sha256": "29c8eac5cd96e2673d223a2eb681d773a4f3ef8867358c968c632de797c8eaf5"
+      },
+      {
+        "index": 6,
+        "alt": "Sony Pictures 官方 Peter 与 Gwen 特辑画面",
+        "source": "images/official-stills/asm2-peter-gwen-featurette.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/official-stills/asm2-peter-gwen-featurette.jpg",
+        "exists": true,
+        "sha256": "3a9296178f619d126143211133ccf7c1ef90e87c0ac97c139de5f01be8ed35bc"
+      },
+      {
+        "index": 7,
+        "alt": "Sony Pictures 官方 Super Bowl Ad Part 2 中的格温坠落画面",
+        "source": "images/official-stills/asm2-gwen-fall.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/official-stills/asm2-gwen-fall.png",
+        "exists": true,
+        "sha256": "4b110e5bc1b5048f67bbf45be35079ada60946326a9693c96e8f107eeb01962e"
+      },
+      {
+        "index": 8,
+        "alt": "2017 年《蜘蛛侠：英雄归来》官方海报，Sony Pictures 与 Marvel Studios",
+        "source": "images/06-tom-homecoming-2017.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/06-tom-homecoming-2017.jpg",
+        "exists": true,
+        "sha256": "307a5e44109fa4e0dc8e9713d643667c3d922a9d171463174da38f981be84c93"
+      },
+      {
+        "index": 9,
+        "alt": "2019 年《蜘蛛侠：英雄远征》官方海报，Sony Pictures 与 Marvel Studios",
+        "source": "images/07-tom-farfromhome-2019.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/07-tom-farfromhome-2019.jpg",
+        "exists": true,
+        "sha256": "1fcf64204ac2f5db7eb70c7ff35bfafbf87ab79b6a9a178360467ef9cfb59ab4"
+      },
+      {
+        "index": 10,
+        "alt": "2021 年《蜘蛛侠：英雄无归》官方海报，Sony Pictures 与 Marvel Studios",
+        "source": "images/08-tom-nowayhome-2021.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/08-tom-nowayhome-2021.jpg",
+        "exists": true,
+        "sha256": "92e8a604457ee51d052e9b46e5ec62e1a44e5c8d5381dd3d72eee8375bdc5316"
+      },
+      {
+        "index": 11,
+        "alt": "Sony Pictures 官方《蜘蛛侠：英雄无归》特别预览缩略图，三位蜘蛛侠同框",
+        "source": "images/official-stills/nwh-trailer-1.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/official-stills/nwh-trailer-1.jpg",
+        "exists": true,
+        "sha256": "16da01b0c763eba10d486e4609452526c40fa1d2a2aa9acab9eac1a445d833c2"
+      },
+      {
+        "index": 12,
+        "alt": "2026 年《蜘蛛侠：崭新的一天》官方海报，Sony Pictures 与 Marvel Studios",
+        "source": "images/09-tom-brandnewday-2026.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/09-tom-brandnewday-2026.jpg",
+        "exists": true,
+        "sha256": "eb7e9e04325e3d8fd20fc988c45efb239ac12a376cb3e06ca56f50a24bbc3987"
+      },
+      {
+        "index": 13,
+        "alt": "Sony Pictures 官方《蜘蛛侠：崭新的一天》终极预告缩略图，来源与画面边界见正文",
+        "source": "images/official-stills/brandnewday-trailer.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史/images/official-stills/brandnewday-trailer.jpg",
+        "exists": true,
+        "sha256": "1e915bdae08312e667d35f36116eaf554c41da545ce04cbe4058f59e3394fd75"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

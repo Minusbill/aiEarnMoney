@@ -1,0 +1,32 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-05T22:44:28.225Z",
+  "public_url": "https://x.com/memegoai/status/2085134872633630977",
+  "body_text_match": true,
+  "image_count": 0,
+  "source_urls": [
+    "https://x.com/theinformation/status/2085015563919589673"
+  ],
+  "publish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "body_matches_post_md": true,
+    "visible_self_uploaded_media_count": 0,
+    "apidance_endpoint": "UserTweets",
+    "apidance_raw_count": 21,
+    "apidance_captured_at": "2026-08-05T22:45:06Z",
+    "apidance_metrics": {
+      "views": 5,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "bookmarks": null,
+      "follows": null
+    },
+    "note": "发布约 1 分钟后的初始观测；未到 1 小时，不计入 h1。X 将来源链接展开为引用卡。"
+  }
+}

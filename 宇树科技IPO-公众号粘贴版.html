@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>宇树科技IPO - 公众号粘贴版</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: #202124;
+      background: #f3f4f6;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      letter-spacing: 0;
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      padding: 10px 24px;
+      border-bottom: 1px solid #e5e7eb;
+      background: rgba(255, 255, 255, .96);
+    }
+    .toolbar-title { font-size: 15px; font-weight: 650; }
+    .toolbar-actions { display: flex; align-items: center; gap: 12px; }
+    .status { min-width: 130px; color: #5f6368; font-size: 13px; text-align: right; }
+    button {
+      min-height: 40px;
+      padding: 0 18px;
+      border: 0;
+      border-radius: 4px;
+      color: #fff;
+      background: #1541fb;
+      font-size: 15px;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    button:hover { background: #1037d8; }
+    button:focus-visible { outline: 3px solid rgba(21, 65, 251, .25); outline-offset: 2px; }
+    .page { padding: 32px 18px 80px; }
+    #article {
+      width: min(100%, 720px);
+      margin: 0 auto;
+      padding: 42px 38px 56px;
+      background: #fff;
+      box-shadow: 0 2px 18px rgba(0, 0, 0, .06);
+    }
+    .loading { padding: 80px 20px; color: #666; text-align: center; }
+    @media (max-width: 640px) {
+      .toolbar { padding: 10px 12px; }
+      .toolbar-title { display: none; }
+      .toolbar-actions { width: 100%; justify-content: space-between; }
+      .status { min-width: 0; text-align: left; }
+      .page { padding: 12px 0 50px; }
+      #article { padding: 26px 18px 40px; box-shadow: none; }
+    }
+    body.mobile-preview { width: 390px; margin: 0 auto; }
+    body.mobile-preview .toolbar { width: 390px; padding: 10px 12px; }
+    body.mobile-preview .toolbar-title { display: none; }
+    body.mobile-preview .toolbar-actions { width: 100%; justify-content: space-between; }
+    body.mobile-preview .status { min-width: 0; text-align: left; }
+    body.mobile-preview .page { width: 390px; padding: 12px 0 50px; }
+    body.mobile-preview #article { width: 390px; padding: 26px 18px 40px; box-shadow: none; }
+  </style>
+</head>
+<body>
+  <header class="toolbar">
+    <div class="toolbar-title">宇树科技IPO · 公众号粘贴版</div>
+    <div class="toolbar-actions">
+      <div class="status" id="status">正在载入正文</div>
+      <button id="copyButton" type="button">复制公众号正文</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section id="article" aria-label="公众号正文">
+      <div class="loading">正在载入正文...</div>
+    </section>
+  </main>
+
+  <script>
+    if (new URLSearchParams(window.location.search).has('mobile')) {
+      document.body.classList.add('mobile-preview');
+    }
+
+    const article = document.getElementById('article');
+    const status = document.getElementById('status');
+    const copyButton = document.getElementById('copyButton');
+
+    const styles = {
+      article: 'width:100%;max-width:677px;margin:0 auto;padding:0;color:rgba(0,0,0,.87);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:16px;line-height:2;letter-spacing:0;box-sizing:border-box;',
+      paragraph: 'margin:0 0 1em;padding:0;color:rgba(0,0,0,.87);font-size:16px;line-height:2;text-align:justify;letter-spacing:0;',
+      imageWrap: 'margin:22px 0;padding:0;text-align:center;',
+      image: 'display:block;width:100%;max-width:100%;height:auto;margin:0 auto;border:0;',
+      caption: 'margin:8px 0 22px;padding:0;color:rgba(0,0,0,.55);font-size:13px;line-height:1.7;text-align:center;letter-spacing:0;',
+      sourceH2: 'margin:2.4em 0 1.2em;padding:0;color:rgba(0,0,0,.87);font-size:20px;line-height:1.6;font-weight:700;letter-spacing:0;',
+      sourceH3: 'margin:1.8em 0 .8em;padding:0;color:rgba(0,0,0,.87);font-size:17px;line-height:1.7;font-weight:700;letter-spacing:0;',
+      list: 'margin:0 0 1.2em;padding-left:1.5em;color:rgba(0,0,0,.87);font-size:15px;line-height:1.9;',
+      rule: 'margin:2.6em 0;border:0;border-top:1px solid rgba(0,0,0,.12);'
+    };
+
+    function inline(text) {
+      return text
+        .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" style="color:#1541fb;text-decoration:none;word-break:break-all;">$1</a>')
+        .replace(/\*\*([^*]+)\*\*/g, '<strong style="font-weight:700;color:rgba(0,0,0,.9);">$1</strong>');
+    }
+
+    function isBlockStart(line) {
+      return !line.trim()
+        || /^<h3\s/i.test(line)
+        || /^#{2,3}\s/.test(line)
+        || /^---$/.test(line.trim())
+        || /^!\[/.test(line)
+        || /^\d+\.\s/.test(line);
+    }
+
+    function renderMarkdown(markdown) {
+      const marker = '## 公众号正文';
+      const body = markdown.includes(marker) ? markdown.split(marker)[1] : markdown;
+      const lines = body.replace(/\r/g, '').split('\n');
+      const output = [];
+
+      for (let i = 0; i < lines.length;) {
+        const line = lines[i];
+        const trimmed = line.trim();
+
+        if (!trimmed) { i += 1; continue; }
+
+        if (/^<h3\s/i.test(trimmed)) {
+          const block = [trimmed];
+          i += 1;
+          while (i < lines.length) {
+            block.push(lines[i].trim());
+            if (/<\/h3>$/i.test(lines[i].trim())) { i += 1; break; }
+            i += 1;
+          }
+          output.push(block.join(''));
+          continue;
+        }
+
+        if (/^##\s/.test(trimmed)) {
+          output.push(`<h2 style="${styles.sourceH2}">${inline(trimmed.replace(/^##\s+/, ''))}</h2>`);
+          i += 1;
+          continue;
+        }
+
+        if (/^###\s/.test(trimmed)) {
+          output.push(`<h3 style="${styles.sourceH3}">${inline(trimmed.replace(/^###\s+/, ''))}</h3>`);
+          i += 1;
+          continue;
+        }
+
+        if (/^---$/.test(trimmed)) {
+          output.push(`<hr style="${styles.rule}">`);
+          i += 1;
+          continue;
+        }
+
+        const imageMatch = trimmed.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+        if (imageMatch) {
+          output.push(`<p style="${styles.imageWrap}"><img src="${encodeURI(imageMatch[2])}" alt="${imageMatch[1]}" style="${styles.image}"></p>`);
+          i += 1;
+          continue;
+        }
+
+        if (/^\*[^*]+\*$/.test(trimmed)) {
+          output.push(`<p style="${styles.caption}">${inline(trimmed.slice(1, -1))}</p>`);
+          i += 1;
+          continue;
+        }
+
+        if (/^\d+\.\s/.test(trimmed)) {
+          const items = [];
+          while (i < lines.length && /^\d+\.\s/.test(lines[i].trim())) {
+            items.push(`<li style="margin:0 0 .55em;padding:0;">${inline(lines[i].trim().replace(/^\d+\.\s+/, ''))}</li>`);
+            i += 1;
+          }
+          output.push(`<ol style="${styles.list}">${items.join('')}</ol>`);
+          continue;
+        }
+
+        const paragraph = [trimmed];
+        i += 1;
+        while (i < lines.length && !isBlockStart(lines[i])) {
+          paragraph.push(lines[i].trim());
+          i += 1;
+        }
+        output.push(`<p style="${styles.paragraph}">${inline(paragraph.join(' '))}</p>`);
+      }
+
+      return output.join('\n');
+    }
+
+    async function loadArticle() {
+      try {
+        const response = await fetch(encodeURI('./宇树科技IPO-公众号成稿.md'));
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        article.innerHTML = renderMarkdown(await response.text());
+        article.setAttribute('style', styles.article);
+        status.textContent = '正文已就绪';
+      } catch (error) {
+        status.textContent = '正文载入失败';
+        article.innerHTML = `<p style="${styles.paragraph}">无法载入正文：${error.message}</p>`;
+      }
+    }
+
+    async function copyArticle() {
+      const clone = article.cloneNode(true);
+      clone.removeAttribute('id');
+      clone.setAttribute('style', styles.article);
+      const html = clone.outerHTML;
+      const plain = article.innerText;
+
+      try {
+        if (navigator.clipboard && window.ClipboardItem) {
+          await navigator.clipboard.write([new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' })
+          })]);
+        } else {
+          const range = document.createRange();
+          range.selectNodeContents(article);
+          const selection = window.getSelection();
+          selection.removeAllRanges();
+          selection.addRange(range);
+          const copied = document.execCommand('copy');
+          selection.removeAllRanges();
+          if (!copied) throw new Error('copy command rejected');
+        }
+        status.textContent = '已复制，可粘贴到公众号';
+        copyButton.textContent = '复制成功';
+        setTimeout(() => {
+          status.textContent = '正文已就绪';
+          copyButton.textContent = '复制公众号正文';
+        }, 2400);
+      } catch (error) {
+        status.textContent = '自动复制失败，请全选正文复制';
+      }
+    }
+
+    copyButton.addEventListener('click', copyArticle);
+    loadArticle();
+  </script>
+</body>
+</html>

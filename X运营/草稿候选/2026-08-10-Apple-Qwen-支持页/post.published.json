@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2086789078121689505",
+  "body_text": "苹果中国支持渠道短暂出现了一份 Qwen 指南，随后被撤下。\n\n据 AppleInsider 8 月 10 日报道，这份指南面向中国 Mac 用户，介绍如何配合 Siri 使用阿里通义千问。页面出现又消失，说明苹果至少准备过一套面向中国用户的具体说明。\n\n这还不是国行 Apple Intelligence 正式上线公告。现在能确认的进展，是 Qwen 已经出现在苹果支持内容里。",
+  "verifiedAt": "2026-08-10T12:17:54.805Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

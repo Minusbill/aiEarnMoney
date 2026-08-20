@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T09:47:05+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-04-Gemini-Spark-Chrome-auto-browse/post.md",
+    "sha256": "c6f97dcba1e8d6ee25c1a88e18df9164c61c9e906b8eac259ffabf1728486d50"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Gemini Spark 接入 Chrome 自动浏览",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "1fe72a7f5c7b157f74674bb84bf2058da20a9682de64986a9409bc6e0a5203ad",
+    "body_start_sentinel": "会逛网页的 Gemini，到了付款前得踩刹车。🛑",
+    "body_end_sentinel": "网页 Agent 真正难的不是会点按钮，而是知道哪一颗不能替你点。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

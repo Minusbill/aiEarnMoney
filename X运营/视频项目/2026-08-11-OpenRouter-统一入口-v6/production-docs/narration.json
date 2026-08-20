@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/narration.txt",
+  "audioFile": "audio/narration.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "wenroushunv2",
+    "label": "温柔淑女 2.0"
+  },
+  "speedRatio": -12,
+  "audioSampleRate": 48000,
+  "performance": {
+    "contextTexts": [
+      "请以一位自然、专业的成年女性科技讲解者的语气说话，像在向朋友解释。保持平稳、从容和轻微好奇；问句自然上扬，转折轻微强调；每个句群之间留出自然停顿。不要播音腔、不要拖字、不要过快。"
+    ]
+  },
+  "measured": { "durationSec": null, "sha256": "", "codec": "" },
+  "beats": []
+}

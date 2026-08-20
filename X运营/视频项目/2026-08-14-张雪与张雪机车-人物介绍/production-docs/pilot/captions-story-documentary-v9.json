@@ -1,0 +1,356 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "caption-source-proof@1",
+  "generatedBy": "build-captions-from-asr.mjs",
+  "timingMethod": "ASR timing_only: ASR 文本只按字符密度分配句群时间，所有显示文字逐字来自审核旁白。",
+  "authoritativeText": "production-docs/narration.txt",
+  "authoritativeTextSha256": "97b836600e4fe5c536936406526eb1ceeb429735de6607310c40187d47385a45",
+  "asrTimingFile": "production-docs/alignment/v9-story-spine-whisper-small-20260818.json",
+  "asrTimingSha256": "7aae28cb971a5882d24b26e61a9bfb7f0b2bd7e670dd73da2d11d6e814b16c1f",
+  "maxChars": 26,
+  "segments": [
+    {
+      "startSec": 0,
+      "endSec": 3.827,
+      "text": "2006 年，十九岁的张雪在镜头前说，",
+      "sourceTextStart": 0,
+      "sourceTextEnd": 19
+    },
+    {
+      "startSec": 3.827,
+      "endSec": 5.528,
+      "text": "他想进摩托车队。",
+      "sourceTextStart": 19,
+      "sourceTextEnd": 27
+    },
+    {
+      "startSec": 5.528,
+      "endSec": 9.836,
+      "text": "镜头只是那扇门。他真正想争取一次比赛机会。",
+      "sourceTextStart": 29,
+      "sourceTextEnd": 50
+    },
+    {
+      "startSec": 9.836,
+      "endSec": 10.755,
+      "text": "二十年后，",
+      "sourceTextStart": 52,
+      "sourceTextEnd": 57
+    },
+    {
+      "startSec": 10.755,
+      "endSec": 14.393,
+      "text": "葡萄牙波尔蒂芒的 WorldSSP 赛道上，",
+      "sourceTextStart": 57,
+      "sourceTextEnd": 79
+    },
+    {
+      "startSec": 14.393,
+      "endSec": 18.38,
+      "text": "ZXMOTO 820RR 连赢两场分站赛。",
+      "sourceTextStart": 79,
+      "sourceTextEnd": 100
+    },
+    {
+      "startSec": 18.38,
+      "endSec": 21.135,
+      "text": "这是一辆三缸运动型摩托车。",
+      "sourceTextStart": 102,
+      "sourceTextEnd": 115
+    },
+    {
+      "startSec": 21.135,
+      "endSec": 24.946,
+      "text": "张雪是它所属品牌 ZXMOTO 的创始人。",
+      "sourceTextStart": 115,
+      "sourceTextEnd": 136
+    },
+    {
+      "startSec": 24.946,
+      "endSec": 28.136,
+      "text": "修车行里那个想被车队看见的年轻人，",
+      "sourceTextStart": 138,
+      "sourceTextEnd": 155
+    },
+    {
+      "startSec": 28.136,
+      "endSec": 31.902,
+      "text": "怎样把这份愿望做成了一辆真正上场的车？",
+      "sourceTextStart": 155,
+      "sourceTextEnd": 174
+    },
+    {
+      "startSec": 31.902,
+      "endSec": 36.048,
+      "text": "那一年，他在湖南怀化经营一家摩托车修理店。",
+      "sourceTextStart": 181,
+      "sourceTextEnd": 202
+    },
+    {
+      "startSec": 36.048,
+      "endSec": 40.519,
+      "text": "修车，也练车。江边的沙洲成了他的练车场。",
+      "sourceTextStart": 204,
+      "sourceTextEnd": 224
+    },
+    {
+      "startSec": 40.519,
+      "endSec": 45.006,
+      "text": "节目记下了他的早年经历：十四岁开始独立生活，",
+      "sourceTextStart": 226,
+      "sourceTextEnd": 248
+    },
+    {
+      "startSec": 45.006,
+      "endSec": 49.547,
+      "text": "十六岁放弃读书开始修车，十七岁自己开起车行。",
+      "sourceTextStart": 248,
+      "sourceTextEnd": 270
+    },
+    {
+      "startSec": 49.547,
+      "endSec": 53.385,
+      "text": "他把日子过在车上，也把目标放在车队。",
+      "sourceTextStart": 272,
+      "sourceTextEnd": 290
+    },
+    {
+      "startSec": 53.385,
+      "endSec": 58.481,
+      "text": "后来，他进入职业车队，做过特技车手，也当过机械师。",
+      "sourceTextStart": 297,
+      "sourceTextEnd": 322
+    },
+    {
+      "startSec": 58.481,
+      "endSec": 60.778,
+      "text": "2009 年到 2012 年，",
+      "sourceTextStart": 324,
+      "sourceTextEnd": 339
+    },
+    {
+      "startSec": 60.778,
+      "endSec": 64.584,
+      "text": "他在浙江的摩托车工厂工作。2013 年，",
+      "sourceTextStart": 339,
+      "sourceTextEnd": 359
+    },
+    {
+      "startSec": 64.584,
+      "endSec": 66.329,
+      "text": "他去了重庆造车。",
+      "sourceTextStart": 359,
+      "sourceTextEnd": 367
+    },
+    {
+      "startSec": 66.329,
+      "endSec": 69.147,
+      "text": "车队让他知道一辆车怎样上场，",
+      "sourceTextStart": 369,
+      "sourceTextEnd": 383
+    },
+    {
+      "startSec": 69.147,
+      "endSec": 72.108,
+      "text": "工厂让他知道一辆车怎样造出来。",
+      "sourceTextStart": 383,
+      "sourceTextEnd": 398
+    },
+    {
+      "startSec": 72.108,
+      "endSec": 77.084,
+      "text": "这些经历后来没有停在履历上，而是留在他的造车路上。",
+      "sourceTextStart": 400,
+      "sourceTextEnd": 425
+    },
+    {
+      "startSec": 77.084,
+      "endSec": 81.412,
+      "text": "2017 年，张雪和合伙人共同创立凯越机车。",
+      "sourceTextStart": 432,
+      "sourceTextEnd": 454
+    },
+    {
+      "startSec": 81.412,
+      "endSec": 84.824,
+      "text": "2023 年，凯越第一次参加达喀尔，",
+      "sourceTextStart": 456,
+      "sourceTextEnd": 474
+    },
+    {
+      "startSec": 84.824,
+      "endSec": 87.276,
+      "text": "三辆赛车全部抵达终点。",
+      "sourceTextStart": 474,
+      "sourceTextEnd": 485
+    },
+    {
+      "startSec": 87.276,
+      "endSec": 91.109,
+      "text": "沙漠里的这段路，是凯越车手团队跑出来的。",
+      "sourceTextStart": 487,
+      "sourceTextEnd": 507
+    },
+    {
+      "startSec": 91.109,
+      "endSec": 95.642,
+      "text": "从修理铺到达喀尔，造车这件事有了更远的去处。",
+      "sourceTextStart": 509,
+      "sourceTextEnd": 531
+    },
+    {
+      "startSec": 95.642,
+      "endSec": 100.409,
+      "text": "2024 年 4 月，重庆张雪机车工业有限公司成立，",
+      "sourceTextStart": 538,
+      "sourceTextEnd": 564
+    },
+    {
+      "startSec": 100.409,
+      "endSec": 102.618,
+      "text": "品牌叫 ZXMOTO。",
+      "sourceTextStart": 564,
+      "sourceTextEnd": 575
+    },
+    {
+      "startSec": 102.618,
+      "endSec": 107.404,
+      "text": "820RR，是这条新品牌线上的三缸运动型摩托车。",
+      "sourceTextStart": 577,
+      "sourceTextEnd": 601
+    },
+    {
+      "startSec": 107.404,
+      "endSec": 113.12,
+      "text": "这一次，从重庆车间里做出来的产品，直接朝着赛场走去。",
+      "sourceTextStart": 603,
+      "sourceTextEnd": 629
+    },
+    {
+      "startSec": 113.12,
+      "endSec": 115.354,
+      "text": "2026 年 3 月 28 日，",
+      "sourceTextStart": 636,
+      "sourceTextEnd": 652
+    },
+    {
+      "startSec": 115.354,
+      "endSec": 119.055,
+      "text": "法国车手瓦伦丁·德比斯驾驶 ZXMOTO ",
+      "sourceTextStart": 652,
+      "sourceTextEnd": 673
+    },
+    {
+      "startSec": 119.055,
+      "endSec": 119.711,
+      "text": "820RR，",
+      "sourceTextStart": 673,
+      "sourceTextEnd": 679
+    },
+    {
+      "startSec": 119.711,
+      "endSec": 121.462,
+      "text": "为 ZXMOTO Factory Evan ",
+      "sourceTextStart": 679,
+      "sourceTextEnd": 701
+    },
+    {
+      "startSec": 121.462,
+      "endSec": 124.75,
+      "text": "Bros Racing 赢下葡萄牙站 Race 1。",
+      "sourceTextStart": 701,
+      "sourceTextEnd": 727
+    },
+    {
+      "startSec": 124.75,
+      "endSec": 130.021,
+      "text": "第二天，同一位车手、同一车型和同一车队，再赢一场。",
+      "sourceTextStart": 729,
+      "sourceTextEnd": 754
+    },
+    {
+      "startSec": 130.021,
+      "endSec": 134.123,
+      "text": "中国摩博会赛后将第一场称为中国摩托车厂商在 ",
+      "sourceTextStart": 756,
+      "sourceTextEnd": 778
+    },
+    {
+      "startSec": 134.123,
+      "endSec": 136.401,
+      "text": "WorldSSP 的首胜。",
+      "sourceTextStart": 778,
+      "sourceTextEnd": 791
+    },
+    {
+      "startSec": 136.401,
+      "endSec": 138.38,
+      "text": "德比斯把车骑过终点，",
+      "sourceTextStart": 793,
+      "sourceTextEnd": 803
+    },
+    {
+      "startSec": 138.38,
+      "endSec": 140.121,
+      "text": "Evan Bros 把车带到赛场，",
+      "sourceTextStart": 803,
+      "sourceTextEnd": 820
+    },
+    {
+      "startSec": 140.121,
+      "endSec": 144.165,
+      "text": "张雪把这次创业做成了一台可以被比赛检验的产品。",
+      "sourceTextStart": 820,
+      "sourceTextEnd": 843
+    },
+    {
+      "startSec": 144.165,
+      "endSec": 147.346,
+      "text": "十九岁那年，他想让车队看见自己。",
+      "sourceTextStart": 850,
+      "sourceTextEnd": 866
+    },
+    {
+      "startSec": 147.346,
+      "endSec": 152.535,
+      "text": "后来，他学机械，进工厂，和合伙人把车带进达喀尔，",
+      "sourceTextStart": 868,
+      "sourceTextEnd": 892
+    },
+    {
+      "startSec": 152.535,
+      "endSec": 154.819,
+      "text": "又从重庆重新造车。",
+      "sourceTextStart": 892,
+      "sourceTextEnd": 901
+    },
+    {
+      "startSec": 154.819,
+      "endSec": 159.563,
+      "text": "二十年过去，赛场看见的已经不只是一个想上场的年轻人，",
+      "sourceTextStart": 903,
+      "sourceTextEnd": 929
+    },
+    {
+      "startSec": 159.563,
+      "endSec": 162.814,
+      "text": "还有一辆由他创办的品牌做出来的车。",
+      "sourceTextStart": 929,
+      "sourceTextEnd": 946
+    },
+    {
+      "startSec": 162.814,
+      "endSec": 165.516,
+      "text": "WorldSSP 的两场分站胜利，",
+      "sourceTextStart": 948,
+      "sourceTextEnd": 965
+    },
+    {
+      "startSec": 165.516,
+      "endSec": 169.58,
+      "text": "让那张最早想要的门票，落在了终点线另一边。",
+      "sourceTextStart": 965,
+      "sourceTextEnd": 986
+    }
+  ]
+}

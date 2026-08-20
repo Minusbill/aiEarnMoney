@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "repair-proof@1",
+  "currentCandidate": {
+    "mediaFile": "final/full-v4-candidate/supertoken-product-full-v4-candidate.mp4",
+    "mediaSha256": "1234223c72e3d73ab4da3d6aa25abf0fa19b3adb916ff60da9ffb57fb1cdcdbf",
+    "qaFile": "final/full-v4-candidate/qa.json",
+    "qaSha256": "8f6753fc57eef3d34220699a178fe4defbffd1cede1a6293746b3e11e203a9ad",
+    "status": "machine_preflight_passed_human_review_pending",
+    "boundary": "v4 是唯一当前候选；v3 及更早版本仅保留历史演进，不得恢复结尾中央带字品牌卡。"
+  },
+  "mediaScopes": {
+    "full_film": {
+      "mediaFile": "final/full-v4-candidate/supertoken-product-full-v4-candidate.mp4",
+      "mediaSha256": "1234223c72e3d73ab4da3d6aa25abf0fa19b3adb916ff60da9ffb57fb1cdcdbf"
+    }
+  },
+  "issues": [
+    {
+      "id": "SUPERTOKEN-R001",
+      "title": "结尾重复出现多处 SuperToken 品牌字",
+      "severity": "major",
+      "status": "fixed_pending_human_review",
+      "scope": "full_film",
+      "reportedBy": "user",
+      "reportedAt": "2026-08-18",
+      "finding": "旧结尾依次出现顶部品牌标题、中央带字主卡、官网地址，并在品牌名口播处继续显示同名字幕；观众会把它理解为三次重复，削弱官网入口的焦点。",
+      "candidateFix": "删除结尾中央带字主卡，改为无字聚合光环；保留一处顶部品牌名和一个官网地址；品牌名口播由画面标题承载，不再叠同名字幕。",
+      "acceptanceCriteria": "人工完整观看 64.233–72.733 秒，确认任何一帧都没有两处可读的 SuperToken 品牌名，网址扫光无白闪，末态至少稳定 1.8 秒。",
+      "evidence": [
+        "final/full-v4-candidate/qa.json",
+        "final/full-v4-candidate/visual-flash-scan.json",
+        "final/full-v4-candidate/motion-review/motion-review.json",
+        "final/full-v4-candidate/motion-review/contact-sheet.png"
+      ]
+    }
+  ]
+}

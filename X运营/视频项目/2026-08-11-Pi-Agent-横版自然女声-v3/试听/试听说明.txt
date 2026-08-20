@@ -1,0 +1,9 @@
+Pi Agent Seed-TTS 试听
+
+相同文案，三段都来自火山引擎 Seed-TTS 2.0。
+
+- A：Vivi 2.0，speech_rate=0。正式视频采用这一原生节奏。
+- B：Vivi 2.0，speech_rate=8。实测时长更短，不作为慢速方案使用。
+- C：知性女声 2.0，speech_rate=8。实测时长更短，不作为慢速方案使用。
+
+仅记录安全音色别名；不含密钥和原始 speaker。

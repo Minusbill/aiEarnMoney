@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.3",
+  "status": "candidate_pending_human_review",
+  "purpose": "新版 B 旁白的产品事实对象代表段；真实动作先建立型号，随后进入对应官网首屏，最后用两个真实页面解释 Go2 与 B2 的定位不同。",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 23.421,
+  "timingAuthority": {
+    "file": "audio/pilot-rebuild-v3/product-intro-b.wav",
+    "sha256": "369e3ac5543589744d67cc20c65cfc829a246c524ae8bb560a5e48bd403ad373",
+    "durationSec": 23.421,
+    "sourceAudio": "audio/auditions/unitree-rebuild-v3-b.mp3",
+    "sourceAudioSha256": "3ff25aa3e1e216b4a9b0ea182bc351df6724de1651b0b037c76c6780e4d33bfd",
+    "sourceRangeSec": { "start": 30.778, "end": 54.199 },
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "performance": "B / 成熟、亲近、思路型科技讲解；候选尚未获得本轮人工试听签收。"
+  },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "sourceRole": "reviewed_narration",
+    "authoritativeText": "production-docs/narration.txt",
+    "captionsFile": "production-docs/pilot-product/rebuild-v3/captions-rebuild-v3-b.json",
+    "asr": {
+      "role": "timing_only",
+      "file": "production-docs/alignment/rebuild-v3-b-20260814-whisper-small.json",
+      "fileSha256": "0309d764015c39f22a9415a69191e329da5b94bdcbccc01c6e1bb7d4dffd3ff0"
+    }
+  },
+  "renderer": "remotion:UnitreeRebuildV3ProductPilot",
+  "beats": [
+    { "id": "product-g1-action", "startSec": 0, "endSec": 5.377, "intent": "先用 G1 的连续官网公开动作建立实物，再解释产品定位。" },
+    { "id": "product-g1-page", "startSec": 5.377, "endSec": 8.386, "intent": "只在旁白解释 G1 定位时显示真实官网稳定状态。" },
+    { "id": "product-go2-action", "startSec": 8.386, "endSec": 10.379, "intent": "用 Go2 的官网公开岩石地形演示建立不同型号。" },
+    { "id": "product-go2-page", "startSec": 10.379, "endSec": 13.856, "intent": "用 Go2 官网首屏回证价格与 App 下载入口。" },
+    { "id": "product-b2-action", "startSec": 13.856, "endSec": 15.208, "intent": "用 B2 的官网公开楼梯演示建立不同型号，不推断自主任务能力。" },
+    { "id": "product-b2-page", "startSec": 15.208, "endSec": 18.153, "intent": "用 B2 官网首屏的 Industry Application 文案回证公开定位。" },
+    { "id": "product-four-leg-comparison", "startSec": 18.153, "endSec": 23.421, "intent": "让 Go2 和 B2 的两个官网首屏同时、分区可读，解释同为四足但公开定位不同。" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "AI 算力真正稀缺的，反而是“现在就能上线”的容量。\n\nNebius 在 8 月 12 日的 Q2 股东信中披露：2026 年基准 ACV 约为 1200 万美元/MW；Q2 新签合同平均超过 2000 万美元/MW，四笔大型 AI Cloud 合同达到 2000–2500 万美元/MW。进入 Q3 后，3–6 个月的短期稀缺容量，价格机会已经达到 4000–5000 万美元/MW，公司称本周已签下第一笔。\n\nNebius 对 Q2 合同给出的预计回本期为 1 年 10 个月。但这个数字基于收入确认和预测成本，且包含尚未建成的容量；不能直接理解成净利润两年回本。70% 的合同包含预付款，可覆盖相关资本开支的 50%–60%。\n\nAI 基础设施的定价权，正在从“堆多少 GPU”转向“能不能在客户最急的时候交付可用算力”。\n\n来源：https://assets.nebius.com/assets/4462517b-ce83-41f2-96ed-f2ac1bc06a05/SHLQ226%20%281%29.pdf\n\n信息截止：2026 年 8 月 13 日。",
+  "image_count": 1,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

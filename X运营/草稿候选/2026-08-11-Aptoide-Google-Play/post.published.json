@@ -1,0 +1,25 @@
+{
+  "public_url": "https://x.com/memegoai/status/2087032496907321819",
+  "body_text": "Google Play 开始能直接装竞争对手的应用商店了。\n\nAptoide 称，Aptoide Games 已获准通过 Google Play 在美国分发，商店仍由 Aptoide 独立运营。\n\n但别急着说 Android 应用商店完全开放：这项规则只覆盖美国，第三方商店还得单独审核。\n\n少一次侧载，多一个分发入口。\n\nhttps://www.prnewswire.com/news-releases/aptoide-returns-to-google-play-after-more-than-a-decade-opening-a-new-chapter-for-competition-on-android-302847083.html\nhttps://support.google.com/googleplay/android-developer/answer/17117200?hl=en",
+  "verifiedAt": "2026-08-11T04:25:20.215Z",
+  "textMatch": true,
+  "linkMap": [
+    {
+      "placeholder": "<URL_1>",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/aptoide-returns-to-google-play-after-more-than-a-decade-opening-a-new-chapter-for-competition-on-android-302847083.html",
+      "publishedUrl": "https://t.co/zabX90lgDl",
+      "platformRewritten": true
+    },
+    {
+      "placeholder": "<URL_2>",
+      "sourceUrl": "https://support.google.com/googleplay/android-developer/answer/17117200?hl=en",
+      "publishedUrl": "https://t.co/dQiFzrY4yP",
+      "platformRewritten": true
+    }
+  ],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

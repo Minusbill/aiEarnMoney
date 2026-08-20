@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "observedAt": "2026-08-17",
+  "source": "https://supertoken.cc/pricing",
+  "sourceType": "official_public_product_ui",
+  "observation": "公开模型广场的供应商筛选区在本次观察中可见 Claude / Anthropic、Gemini / Google、MiniMax、OpenAI、Grok / xAI、即梦和可灵的矢量标识。",
+  "videoUse": "将上述当前可见供应商标识作为一个有限的编辑化模型生态，说明多模型选择面；不作为完整目录、固定模型数、价格、可用性、合作关系或自动路由的证明。",
+  "labels": [
+    { "provider": "OpenAI", "modelFamily": "GPT", "runtimeAsset": "market-openai.svg" },
+    { "provider": "Anthropic", "modelFamily": "Claude", "runtimeAsset": "market-claude.svg" },
+    { "provider": "Google", "modelFamily": "Gemini", "runtimeAsset": "market-gemini.svg" },
+    { "provider": "xAI", "modelFamily": "Grok", "runtimeAsset": "market-grok.svg" },
+    { "provider": "MiniMax", "modelFamily": "MiniMax", "runtimeAsset": "market-minimax.svg" },
+    { "provider": "即梦", "modelFamily": "即梦", "runtimeAsset": "market-jimeng.svg" },
+    { "provider": "快手", "modelFamily": "可灵", "runtimeAsset": "market-kling.svg" }
+  ],
+  "forbiddenInferences": [
+    "页面出现的供应商或模型不是完整支持清单。",
+    "页面状态不承诺所有账号、地区和时段的可用性。",
+    "页面没有证明固定价格、性能、自动选模或排他合作关系。"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "仅供代表段的视觉、叙事与声音审看；不是正式旁白、正式选声或完整片时间轴。v4 将人物问题提前，保留 R1、2025 年市场反应、十六年口径与研究方向转折。",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-opening-v4.txt",
+  "sourceDerivation": "fact-preserving-condensed-pilot-paraphrase-of-production-docs/narration.txt@2026-08-19",
+  "audioFile": "audio/pilot/liangwenfeng-opening-v4-xiaohe2.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "performance": {
+    "delivery": "自然、成熟、有热度的成年女性科技人物讲解者。第一句把“梁文锋”收住，像从一场结果里把观众带回一个人；第二句短促，但不念新闻；讲“十六年”时明显放慢半拍，问句给观众留下思考空间。不要朗诵、带货、播音腔，也不要整段同一语速。",
+    "emphasisPhrases": [
+      "梁文锋",
+      "DeepSeek-R1",
+      "5930 亿美元",
+      "十六年",
+      "基础模型"
+    ],
+    "pausePolicy": "第一句后自然换气；“DeepSeek-R1 刚刚发布”后短停；数字落下后停半拍；“十六年”后稍长停顿；问句收住，不拖尾音。",
+    "pitchRatio": 0,
+    "sectionId": "liangwenfeng-opening-pilot-v4",
+    "contextTexts": [
+      "自然、成熟、有热度的成年女性科技人物讲解者。第一句把“梁文锋”收住，像从一场结果里把观众带回一个人；第二句短促，但不念新闻；讲“十六年”时明显放慢半拍，问句给观众留下思考空间。不要朗诵、带货、播音腔，也不要整段同一语速。",
+      "需要自然强调的词语：梁文锋、DeepSeek-R1、5930 亿美元、十六年、基础模型。",
+      "停顿策略：第一句后自然换气；“DeepSeek-R1 刚刚发布”后短停；数字落下后停半拍；“十六年”后稍长停顿；问句收住，不拖尾音。"
+    ]
+  },
+  "status": "generated_unreviewed",
+  "sourceTextSha256": "86cb88597586e67810759ec680a6a7db2891ec7ee504dbf694c6f36f5d80d49f",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "a9621eceb9d3e4cbda40cc139d9f5c6cabc6decc20dfc3257325186f3a7a18e1",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "9d29ee7e87951888b3c0781ce91a2356d5457299f973a58d97d22f2e6e857c5b"
+  },
+  "measured": {
+    "durationSec": 23.88,
+    "sha256": "f2f472c2af2745e8316dc1d869e1f14dbc21cfb51fbaefa361906fcbbc466aca",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-19T02:23:54.266Z",
+  "ttsChars": 137,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "86cb88597586e67810759ec680a6a7db2891ec7ee504dbf694c6f36f5d80d49f",
+    "reconstructedTextSha256": "86cb88597586e67810759ec680a6a7db2891ec7ee504dbf694c6f36f5d80d49f",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 137,
+      "sourceSegmentSha256": "86cb88597586e67810759ec680a6a7db2891ec7ee504dbf694c6f36f5d80d49f",
+      "requestChars": 137,
+      "requestText": "很多人第一次听到梁文锋，是在 2025 年 1 月的那一周。\n\nDeepSeek-R1 刚刚发布。英伟达一天损失了 5930 亿美元市值。\n\n可梁文锋说，外界看到的是 2015 年以后的幻方，他们其实已经做了十六年。\n\n一个研究机器视觉的人，为什么会从量化交易走向基础模型？",
+      "requestTextSha256": "86cb88597586e67810759ec680a6a7db2891ec7ee504dbf694c6f36f5d80d49f",
+      "ttsChars": 137,
+      "sectionId": "liangwenfeng-opening-pilot-v4"
+    }
+  ]
+}

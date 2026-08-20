@@ -1,0 +1,107 @@
+{"kind":"deck","id":"pr/mhepq7","name":"Deck"}
+{"kind":"layout","layoutId":"7bc6d419-e6cd-4a75-ac3e-988e8c2b3162","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"87d1902d-f5d3-4ea5-8cf2-b6605ca46de0","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/a97sly","slide":1,"title":"01","textShapes":9}
+{"kind":"textbox","id":"sh/ji9ofex4","slide":1,"name":"page-number","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1184,659,54,25]}
+{"kind":"textbox","id":"sh/4ji58jep","slide":1,"name":"cover-title","text":"OpenRouter：模型入口生意","textPreview":"OpenRouter：模型入口生意","textChars":17,"textLines":1,"bbox":[41,36,570,66]}
+{"kind":"shape","id":"sh/ql0na9wv","slide":1,"name":"accent-rule","bbox":[41,136,132,7]}
+{"kind":"textbox","id":"sh/rm9ojexg","slide":1,"name":"cover-eyebrow","text":"ALEX ATALLAH · 从 OPENSEA 到 OPENROUTER","textPreview":"ALEX ATALLAH · 从 OPENSEA 到 OPENROUTER","textChars":37,"textLines":1,"bbox":[41,170,570,28]}
+{"kind":"textbox","id":"sh/sn2pcje1","slide":1,"name":"cover-statement","text":"不训练模型，\n它做的是模型之前的入口。","textPreview":"不训练模型， | 它做的是模型之前的入口。","textChars":19,"textLines":2,"bbox":[41,213,575,154]}
+{"kind":"textbox","id":"sh/dob6lofm","slide":1,"name":"cover-detail","text":"当模型、接口和推理供应商同时增加，\n开发者首先需要的是一个能选择和调用的地方。","textPreview":"当模型、接口和推理供应商同时增加， | 开发者首先需要的是一个能选择和调用的地方。","textChars":39,"textLines":2,"bbox":[41,412,550,112]}
+{"kind":"shape","id":"sh/epk7etwr","slide":1,"name":"capability-rule-top","bbox":[656,245,584,1]}
+{"kind":"shape","id":"sh/fqtonyxc","slide":1,"name":"capability-rule-one","bbox":[850,275,1,160]}
+{"kind":"shape","id":"sh/fedsz2p8","slide":1,"name":"capability-rule-two","bbox":[1045,275,1,160]}
+{"kind":"textbox","id":"sh/ud4rqh8n","slide":1,"name":"capability-one","text":"模型发现\n更容易比较\n当前可用选择","textPreview":"模型发现 | 更容易比较 | 当前可用选择","textChars":17,"textLines":3,"bbox":[656,279,170,135]}
+{"kind":"textbox","id":"sh/h0va1c7e","slide":1,"name":"capability-two","text":"请求路由\n按需切换\n推理供应商","textPreview":"请求路由 | 按需切换 | 推理供应商","textChars":15,"textLines":3,"bbox":[875,279,145,135]}
+{"kind":"textbox","id":"sh/gfm9s7qt","slide":1,"name":"capability-three","text":"统一账单\ntoken 与费用\n放在一处看","textPreview":"统一账单 | token 与费用 | 放在一处看","textChars":20,"textLines":3,"bbox":[1070,279,170,135]}
+{"kind":"textbox","id":"sh/7atsv2pc","slide":1,"name":"image-credit","text":"图片：OpenRouter 官网界面，截图 2026-08-11","textPreview":"图片：OpenRouter 官网界面，截图 2026-08-11","textChars":32,"textLines":1,"bbox":[656,596,584,22]}
+{"kind":"image","id":"im/4nmxsz6x","slide":1,"name":"openrouter-official-homepage","geometry":"rect","alt":"OpenRouter 官网产品首页界面，已裁出无编辑标题的区域","bbox":[656,42,584,144]}
+{"kind":"notes","id":"nt/a97sly","slide":1,"text":"[Narration]\n模型越多，开发者为什么反而更麻烦？接口、价格和可用性都在变。OpenRouter 做的，是把这些选择放到一个入口里。\n\n开场：这不是一份对并购价格的判断，而是解释统一入口为何会在新市场出现。\n[Sources]\n- Alex Atallah: https://alexatallah.com/\n- OpenRouter About: https://openrouter.ai/about\n- 资产：OpenRouter 官网产品首页界面；仅裁出无编辑标题的官方界面区域（见 source-notes.txt）。"}
+{"kind":"slide","id":"sl/1e59cz","slide":2,"title":"02","textShapes":8}
+{"kind":"textbox","id":"sh/9gbyhgve","slide":2,"name":"Slide-Number-Placeholder-3-2","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/mtkf61wn","slide":2,"name":"Title-10-3","text":"2017 到 2023：供给变多，入口却缺失","textPreview":"2017 到 2023：供给变多，入口却缺失","textChars":22,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"shape","id":"sh/nutgf6x8","slide":2,"name":"Google-Shape-2259-p159-4","bbox":[35.46,354.2,1285.61,0.03]}
+{"kind":"shape","id":"sh/wj2hcbe5","slide":2,"name":"Google-Shape-2260-p159-5","bbox":[35.46,348.58,11.24,11.24]}
+{"kind":"shape","id":"sh/xkvylgva","slide":2,"name":"Google-Shape-2261-p159-6","bbox":[446.38,348.58,11.24,11.24]}
+{"kind":"shape","id":"sh/ahkzalwz","slide":2,"name":"Google-Shape-2262-p159-7","bbox":[858.38,348.58,11.24,11.24]}
+{"kind":"textbox","id":"sh/bitgj6dk","slide":2,"name":"Content-Placeholder-15-8","text":"2017","textPreview":"2017","textChars":4,"textLines":1,"bbox":[41.33,298.51,169.33,27.55]}
+{"kind":"textbox","id":"sh/snix0rel","slide":2,"name":"Content-Placeholder-15-9","text":"2022","textPreview":"2022","textChars":4,"textLines":1,"bbox":[450.83,298.51,169.33,27.55]}
+{"kind":"textbox","id":"sh/dory9wf6","slide":2,"name":"Content-Placeholder-15-10","text":"2023","textPreview":"2023","textChars":4,"textLines":1,"bbox":[863.33,298.51,169.33,27.55]}
+{"kind":"textbox","id":"sh/psjmlkva","slide":2,"name":"Text-Placeholder-16-11","text":"离开日常管理\n仍留任董事\n希望重新回到 0 到 1","textPreview":"离开日常管理 | 仍留任董事 | 希望重新回到 0 到 1","textChars":25,"textLines":3,"bbox":[453.24,401.33,331.35,166.54]}
+{"kind":"textbox","id":"sh/4ralcze5","slide":2,"name":"Text-Placeholder-16-12","text":"OpenSea 创办\nNFT、道具与虚拟土地\n散落在不同项目里","textPreview":"OpenSea 创办 | NFT、道具与虚拟土地 | 散落在不同项目里","textChars":31,"textLines":3,"bbox":[41.98,401.33,331.35,166.54]}
+{"kind":"textbox","id":"sh/3614judk","slide":2,"name":"Text-Placeholder-16-13","text":"OpenRouter 启动\n模型、接口与推理供应商\n开始同时增加","textPreview":"OpenRouter 启动 | 模型、接口与推理供应商 | 开始同时增加","textChars":32,"textLines":3,"bbox":[858.57,401.33,331.35,166.54]}
+{"kind":"notes","id":"nt/1e59cz","slide":2,"text":"[Narration]\nAlex Atallah 以前做过 OpenSea。NFT 变多时，他先解决发现和交易。二零二三年，他把同一套思路带到模型调用。\n\n这条时间线只保留两个转折：OpenSea 的市场入口，以及 OpenRouter 的模型入口。\n[Sources]\n- Alex Atallah, New Beginnings: https://alexatallah.com/blog/new-beginnings\n- OpenSea: https://opensea.io/about-opensea\n- OpenRouter: https://openrouter.ai/about"}
+{"kind":"slide","id":"sl/lbgcdj","slide":3,"title":"03","textShapes":9}
+{"kind":"shape","id":"sh/4jedo32p","slide":3,"name":"Rounded-Rectangle-5-1","bbox":[41.33,317.33,374.67,312]}
+{"kind":"shape","id":"sh/3i5cvy1k","slide":3,"name":"Rounded-Rectangle-6-2","bbox":[452.67,317.33,374.67,312]}
+{"kind":"shape","id":"sh/2hwbmtkz","slide":3,"name":"Rounded-Rectangle-7-3","bbox":[864.28,317.33,374.67,312]}
+{"kind":"textbox","id":"sh/do7u18jm","slide":3,"name":"Slide-Number-Placeholder-1-4","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/cnyds321","slide":3,"name":"Title-2-5","text":"OpenRouter 不训练模型，却坐在调用发生的位置","textPreview":"OpenRouter 不训练模型，却坐在调用发生的位置","textChars":27,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"textbox","id":"sh/rmpczy1g","slide":3,"name":"Content-Placeholder-9-6","text":"官网列出的\n模型数","textPreview":"官网列出的 | 模型数","textChars":9,"textLines":2,"bbox":[73.74,514.5,309.67,86]}
+{"kind":"textbox","id":"sh/qlgvqdkv","slide":3,"name":"Content-Placeholder-10-7","text":"按量付费充值的\n平台费","textPreview":"按量付费充值的 | 平台费","textChars":11,"textLines":2,"bbox":[896.78,514.5,309.67,86]}
+{"kind":"textbox","id":"sh/tsnupoj2","slide":3,"name":"Content-Placeholder-11-8","text":"推理供应商数","textPreview":"推理供应商数","textChars":6,"textLines":1,"bbox":[485.17,514.5,309.67,86]}
+{"kind":"textbox","id":"sh/8rutgj2x","slide":3,"name":"Content-Placeholder-9-9","text":"400+","textPreview":"400+","textChars":4,"textLines":1,"bbox":[73.74,360,308.67,142.71]}
+{"kind":"textbox","id":"sh/2h4bep8v","slide":3,"name":"Content-Placeholder-9-10","text":"70+","textPreview":"70+","textChars":3,"textLines":1,"bbox":[484.3,360,308.67,142.71]}
+{"kind":"textbox","id":"sh/3idcnupg","slide":3,"name":"Content-Placeholder-9-11","text":"5.5%","textPreview":"5.5%","textChars":4,"textLines":1,"bbox":[898.94,360,308.67,142.71]}
+{"kind":"textbox","id":"sh/ojmtgfq1","slide":3,"name":"Content-Placeholder-15-12","text":"官网与公司公告显示，它更像模型世界的选择层与调度层。以下规模均为公司口径，并非第三方审计。\n","textPreview":"官网与公司公告显示，它更像模型世界的选择层与调度层。以下规模均为公司口径，并非第三方审计。 |","textChars":46,"textLines":2,"bbox":[41.33,119.51,1197.33,167.92]}
+{"kind":"notes","id":"nt/lbgcdj","slide":3,"text":"[Narration]\nOpenRouter 不训练模型。官网列出四百多个模型和七十多家推理供应商。它把统一接口、路由、账单和故障切换放在一起。\n\n解释平台的直接价值：模型发现、统一 API、请求路由、故障切换与统一账单。\n[Sources]\n- OpenRouter About: https://openrouter.ai/about\n- OpenRouter Pricing: https://openrouter.ai/pricing\n- 400+、70+ 与 5.5% 均按 OpenRouter 当前公开口径呈现。"}
+{"kind":"slide","id":"sl/rwz3d6","slide":4,"title":"04","textShapes":7}
+{"kind":"textbox","id":"sh/gjipg36t","slide":4,"name":"Google-Shape-532-p58-2","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/fi987yp8","slide":4,"name":"Google-Shape-533-p58-3","text":"两家公司，做的其实是同一道题","textPreview":"两家公司，做的其实是同一道题","textChars":14,"textLines":1,"bbox":[41.33,36.17,1197.33,67.64]}
+{"kind":"shape","id":"sh/uhg7eton","slide":4,"name":"Rounded-Rectangle-1-4","bbox":[41.68,350.56,580.99,138.67]}
+{"kind":"textbox","id":"sh/porqd87a","slide":4,"name":"Content-Placeholder-10-5","text":"OpenSea","textPreview":"OpenSea","textChars":7,"textLines":1,"bbox":[72.89,376.69,523.56,92.16]}
+{"kind":"textbox","id":"sh/4nipkn6p","slide":4,"name":"Content-Placeholder-15-6","text":"分散的数字物品\n需要统一的发现与交易入口\n搜索、展示、挂单与成交","textPreview":"分散的数字物品 | 需要统一的发现与交易入口 | 搜索、展示、挂单与成交","textChars":32,"textLines":3,"bbox":[72.89,506.94,549.78,102.67]}
+{"kind":"shape","id":"sh/3m98bip4","slide":4,"name":"Rounded-Rectangle-7-7","bbox":[657.3,350.56,580.99,138.67]}
+{"kind":"textbox","id":"sh/2l07idoj","slide":4,"name":"Content-Placeholder-10-8","text":"OpenRouter","textPreview":"OpenRouter","textChars":10,"textLines":1,"bbox":[688.51,376.69,523.56,92.16]}
+{"kind":"textbox","id":"sh/dsbqhs76","slide":4,"name":"Content-Placeholder-15-9","text":"分散的模型与供应商\n需要统一的发现与调用入口\n统一 API、路由与结算","textPreview":"分散的模型与供应商 | 需要统一的发现与调用入口 | 统一 API、路由与结算","textChars":35,"textLines":3,"bbox":[688.51,506.94,549.78,102.67]}
+{"kind":"textbox","id":"sh/cr2pon61","slide":4,"name":"Content-Placeholder-15-10","text":"当新市场的供给突然增多，用户要先解决三个问题：去哪里找、怎样比较、如何完成交易。\n\n","textPreview":"当新市场的供给突然增多，用户要先解决三个问题：去哪里找、怎样比较、如何完成交易。 |  |","textChars":42,"textLines":3,"bbox":[42.09,121.52,1197.33,171.05]}
+{"kind":"notes","id":"nt/rwz3d6","slide":4,"text":"[Narration]\n这和 OpenSea 的早期机会很像。NFT 变多时，需要一个地方发现和交易。模型和供应商变多时，也需要一个地方选择和调用。\n\n这页是编辑归纳，不等同于两家公司的自我定位。比较的是市场结构，不是把 NFT 与大模型视为同一种资产。\n[Sources]\n- Alex Atallah, OpenSea Series B story: https://alexatallah.com/blog/opensea-series-b-our-story-so-far\n- OpenSea: https://opensea.io/about-opensea\n- OpenRouter: https://openrouter.ai/about"}
+{"kind":"slide","id":"sl/nimb0l","slide":5,"title":"05","textShapes":11}
+{"kind":"textbox","id":"sh/sba9w7qh","slide":5,"name":"Google-Shape-532-p58-2","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1184.18,659.24,54.48,25.33]}
+{"kind":"textbox","id":"sh/7a1sn29c","slide":5,"name":"Google-Shape-533-p58-3","text":"商业化信号：接口不只是一个开发者工具","textPreview":"商业化信号：接口不只是一个开发者工具","textChars":18,"textLines":1,"bbox":[41.33,36.12,1197.33,109.97]}
+{"kind":"textbox","id":"sh/698rux8r","slide":5,"name":"Content-Placeholder-10-4","text":"模型与推理供给","textPreview":"模型与推理供给","textChars":7,"textLines":1,"bbox":[732,249.33,506.67,68]}
+{"kind":"textbox","id":"sh/10jatcre","slide":5,"name":"Content-Placeholder-10-5","text":"两类信息","textPreview":"两类信息","textChars":4,"textLines":1,"bbox":[509.33,249.33,196,68]}
+{"kind":"textbox","id":"sh/gza907qt","slide":5,"name":"Content-Placeholder-10-6","text":"统一 API 与路由","textPreview":"统一 API 与路由","textChars":10,"textLines":1,"bbox":[732,353.33,506.67,68]}
+{"kind":"textbox","id":"sh/fy1sr298","slide":5,"name":"Content-Placeholder-10-7","text":"一次接入","textPreview":"一次接入","textChars":4,"textLines":1,"bbox":[509.33,353.33,196,68]}
+{"kind":"textbox","id":"sh/exsryh8n","slide":5,"name":"Content-Placeholder-10-8","text":"token、费用与备用路径","textPreview":"token、费用与备用路径","textChars":13,"textLines":1,"bbox":[732,457.33,506.67,68]}
+{"kind":"textbox","id":"sh/p43axwra","slide":5,"name":"Content-Placeholder-10-9","text":"一笔账单","textPreview":"一笔账单","textChars":4,"textLines":1,"bbox":[509.33,457.33,196,68]}
+{"kind":"textbox","id":"sh/o3ut4rqp","slide":5,"name":"Content-Placeholder-10-10","text":"持续聚合调用需求","textPreview":"持续聚合调用需求","textChars":8,"textLines":1,"bbox":[732,562.67,506.67,68]}
+{"kind":"textbox","id":"sh/uxovepw3","slide":5,"name":"Content-Placeholder-10-11","text":"一个入口","textPreview":"一个入口","textChars":4,"textLines":1,"bbox":[509.33,562.67,196,68]}
+{"kind":"textbox","id":"sh/vyxcnudo","slide":5,"name":"Google-Shape-534-p58-12","text":"2026 年 5 月\nOpenRouter 宣布完成\n1.13 亿美元 B 轮融资\nCapitalG 领投","textPreview":"2026 年 5 月 | OpenRouter 宣布完成 | 1.13 亿美元 B 轮融资 | CapitalG 领投","textChars":53,"textLines":4,"bbox":[41.33,249.33,374.67,380]}
+{"kind":"notes","id":"nt/nimb0l","slide":5,"text":"[Narration]\n二零二六年五月，OpenRouter 宣布完成一点一三亿美元 B 轮融资。融资不证明长期价值，但说明统一入口已被当作基础设施来评估。\n\n融资本身不证明长期价值，但说明路由、计量与统一接入已被作为独立基础设施叙事来定价。\n[Sources]\n- OpenRouter Series B announcement, 2026-05-28: https://openrouter.ai/blog/announcements/series-b/\n- OpenRouter Pricing: https://openrouter.ai/pricing\n- '持续聚合调用需求' 是编辑归纳，不是融资公告原话。"}
+{"kind":"slide","id":"sl/fy694c","slide":6,"title":"06","textShapes":6}
+{"kind":"textbox","id":"sh/lo3uts3y","slide":6,"name":"page-number","text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1184,659,54,25]}
+{"kind":"textbox","id":"sh/ylsvid4n","slide":6,"name":"analysis-title","text":"Stripe 可能看中什么？","textPreview":"Stripe 可能看中什么？","textChars":14,"textLines":1,"bbox":[41,36,1150,66]}
+{"kind":"shape","id":"sh/zm1cril8","slide":6,"name":"accent-rule","bbox":[41,137,132,7]}
+{"kind":"textbox","id":"sh/cjadgnmh","slide":6,"name":"media-boundary","text":"媒体报道：交易尚未获得双方确认","textPreview":"媒体报道：交易尚未获得双方确认","textChars":15,"textLines":1,"bbox":[41,175,500,28]}
+{"kind":"textbox","id":"sh/dkjup832","slide":6,"name":"reported-fact","text":"《华尔街日报》称，\nStripe 正洽谈收购 OpenRouter。\n潜在价格约 100 亿美元。","textPreview":"《华尔街日报》称， | Stripe 正洽谈收购 OpenRouter。 | 潜在价格约 100 亿美元。","textChars":49,"textLines":3,"bbox":[41,224,500,280]}
+{"kind":"textbox","id":"sh/qhsved4b","slide":6,"name":"analysis-label","text":"公开产品能力的组合分析","textPreview":"公开产品能力的组合分析","textChars":11,"textLines":1,"bbox":[620,175,620,26]}
+{"kind":"shape","id":"sh/wfuds7ml","slide":6,"name":"left-note-rule","bbox":[41,559,500,1]}
+{"kind":"textbox","id":"sh/hgne1c36","slide":6,"name":"analysis-boundary","text":"双方未宣布交易完成；价格、条款和支付方式仍未公开。\n右图不代表双方披露的收购动机。","textPreview":"双方未宣布交易完成；价格、条款和支付方式仍未公开。 | 右图不代表双方披露的收购动机。","textChars":41,"textLines":2,"bbox":[41,583,500,70]}
+{"kind":"image","id":"im/ed4vy5wn","slide":6,"name":"stripe-openrouter-product-analysis","geometry":"rect","alt":"Stripe 与 OpenRouter 的公开产品能力组合分析图，完整画幅呈现","bbox":[620,215,620,330]}
+{"kind":"notes","id":"nt/fy694c","slide":6,"text":"[Narration]\n《华尔街日报》称，Stripe 正洽谈收购 OpenRouter，潜在价格约一百亿美元。双方未宣布成交；支付和模型计量的协同只是分析。\n\n先给出边界：交易并未获双方确认。右图仅说明若两种公开能力组合，可能出现的位置，不说明收购动机或必然结果。\n[Sources]\n- The Wall Street Journal, 2026-07-23: https://www.wsj.com/tech/ai/stripe-in-talks-to-buy-buzzy-ai-model-marketplace-openrouter-decc6a74\n- OpenRouter About: https://openrouter.ai/about\n- Stripe 产品公开资料；图为基于公开产品的编辑分析（原创制图，完整画幅呈现）。"}
+{"kind":"slide","id":"sl/2ih4lz","slide":7,"title":"07","textShapes":12}
+{"kind":"textbox","id":"sh/f6hc3eps","slide":7,"name":"page-number","text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1184,659,54,25]}
+{"kind":"textbox","id":"sh/g7qdwjqx","slide":7,"name":"tests-title","text":"入口价值能否持续，取决于这四个检验","textPreview":"入口价值能否持续，取决于这四个检验","textChars":17,"textLines":1,"bbox":[41,36,1197,66]}
+{"kind":"shape","id":"sh/18zu5o7i","slide":7,"name":"accent-rule","bbox":[41,136,132,7]}
+{"kind":"textbox","id":"sh/298vyt83","slide":7,"name":"tests-explanation","text":"统一入口要长期比厂商直连和客户自建更可靠、更省事，也更容易纳入企业控制。","textPreview":"统一入口要长期比厂商直连和客户自建更可靠、更省事，也更容易纳入企业控制。","textChars":36,"textLines":1,"bbox":[41,212,545,270]}
+{"kind":"textbox","id":"sh/3ahc7ypo","slide":7,"name":"tests-side-label","text":"它必须持续胜过替代路径","textPreview":"它必须持续胜过替代路径","textChars":11,"textLines":1,"bbox":[720,180,510,28]}
+{"kind":"shape","id":"sh/obqd03q9","slide":7,"name":"tests-rule-top","bbox":[720,229,520,1]}
+{"kind":"textbox","id":"sh/pczu9o7u","slide":7,"name":"test-number-01","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[720,260,50,34]}
+{"kind":"textbox","id":"sh/id4b2p8z","slide":7,"name":"test-label-01","text":"直连或自建","textPreview":"直连或自建","textChars":5,"textLines":1,"bbox":[790,253,430,48]}
+{"kind":"shape","id":"sh/jexcvu9k","slide":7,"name":"test-rule-01","bbox":[720,318,520,1]}
+{"kind":"textbox","id":"sh/v2hk3udw","slide":7,"name":"test-number-02","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[720,340,50,34]}
+{"kind":"textbox","id":"sh/a18japwb","slide":7,"name":"test-label-02","text":"价格差距","textPreview":"价格差距","textChars":4,"textLines":1,"bbox":[790,333,430,48]}
+{"kind":"shape","id":"sh/xoz254v2","slide":7,"name":"test-rule-02","bbox":[720,398,520,1]}
+{"kind":"textbox","id":"sh/w3q1czeh","slide":7,"name":"test-number-03","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[720,420,50,34]}
+{"kind":"textbox","id":"sh/nyx0fud0","slide":7,"name":"test-label-03","text":"服务可靠性","textPreview":"服务可靠性","textChars":5,"textLines":1,"bbox":[790,413,430,48]}
+{"kind":"shape","id":"sh/mxoj6pwf","slide":7,"name":"test-rule-03","bbox":[720,478,520,1]}
+{"kind":"textbox","id":"sh/90zi14vq","slide":7,"name":"test-number-04","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[720,500,50,34]}
+{"kind":"textbox","id":"sh/8zq18ze5","slide":7,"name":"test-label-04","text":"企业控制","textPreview":"企业控制","textChars":4,"textLines":1,"bbox":[790,493,430,48]}
+{"kind":"shape","id":"sh/zux0bado","slide":7,"name":"test-rule-04","bbox":[720,558,520,1]}
+{"kind":"notes","id":"nt/2ih4lz","slide":7,"text":"[Narration]\n入口不是天然护城河。模型厂商可以强化自己的接口，大客户也能自建路由。OpenRouter 还要证明可靠性和企业控制值得长期付费。\n\n这一页不是对 OpenRouter 的负面结论，而是入口型公司的共同检验：基础能力变得容易后，可靠性、分发与控制是否仍可带来可验证的价值。\n[Sources]\n- OpenRouter About: https://openrouter.ai/about\n- 编辑分析，基于模型厂商可强化统一接口、大客户可自建路由及价格差异变化等公开市场结构。"}
+{"kind":"slide","id":"sl/ur53ng","slide":8,"title":"真正值得研究的，","textShapes":3}
+{"kind":"textbox","id":"sh/ylgf6hkj","slide":8,"name":"Title-3-1","text":"真正值得研究的，\n不是一笔尚未确认的收购。","textPreview":"真正值得研究的， | 不是一笔尚未确认的收购。","textChars":21,"textLines":2,"bbox":[41.33,182.55,992,261.57]}
+{"kind":"textbox","id":"sh/lo7e1w3a","slide":8,"name":"Subtitle-4-2","text":"而是一个老问题：\n当供给突然变多，\n谁先修好那条路？","textPreview":"而是一个老问题： | 当供给突然变多， | 谁先修好那条路？","textChars":26,"textLines":3,"bbox":[41.33,522.13,374.67,113.41]}
+{"kind":"textbox","id":"sh/knyx8r2p","slide":8,"name":"Subtitle-4-3","text":"OpenRouter","textPreview":"OpenRouter","textChars":10,"textLines":1,"bbox":[41.33,41.18,581.33,68.15]}
+{"kind":"notes","id":"nt/ur53ng","slide":8,"text":"[Narration]\n真正值得研究的，不是一笔还没落地的收购。当新供给突然增加，谁先修好选择、路由和结算的那条路，谁就可能成为入口。\n\n结尾：把注意力从一个媒体报道的价格，放回到新市场中反复出现的基础设施位置。\n[Sources]\n- Alex Atallah: https://alexatallah.com/\n- OpenSea: https://opensea.io/about-opensea\n- OpenRouter: https://openrouter.ai/about\n- WSJ 的收购报道仅用于确认'媒体曾如此报道'，不构成交易完成证据。"}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-08-06T01:00:00.000Z",
+  "completedAt": "2026-08-06T01:01:00.000Z",
+  "sourceCount": 1,
+  "sources": [
+    {
+      "id": "fixture-open-weight-source",
+      "routes": [
+        {
+          "kind": "model_hub",
+          "status": "success",
+          "items": [
+            {
+              "title": "Fixture Vision 1.0 open weights",
+              "url": "https://example.test/fixture-vision",
+              "updatedAt": "2026-08-06T01:00:00.000Z",
+              "summary": "Released model weights for local evaluation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

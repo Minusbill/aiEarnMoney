@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>湖人 2026 休赛期阵容分析</title>
+  <style>
+    :root {
+      --ink: #17151d;
+      --paper: #f7f2e8;
+      --panel: #fffdf7;
+      --purple: #5b2b82;
+      --purple2: #7b46a1;
+      --gold: #efb72d;
+      --cyan: #2aaeb5;
+      --red: #ce584a;
+      --gray: #77767d;
+      --line: #d7cfbf;
+    }
+    * { box-sizing: border-box; }
+    html, body { width: 1080px; height: 1440px; margin: 0; overflow: hidden; }
+    body { background: var(--paper); color: var(--ink); font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; letter-spacing: 0; }
+    h1, h2, h3, p, figure { margin: 0; }
+    .card { position: relative; width: 1080px; height: 1440px; overflow: hidden; background: var(--paper); }
+    .card[hidden] { display: none; }
+    .texture { position: absolute; inset: 0; opacity: .18; pointer-events: none; background-image: repeating-linear-gradient(0deg, transparent 0 35px, rgba(23,21,29,.08) 36px 37px), repeating-linear-gradient(90deg, transparent 0 53px, rgba(23,21,29,.04) 54px 55px); }
+    .top { position: relative; z-index: 6; display: flex; align-items: center; justify-content: space-between; padding: 54px 64px 0; color: #56525d; font-size: 20px; font-weight: 760; }
+    .brand { color: var(--ink); font-size: 27px; font-weight: 850; }
+    .brand::before { content: ""; display: inline-block; width: 12px; height: 12px; margin-right: 42px; border-radius: 50%; background: var(--purple); box-shadow: -20px 0 0 var(--gold), 20px 0 0 var(--cyan); }
+    .copy { position: relative; z-index: 5; padding: 74px 64px 0; }
+    .eyebrow { display: inline-flex; align-items: center; min-height: 42px; padding: 0 14px; border: 2px solid currentColor; color: var(--purple); background: rgba(255,253,247,.88); font: 800 19px/1 Arial, sans-serif; }
+    h1 { margin-top: 24px; font-size: 83px; line-height: 1.08; font-weight: 900; }
+    h2 { margin-top: 23px; font-size: 61px; line-height: 1.12; font-weight: 880; }
+    .lead { margin-top: 20px; max-width: 900px; color: #615d67; font-size: 28px; line-height: 1.42; font-weight: 620; }
+    .source, .original, .page { position: absolute; z-index: 7; bottom: 41px; color: #6c6870; font-size: 16px; line-height: 1.3; font-weight: 650; }
+    .source { left: 64px; max-width: 800px; }
+    .page { right: 64px; font-weight: 820; }
+    .status-up { color: var(--cyan); }
+    .status-down { color: var(--red); }
+    .status-mixed { color: var(--gold); }
+
+    /* 01 cover */
+    .cover { background: #16111c; color: white; }
+    .cover .texture { opacity: .12; }
+    .cover .generated-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: .78; }
+    .cover::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(17,12,23,.92) 0 31%, rgba(17,12,23,.24) 53%, rgba(17,12,23,.92) 100%); }
+    .cover .top { color: rgba(255,255,255,.74); }
+    .cover .brand { color: white; }
+    .cover .copy { padding-top: 66px; }
+    .cover .eyebrow { color: var(--gold); border-color: var(--gold); background: rgba(20,15,26,.88); }
+    .cover h1 { max-width: 900px; font-size: 89px; text-shadow: 0 5px 22px rgba(0,0,0,.5); }
+    .cover h1 em { color: var(--gold); font-style: normal; }
+    .cover .lead { color: rgba(255,255,255,.72); }
+    .duel { position: absolute; z-index: 3; left: 64px; right: 64px; top: 590px; height: 470px; perspective: 1000px; }
+    .portrait { position: absolute; top: 25px; width: 330px; height: 405px; overflow: hidden; border: 4px solid white; background: #25212b; box-shadow: 0 26px 45px rgba(0,0,0,.42); }
+    .portrait img { width: 100%; height: 100%; display: block; object-fit: cover; }
+    .portrait.old { left: 20px; transform: rotateY(10deg) rotate(-3deg); border-color: #b3adb7; filter: grayscale(.34) saturate(.72); }
+    .portrait.old img { object-position: 65% 48%; transform: scale(1.28); }
+    .portrait.new { right: 20px; transform: rotateY(-10deg) rotate(3deg); border-color: var(--gold); }
+    .portrait.new img { object-position: center 10%; }
+    .portrait figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 16px 18px; background: rgba(17,13,22,.88); color: white; font-size: 20px; line-height: 1.25; font-weight: 800; }
+    .balance-beam { position: absolute; left: 298px; right: 298px; top: 205px; height: 16px; background: var(--gold); transform: rotate(-6deg); box-shadow: 0 0 24px rgba(239,183,45,.45); }
+    .balance-beam::before { content: ""; position: absolute; left: calc(50% - 18px); top: 0; width: 36px; height: 150px; clip-path: polygon(50% 0, 100% 100%, 0 100%); background: #dcd3bf; transform: rotate(6deg); transform-origin: 50% 0; }
+    .verdict-strip { position: absolute; z-index: 5; left: 64px; right: 64px; bottom: 100px; display: grid; grid-template-columns: 1fr 1fr; border: 3px solid rgba(255,255,255,.86); background: rgba(18,14,24,.92); }
+    .verdict-strip div { padding: 22px 26px; }
+    .verdict-strip div + div { border-left: 3px solid rgba(255,255,255,.52); }
+    .verdict-strip b { display: block; font-size: 30px; }
+    .verdict-strip span { display: block; margin-top: 7px; color: rgba(255,255,255,.68); font-size: 20px; font-weight: 650; }
+    .cover .source, .cover .page { color: rgba(255,255,255,.68); }
+
+    /* 02 baseline */
+    .hero-record { position: relative; z-index: 3; margin: 44px 64px 0; display: grid; grid-template-columns: 1.08fr .92fr; gap: 18px; }
+    .record-block, .rank-block { min-height: 250px; padding: 28px; border: 3px solid var(--ink); background: var(--panel); box-shadow: 10px 10px 0 var(--gold); }
+    .record-block b { display: block; color: var(--purple); font: 900 94px/.9 Arial, sans-serif; }
+    .record-block span, .rank-block span { display: block; margin-top: 15px; font-size: 24px; font-weight: 760; }
+    .rank-block { box-shadow: 10px 10px 0 var(--cyan); }
+    .rank-block b { display: block; color: var(--cyan); font: 900 86px/.92 Arial, sans-serif; }
+    .scoreline { position: relative; z-index: 3; margin: 34px 64px 0; display: grid; grid-template-columns: 1fr 1fr 1fr; border: 3px solid var(--ink); background: var(--ink); color: white; }
+    .scoreline div { min-height: 112px; padding: 18px 20px; text-align: center; }
+    .scoreline div + div { border-left: 2px solid rgba(255,255,255,.26); }
+    .scoreline b { display: block; color: var(--gold); font: 850 42px/1 Arial, sans-serif; }
+    .scoreline span { display: block; margin-top: 10px; color: rgba(255,255,255,.72); font-size: 18px; font-weight: 680; }
+    .srs-box { position: relative; z-index: 3; margin: 30px 64px 0; padding: 25px 28px 27px; border: 3px solid var(--ink); background: var(--panel); }
+    .srs-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 20px; }
+    .srs-head strong { font-size: 26px; }
+    .srs-head span { color: var(--gray); font-size: 17px; font-weight: 650; }
+    .srs-row { display: grid; grid-template-columns: 102px 1fr 74px; gap: 16px; align-items: center; min-height: 55px; }
+    .srs-row strong { font-size: 20px; }
+    .bar { height: 18px; background: #e5dfd2; overflow: hidden; }
+    .bar i { display: block; height: 100%; background: var(--purple); }
+    .srs-row:nth-child(3) .bar i { background: var(--cyan); }
+    .srs-row:nth-child(4) .bar i, .srs-row:nth-child(5) .bar i { background: var(--gold); }
+    .srs-row.lakers { margin-top: 8px; padding-top: 8px; border-top: 2px solid var(--line); }
+    .srs-row.lakers .bar i { background: var(--red); }
+    .srs-row b { font: 820 20px/1 Arial, sans-serif; text-align: right; }
+
+    /* 03 moves */
+    .moves-summary { position: relative; z-index: 3; margin: 38px 64px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .moves-summary div { min-height: 105px; padding: 18px 24px; border: 3px solid var(--ink); background: var(--panel); }
+    .moves-summary b { display: block; font: 900 40px/1 Arial, sans-serif; }
+    .moves-summary span { display: block; margin-top: 9px; font-size: 20px; font-weight: 700; }
+    .moves-summary .arrive { box-shadow: 8px 8px 0 var(--cyan); }
+    .moves-summary .leave { box-shadow: 8px 8px 0 var(--red); }
+    .compare-table { position: relative; z-index: 3; margin: 33px 64px 0; border: 3px solid var(--ink); background: var(--panel); }
+    .compare-head, .compare-row { display: grid; grid-template-columns: 120px 1fr 60px 1fr; align-items: center; }
+    .compare-head { min-height: 74px; background: var(--ink); color: white; text-align: center; font-size: 21px; font-weight: 800; }
+    .compare-row { min-height: 178px; border-top: 2px solid var(--line); }
+    .compare-row > strong { align-self: stretch; display: grid; place-items: center; background: #eee8dc; font-size: 23px; }
+    .names { padding: 17px; display: flex; flex-wrap: wrap; align-content: center; gap: 10px; }
+    .chip { display: inline-flex; align-items: center; min-height: 42px; padding: 0 13px; border: 2px solid currentColor; font-size: 18px; line-height: 1.15; font-weight: 740; }
+    .old .chip { color: #7a717a; background: #f1ece8; }
+    .new .chip { color: var(--purple); background: #f2e9f7; }
+    .arrow { color: var(--gold); font: 900 30px/1 Arial, sans-serif; text-align: center; }
+    .spine-note { position: relative; z-index: 3; margin: 25px 64px 0; padding: 22px 24px; border-left: 9px solid var(--gold); background: #eee6d2; font-size: 23px; line-height: 1.35; font-weight: 720; }
+
+    /* 04 depth chart */
+    .depth-layout { position: relative; z-index: 3; margin: 34px 64px 0; display: grid; grid-template-columns: 1.18fr .82fr; gap: 20px; }
+    .half-court { position: relative; height: 660px; overflow: hidden; border: 4px solid var(--ink); background: #e7c477; transform: perspective(900px) rotateX(3deg); transform-origin: center top; }
+    .half-court::before { content: ""; position: absolute; left: 12%; right: 12%; top: 30px; height: 330px; border: 4px solid rgba(23,21,29,.6); border-top: 0; border-radius: 0 0 50% 50%; }
+    .half-court::after { content: ""; position: absolute; left: calc(50% - 85px); top: 30px; width: 170px; height: 250px; border: 4px solid rgba(23,21,29,.6); background: rgba(91,43,130,.12); }
+    .rim { position: absolute; z-index: 2; left: calc(50% - 48px); top: 44px; width: 96px; height: 14px; border: 5px solid var(--red); border-radius: 50%; }
+    .player-node { position: absolute; z-index: 3; display: grid; place-items: center; width: 138px; min-height: 82px; padding: 10px; border: 3px solid var(--ink); border-radius: 50%; background: #fffdf7; box-shadow: 7px 8px 0 rgba(91,43,130,.28); text-align: center; }
+    .player-node b { display: block; font-size: 19px; line-height: 1.1; }
+    .player-node small { display: block; margin-top: 5px; color: var(--purple); font-size: 14px; font-weight: 760; }
+    .n-c { left: calc(50% - 69px); top: 150px; }
+    .n-pf { right: 38px; top: 275px; border-color: var(--gold); }
+    .n-sf { left: 38px; top: 275px; }
+    .n-pg { left: 92px; bottom: 82px; }
+    .n-sg { right: 92px; bottom: 82px; }
+    .bench { display: grid; gap: 14px; }
+    .bench article { min-height: 152px; padding: 20px; border: 3px solid var(--ink); background: var(--panel); }
+    .bench h3 { color: var(--purple); font-size: 24px; }
+    .bench p { margin-top: 12px; color: #5e5964; font-size: 20px; line-height: 1.4; font-weight: 650; }
+    .pf-warning { position: relative; z-index: 3; margin: 26px 64px 0; display: grid; grid-template-columns: 140px 1fr; align-items: center; min-height: 102px; border: 3px solid var(--ink); background: #221b29; color: white; }
+    .pf-warning b { display: grid; place-items: center; align-self: stretch; background: var(--gold); color: var(--ink); font: 900 50px/1 Arial, sans-serif; }
+    .pf-warning span { padding: 18px 23px; font-size: 23px; line-height: 1.35; font-weight: 720; }
+
+    /* 05 Kessler */
+    .kessler { background: #14151a; color: white; }
+    .kessler .generated-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; opacity: .65; }
+    .kessler::before { content: ""; position: absolute; z-index: 1; inset: 0; background: linear-gradient(180deg, rgba(20,21,26,.98) 0 34%, rgba(20,21,26,.32) 60%, rgba(20,21,26,.97) 100%); }
+    .kessler .top { color: rgba(255,255,255,.7); }
+    .kessler .brand { color: white; }
+    .kessler .copy { padding-top: 65px; }
+    .kessler .eyebrow { color: var(--cyan); border-color: var(--cyan); background: rgba(20,21,26,.82); }
+    .kessler h2 { max-width: 820px; color: white; }
+    .kessler .lead { color: rgba(255,255,255,.7); }
+    .number-14 { position: absolute; z-index: 3; right: 66px; top: 400px; display: grid; place-items: center; width: 190px; height: 190px; border: 5px solid var(--gold); border-radius: 50%; background: rgba(20,21,26,.88); color: var(--gold); font: 900 83px/1 Arial, sans-serif; box-shadow: 0 0 40px rgba(239,183,45,.32); }
+    .stat-towers { position: absolute; z-index: 4; left: 64px; right: 64px; bottom: 288px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; align-items: end; }
+    .tower { min-height: 222px; padding: 24px 20px; border: 3px solid rgba(255,255,255,.86); background: rgba(18,19,24,.9); box-shadow: inset 0 -10px 0 var(--cyan), 0 18px 35px rgba(0,0,0,.32); }
+    .tower:nth-child(2) { min-height: 194px; box-shadow: inset 0 -10px 0 var(--gold), 0 18px 35px rgba(0,0,0,.32); }
+    .tower:nth-child(3) { min-height: 246px; box-shadow: inset 0 -10px 0 var(--purple2), 0 18px 35px rgba(0,0,0,.32); }
+    .tower b { display: block; color: white; font: 900 66px/.95 Arial, sans-serif; }
+    .tower span { display: block; margin-top: 15px; color: rgba(255,255,255,.72); font-size: 20px; line-height: 1.25; font-weight: 720; }
+    .injury-note { position: absolute; z-index: 5; left: 64px; right: 64px; bottom: 115px; padding: 22px 26px; border: 3px solid var(--red); background: rgba(28,20,23,.95); color: white; font-size: 23px; line-height: 1.35; font-weight: 720; }
+    .injury-note b { color: #ff9a8b; }
+    .kessler .source, .kessler .page { color: rgba(255,255,255,.7); }
+
+    /* 06 lineups */
+    .lineup-stack { position: relative; z-index: 3; margin: 36px 64px 0; display: grid; gap: 18px; }
+    .lineup-card { display: grid; grid-template-columns: 150px 1fr 210px; align-items: center; min-height: 220px; padding: 20px 24px; border: 3px solid var(--ink); background: var(--panel); box-shadow: 9px 9px 0 #d8d0c0; }
+    .lineup-card:nth-child(1) { border-left: 12px solid var(--purple); }
+    .lineup-card:nth-child(2) { border-left: 12px solid var(--gold); }
+    .lineup-card:nth-child(3) { border-left: 12px solid var(--cyan); }
+    .lineup-card h3 { font-size: 27px; line-height: 1.15; }
+    .five { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; padding: 0 18px; }
+    .five span { display: grid; place-items: center; min-height: 92px; padding: 8px 5px; border: 2px solid var(--ink); background: #f1eadf; font-size: 17px; line-height: 1.18; font-weight: 760; text-align: center; }
+    .tradeoff { border-left: 2px solid var(--line); padding-left: 19px; }
+    .tradeoff b { display: block; color: var(--purple); font-size: 20px; }
+    .tradeoff span { display: block; margin-top: 8px; color: #605b65; font-size: 18px; line-height: 1.3; font-weight: 650; }
+    .spacing-alert { position: relative; z-index: 3; margin: 28px 64px 0; padding: 24px 26px; background: #251d2c; color: white; border-left: 10px solid var(--red); font-size: 23px; line-height: 1.42; font-weight: 700; }
+
+    /* 07 west */
+    .west-grid { position: relative; z-index: 3; margin: 36px 64px 0; display: grid; gap: 18px; }
+    .tier { display: grid; grid-template-columns: 180px 1fr; min-height: 178px; border: 3px solid var(--ink); background: var(--panel); }
+    .tier-label { display: grid; place-items: center; padding: 20px; text-align: center; font-size: 24px; line-height: 1.25; font-weight: 850; }
+    .tier:nth-child(1) .tier-label { background: var(--gold); }
+    .tier:nth-child(2) .tier-label { background: var(--purple); color: white; }
+    .tier:nth-child(3) .tier-label { background: var(--cyan); color: #0d292b; }
+    .teams { padding: 22px 25px; display: flex; flex-wrap: wrap; align-content: center; gap: 11px; }
+    .team { min-width: 190px; padding: 13px 15px; border: 2px solid var(--ink); background: #f1eadf; }
+    .team strong { display: block; font-size: 20px; }
+    .team span { display: block; margin-top: 6px; color: #6a6570; font-size: 16px; font-weight: 700; }
+    .team.lal { border-color: var(--purple); background: #efe4f5; box-shadow: 5px 5px 0 var(--gold); }
+    .range-card { position: relative; z-index: 3; margin: 28px 64px 0; display: grid; grid-template-columns: 220px 1fr; align-items: center; min-height: 160px; border: 3px solid var(--ink); background: #17151d; color: white; }
+    .range-card b { display: grid; place-items: center; align-self: stretch; background: var(--gold); color: var(--ink); font: 900 63px/1 Arial, sans-serif; }
+    .range-card div { padding: 22px 28px; }
+    .range-card strong { display: block; font-size: 26px; }
+    .range-card span { display: block; margin-top: 9px; color: rgba(255,255,255,.7); font-size: 19px; line-height: 1.3; font-weight: 650; }
+
+    /* 08 X factors */
+    .factor-grid { position: relative; z-index: 3; margin: 38px 64px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .factor { min-height: 175px; padding: 22px; border: 3px solid var(--ink); background: var(--panel); }
+    .factor:nth-child(5) { grid-column: 1 / 3; min-height: 140px; display: grid; grid-template-columns: 110px 1fr; align-items: center; }
+    .factor b { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: var(--purple); color: white; font: 850 24px/1 Arial, sans-serif; }
+    .factor:nth-child(2) b { background: var(--cyan); }
+    .factor:nth-child(3) b { background: var(--gold); color: var(--ink); }
+    .factor:nth-child(4) b { background: var(--red); }
+    .factor:nth-child(5) b { width: 72px; height: 72px; }
+    .factor h3 { margin-top: 13px; font-size: 24px; }
+    .factor:nth-child(5) h3 { margin-top: 0; }
+    .factor p { margin-top: 8px; color: #625d67; font-size: 18px; line-height: 1.35; font-weight: 640; }
+    .final-verdict { position: relative; z-index: 3; margin: 26px 64px 0; padding: 26px 28px; border: 3px solid var(--ink); background: #19151f; color: white; box-shadow: 10px 10px 0 var(--gold); }
+    .final-verdict strong { display: block; color: var(--gold); font-size: 31px; line-height: 1.2; }
+    .final-verdict p { margin-top: 12px; color: rgba(255,255,255,.72); font-size: 22px; line-height: 1.42; font-weight: 650; }
+    .question { position: relative; z-index: 3; margin: 30px 64px 0; color: var(--purple); font-size: 30px; line-height: 1.3; font-weight: 850; }
+  </style>
+</head>
+<body>
+  <section class="card cover" data-frame="01">
+    <img class="generated-art" src="assets/cover-balance-image2.png" alt="Image2 生成的无字阵容天平概念底图" onerror="this.remove()">
+    <div class="texture"></div>
+    <div class="top"><span class="brand">纯纯AI</span><span>2026 休赛期阵容分析</span></div>
+    <main class="copy"><span class="eyebrow">ROSTER RESET</span><h1>詹姆斯离队后，<br>湖人反而<em>更强</em>了吗？</h1><p class="lead">名单变厚了，顶端却变薄了。</p></main>
+    <div class="duel">
+      <figure class="portrait old"><img src="assets/lebron-james-lakers-2024-cc0.jpg" alt="2024 年湖人比赛中的勒布朗·詹姆斯"><figcaption>离队｜詹姆斯<br>20.9 分 · 7.2 助攻</figcaption></figure>
+      <div class="balance-beam"></div>
+      <figure class="portrait new"><img src="assets/luka-doncic-lakers-2026-ccby4.jpg" alt="2026 年湖人比赛中的卢卡·东契奇"><figcaption>留队核心｜东契奇<br>33.5 分</figcaption></figure>
+    </div>
+    <section class="verdict-strip"><div><b class="status-up">常规赛下限 ↑</b><span>护筐、篮板和轮换选择增加</span></div><div><b class="status-mixed">季后赛上限 ？</b><span>前场持球与顶端创造力减少</span></div></section>
+    <span class="source">图片：LeBron CC0｜Luka Erik Drost（CC BY 4.0）｜底图：Image2</span><span class="page">01 / 08</span>
+  </section>
+
+  <section class="card baseline" data-frame="02">
+    <div class="texture"></div><div class="top"><span class="brand">纯纯AI</span><span>先看旧底盘</span></div>
+    <main class="copy"><span class="eyebrow">2025-26 BASELINE</span><h2>西部第 4，<br>但净胜质量只排第二梯队。</h2><p class="lead">名次很漂亮，SRS 却与真正的西部头部有明显距离。</p></main>
+    <section class="hero-record"><div class="record-block"><b>53–29</b><span>常规赛战绩</span></div><div class="rank-block"><b>西部 4</b><span>首轮 4:2 火箭</span></div></section>
+    <section class="scoreline"><div><b>116.3</b><span>场均得分</span></div><div><b>114.6</b><span>场均失分</span></div><div><b>1.68</b><span>SRS</span></div></section>
+    <section class="srs-box"><div class="srs-head"><strong>西部强队 SRS 对照</strong><span>越高代表常规赛净胜质量越强</span></div><div class="srs-row"><strong>雷霆</strong><div class="bar"><i style="width:100%"></i></div><b>11.04</b></div><div class="srs-row"><strong>马刺</strong><div class="bar"><i style="width:75%"></i></div><b>8.28</b></div><div class="srs-row"><strong>掘金</strong><div class="bar"><i style="width:45%"></i></div><b>4.97</b></div><div class="srs-row"><strong>火箭</strong><div class="bar"><i style="width:44%"></i></div><b>4.87</b></div><div class="srs-row lakers"><strong>湖人</strong><div class="bar"><i style="width:15%"></i></div><b>1.68</b></div></section>
+    <span class="source">数据：Basketball-Reference｜常规赛口径</span><span class="page">02 / 08</span>
+  </section>
+
+  <section class="card moves" data-frame="03">
+    <div class="texture"></div><div class="top"><span class="brand">纯纯AI</span><span>旧阵容 vs 新阵容</span></div>
+    <main class="copy"><span class="eyebrow">POSITION BY POSITION</span><h2>不是简单加人，<br>三个位置都换了功能。</h2><p class="lead">同一位置的名字变了，打法也跟着变。</p></main>
+    <section class="moves-summary"><div class="arrive"><b class="status-up">+ 9</b><span>新援与选秀权得到的球员</span></div><div class="leave"><b class="status-down">− 6</b><span>主要离队球员</span></div></section>
+    <section class="compare-table"><div class="compare-head"><span>位置</span><span>上赛季离开</span><span></span><span>新赛季加入</span></div><div class="compare-row"><strong>后场</strong><div class="names old"><span class="chip">斯玛特</span><span class="chip">肯纳德</span></div><div class="arrow">→</div><div class="names new"><span class="chip">塞克斯顿</span><span class="chip">哈迪</span><span class="chip">格莱姆斯</span></div></div><div class="compare-row"><strong>前锋</strong><div class="names old"><span class="chip">詹姆斯</span><span class="chip">八村垒</span></div><div class="arrow">→</div><div class="names new"><span class="chip">塞布尔</span><span class="chip">扎伊尔</span><span class="chip">卡梅隆·卡尔</span></div></div><div class="compare-row"><strong>中锋</strong><div class="names old"><span class="chip">艾顿</span><span class="chip">海斯</span></div><div class="arrow">→</div><div class="names new"><span class="chip">凯斯勒</span><span class="chip">卢尼</span><span class="chip">马穆</span></div></div></section>
+    <p class="spine-note"><b>没变的主干：</b>东契奇 + 里夫斯。湖人续约里夫斯，继续把进攻交给这对后场。</p>
+    <span class="source">操作清单：NBA 2026 Offseason Tracker｜“+9”含哈迪与首轮新秀卡尔</span><span class="page">03 / 08</span>
+  </section>
+
+  <section class="card depth" data-frame="04">
+    <div class="texture"></div><div class="top"><span class="brand">纯纯AI</span><span>位置深度图</span></div>
+    <main class="copy"><span class="eyebrow">DEPTH CHART</span><h2>后场更挤，内线更厚，<br>四号位还是问号。</h2></main>
+    <section class="depth-layout"><div class="half-court"><i class="rim"></i><div class="player-node n-c"><b>凯斯勒</b><small>C｜护筐</small></div><div class="player-node n-pf"><b>拉拉维亚</b><small>PF｜均衡</small></div><div class="player-node n-sf"><b>格莱姆斯</b><small>SF｜3&D</small></div><div class="player-node n-pg"><b>东契奇</b><small>PG｜主控</small></div><div class="player-node n-sg"><b>里夫斯</b><small>SG｜副控</small></div></div><aside class="bench"><article><h3>后场火力</h3><p>塞克斯顿<br>哈迪<br>克内克特</p></article><article><h3>侧翼防守</h3><p>塞布尔<br>扎伊尔<br>范德比尔特</p></article><article><h3>内线变体</h3><p>卢尼：卡位<br>马穆：空间</p></article><article><h3>发展位</h3><p>卡梅隆·卡尔<br>新秀贡献待验证</p></article></aside></section>
+    <section class="pf-warning"><b>4?</b><span>拉拉维亚最均衡，范德比尔特防守最好，马穆能拉开空间。没有一个人同时解决全部问题。</span></section>
+    <span class="source">阵容：湖人官网｜首发与角色为编辑分析</span><span class="page">04 / 08</span>
+  </section>
+
+  <section class="card kessler" data-frame="05">
+    <img class="generated-art" src="assets/kessler-rim-image2.png" alt="Image2 生成的无字护筐与篮板概念底图" onerror="this.remove()">
+    <div class="texture"></div><div class="top"><span class="brand">纯纯AI</span><span>最重要的新援</span></div>
+    <main class="copy"><span class="eyebrow">WALKER KESSLER</span><h2>凯斯勒把湖人最缺的两件事，<br>同时带回来。</h2><p class="lead">护筐 + 篮板。进攻端则更依赖东契奇喂球。</p></main>
+    <div class="number-14">14</div>
+    <section class="stat-towers"><article class="tower"><b>12.2</b><span>场均篮板<br>2024-25</span></article><article class="tower"><b>2.4</b><span>场均盖帽<br>2024-25</span></article><article class="tower"><b>4.6</b><span>场均前场篮板<br>联盟第 1</span></article></section>
+    <p class="injury-note"><b>风险不能藏：</b>2025-26 因左肩盂唇撕裂只打 5 场。湖人还付出两个未来首轮和两个互换权。</p>
+    <span class="source">数据：湖人官网｜伤病与选秀权：NBA.com（交易细节据 ESPN）</span><span class="page">05 / 08</span>
+  </section>
+
+  <section class="card lineups" data-frame="06">
+    <div class="texture"></div><div class="top"><span class="brand">纯纯AI</span><span>三套可能搭配</span></div>
+    <main class="copy"><span class="eyebrow">LINEUP LAB</span><h2>人多不是答案，<br>五个人怎么搭才是。</h2></main>
+    <section class="lineup-stack"><article class="lineup-card"><h3>常规首发</h3><div class="five"><span>东契奇</span><span>里夫斯</span><span>格莱姆斯</span><span>拉拉维亚</span><span>凯斯勒</span></div><div class="tradeoff"><b>最均衡</b><span>持球、投射和护筐都有基本盘</span></div></article><article class="lineup-card"><h3>追分阵容</h3><div class="five"><span>东契奇</span><span>里夫斯</span><span>塞克斯顿</span><span>格莱姆斯</span><span>马穆</span></div><div class="tradeoff"><b>空间最好</b><span>三后卫加空间五号位，体型会下降</span></div></article><article class="lineup-card"><h3>守住领先</h3><div class="five"><span>东契奇</span><span>里夫斯</span><span>格莱姆斯</span><span>塞布尔</span><span>凯斯勒</span></div><div class="tradeoff"><b>防守最强</b><span>外线压迫加护筐，仍要保留投射</span></div></article></section>
+    <p class="spacing-alert">塞布尔、范德比尔特和凯斯勒不宜长期同时上场。防守会更硬，东契奇面对的进攻空间也会迅速变窄。</p>
+    <span class="source">三套组合均为编辑分析，不是球队公布首发</span><span class="page">06 / 08</span>
+  </section>
+
+  <section class="card west" data-frame="07">
+    <div class="texture"></div><div class="top"><span class="brand">纯纯AI</span><span>放回西部坐标</span></div>
+    <main class="copy"><span class="eyebrow">WESTERN CONFERENCE</span><h2>湖人补强了，<br>西部也没有停在原地。</h2><p class="lead">下面是竞争层级，不是假装精确的 1 到 15 排名。</p></main>
+    <section class="west-grid"><article class="tier"><div class="tier-label">第一梯队</div><div class="teams"><div class="team"><strong>雷霆</strong><span>64 胜｜SRS 11.04</span></div><div class="team"><strong>马刺</strong><span>62 胜｜SRS 8.28</span></div></div></article><article class="tier"><div class="tier-label">第二梯队</div><div class="teams"><div class="team"><strong>掘金</strong><span>54 胜｜SRS 4.97</span></div><div class="team lal"><strong>湖人</strong><span>53 胜｜SRS 1.68</span></div><div class="team"><strong>火箭</strong><span>52 胜｜SRS 4.87</span></div><div class="team"><strong>森林狼</strong><span>49 胜｜SRS 3.07</span></div></div></article><article class="tier"><div class="tier-label">上升变量</div><div class="teams"><div class="team"><strong>开拓者</strong><span>得到莫兰特</span></div><div class="team"><strong>森林狼</strong><span>得到拉梅洛，内线变薄</span></div></div></article></section>
+    <section class="range-card"><b>4–7</b><div><strong>湖人的合理预测区间</strong><span>中心判断：第 5 或第 6。健康顺利可争前三，磨合或投射出问题也可能掉进附加赛。</span></div></section>
+    <span class="source">战绩与 SRS：Basketball-Reference｜区间：编辑预测</span><span class="page">07 / 08</span>
+  </section>
+
+  <section class="card factors" data-frame="08">
+    <div class="texture"></div><div class="top"><span class="brand">纯纯AI</span><span>最终判断</span></div>
+    <main class="copy"><span class="eyebrow">FIVE X-FACTORS</span><h2>湖人到底变强没，<br>看这五件事落地。</h2></main>
+    <section class="factor-grid"><article class="factor"><b>01</b><h3>凯斯勒肩伤</h3><p>恢复到什么对抗水平，直接决定交易价值。</p></article><article class="factor"><b>02</b><h3>双核出勤</h3><p>东契奇与里夫斯能否稳定承担高使用率。</p></article><article class="factor"><b>03</b><h3>格莱姆斯收官</h3><p>能否成为季后赛最后五分钟的侧翼答案。</p></article><article class="factor"><b>04</b><h3>四号位竞争</h3><p>均衡、空间与防守，谁能在强对抗里留下。</p></article><article class="factor"><b>05</b><div><h3>雷迪克的轮换分层</h3><p>塞克斯顿、哈迪与克内克特都要球权。谁带第二阵容，谁只打特定对位，必须尽早讲清。</p></div></article></section>
+    <section class="final-verdict"><strong>结论：常规赛更完整，季后赛未必更强。</strong><p>湖人提高了防守和深度下限，也失去了詹姆斯的前场持球、尺寸与季后赛判断。新阵容能否把“人多”变成五人答案，还没有比赛证据。</p></section>
+    <p class="question">你更看重阵容深度，还是季后赛里最顶端的三个人？</p>
+    <span class="source">资料：NBA / 湖人官网 / Basketball-Reference｜截至 2026-08-18</span><span class="page">08 / 08</span>
+  </section>
+
+  <script>
+    const frame = new URLSearchParams(location.search).get("frame") || "01";
+    document.querySelectorAll(".card").forEach((card) => { card.hidden = card.dataset.frame !== frame; });
+  </script>
+</body>
+</html>

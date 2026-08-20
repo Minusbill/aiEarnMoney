@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0",
+  "source": "production-docs/narration.txt",
+  "timingOnlySource": "production-docs/captions.json",
+  "segments": [
+    { "startSec": 0, "endSec": 2.355, "text": "先看三种真实产品形态。" },
+    { "startSec": 2.355, "endSec": 4.452, "text": "G1 是人形机器人。" },
+    { "startSec": 4.452, "endSec": 6.617, "text": "Go2 和 B2 都是四足。" },
+    { "startSec": 6.617, "endSec": 8.571, "text": "但两者的位置并不一样。" },
+    { "startSec": 8.571, "endSec": 12.416, "text": "Go2 的官网首屏有价格和 App 下载入口。" },
+    { "startSec": 12.416, "endSec": 15.891, "text": "B2 的官网则把它放在行业应用这一侧。" },
+    { "startSec": 15.891, "endSec": 18.405, "text": "产品视频先帮我们认清对象。" },
+    { "startSec": 18.405, "endSec": 23.194, "text": "至于客户会不会长期使用，要回到交付和经营数据。" }
+  ]
+}

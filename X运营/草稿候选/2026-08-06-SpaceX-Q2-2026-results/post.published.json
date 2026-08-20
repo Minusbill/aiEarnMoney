@@ -1,0 +1,20 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085223529558286805",
+  "quoted_post_url": "https://x.com/SpaceX/status/2084737174709403899",
+  "body_text": "SpaceX 的 Q2 披露，把航天、云服务和 AI 放进了一张成绩单。\n\n公司公开称：Space、Connectivity 和 AI 业务收入同比增长 92%；已签署的 Cloud Services Agreements 带来 141 亿美元合同销售额；同时宣布以 600 亿美元收购 Cursor 的协议。\n\n先把两个口径钉住：141 亿美元是 contracted sales，不能直接当作已确认收入；600 亿美元仍是收购协议，交易状态要看后续文件。完整财报和交易文件仍需逐项核对，这条先按 SpaceX 官方披露转发。\n\n官方财报：https://ir.spacex.com/files/doc_financials/2026/q2/SpaceX-Reports-Second-Quarter-2026-Results.pdf",
+  "verifiedAt": "2026-08-06T04:37:09.259Z",
+  "textMatch": true,
+  "linkMap": [
+    {
+      "placeholder": "<URL_1>",
+      "sourceUrl": "https://ir.spacex.com/files/doc_financials/2026/q2/SpaceX-Reports-Second-Quarter-2026-Results.pdf",
+      "publishedUrl": "https://t.co/BYPjScO5Il",
+      "platformRewritten": true
+    }
+  ],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

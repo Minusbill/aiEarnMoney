@@ -1,0 +1,5 @@
+这是 SuperToken 官方教程的第一条边界。
+CC-Switch 只负责大模型客户端配置，
+把 SuperToken 切给 Codex、Claude Code 或 Gemini CLI。
+图片和视频走 Infinite Canvas。
+文档说明入口，真实成功还要看当天账号、模型和后台记录。

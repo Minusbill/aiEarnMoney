@@ -1,0 +1,19 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T12:46:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084501141052891516",
+  "quoted_source_url": "https://x.com/CryptoSociety42/status/2084475154449752479",
+  "attached_media_count": 0,
+  "native_quote_media_count": 1,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_body_start": "报价能不能落地另说。",
+    "visible_quote_author": "@CryptoSociety42",
+    "visible_native_quote_media_count": 1
+  }
+}

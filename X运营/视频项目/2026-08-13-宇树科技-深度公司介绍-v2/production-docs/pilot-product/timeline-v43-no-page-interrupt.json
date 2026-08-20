@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "silent_visual_assembly_pilot",
+  "status": "pending_human_review",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "frameLockedDurationSec": 23.466667,
+  "renderedMediaDurationSec": 23.509333,
+  "timingAuthority": "frame_locked_visual_timeline",
+  "renderer": "remotion:UnitreeProductMotionMontageV3",
+  "candidate": {
+    "file": "final/pilot-product/unitree-product-motion-montage-v43-no-page-interrupt.mp4",
+    "fileSha256": "30b3534636b1cf9cf05103381c4db0cb5fcd92f44e3ba163075fb27bda6ac10b",
+    "qaFile": "final/pilot-product/unitree-product-motion-montage-v43-no-page-interrupt-qa.json",
+    "motionReview": "final/pilot-product/motion-review-v43-no-page-interrupt/motion-review.json"
+  },
+  "narrationBoundary": "This is a silent product-motion montage. It establishes only the three factual product-action states and must be mapped to measured narration before it can be part of a final chapter.",
+  "beats": [
+    {
+      "id": "v43-g1-official-action",
+      "startFrame": 0,
+      "endFrame": 216,
+      "startSec": 0,
+      "endSec": 7.2,
+      "caption": "",
+      "intent": "Let the actual G1 action establish the first product without a product-page interruption."
+    },
+    {
+      "id": "v43-go2-rocky-terrain",
+      "startFrame": 216,
+      "endFrame": 372,
+      "startSec": 7.2,
+      "endSec": 12.4,
+      "caption": "",
+      "intent": "Move directly to the Go2 official rocky-terrain demonstration; model identity is carried by the factual label, not a page cut."
+    },
+    {
+      "id": "v43-b2-stairs",
+      "startFrame": 372,
+      "endFrame": 704,
+      "startSec": 12.4,
+      "endSec": 23.466667,
+      "caption": "",
+      "intent": "Finish on the complete B2 stair demonstration and its same-source safe ending."
+    }
+  ]
+}

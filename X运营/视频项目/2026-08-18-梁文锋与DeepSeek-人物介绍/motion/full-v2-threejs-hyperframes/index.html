@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>梁文锋与 DeepSeek</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script><script src="./three-scene-bundle.js"></script><style>
+.topline{opacity:0;visibility:hidden}
+/* Editorial panels own their reading zone; the persistent Three.js route stays visible around them instead of bleeding through cards and diagrams. */
+.scene-person .scene-surface,.scene-highflyer .scene-surface,.scene-branch .scene-surface,.scene-team .scene-surface,.scene-models .scene-surface,.scene-impact .scene-surface{background:rgba(13,27,42,.96)}
+.opening-event{top:72px;left:0;right:0;height:483px;background:#0d1b2a}
+.impact-stage{height:500px}.impact-rail{top:304px;border-top-width:7px}.achievement-spotlight{position:absolute;top:26px;min-height:252px;padding:30px 40px 28px;border:2px solid rgba(143,213,255,.82);background:rgba(10,28,43,.96);overflow:hidden;transform-origin:50% 50%;will-change:transform}.achievement-spotlight::before{content:"";position:absolute;inset:12px;border:1px solid rgba(143,213,255,.22)}.achievement-kicker,.achievement-detail{position:relative;z-index:2;display:block;width:max-content;background:rgba(13,27,42,.94)}.achievement-kicker{padding:6px 9px;color:#8fd5ff;font:800 17px/1 Menlo,monospace;letter-spacing:0}.achievement-name{position:relative;z-index:2;display:block;margin-top:22px;color:#eef4f2;font:900 112px/.9 Georgia,"Songti SC",serif;letter-spacing:0}.achievement-detail{margin-top:20px;padding:8px 10px;color:#c5d9db;font:700 18px/1.2 Menlo,monospace}.achievement-scan{position:absolute;right:12px;bottom:12px;width:210px;height:210px;border:3px solid rgba(84,174,229,.36);border-radius:50%;box-shadow:0 0 0 24px rgba(84,174,229,.08),0 0 0 48px rgba(84,174,229,.05)}.focus-nature{left:105px;width:575px}.focus-aa{left:465px;width:640px}.focus-vals{right:105px;width:520px}.achievement-rank{position:relative;z-index:2;display:flex;align-items:flex-end;gap:18px;margin-top:40px}.achievement-rank b{padding-bottom:20px;color:#d8e4e2;font-size:43px;line-height:1;font-weight:900}.achievement-rank strong{color:#f0c55a;font:900 164px/.78 Menlo,monospace;letter-spacing:0}.impact-marker{position:absolute;top:333px;display:flex;align-items:baseline;gap:14px;width:320px;padding:12px 16px;border-top:3px solid #54aee5;background:rgba(13,27,42,.94);transform-origin:50% 0;will-change:transform}.impact-marker b{font-size:26px;line-height:1;font-weight:900}.impact-marker span{color:#a9c2cb;font:700 15px/1 Menlo,monospace}.marker-nature{left:145px}.marker-aa{left:540px}.marker-vals{left:935px}.impact-external{position:absolute;right:118px;top:115px;width:350px;padding:22px 26px;border:1px solid rgba(185,203,212,.52);background:rgba(13,27,42,.94);transform-origin:50% 50%;will-change:transform}.impact-external span,.impact-external b,.impact-external small{display:block}.impact-external span{color:#a9c2cb;font:800 16px/1 Menlo,monospace}.impact-external b{margin-top:18px;color:#eef4f2;font-size:38px;line-height:1;font-weight:900}.impact-external small{margin-top:12px;color:#c5d9db;font:700 17px/1 Menlo,monospace}.achievement-spotlight,.impact-marker,.impact-external{opacity:0;visibility:hidden}
+  .scene-heading{top:132px!important;z-index:8!important;max-width:calc(100% - 220px);min-height:64px;padding:12px 18px 12px 16px;border-left:4px solid var(--blue);background:#0d1b2a!important;isolation:isolate;white-space:nowrap;overflow:hidden}
+  .scene-surface{z-index:2!important;isolation:isolate;overflow:hidden}
+  .ring-three{top:8px!important;right:40px!important;width:420px!important;height:420px!important}
+  .caption{padding:28px 140px 14px!important;font-size:46px!important;line-height:1.22!important}
+  </style>
+<style>
+/* The signed cover is a full-frame 16:9 image; never crop its title into the scene window. */
+.opener-cover{inset:0!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:100%!important;height:100%!important;overflow:hidden!important;background:#142a3b!important}.opener-cover img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#142a3b}
+/* Opaque reading zones prevent the Three.js route and source microcopy from bleeding through. */
+.scene-person .scene-surface,.scene-highflyer .scene-surface,.scene-branch .scene-surface,.scene-team .scene-surface,.scene-models .scene-surface,.scene-impact .scene-surface{background:#0d1b2a!important}
+.caption-belt{background:#08111c!important}
+/* Keep the achievement callouts outside the R1 and capital-card reading zones. */
+.moment-mark{right:50px!important}.final-sentence{top:20px!important}
+:root{--ink:#0d1b2a;--paper:#e9f0ee;--blue:#54aee5;--gold:#d7a441;--muted:#7d8b97;--line:#29485f;--label-wash:rgba(13,27,42,.94)}@font-face{font-family:"PingFang SC";src:local("PingFang SC")}@font-face{font-family:"Hiragino Sans GB";src:local("Hiragino Sans GB")}@font-face{font-family:"Noto Sans CJK SC";src:local("Noto Sans CJK SC")}*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden;background:var(--ink)}body{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif}#root{position:relative;width:1920px;height:1080px;overflow:hidden;color:var(--paper);background:var(--ink)}#three-world{position:absolute;inset:0;z-index:0}.three-route-canvas{display:block;width:100%;height:100%}.topline{position:absolute;z-index:20;top:46px;left:96px;right:96px;display:flex;justify-content:space-between;color:#b7c6cf;font:700 17px/1 Menlo,monospace;letter-spacing:0}.topline b{color:var(--blue);font-weight:800}.scene{position:absolute;z-index:4;inset:0;opacity:0;visibility:hidden}.scene-heading,.scene-surface{opacity:0;visibility:hidden}.scene-heading{position:absolute;top:116px;left:110px;display:flex;align-items:baseline;gap:22px}.scene-heading span{color:var(--blue);font:800 20px/1 Menlo,monospace}.scene-heading b{font-size:48px;line-height:1.1;letter-spacing:0}.scene-surface{position:absolute;left:110px;right:110px;top:210px;height:555px}.opener-cover{inset:0;top:0;left:0;right:0;height:555px;overflow:hidden;background:#142a3b}.opener-cover img{width:100%;height:100%;object-fit:cover;object-position:center}.opening-event{display:grid;grid-template-columns:220px 1fr;grid-template-rows:80px 150px 55px;align-items:end;padding:88px 120px 50px;background:rgba(13,27,42,.78);border:1px solid rgba(84,174,229,.35);overflow:hidden}.event-label{grid-column:1;color:var(--blue);font:800 18px/1 Menlo,monospace}.event-value{grid-column:1;font:900 104px/.9 Menlo,monospace;letter-spacing:0}.event-value span{display:block;margin-top:14px;color:#c9d5d8;font:700 25px/1.2 "PingFang SC",sans-serif}.event-rule{grid-column:2;grid-row:2;width:100%;border-top:6px solid var(--blue);align-self:center}.event-note{grid-column:2;color:#b7c6cf;font-size:24px;font-weight:700}.opening-question{position:absolute;right:120px;bottom:56px;font-size:44px;font-weight:800}.event-pin{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 10px rgba(84,174,229,.13)}.pin-a{top:142px;left:58%}.pin-b{top:260px;left:74%}.pin-c{top:210px;left:88%}.portrait-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:60px}.portrait-copy{display:flex;align-items:center;gap:20px;padding:120px 0 0 55px}.year-stack{min-width:150px;padding:20px 0;border-top:2px solid #436079}.year-stack strong{display:block;color:#b9cbd4;font:800 36px/1 Menlo,monospace}.year-stack span{display:block;margin-top:12px;color:#e9f0ee;font-size:21px;font-weight:700}.year-stack.focus{border-color:var(--blue)}.year-stack.focus strong{color:var(--blue)}.portrait-frame{margin:0;overflow:hidden;border:1px solid rgba(233,240,238,.33);background:#102338}.portrait-frame{position:relative;width:430px;height:500px;justify-self:end}.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center top;filter:saturate(.82) contrast(1.02)}.portrait-frame figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;background:rgba(13,27,42,.88);font:700 15px/1.3 Menlo,monospace;color:#c7d4d8}.vision-grid{position:absolute;left:80px;bottom:22px;display:grid;grid-template-columns:repeat(8,25px);gap:9px;align-items:end}.vision-grid i{display:block;width:25px;height:25px;border:1px solid var(--blue);opacity:.65}.vision-grid i:nth-child(2n){height:48px}.vision-grid i:nth-child(3n){height:72px}.vision-grid small{grid-column:1/-1;width:max-content;margin-top:13px;padding:7px 10px;color:#aabcc7;background:var(--label-wash);font:700 16px/1 Menlo,monospace}.resource-stage{height:500px}.resource-bus{position:absolute;left:150px;right:150px;top:280px;border-top:8px solid var(--blue)}.resource-node{position:absolute;top:154px;width:220px;padding:24px;border:1px solid #557187;background:rgba(13,27,42,.72);transform-origin:50% 100%;will-change:transform}.resource-node strong{display:block;color:var(--blue);font:800 34px/1 Menlo,monospace}.resource-node span{display:block;margin-top:12px;font-size:26px;font-weight:800}.r-one{left:120px}.r-two{left:710px}.r-three{right:120px}.resource-tags{position:absolute;left:250px;right:250px;top:352px;display:flex;justify-content:space-between}.resource-tags span{padding:11px 16px;border:1px solid rgba(233,240,238,.35);color:#d6e1e2;font-size:21px;font-weight:700}.resource-note{position:absolute;right:120px;bottom:24px;width:max-content;padding:8px 10px;color:#b4c4ca;background:var(--label-wash);font-size:23px;font-weight:700}.branch-stage{height:520px}.branch-main-label{position:absolute;left:70px;top:305px;width:max-content;padding:8px 10px;color:#bdc8ce;background:var(--label-wash);font-size:24px;font-weight:800}.branch-main-label small{color:#7d8b97;font-size:17px}.branch-main{position:absolute;left:70px;right:140px;top:350px;border-top:7px solid #72818d}.decision-node{position:absolute;left:690px;top:306px;display:grid;place-items:center;width:92px;height:92px;border:8px solid var(--ink);border-radius:50%;background:var(--gold);color:var(--ink);font:900 20px/1 Menlo,monospace}.branch-blue{position:absolute;left:752px;top:345px;width:625px;border-top:7px solid var(--blue);transform:rotate(-17deg);transform-origin:left}.branch-target{position:absolute;right:100px;top:34px;width:255px;text-align:center}.branch-target img{width:145px;height:110px;object-fit:contain}.branch-target strong,.branch-target span{display:block}.branch-target strong{font-size:32px}.branch-target span{margin-top:6px;color:var(--blue);font:800 19px/1 Menlo,monospace}.branch-chip{position:absolute;padding:11px 16px;border:1px solid var(--blue);background:var(--label-wash);color:#dce9e8;font-size:20px;font-weight:800}.chip-one{left:935px;top:230px}.chip-two{left:1080px;top:180px}.branch-source{position:absolute;left:80px;bottom:22px;width:max-content;padding:7px 10px;color:#aabcc7;background:var(--label-wash);font:700 16px/1 Menlo,monospace}.branch-stage blockquote{position:absolute;left:88px;top:68px;margin:0;color:var(--paper);font-size:66px;line-height:1.15;font-weight:900}.branch-stage cite{position:absolute;left:90px;top:174px;width:max-content;padding:6px 8px;color:#aabcc7;background:var(--label-wash);font:700 17px/1 Menlo,monospace;font-style:normal}.team-stage{height:500px}.team-links{position:absolute;inset:5px 110px;width:1400px;height:430px;overflow:visible}.team-links path{fill:none;stroke:#4b86ad;stroke-width:4;opacity:.7}.team-node,.team-core{position:absolute;display:grid;place-items:center;border:1px solid #5882a1;background:rgba(13,27,42,.86);font-size:24px;font-weight:800}.team-node{width:170px;height:76px}.node-idea{left:100px;top:175px}.node-curiosity{left:360px;top:72px}.node-compute{left:200px;top:315px}.node-people{right:140px;top:275px}.team-core{left:625px;top:155px;width:195px;height:100px;color:var(--blue);font-size:29px}.open-outputs{position:absolute;right:65px;top:60px;display:flex;gap:12px}.open-outputs span,.final-route span{padding:10px 15px;border:1px solid rgba(233,240,238,.45);background:var(--label-wash);font-size:19px;font-weight:800}.model-stage{height:500px}.model-line{position:absolute;left:150px;right:150px;top:290px;border-top:7px solid var(--blue)}.model-node{position:absolute;top:225px;width:156px;height:132px;display:grid;place-items:center;align-content:center;border:1px solid var(--blue);background:rgba(13,27,42,.88);transform-origin:50% 100%;will-change:transform}.model-node b{font:900 48px/1 Menlo,monospace}.model-node span{margin-top:12px;color:#bdd0d6;font:700 15px/1 Menlo,monospace}.model-v2{left:270px}.model-v3{left:750px}.model-r1{right:240px;width:210px;border-color:#d7a441;box-shadow:0 0 0 12px rgba(215,164,65,.1)}.model-r1 b{color:#f0c55a}.signal-ring{position:absolute;border:2px solid rgba(84,174,229,.42);border-radius:50%;transform-origin:50% 50%;will-change:transform}.ring-one{right:150px;top:80px;width:280px;height:280px}.ring-two{right:100px;top:30px;width:380px;height:380px}.ring-three{right:50px;top:-22px;width:480px;height:480px}.moment-mark{position:absolute;right:95px;top:175px;padding:8px 10px;color:var(--paper);background:var(--label-wash);font-size:43px;line-height:1.05;font-weight:900;text-align:center;transform-origin:50% 50%;will-change:transform}.moment-note{position:absolute;left:180px;bottom:34px;width:max-content;padding:7px 10px;color:#b9cbd4;background:var(--label-wash);font:700 19px/1 Menlo,monospace}.impact-stage{height:500px}.impact-rail{position:absolute;left:150px;right:150px;top:255px;border-top:6px solid var(--blue)}.impact-item{position:absolute;top:153px;width:240px;padding:22px;border:1px solid #5b7d94;background:rgba(13,27,42,.84);transform-origin:50% 100%;will-change:transform}.impact-item b,.impact-item span{display:block}.impact-item b{font-size:27px}.impact-item span{margin-top:12px;color:#b9cbd4;font:700 15px/1 Menlo,monospace}.academic{left:145px}.benchmark-a{left:500px}.benchmark-b{left:825px}.capital{left:1150px}.impact-boundary{position:absolute;left:145px;bottom:95px;width:max-content;padding:7px 10px;color:#aebfc7;background:var(--label-wash);font-size:19px;font-weight:700}.final-route{position:absolute;left:145px;bottom:27px;display:flex;gap:14px}.final-sentence{position:absolute;right:110px;top:85px;width:365px;padding:32px 28px;border-top:4px solid var(--gold);background:rgba(13,27,42,.84)}.final-sentence strong,.final-sentence span{display:block}.final-sentence strong{font-size:52px;line-height:1.1}.final-sentence span{margin-top:18px;color:#b9cbd4;font:700 15px/1 Menlo,monospace}.caption-belt{position:absolute;z-index:40;left:0;right:0;bottom:0;height:174px;border-top:3px solid var(--blue);background:rgba(8,17,28,.96)}.caption{position:absolute;z-index:45;left:0;right:0;bottom:0;height:174px;display:flex;align-items:center;justify-content:center;padding:38px 140px 18px;color:var(--paper);text-align:center;font-size:48px;font-weight:700;line-height:1.28;letter-spacing:0}.caption p{max-width:1650px;margin:0}.chapter-progress{position:absolute;z-index:22;left:110px;bottom:198px;width:360px;border-top:3px solid rgba(233,240,238,.22)}.chapter-progress i{display:block;width:38%;border-top:3px solid var(--blue);transform:translateY(-3px)}
+ .topline{top:0;left:0;right:0;padding:28px 96px;color:#d7e5e6;background:rgba(13,27,42,.94)}.topline b{color:#8fd5ff}.decision-node{background:#e9f0ee;color:#0d1b2a;box-shadow:0 0 0 8px rgba(215,164,65,.88)}.opening-event{background:#0d1b2a}.scene-person .year-stack,.vision-grid,.resource-node,.resource-tags,.resource-note,.branch-target,.branch-chip,.branch-source,.branch-stage blockquote,.branch-stage cite,.team-node,.team-core,.team-links,.open-outputs,.model-node,.signal-ring,.moment-mark,.moment-note,.impact-item,.impact-boundary,.final-route,.final-sentence{opacity:0;visibility:hidden}
+</style></head><body><main id="root" data-composition-id="liang-deepseek-full-v2-threejs" data-start="0" data-duration="187.008" data-width="1920" data-height="1080" data-fps="30"><div id="three-world"></div><div class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>梁文锋与 DEEPSEEK</span></div><div class="chapter-progress"><i></i></div>
+    <section id="scene-opening" class="scene scene-opening">
+      <div class="scene-surface opener-cover"><img src=".media/images/cover.png" alt="梁文锋与 DeepSeek 已签收封面"></div>
+      <div class="scene-surface opening-event">
+        <div class="event-label">2025 / 01 / 27</div><div class="event-value">5930<span>亿美元</span></div>
+        <div class="event-rule"></div><div class="event-note">市场反应 / Reuters</div>
+        <div class="event-pin pin-a"></div><div class="event-pin pin-b"></div><div class="event-pin pin-c"></div>
+        <div class="opening-question">做出 DeepSeek 的人是谁？</div>
+      </div>
+    </section>
+    <section id="scene-person" class="scene scene-person">
+      <div class="scene-heading"><span>1985 → 2010</span><b>从机器视觉出发</b></div>
+      <div class="scene-surface portrait-layout">
+        <div class="portrait-copy"><div class="year-stack"><strong>1985</strong><span>广东湛江</span></div><div class="year-stack"><strong>2003</strong><span>浙江大学</span></div><div class="year-stack focus"><strong>2010</strong><span>机器视觉</span></div></div>
+        <figure class="portrait-frame"><img src=".media/images/liangwenfeng-public-photo.png" alt="梁文锋公开讲话照片"><figcaption>梁文锋公开讲话形象 / 具名媒体</figcaption></figure>
+        <div class="vision-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><small>视觉 → 数据 → 模型</small></div>
+      </div>
+    </section>
+    <section id="scene-highflyer" class="scene scene-highflyer">
+      <div class="scene-heading"><span>2015 → 2021</span><b>量化里攒下的能力</b></div>
+      <div class="scene-surface resource-stage">
+        <div class="resource-node r-one"><strong>2015</strong><span>幻方量化</span></div><div class="resource-node r-two"><strong>2019</strong><span>幻方 AI</span></div><div class="resource-node r-three"><strong>2021</strong><span>萤火集群</span></div>
+        <div class="resource-bus"></div><div class="resource-tags"><span>AI 团队</span><span>训练系统</span><span>计算集群</span></div>
+        <div class="resource-note">同一条路，不同层的积累</div>
+      </div>
+    </section>
+    <section id="scene-branch" class="scene scene-branch">
+      <div class="scene-heading"><span>2023 / 07</span><b>把积累押向研究</b></div>
+      <div class="scene-surface branch-stage">
+        <div class="branch-main-label">幻方量化 <small>继续</small></div><div class="branch-main"></div><div class="decision-node">2023</div>
+        <div class="branch-blue"></div><div class="branch-target"><img src=".media/images/deepseek-official-whale.png" alt="DeepSeek 官方鲸鱼标识"><strong>独立 DeepSeek</strong><span>研究路线</span></div>
+        <div class="branch-chip chip-one">工程能力</div><div class="branch-chip chip-two">算力</div><div class="branch-source">幻方是出资方之一</div>
+        <blockquote>做研究，做探索</blockquote><cite>梁文锋 2023 年访谈短引</cite>
+      </div>
+    </section>
+    <section id="scene-team" class="scene scene-team">
+      <div class="scene-heading"><span>TEAM / OPEN</span><b>年轻团队，把结果公开</b></div>
+      <div class="scene-surface team-stage">
+        <div class="team-node node-idea">想法</div><div class="team-node node-curiosity">好奇心</div><div class="team-node node-compute">算力</div><div class="team-node node-people">年轻团队</div><div class="team-core">研究问题</div>
+        <svg class="team-links" viewBox="0 0 1400 430" aria-hidden="true"><path d="M190 210 L690 202 L1150 130 M450 105 L690 202 L1110 315 M245 340 L690 202"></path></svg>
+        <div class="open-outputs"><span>论文</span><span>代码</span><span>模型权重</span></div>
+      </div>
+    </section>
+    <section id="scene-models" class="scene scene-models">
+      <div class="scene-heading"><span>2024 → 2025</span><b>从版本到 DeepSeek 时刻</b></div>
+      <div class="scene-surface model-stage">
+        <div class="model-line"></div><div class="model-node model-v2"><b>V2</b><span>2024</span></div><div class="model-node model-v3"><b>V3</b><span>2024</span></div><div class="model-node model-r1"><b>R1</b><span>2025 / 01 / 20</span></div>
+        <div class="signal-ring ring-one"></div><div class="signal-ring ring-two"></div><div class="signal-ring ring-three"></div>
+        <div class="moment-mark">DeepSeek<br>时刻</div><div class="moment-note">一张卡 → 万卡集群 → R1</div>
+      </div>
+    </section>
+    <section id="scene-impact" class="scene scene-impact">
+      <div class="scene-heading"><span>2025 → 2026</span><b>一条路线，开始被看见</b></div>
+      <div class="scene-surface impact-stage">
+        <div class="impact-rail"></div>
+        <div class="achievement-spotlight focus-nature"><span class="achievement-kicker">PEER REVIEW</span><strong class="achievement-name">Nature</strong><span class="achievement-detail">R1 训练方法论文 · 2025</span><i class="achievement-scan" aria-hidden="true"></i></div>
+        <div class="achievement-spotlight focus-aa"><span class="achievement-kicker">ARTIFICIAL ANALYSIS</span><span class="achievement-rank"><b>全球第</b><strong>10</strong></span><span class="achievement-detail">综合智能榜 · V4 · 2026</span><i class="achievement-scan" aria-hidden="true"></i></div>
+        <div class="achievement-spotlight focus-vals"><span class="achievement-kicker">VALS AI</span><span class="achievement-rank"><b>开源第</b><strong>1</strong></span><span class="achievement-detail">代码榜 · V4 · 2026</span><i class="achievement-scan" aria-hidden="true"></i></div>
+        <div class="impact-marker marker-nature"><b>Nature</b><span>2025</span></div><div class="impact-marker marker-aa"><b>全球第 10</b><span>AA / V4</span></div><div class="impact-marker marker-vals"><b>开源第 1</b><span>Vals AI</span></div>
+        <div class="impact-external"><span>外部反馈</span><b>首轮完成</b><small>第二轮仍在推进</small></div>
+        <div class="final-route"><span>论文</span><span>代码</span><span>开放研究</span></div>
+        <div class="final-sentence"><strong>继续向右</strong><span>梁文锋 2024 年访谈</span></div>
+      </div>
+    </section><div class="caption-belt" data-layout-allow-caption-zone></div><section id="caption-001" class="caption clip" data-layout-allow-caption-zone data-start="0.1" data-duration="2.185" data-track-index="12"><p>2025 年 1 月 27 日，</p></section>
+<section id="caption-002" class="caption clip" data-layout-allow-caption-zone data-start="2.31" data-duration="3.512" data-track-index="12"><p>英伟达单日市值蒸发 5930 亿美元，</p></section>
+<section id="caption-003" class="caption clip" data-layout-allow-caption-zone data-start="5.847" data-duration="1.712" data-track-index="12"><p>创下华尔街纪录</p></section>
+<section id="caption-004" class="caption clip" data-layout-allow-caption-zone data-start="7.615" data-duration="1.743" data-track-index="12"><p>震源是一家杭州公司：</p></section>
+<section id="caption-005" class="caption clip" data-layout-allow-caption-zone data-start="9.383" data-duration="3.732" data-track-index="12"><p>它的 App 刚在美国苹果应用商店登顶，</p></section>
+<section id="caption-006" class="caption clip" data-layout-allow-caption-zone data-start="13.14" data-duration="2.628" data-track-index="12"><p>下载量超过 ChatGPT</p></section>
+<section id="caption-007" class="caption clip" data-layout-allow-caption-zone data-start="15.793" data-duration="0.638" data-track-index="12"><p>一周前，</p></section>
+<section id="caption-008" class="caption clip" data-layout-allow-caption-zone data-start="16.456" data-duration="2.848" data-track-index="12"><p>这家公司刚发布推理模型 R1</p></section>
+<section id="caption-009" class="caption clip" data-layout-allow-caption-zone data-start="19.329" data-duration="2.406" data-track-index="12"><p>很多人第一次听到梁文锋，</p></section>
+<section id="caption-010" class="caption clip" data-layout-allow-caption-zone data-start="21.76" data-duration="1.080" data-track-index="12"><p>就是这一周</p></section>
+<section id="caption-011" class="caption clip" data-layout-allow-caption-zone data-start="22.865" data-duration="2.628" data-track-index="12"><p>做出 DeepSeek 的人，</p></section>
+<section id="caption-012" class="caption clip" data-layout-allow-caption-zone data-start="25.518" data-duration="0.417" data-track-index="12"><p>是谁</p></section>
+<section id="caption-013" class="caption clip" data-layout-allow-caption-zone data-start="25.96" data-duration="1.080" data-track-index="12"><p>1985 年，</p></section>
+<section id="caption-014" class="caption clip" data-layout-allow-caption-zone data-start="27.065" data-duration="2.185" data-track-index="12"><p>梁文锋出生在广东湛江，</p></section>
+<section id="caption-015" class="caption clip" data-layout-allow-caption-zone data-start="29.275" data-duration="1.712" data-track-index="12"><p>父亲是小学老师</p></section>
+<section id="caption-016" class="caption clip" data-layout-allow-caption-zone data-start="31.264" data-duration="0.417" data-track-index="12"><p>四十年后，</p></section>
+<section id="caption-017" class="caption clip" data-layout-allow-caption-zone data-start="31.706" data-duration="2.817" data-track-index="12"><p>这个名字上了华尔街的头条</p></section>
+<section id="caption-018" class="caption clip" data-layout-allow-caption-zone data-start="34.8" data-duration="1.523" data-track-index="12"><p>十七岁进入浙江大学，</p></section>
+<section id="caption-019" class="caption clip" data-layout-allow-caption-zone data-start="36.348" data-duration="1.301" data-track-index="12"><p>研究机器视觉，</p></section>
+<section id="caption-020" class="caption clip" data-layout-allow-caption-zone data-start="37.674" data-duration="1.964" data-track-index="12"><p>2010 年硕士毕业</p></section>
+<section id="caption-021" class="caption clip" data-layout-allow-caption-zone data-start="39.663" data-duration="0.638" data-track-index="12"><p>毕业后，</p></section>
+<section id="caption-022" class="caption clip" data-layout-allow-caption-zone data-start="40.326" data-duration="1.964" data-track-index="12"><p>他进入股票量化交易</p></section>
+<section id="caption-023" class="caption clip" data-layout-allow-caption-zone data-start="42.315" data-duration="1.301" data-track-index="12"><p>没有金融履历，</p></section>
+<section id="caption-024" class="caption clip" data-layout-allow-caption-zone data-start="43.641" data-duration="2.849" data-track-index="12"><p>就从数据、模型和程序一点点试</p></section>
+<section id="caption-025" class="caption clip" data-layout-allow-caption-zone data-start="46.515" data-duration="1.080" data-track-index="12"><p>2015 年，</p></section>
+<section id="caption-026" class="caption clip" data-layout-allow-caption-zone data-start="47.62" data-duration="3.511" data-track-index="12"><p>梁文锋和浙大校友共同创立幻方量化</p></section>
+<section id="caption-027" class="caption clip" data-layout-allow-caption-zone data-start="51.156" data-duration="0.859" data-track-index="12"><p>此后几年，</p></section>
+<section id="caption-028" class="caption clip" data-layout-allow-caption-zone data-start="52.04" data-duration="3.070" data-track-index="12"><p>量化策略几乎全部换成 AI 模型，</p></section>
+<section id="caption-029" class="caption clip" data-layout-allow-caption-zone data-start="55.135" data-duration="2.627" data-track-index="12"><p>算力从一张卡走到万卡规模</p></section>
+<section id="caption-030" class="caption clip" data-layout-allow-caption-zone data-start="57.787" data-duration="1.270" data-track-index="12"><p>2019 年，</p></section>
+<section id="caption-031" class="caption clip" data-layout-allow-caption-zone data-start="59.113" data-duration="1.080" data-track-index="12"><p>幻方 AI 成立，</p></section>
+<section id="caption-032" class="caption clip" data-layout-allow-caption-zone data-start="60.218" data-duration="2.185" data-track-index="12"><p>萤火集群随后投入运行</p></section>
+<section id="caption-033" class="caption clip" data-layout-allow-caption-zone data-start="62.428" data-duration="2.406" data-track-index="12"><p>别人看它是一家量化基金</p></section>
+<section id="caption-034" class="caption clip" data-layout-allow-caption-zone data-start="64.859" data-duration="5.280" data-track-index="12"><p>它内部却藏着一支 AI 团队、一套训练系统、一座计算集群</p></section>
+<section id="caption-035" class="caption clip" data-layout-allow-caption-zone data-start="70.164" data-duration="1.080" data-track-index="12"><p>2023 年，</p></section>
+<section id="caption-036" class="caption clip" data-layout-allow-caption-zone data-start="71.269" data-duration="2.406" data-track-index="12"><p>梁文锋决定再往前走一步</p></section>
+<section id="caption-037" class="caption clip" data-layout-allow-caption-zone data-start="73.7" data-duration="0.417" data-track-index="12"><p>7 月，</p></section>
+<section id="caption-038" class="caption clip" data-layout-allow-caption-zone data-start="74.142" data-duration="2.376" data-track-index="12"><p>团队独立成立深度求索，</p></section>
+<section id="caption-039" class="caption clip" data-layout-allow-caption-zone data-start="76.574" data-duration="1.522" data-track-index="12"><p>幻方是出资方之一</p></section>
+<section id="caption-040" class="caption clip" data-layout-allow-caption-zone data-start="78.121" data-duration="3.069" data-track-index="12"><p>新公司没有先做容易变现的应用</p></section>
+<section id="caption-041" class="caption clip" data-layout-allow-caption-zone data-start="81.215" data-duration="1.080" data-track-index="12"><p>目标很直接：</p></section>
+<section id="caption-042" class="caption clip" data-layout-allow-caption-zone data-start="82.32" data-duration="0.638" data-track-index="12"><p>“做研究，</p></section>
+<section id="caption-043" class="caption clip" data-layout-allow-caption-zone data-start="82.983" data-duration="0.638" data-track-index="12"><p>做探索”</p></section>
+<section id="caption-044" class="caption clip" data-layout-allow-caption-zone data-start="83.646" data-duration="0.859" data-track-index="12"><p>梁文锋说，</p></section>
+<section id="caption-045" class="caption clip" data-layout-allow-caption-zone data-start="84.53" data-duration="2.407" data-track-index="12"><p>创新首先是一个信念问题：</p></section>
+<section id="caption-046" class="caption clip" data-layout-allow-caption-zone data-start="86.962" data-duration="2.627" data-track-index="12"><p>“为什么硅谷那么有创新精神</p></section>
+<section id="caption-047" class="caption clip" data-layout-allow-caption-zone data-start="89.614" data-duration="0.859" data-track-index="12"><p>首先是敢”</p></section>
+<section id="caption-048" class="caption clip" data-layout-allow-caption-zone data-start="90.498" data-duration="2.848" data-track-index="12"><p>量化本可以让他继续闷声赚钱</p></section>
+<section id="caption-049" class="caption clip" data-layout-allow-caption-zone data-start="93.371" data-duration="1.270" data-track-index="12"><p>他把这张券，</p></section>
+<section id="caption-050" class="caption clip" data-layout-allow-caption-zone data-start="94.697" data-duration="1.081" data-track-index="12"><p>押在了研究上</p></section>
+<section id="caption-051" class="caption clip" data-layout-allow-caption-zone data-start="95.803" data-duration="1.964" data-track-index="12"><p>他定方向、找人、调资源，</p></section>
+<section id="caption-052" class="caption clip" data-layout-allow-caption-zone data-start="97.792" data-duration="3.069" data-track-index="12"><p>把难题交给一支年轻的本土团队</p></section>
+<section id="caption-053" class="caption clip" data-layout-allow-caption-zone data-start="100.886" data-duration="0.859" data-track-index="12"><p>梁文锋说，</p></section>
+<section id="caption-054" class="caption clip" data-layout-allow-caption-zone data-start="101.77" data-duration="3.291" data-track-index="12"><p>做出 V2 的团队没有海外归国成员，</p></section>
+<section id="caption-055" class="caption clip" data-layout-allow-caption-zone data-start="105.086" data-duration="2.406" data-track-index="12"><p>都是应届生、没毕业的博士，</p></section>
+<section id="caption-056" class="caption clip" data-layout-allow-caption-zone data-start="107.517" data-duration="2.406" data-track-index="12"><p>还有工作才几年的年轻人</p></section>
+<section id="caption-057" class="caption clip" data-layout-allow-caption-zone data-start="109.948" data-duration="2.406" data-track-index="12"><p>他招人只看热爱和好奇心</p></section>
+<section id="caption-058" class="caption clip" data-layout-allow-caption-zone data-start="112.379" data-duration="1.301" data-track-index="12"><p>一个想法出现，</p></section>
+<section id="caption-059" class="caption clip" data-layout-allow-caption-zone data-start="113.705" data-duration="2.186" data-track-index="12"><p>有人愿意做就先聚起来；</p></section>
+<section id="caption-060" class="caption clip" data-layout-allow-caption-zone data-start="115.916" data-duration="1.080" data-track-index="12"><p>显示出潜力，</p></section>
+<section id="caption-061" class="caption clip" data-layout-allow-caption-zone data-start="117.021" data-duration="2.375" data-track-index="12"><p>公司再集中算力和人员</p></section>
+<section id="caption-062" class="caption clip" data-layout-allow-caption-zone data-start="119.673" data-duration="1.964" data-track-index="12"><p>论文、代码和模型权重，</p></section>
+<section id="caption-063" class="caption clip" data-layout-allow-caption-zone data-start="121.662" data-duration="1.080" data-track-index="12"><p>他全部公开</p></section>
+<section id="caption-064" class="caption clip" data-layout-allow-caption-zone data-start="122.767" data-duration="1.964" data-track-index="12"><p>别人把代码当护城河</p></section>
+<section id="caption-065" class="caption clip" data-layout-allow-caption-zone data-start="124.756" data-duration="1.744" data-track-index="12"><p>他选择拆掉护城河，</p></section>
+<section id="caption-066" class="caption clip" data-layout-allow-caption-zone data-start="126.525" data-duration="1.743" data-track-index="12"><p>把地基亮给所有人</p></section>
+<section id="caption-067" class="caption clip" data-layout-allow-caption-zone data-start="128.293" data-duration="1.270" data-track-index="12"><p>2024 年，</p></section>
+<section id="caption-068" class="caption clip" data-layout-allow-caption-zone data-start="129.84" data-duration="1.181" data-track-index="12"><p>V2、V3 相继发布</p></section>
+<section id="caption-069" class="caption clip" data-layout-allow-caption-zone data-start="131.046" data-duration="1.986" data-track-index="12"><p>2025 年 1 月 20 日，</p></section>
+<section id="caption-070" class="caption clip" data-layout-allow-caption-zone data-start="133.057" data-duration="0.779" data-track-index="12"><p>R1 发布</p></section>
+<section id="caption-071" class="caption clip" data-layout-allow-caption-zone data-start="133.861" data-duration="5.421" data-track-index="12"><p>硅谷投资人 Marc Andreessen 把这一刻比作“AI 的 Sputnik moment”</p></section>
+<section id="caption-072" class="caption clip" data-layout-allow-caption-zone data-start="139.307" data-duration="0.970" data-track-index="12"><p>人们把这一周叫作：</p></section>
+<section id="caption-073" class="caption clip" data-layout-allow-caption-zone data-start="140.302" data-duration="1.844" data-track-index="12"><p>DeepSeek 时刻</p></section>
+<section id="caption-074" class="caption clip" data-layout-allow-caption-zone data-start="142.171" data-duration="0.729" data-track-index="12"><p>从一张卡，</p></section>
+<section id="caption-075" class="caption clip" data-layout-allow-caption-zone data-start="142.925" data-duration="0.917" data-track-index="12"><p>到万卡集群，</p></section>
+<section id="caption-076" class="caption clip" data-layout-allow-caption-zone data-start="143.867" data-duration="0.918" data-track-index="12"><p>再到这一刻</p></section>
+<section id="caption-077" class="caption clip" data-layout-allow-caption-zone data-start="144.81" data-duration="1.294" data-track-index="12"><p>2025 年 9 月，</p></section>
+<section id="caption-078" class="caption clip" data-layout-allow-caption-zone data-start="146.129" data-duration="3.180" data-track-index="12"><p>R1 的训练方法论文登上《Nature》，</p></section>
+<section id="caption-079" class="caption clip" data-layout-allow-caption-zone data-start="149.334" data-duration="1.483" data-track-index="12"><p>进入正式同行讨论</p></section>
+<section id="caption-080" class="caption clip" data-layout-allow-caption-zone data-start="150.842" data-duration="1.294" data-track-index="12"><p>2026 年 4 月，</p></section>
+<section id="caption-081" class="caption clip" data-layout-allow-caption-zone data-start="152.161" data-duration="0.729" data-track-index="12"><p>V4 发布</p></section>
+<section id="caption-082" class="caption clip" data-layout-allow-caption-zone data-start="152.915" data-duration="5.517" data-track-index="12"><p>Artificial Analysis 的综合智能榜把它排进全球第 10，</p></section>
+<section id="caption-083" class="caption clip" data-layout-allow-caption-zone data-start="158.457" data-duration="2.525" data-track-index="12"><p>Vals AI 的代码榜排开源第 1</p></section>
+<section id="caption-084" class="caption clip" data-layout-allow-caption-zone data-start="161.007" data-duration="1.411" data-track-index="12"><p>离最顶尖的模型，</p></section>
+<section id="caption-085" class="caption clip" data-layout-allow-caption-zone data-start="162.443" data-duration="1.001" data-track-index="12"><p>已经很近了</p></section>
+<section id="caption-086" class="caption clip" data-layout-allow-caption-zone data-start="163.469" data-duration="0.385" data-track-index="12"><p>同年，</p></section>
+<section id="caption-087" class="caption clip" data-layout-allow-caption-zone data-start="163.879" data-duration="3.063" data-track-index="12"><p>DeepSeek 完成首轮外部融资，</p></section>
+<section id="caption-088" class="caption clip" data-layout-allow-caption-zone data-start="166.967" data-duration="3.186" data-track-index="12"><p>媒体称投后估值约 4500 亿元人民币；</p></section>
+<section id="caption-089" class="caption clip" data-layout-allow-caption-zone data-start="170.178" data-duration="1.297" data-track-index="12"><p>第二轮仍在推进，</p></section>
+<section id="caption-090" class="caption clip" data-layout-allow-caption-zone data-start="171.5" data-duration="1.865" data-track-index="12"><p>寻求接近 5000 亿元</p></section>
+<section id="caption-091" class="caption clip" data-layout-allow-caption-zone data-start="173.39" data-duration="2.619" data-track-index="12"><p>梁文锋在 2024 年的采访里说：</p></section>
+<section id="caption-092" class="caption clip" data-layout-allow-caption-zone data-start="176.034" data-duration="2.998" data-track-index="12"><p>“中国 AI 不可能永远处在跟随的位置”</p></section>
+<section id="caption-093" class="caption clip" data-layout-allow-caption-zone data-start="179.057" data-duration="0.380" data-track-index="12"><p>今天，</p></section>
+<section id="caption-094" class="caption clip" data-layout-allow-caption-zone data-start="179.462" data-duration="3.559" data-track-index="12"><p>DeepSeek 让世界看到了中国 AI 的崛起，</p></section>
+<section id="caption-095" class="caption clip" data-layout-allow-caption-zone data-start="183.046" data-duration="0.948" data-track-index="12"><p>和更多可能性</p></section>
+<section id="caption-096" class="caption clip" data-layout-allow-caption-zone data-start="184.019" data-duration="1.968" data-track-index="12"><p>而 DeepSeek 时刻，</p></section>
+<section id="caption-097" class="caption clip" data-layout-allow-caption-zone data-start="186.012" data-duration="0.953" data-track-index="12"><p>只是开始</p></section><audio id="narration" class="clip" src=".media/audio/narration.mp3" data-start="0" data-duration="187.008" data-track-index="30" data-volume="1"></audio></main><script>
+window.__timelines=window.__timelines||{};const state={t:0};const world=window.ThreeNarrative.createThreeNarrative(document.getElementById("three-world"));const tl=gsap.timeline({paused:true});tl.to(state,{t:187.008,duration:187.008,ease:"none",onUpdate:()=>world.renderAt(state.t)},0);tl.set(".topline", { autoAlpha: 0 }, 0);
+      tl.set(".topline span", { autoAlpha: 0 }, 0);
+      tl.to(".topline", { autoAlpha: 1, duration: 0.01 }, 6.0);
+      tl.to(".topline span", { autoAlpha: 1, duration: 0.42, ease: "power2.out" }, 7.18);tl.set("#scene-opening", { autoAlpha: 1 }, 0.000);
+      tl.set("#scene-opening .opener-cover", { autoAlpha: 1 }, 0.000);
+      tl.set("#scene-opening .opening-event", { y: 38, autoAlpha: 1 }, 6.000);
+      tl.to("#scene-opening .opening-event", { y: 0, duration: 0.58, ease: "power3.out" }, 6.000);
+      tl.set("#scene-opening .opener-cover", { autoAlpha: 0 }, 6.000);
+      
+      tl.to("#scene-opening", { autoAlpha: 0, duration: 0.3, ease: "power1.inOut" }, 25.740);
+      tl.set("#scene-opening", { autoAlpha: 0 }, 26.040);
+      tl.set("#scene-person", { autoAlpha: 1 }, 26.080);
+      tl.set("#scene-person .scene-surface", { y: 36 }, 26.200);
+      tl.to("#scene-person .scene-surface", { y: 0, autoAlpha: 1, duration: 0.58, ease: "power3.out" }, 26.200);
+      tl.set("#scene-person .scene-heading", { x: -30 }, 26.220);
+      tl.to("#scene-person .scene-heading", { x: 0, autoAlpha: 1, duration: 0.42, ease: "power2.out" }, 26.220);
+      tl.to("#scene-person", { autoAlpha: 0, duration: 0.3, ease: "power1.inOut" }, 46.295);
+      tl.set("#scene-person", { autoAlpha: 0 }, 46.595);
+      tl.set("#scene-highflyer", { autoAlpha: 1 }, 46.635);
+      tl.set("#scene-highflyer .scene-surface", { y: 36 }, 46.755);
+      tl.to("#scene-highflyer .scene-surface", { y: 0, autoAlpha: 1, duration: 0.58, ease: "power3.out" }, 46.755);
+      tl.set("#scene-highflyer .scene-heading", { x: -30 }, 46.775);
+      tl.to("#scene-highflyer .scene-heading", { x: 0, autoAlpha: 1, duration: 0.42, ease: "power2.out" }, 46.775);
+      tl.to("#scene-highflyer", { autoAlpha: 0, duration: 0.3, ease: "power1.inOut" }, 69.944);
+      tl.set("#scene-highflyer", { autoAlpha: 0 }, 70.244);
+      tl.set("#scene-branch", { autoAlpha: 1 }, 70.284);
+      tl.set("#scene-branch .scene-surface", { y: 36 }, 70.404);
+      tl.to("#scene-branch .scene-surface", { y: 0, autoAlpha: 1, duration: 0.58, ease: "power3.out" }, 70.404);
+      tl.set("#scene-branch .scene-heading", { x: -30 }, 70.424);
+      tl.to("#scene-branch .scene-heading", { x: 0, autoAlpha: 1, duration: 0.42, ease: "power2.out" }, 70.424);
+      tl.to("#scene-branch", { autoAlpha: 0, duration: 0.3, ease: "power1.inOut" }, 95.583);
+      tl.set("#scene-branch", { autoAlpha: 0 }, 95.883);
+      tl.set("#scene-team", { autoAlpha: 1 }, 95.923);
+      tl.set("#scene-team .scene-surface", { y: 36 }, 96.043);
+      tl.to("#scene-team .scene-surface", { y: 0, autoAlpha: 1, duration: 0.58, ease: "power3.out" }, 96.043);
+      tl.set("#scene-team .scene-heading", { x: -30 }, 96.063);
+      tl.to("#scene-team .scene-heading", { x: 0, autoAlpha: 1, duration: 0.42, ease: "power2.out" }, 96.063);
+      tl.to("#scene-team", { autoAlpha: 0, duration: 0.3, ease: "power1.inOut" }, 128.073);
+      tl.set("#scene-team", { autoAlpha: 0 }, 128.373);
+      tl.set("#scene-models", { autoAlpha: 1 }, 128.413);
+      tl.set("#scene-models .scene-surface", { y: 36 }, 128.533);
+      tl.to("#scene-models .scene-surface", { y: 0, autoAlpha: 1, duration: 0.58, ease: "power3.out" }, 128.533);
+      tl.set("#scene-models .scene-heading", { x: -30 }, 128.553);
+      tl.to("#scene-models .scene-heading", { x: 0, autoAlpha: 1, duration: 0.42, ease: "power2.out" }, 128.553);
+      tl.to("#scene-models", { autoAlpha: 0, duration: 0.3, ease: "power1.inOut" }, 144.590);
+      tl.set("#scene-models", { autoAlpha: 0 }, 144.890);
+      tl.set("#scene-impact", { autoAlpha: 1 }, 144.930);
+      tl.set("#scene-impact .scene-surface", { y: 36 }, 145.050);
+      tl.to("#scene-impact .scene-surface", { y: 0, autoAlpha: 1, duration: 0.58, ease: "power3.out" }, 145.050);
+      tl.set("#scene-impact .scene-heading", { x: -30 }, 145.070);
+      tl.to("#scene-impact .scene-heading", { x: 0, autoAlpha: 1, duration: 0.42, ease: "power2.out" }, 145.070);
+      tl.to("#scene-person .year-stack:nth-child(1)", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 26.430);
+      tl.to("#scene-person .year-stack:nth-child(2)", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 34.480);
+      tl.to("#scene-person .year-stack:nth-child(3)", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 37.380);
+      tl.to("#scene-person .vision-grid", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 39.180);
+      tl.fromTo("#scene-highflyer .r-one", { autoAlpha: 0, scale: 0.72, y: 20 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.52, ease: "power3.out" }, 46.985);
+      tl.fromTo("#scene-highflyer .r-two", { autoAlpha: 0, scale: 0.72, y: 20 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.52, ease: "power3.out" }, 54.735);
+      tl.fromTo("#scene-highflyer .r-three", { autoAlpha: 0, scale: 0.72, y: 20 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.52, ease: "power3.out" }, 61.735);
+      tl.to("#scene-highflyer .resource-tags", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 62.735);
+      tl.to("#scene-highflyer .resource-note", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 65.835);
+      tl.to("#scene-branch .branch-target", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 74.084);
+      tl.to("#scene-branch .branch-chip", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 74.484);
+      tl.to("#scene-branch .branch-source", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 75.084);
+      tl.to("#scene-branch blockquote", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 77.484);
+      tl.to("#scene-branch cite", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 77.884);
+      tl.to("#scene-team .team-core", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 96.423);
+      tl.to("#scene-team .team-links", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 96.723);
+      tl.to("#scene-team .node-idea", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 97.423);
+      tl.to("#scene-team .node-curiosity", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 100.123);
+      tl.to("#scene-team .node-compute", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 103.023);
+      tl.to("#scene-team .node-people", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 106.023);
+      tl.to("#scene-team .open-outputs", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 117.923);
+      tl.fromTo("#scene-models .model-v2", { autoAlpha: 0, scale: 0.72, y: 20 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.52, ease: "power3.out" }, 128.913);
+      tl.fromTo("#scene-models .model-v3", { autoAlpha: 0, scale: 0.72, y: 20 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.52, ease: "power3.out" }, 130.613);
+      tl.fromTo("#scene-models .model-r1", { autoAlpha: 0, scale: 0.72, y: 20 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.64, ease: "power3.out" }, 134.113);
+      tl.fromTo("#scene-models .ring-one", { autoAlpha: 0, scale: 0.22 }, { autoAlpha: 0.82, scale: 1, duration: 0.68, ease: "power3.out" }, 136.713);
+      tl.fromTo("#scene-models .ring-two", { autoAlpha: 0, scale: 0.22 }, { autoAlpha: 0.58, scale: 1, duration: 0.78, ease: "power3.out" }, 136.833);
+      tl.fromTo("#scene-models .ring-three", { autoAlpha: 0, scale: 0.22 }, { autoAlpha: 0.34, scale: 1, duration: 0.9, ease: "power3.out" }, 136.953);
+      tl.fromTo("#scene-models .moment-mark", { autoAlpha: 0, scale: 0.72, y: 20 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.52, ease: "power3.out" }, 138.613);
+      tl.to("#scene-models .moment-note", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 140.713);
+      tl.fromTo("#scene-impact .focus-nature", { autoAlpha: 0, scale: 0.66, y: 34 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.58, ease: "expo.out" }, 146.310);
+      tl.to("#scene-impact .focus-nature", { scale: 1.03, duration: 0.36, ease: "sine.inOut" }, 146.910);
+      tl.to("#scene-impact .focus-nature", { autoAlpha: 0, scale: 0.66, y: -18, duration: 0.32, ease: "power2.inOut" }, 149.310);
+      tl.set("#scene-impact .focus-nature", { autoAlpha: 0 }, 149.630);
+      tl.fromTo("#scene-impact .marker-nature", { autoAlpha: 0, scale: 0.72, y: 14 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.42, ease: "power3.out" }, 149.490);
+      tl.fromTo("#scene-impact .focus-aa", { autoAlpha: 0, scale: 0.66, y: 34 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.58, ease: "expo.out" }, 153.130);
+      tl.to("#scene-impact .focus-aa", { scale: 1.03, duration: 0.36, ease: "sine.inOut" }, 153.730);
+      tl.to("#scene-impact .focus-aa", { autoAlpha: 0, scale: 0.66, y: -18, duration: 0.32, ease: "power2.inOut" }, 157.970);
+      tl.set("#scene-impact .focus-aa", { autoAlpha: 0 }, 158.290);
+      tl.fromTo("#scene-impact .marker-aa", { autoAlpha: 0, scale: 0.72, y: 14 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.42, ease: "power3.out" }, 158.150);
+      tl.fromTo("#scene-impact .focus-vals", { autoAlpha: 0, scale: 0.66, y: 34 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.58, ease: "expo.out" }, 158.750);
+      tl.to("#scene-impact .focus-vals", { scale: 1.03, duration: 0.36, ease: "sine.inOut" }, 159.350);
+      tl.to("#scene-impact .focus-vals", { autoAlpha: 0, scale: 0.66, y: -18, duration: 0.32, ease: "power2.inOut" }, 160.790);
+      tl.set("#scene-impact .focus-vals", { autoAlpha: 0 }, 161.110);
+      tl.fromTo("#scene-impact .marker-vals", { autoAlpha: 0, scale: 0.72, y: 14 }, { autoAlpha: 1, scale: 1, y: 0, duration: 0.42, ease: "power3.out" }, 160.970);
+      tl.to("#scene-impact .impact-external", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 164.080);
+      tl.to("#scene-impact .impact-external", { autoAlpha: 0, y: -16, duration: 0.34, ease: "power2.inOut" }, 172.930);
+      tl.to("#scene-impact .final-sentence", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 175.930);
+      tl.to("#scene-impact .final-route", { autoAlpha: 1, duration: 0.4, ease: "power2.out" }, 181.130);tl.seek(0);window.__timelines["liang-deepseek-full-v2-threejs"]=tl;
+</script></body></html>

@@ -1,0 +1,704 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "repair-proof@1",
+  "currentCandidate": {
+    "mediaFile": "final/rebuild-v12/unitree-deep-dive-master-v5-b-streamcopy-candidate.mp4",
+    "mediaSha256": "ac96d421561e58c4312f7e068aa810e320cfdd4b98609d4f0d3350ed5804e296",
+    "qaFile": "final/rebuild-v12/qa-v12.json",
+    "qaSha256": "b2b59ab8c7ed05bb5ddb63ce274331f4eeeec16065ffbee410d342c14918ffe5",
+    "status": "machine_preflight_passed_human_review_pending",
+    "machineEvidence": {
+      "referenceAudioFile": "audio/narration.mp3",
+      "referenceAudioSha256": "cf73192d5cfac1e8a7f19bc2045d2fb279cf4d181a2ac2c3d25b85d4fa97fbf2",
+      "audioSync": "五个窗口均为 0ms；音轨以 stream copy 封装，未重编码、变速或替换正式 B 旁白。",
+      "visualFlashReport": "final/rebuild-v12/qa-v12-visual-flash-scan.json",
+      "visualFlashReportSha256": "f6360f62aabd5435bc1815668bf3076a1b017496ea11b96d2fed5a2d6b314c9b",
+      "visualFlash": "瞬时脉冲 0；32 个持续变化已逐项登记，仍待人工解释与完整观看。",
+      "fullTransitionMotionReview": "final/rebuild-v12/full-transition-motion-review/motion-review.json",
+      "fullTransitionMotionReviewSha256": "ee8837aaf608a85694c70e3ef13020d384a1fd0647d43100adf3705e4c244bf5",
+      "peerCaptionClockMotionReview": "final/rebuild-v12/motion-review-peer-v12/motion-review.json",
+      "peerCaptionClockMotionReviewSha256": "6d397f3eb27d23f03b615ee2d3af2dec4755a2a9e3da0a73d8f4f421f3374656"
+    },
+    "boundary": "v12 是唯一当前候选。v10 与 v11 仅证明历史失败或方案演进，不能关闭台账中的 full_film 项。"
+  },
+  "mediaScopes": {
+    "full_film": {
+      "mediaFile": "final/rebuild-v12/unitree-deep-dive-master-v5-b-streamcopy-candidate.mp4",
+      "mediaSha256": "ac96d421561e58c4312f7e068aa810e320cfdd4b98609d4f0d3350ed5804e296"
+    },
+    "caption_voice_representative_segment": {
+      "mediaFile": null,
+      "mediaSha256": null
+    },
+    "product_representative_segment": {
+      "mediaFile": "final/pilot-product/rebuild-v4/unitree-product-chapter-v4-candidate.mp4",
+      "mediaSha256": "c2e687cd68fa79455463f1016ea55a49e982e23a80f879fda7775919182df628"
+    },
+    "peer_comparison_representative_segment": {
+      "mediaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate.mp4",
+      "mediaSha256": "7f09c329a4d97900397e57d9ed76787f08154e30284fa2ac481a89f9164e4933"
+    },
+    "overseas_routes_representative_segment": {
+      "mediaFile": "final/pilot-overseas/rebuild-v5-current-clock-v3/unitree-overseas-routes-v5-sentence-aligned-v3-candidate.mp4",
+      "mediaSha256": "3076119619d9762ec68c613791535c428afd822adfd2968a71f707ee90585722"
+    },
+    "founder_representative_segment": {
+      "mediaFile": null,
+      "mediaSha256": null
+    }
+  },
+  "issues": [
+    {
+      "id": "UNITREE-R001",
+      "title": "字幕未以简体审核稿为唯一文字源",
+      "severity": "release_blocker",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "用户审看与实现审计",
+        "timecodes": [],
+        "detail": "用户看见繁体字、错别字和“宇树”被写成“语述”等错误。当前全片渲染器直接读取 Whisper 结果并用有限替换表修字，不能保证字幕逐字来自简体审核稿。"
+      },
+      "repairPlan": [
+        "以 narration.txt 的简体审核稿生成结构化字幕，ASR 只提供时间边界。",
+        "删除渲染路径中的 ASR 正文和有限替换表，逐句核对专名、数字、英文和标点。",
+        "先检查字幕代表段，再检查新母版全片的字幕正文、时序和底部单行版式。"
+      ],
+      "acceptance": {
+        "machine": "字幕正文与审核稿按顺序一致；zh-CN 与禁用词检查通过；字幕证据绑定新母版 SHA。",
+        "human": "人工抽看开头、03:50 前后、同行、估值和结尾，确认简体、无错别字、无截字且不遮挡事实对象。",
+        "scopeBoundary": "caption_voice_representative_segment 只能证明该片段；最终必须对 full_film 重新取证。"
+      },
+      "evidence": [
+        {
+          "scope": "full_film",
+          "kind": "caption_source_machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate.mp4",
+          "mediaSha256": "30beba4aacb0e95f0a818d86617343f4913fbaa2089f3ab9ebcec05f602401fe",
+          "qaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate-qa.json",
+          "qaSha256": "d5ba7f5e98de20c945ffb6cedbe60e11cbccc50d7c12e0411e3766813b29b151",
+          "captionsFile": "production-docs/captions.json",
+          "captionsSha256": "aab0d093ac225291121cdabdd5de1a0fc84a57cad2fcb38d76b8231c76331d7b",
+          "timelineFile": "production-docs/timeline.json",
+          "timelineSha256": "33f199e9052c84217ac59f488e4ce525f4b5ed61ff5d1f8892de624d5f1b1599",
+          "detail": "当前字幕已通过 caption-source-proof@1：显示文字逐字来自简体 narration.txt，ASR 只承担 timing_only 时间分布。v8 成片实际导入 captions.json；仍待人工抽看开头、产品、同行、估值和结尾的文字、遮挡与单行可读性。"
+        },
+        {
+          "scope": "overseas_routes_representative_segment",
+          "kind": "machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/pilot-overseas/rebuild-v3/unitree-overseas-routes-pilot-v3-candidate.mp4",
+          "mediaSha256": "e12dc98966afec49599a1fb0761a9f9c5243f96d3f882ac3149a8861a70951c2",
+          "qaFile": "final/pilot-overseas/rebuild-v3/unitree-overseas-routes-pilot-v3-candidate-qa.json",
+          "qaSha256": "04313a328a11caf1c225234a71f696e0b4d2d693c35ae96bbf573ed37cfffcc7",
+          "detail": "Atlas、Optimus 与 Figure 均由对应官方公开对象建立；只比较公开产品路线与披露边界。五个音画窗口均为 0ms，瞬时脉冲为 0。frame 220 的路线桥为持续状态变化，仍待人眼确认节奏与可读性；该代表段不关闭 full_film 的 R008。"
+        },
+        {
+          "scope": "peer_comparison_representative_segment",
+          "kind": "machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate.mp4",
+          "mediaSha256": "7f09c329a4d97900397e57d9ed76787f08154e30284fa2ac481a89f9164e4933",
+          "qaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate-qa.json",
+          "qaSha256": "002901a50de2c58b1ac0d40d17ab19286c6a2ec9828551704448530a89c9d868",
+          "motionReview": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/motion-review/motion-review.json",
+          "motionReviewSha256": "b464492c8bb433c14349741ad23909893e8ab6f4292e5da1e1d6ca5fba333a65",
+          "detail": "该段字幕逐字取自简体审核稿的全局 captions.json，显示层只移除句末标点；五个音画窗口均为 0ms。仍需人工确认字幕在所有镜头中可读且不遮主体。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R002",
+      "title": "03:50 附近声线不统一",
+      "severity": "release_blocker",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "用户试听与 tts-review.json",
+        "timecodes": [
+          "03:42-03:58"
+        ],
+        "detail": "用户在 03:50 附近听到声线变化；现有试听记录已改为 retest_required。"
+      },
+      "repairPlan": [
+        "保持用户已选的 xiaohe2 成年女声和表演意图，不擅自换声。",
+        "优先使用已登记的完整单请求候选；若仍需分段，所有请求保持同一实际音色与参数，并逐个接缝复听。",
+        "用同一最终音轨重建时间线、字幕和成片音轨。"
+      ],
+      "acceptance": {
+        "machine": "最终音频与成片音轨 SHA、时长和多窗口同步证据一致；请求清单没有未登记的音色或参数变化。",
+        "human": "人工完整试听开头、所有 TTS 接缝和结尾，03:42-03:58 必须无声线突变、赶读或异常气口。",
+        "scopeBoundary": "短试听通过不能证明 11 分钟母版全程一致。"
+      },
+      "evidence": [
+        {
+          "scope": "full_film",
+          "kind": "single_request_audio_machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate.mp4",
+          "mediaSha256": "30beba4aacb0e95f0a818d86617343f4913fbaa2089f3ab9ebcec05f602401fe",
+          "audioFile": "audio/narration.mp3",
+          "audioSha256": "3a967b848d8dc9f25e3f921c7462a8aa8ba7c1d5d51e1703f92ff75f0d18cdd2",
+          "manifestFile": "production-docs/narration.json",
+          "detail": "当前旁白为 2,175 字的一次请求，segmentCount=1、providerTextCache=false、xiaohe2、speedRatio=-5；v8 对该正式音轨五窗口均为 0ms。它排除了旧四请求拼接接缝，但不能替代当前 SHA 的人工听感确认。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R003",
+      "title": "国内外同行缺少对应真实产品视觉",
+      "severity": "release_blocker",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "用户审看与素材审计",
+        "timecodes": [
+          "06:14-08:04"
+        ],
+        "detail": "用户指出同行和友商章节没有逐家公司给出对应产品图片；当前素材不能让观众直观看见被比较对象。"
+      },
+      "repairPlan": [
+        "为优必选、越疆、云深处、乐聚及片中实际讲到的海外公司收集官方或具名可靠来源的对应产品图或视频。",
+        "每个对象记录来源、使用边界和本地文件 SHA；生成图不得代替产品本体。",
+        "先在同行代表段建立真实产品，再推进统一口径数据比较。"
+      ],
+      "acceptance": {
+        "machine": "每个具名同行镜头的 factual_subject 素材存在、可解码并绑定来源与文件 SHA。",
+        "human": "人工确认画面型号与口播对象一致、没有用相似产品或概念图冒充，标题和字幕不遮主体。",
+        "scopeBoundary": "peer_comparison_representative_segment 通过后仍须检查海外与国内全部 full_film 镜头。"
+      },
+      "evidence": [
+        {
+          "scope": "full_film",
+          "kind": "factual_subject_machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate.mp4",
+          "mediaSha256": "30beba4aacb0e95f0a818d86617343f4913fbaa2089f3ab9ebcec05f602401fe",
+          "motionReview": "final/rebuild-v8/review-established-states/motion-review.json",
+          "motionReviewSha256": "d3f02c2febdc2b609337ef58c52c6bee33723759c7b9cdcedfddbb401de98d14",
+          "detail": "国内同行建立态使用 Walker S、CRA、绝影 X30、KUAVO 与 G1 的对应真实公开产品素材；海外路线建立态使用 Atlas、Optimus 与 Figure 的对应公开对象。字幕、标题与右上品牌角标均在独立安全区；型号对应、来源边界和无遮挡仍待人工确认。"
+        },
+        {
+          "scope": "overseas_routes_representative_segment",
+          "kind": "machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/pilot-overseas/rebuild-v5-current-clock-v3/unitree-overseas-routes-v5-sentence-aligned-v3-candidate.mp4",
+          "mediaSha256": "3076119619d9762ec68c613791535c428afd822adfd2968a71f707ee90585722",
+          "qaFile": "final/pilot-overseas/rebuild-v5-current-clock-v3/unitree-overseas-routes-v5-sentence-aligned-v3-candidate-qa.json",
+          "qaSha256": "be68d846fa575135732ebc70113fc36ffb126a8ab32c816a7f2b749bc4c02b50",
+          "motionReview": "final/pilot-overseas/rebuild-v5-current-clock-v3/motion-review/motion-review.json",
+          "motionReviewSha256": "1adeccb99c3dfa4ff61bdd65f84bbb5c509afb862a5608a22f90b0ba40e82372",
+          "detail": "Atlas、Optimus、Figure 和 Unitree 缩略图均来自对应官方公开页面或官方图，镜头合同绑定来源与文件 SHA。该候选只覆盖海外路线，国内同行与整片仍未关闭。"
+        },
+        {
+          "scope": "peer_comparison_representative_segment",
+          "kind": "machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate.mp4",
+          "mediaSha256": "7f09c329a4d97900397e57d9ed76787f08154e30284fa2ac481a89f9164e4933",
+          "qaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate-qa.json",
+          "qaSha256": "002901a50de2c58b1ac0d40d17ab19286c6a2ec9828551704448530a89c9d868",
+          "detail": "优必选 Walker S、越疆 CRA、云深处绝影 X30、乐聚 KUAVO 5 / 5-W 与宇树 G1 均用对应官方公开产品素材建立；不以生成图或相似型号代替。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R004",
+      "title": "创始人章节缺少清晰人物主视觉",
+      "severity": "major",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "用户审看与素材审计",
+        "timecodes": [
+          "02:52-03:38"
+        ],
+        "detail": "当前章节主要展示学校页面、XDog 和控制权材料，用户要求加入可核验的王兴兴本人照片，使人物、学历和发展节点更直观。"
+      },
+      "repairPlan": [
+        "优先采用公司、学校或具名可靠媒体发布的清晰人物照片，并记录来源和 SHA。",
+        "肖像只建立人物身份；学历、创业、职务和控制权仍分别由原始材料证明。",
+        "把人物、学校记录、XDog 和控制权做成连续时间线，而不是让长网页承担整段讲解。"
+      ],
+      "acceptance": {
+        "machine": "人物照片和原始记录均存在、可解码、来源与 SHA 齐全。",
+        "human": "人工确认照片是王兴兴本人，时间线标签不遮脸、不遮原始材料，也没有把肖像当作学历或控制权证据。",
+        "scopeBoundary": "founder_representative_segment 通过不能替代 full_film 人物章终审。"
+      },
+      "evidence": [
+        {
+          "scope": "peer_comparison_representative_segment",
+          "kind": "machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate.mp4",
+          "mediaSha256": "7f09c329a4d97900397e57d9ed76787f08154e30284fa2ac481a89f9164e4933",
+          "qaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate-qa.json",
+          "qaSha256": "002901a50de2c58b1ac0d40d17ab19286c6a2ec9828551704448530a89c9d868",
+          "motionReview": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/motion-review/motion-review.json",
+          "motionReviewSha256": "b464492c8bb433c14349741ad23909893e8ab6f4292e5da1e1d6ca5fba333a65",
+          "detail": "营收列和扣非净利率列已物理隔离；负值仅在右侧零轴向左延伸。关键帧覆盖数值展开、终态和 480px 复核。人工仍需确认移动过程可读。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R005",
+      "title": "长时间静态图停留，真实视频与网页操作未进入母版",
+      "severity": "major",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "用户审看与时间线/渲染器审计",
+        "timecodes": [],
+        "detail": "用户指出很多环节停在一张图片上。当前 29 个 beat 中 18 个超过 20 秒、8 个超过 30 秒，最长 45.2 秒；全片渲染器没有使用正式视频组件。产品段还出现过真实动作片段太短，随即回到产品介绍页的情况，观众没有足够时间看清爬楼、爬坡等实际动作。"
+      },
+      "repairPlan": [
+        "按口播动作拆分过长 beat，先展示真实对象，再做局部、关系或数据状态变化。",
+        "将已准入的宇树官方产品视频和公开网页操作片段按实际 usedRange 接入；没有合格动态源时用确定性局部构建，不用无止境漂移缩放。",
+        "每个长段保留明确可读停留，但连续静态讲解必须有书面理由。产品先给连续真实动作建立对象，再进入对应官网参数或业务页；不得用缩短实拍来给页面腾时长。"
+      ],
+      "acceptance": {
+        "machine": "新时间线输出逐 beat 时长和已实现素材类型；正式渲染与镜头配方对账；动态源闪屏准入通过。",
+        "human": "人工完整观看确认没有长时间一图到底、卡在半幅页面、无意义漂移或网页滚动抖动。",
+        "scopeBoundary": "任一动态代表段只能验证自己的镜头配方，不能外推全片节奏。"
+      },
+      "evidence": [
+        {
+          "scope": "full_film",
+          "kind": "motion_implementation_machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate.mp4",
+          "mediaSha256": "30beba4aacb0e95f0a818d86617343f4913fbaa2089f3ab9ebcec05f602401fe",
+          "motionReview": "final/rebuild-v8/review-established-states/motion-review.json",
+          "motionReviewSha256": "d3f02c2febdc2b609337ef58c52c6bee33723759c7b9cdcedfddbb401de98d14",
+          "detail": "开场、G1/Go2/B2 产品段、量价段与片尾已接入真实连续公开视频或准入的数据空间动态源；其余章节用按口播建立的状态图。机器帧审不判断是否仍有无意义久停、产品演示是否足够或全片节奏是否自然。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R006",
+      "title": "数据段缺少按语义构建的动态图表",
+      "severity": "major",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "用户审看",
+        "timecodes": [
+          "03:38-06:14",
+          "08:04-10:38"
+        ],
+        "detail": "用户指出经营、行业、预测和估值部分缺少足够图表，现有做法常把整张图或表放着不动，数据没有随口播顺序展开。行业预测段还把两张不同的报告页缩略呈现，内容无法阅读且视觉上像重复报告；约 04:30 还出现过两份同样的报告页。"
+      },
+      "repairPlan": [
+        "为销量、单价、收入结构、利润与现金流、同行、行业情景和估值分别确定一种主图表。",
+        "按口播顺序依次建立时期、单位、数据点和结论，不让完整截图长期承担解释；原始报告页保留为证据后台，不作为读不清的主画面。",
+        "预测、公司披露、第三方估计和编辑情景分层标示，不补猜缺失数据。"
+      ],
+      "acceptance": {
+        "machine": "每张图表绑定数据来源、时期、单位和计算口径；关键状态在镜头配方和渲染帧中均存在。",
+        "human": "人工确认图表随讲解逐步建立，关键数字可读，预测边界清楚，暂停任一终态都能解释当前结论。",
+        "scopeBoundary": "同行图代表段只证明同行图；经营、行业和估值须分别在 full_film 验证。"
+      },
+      "evidence": [
+        {
+          "scope": "full_film",
+          "kind": "chart_state_machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate.mp4",
+          "mediaSha256": "30beba4aacb0e95f0a818d86617343f4913fbaa2089f3ab9ebcec05f602401fe",
+          "motionReview": "final/rebuild-v8/review-established-states/motion-review.json",
+          "motionReviewSha256": "d3f02c2febdc2b609337ef58c52c6bee33723759c7b9cdcedfddbb401de98d14",
+          "detail": "收入结构、3D 量价、经营质量、同行、行业双币种容器和估值边界均在 v8 实际建立态帧中出现。来源、时期、单位和边界仍需人工确认；机器抽帧不能证明动画过程中无文字遮挡。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R007",
+      "title": "数据图标记、说明和组件遮挡文字",
+      "severity": "major",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "用户审看",
+        "timecodes": [
+          "06:14-07:06"
+        ],
+        "detail": "用户指出第一个同行图的黑点遮住业务文字，其他比较图也存在组件覆盖文字的风险；当前点大小差异还容易被误读成第三个数据维度。新版经营图复核还发现“股份支付影响口径”横跨中轴分隔线，虽未挡住数值但会让图表显得拥挤。量价 3D 图曾把底部来源条压在 2025 年销量卡和柱体上；来源说明同样属于独立安全区，不能覆盖数据状态。"
+      },
+      "repairPlan": [
+        "数据点半径统一；宇树用描边、光环或标签强调，不用面积编码未解释的第三指标。",
+        "标签显式偏移并使用引导线，坐标轴、图例、来源和业务范围标签划分固定安全区。",
+        "图表内的解释性说明使用独立留白容器，不让文字横跨分隔线、柱形、数据点或参考线。",
+        "在动画全过程检查点、标签、字幕和来源栏，不只检查终态。"
+      ],
+      "acceptance": {
+        "machine": "图表布局碰撞检查和关键帧抽取完成，全部证据绑定新代表段及新母版 SHA。",
+        "human": "1080p 与 480px 小窗均能读清公司、业务范围、坐标和来源，动画中没有组件覆盖文字。",
+        "scopeBoundary": "peer_comparison_representative_segment 的布局结论不能替代 full_film 其他图表。"
+      },
+      "evidence": [
+        {
+          "scope": "volume_price_full_film_sample",
+          "kind": "machine_preflight_pending_human_review",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v7/unitree-deep-dive-master-v5-remux-candidate.mp4",
+          "mediaSha256": "9f7efdee5a1888823c630922c562fe58eef9549f06b0df0c150011182cfec30c",
+          "motionReview": "final/rebuild-v7/volume-price-v5-motion-review/motion-review.json",
+          "motionReviewSha256": "6c9c63fcf6c10179bffccfd33343010ae8a1b77a5cda099baa44f2c3d7377586",
+          "reviewFrames": [
+            2040,
+            2190,
+            2360,
+            2550,
+            2750,
+            2895
+          ],
+          "detail": "历史 v7 候选的 68.015–96.504 秒量价段已抽取六帧。抽样帧中，来源说明位于独立顶部安全区，2025 年 23,037 台销量标签和柱体没有被来源栏压住。该结论只覆盖旧 SHA，不能关闭当前 v8 或下一候选；同行、经营、行业、估值及所有动画中点仍保持 R007 open，须完成当前媒体 SHA 的 1080p/480px 人工复核。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R008",
+      "title": "同行比较维度和边界表达不足",
+      "severity": "major",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "用户审看",
+        "timecodes": [
+          "06:14-08:04"
+        ],
+        "detail": "用户认为当前比较主要停留在路线，缺少产品、经营数据、行业位置和可比边界的系统对照。"
+      },
+      "repairPlan": [
+        "国内同行按统一时期、单位和招股书口径比较营收与扣非净利率，并常驻产品范围差异。",
+        "海外公司只比较已核验的产品形态、公开任务和商业化阶段，不拼成技术总榜。",
+        "无法同口径的数据单列为不可比，不用空值、奖牌或主观排名补齐。"
+      ],
+      "acceptance": {
+        "machine": "comparisonContract 中的时期、单位、定义和范围与图表数据一致；不可比项有显式标记。",
+        "human": "观众能区分产品比较、经营比较和路线比较，不会把统一坐标误解为全面排名。",
+        "scopeBoundary": "国内同行代表段通过不能替代海外路线和全片收束的边界检查。"
+      },
+      "evidence": [
+        {
+          "scope": "overseas_routes_representative_segment",
+          "kind": "machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/pilot-overseas/rebuild-v5-current-clock-v3/unitree-overseas-routes-v5-sentence-aligned-v3-candidate.mp4",
+          "mediaSha256": "3076119619d9762ec68c613791535c428afd822adfd2968a71f707ee90585722",
+          "qaFile": "final/pilot-overseas/rebuild-v5-current-clock-v3/unitree-overseas-routes-v5-sentence-aligned-v3-candidate-qa.json",
+          "qaSha256": "be68d846fa575135732ebc70113fc36ffb126a8ab32c816a7f2b749bc4c02b50",
+          "motionReview": "final/pilot-overseas/rebuild-v5-current-clock-v3/motion-review/motion-review.json",
+          "motionReviewSha256": "1adeccb99c3dfa4ff61bdd65f84bbb5c509afb862a5608a22f90b0ba40e82372",
+          "detail": "用四条已标明任务的真实产品路线表达海外比较边界，并明确不做机器人业务财务总榜。五个音画窗口 0ms、瞬时白闪 0；四次持续变化和所有中点帧仍待人工结论。该局部证据不关闭全片 R008。"
+        },
+        {
+          "scope": "peer_comparison_representative_segment",
+          "kind": "machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate.mp4",
+          "mediaSha256": "7f09c329a4d97900397e57d9ed76787f08154e30284fa2ac481a89f9164e4933",
+          "qaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate-qa.json",
+          "qaSha256": "002901a50de2c58b1ac0d40d17ab19286c6a2ec9828551704448530a89c9d868",
+          "motionReview": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/motion-review/motion-review.json",
+          "motionReviewSha256": "b464492c8bb433c14349741ad23909893e8ab6f4292e5da1e1d6ca5fba333a65",
+          "detail": "先建立五家公司对应产品范围，再按同一时期、单位和定义展示营收与扣非净利率；终态明确经营数据不构成技术总排名。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R009",
+      "title": "口播句群与字幕信息密度偏高",
+      "severity": "major",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "用户审看与试听",
+        "timecodes": [],
+        "detail": "用户指出不少句子连续承载十几到二十多个字，听感和字幕阅读都偏赶；问题不能靠加快或强行换行解决。旧渲染还把每条字幕的句末标点都烧到屏上，增加了阅读噪声。"
+      },
+      "repairPlan": [
+        "在不丢事实和限定词的前提下拆短长句，每句只保留一个主动作或数字组。",
+        "标点、短气口和字幕换句共用同一审核句群，不随机添加省略号或 TTS 不支持的标记。",
+        "字幕优先底部单行；句子过长时先改口播，不缩到难读或拆英文单词。"
+      ],
+      "acceptance": {
+        "machine": "长句、超宽字幕、繁简和专名检查通过；字幕与最终音频句群时间一致。",
+        "human": "同一成年女声自然朗读，没有赶字、念稿感或字幕追不上声音。",
+        "scopeBoundary": "caption_voice_representative_segment 通过后仍须全片试听。"
+      },
+      "evidence": [
+        {
+          "scope": "peer_comparison_representative_segment",
+          "kind": "machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate.mp4",
+          "mediaSha256": "7f09c329a4d97900397e57d9ed76787f08154e30284fa2ac481a89f9164e4933",
+          "motionReview": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/motion-review/motion-review.json",
+          "motionReviewSha256": "b464492c8bb433c14349741ad23909893e8ab6f4292e5da1e1d6ca5fba333a65",
+          "detail": "该段显示层字幕保持单行，逐字继承审核稿并仅移除句末标点；主结论、公司名、营收与净利率在 480px 审阅图中仍可辨。全片口播密度与真人听感仍待完整复核。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R010",
+      "title": "镜头配方与最终渲染没有完成实现对账",
+      "severity": "major",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "实现审计与用户审看",
+        "timecodes": [],
+        "detail": "项目已经规划真实视频、网页操作、图表构建和对象交接，但当前母版仍以共用 EvidenceScene 和静态 Img 为主，文档中的计划没有全部落到成片。"
+      },
+      "repairPlan": [
+        "逐 beat 对照 shot-recipes.json、timeline.json 和最终组件，登记实际使用的素材、主运动、交接和终态。",
+        "缺实现的配方必须补成片或从合同中删除，不能用文档存在代替画面完成。",
+        "每次代表段通过后再接入对应章节，最后对新母版做一次完整差异审计。"
+      ],
+      "acceptance": {
+        "machine": "所有最终镜头配方均能映射到渲染实现和同 SHA 抽帧，未使用的素材或动作被显式删除或标注。",
+        "human": "人工按章节抽看确认产品、人物、数据和比较的计划动作确实出现且节奏合理。",
+        "scopeBoundary": "任何单个代表段的实现对账不能把其余 full_film beat 标为完成。"
+      },
+      "evidence": [
+        {
+          "scope": "full_film",
+          "kind": "runtime_mapping_machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate.mp4",
+          "mediaSha256": "30beba4aacb0e95f0a818d86617343f4913fbaa2089f3ab9ebcec05f602401fe",
+          "auditFile": "production-docs/full-film-v8-implementation-audit.md",
+          "motionReview": "final/rebuild-v8/full-transition-motion-review/motion-review.json",
+          "motionReviewSha256": "f86a2ca11f88f03689f97f7d08d8e9c9dae4badc44613ba5b51b2e5050ed37f7",
+          "detail": "v8 由 timeline 的 13 个 beat 驱动，运行时强制每个 beat 有镜头配方并按主运动分派组件；逐 beat 映射已审计。次级配方是否都被观众看作清楚、自然、充分，仍需人工逐章确认，因此本项不关闭。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R012",
+      "title": "章节状态切换出现无主画面的空屏",
+      "severity": "major",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "r2 全片逐帧审阅",
+        "timecodes": [
+          "01:32.667",
+          "02:26.833",
+          "04:38.067",
+          "05:53.333"
+        ],
+        "detail": "多处证据页或上一状态退出后，下一状态的首个卡片仍保持全透明，留下只有标题和字幕的深色空屏。这不是瞬时白闪，但会破坏叙事连续性。用户还在约 01:13 看见章节标题重复，在 XDog 到产品路线的过渡看见原始文件遮挡主信息过久；这些都属于状态切换没有让主画面按语义接住下一句。"
+      },
+      "repairPlan": [
+        "证据页在章节首帧保留可见建立状态，避免从全透明开始。",
+        "下一状态的首个可读对象在条件切换前完成进入，其余对象仍按口播节奏依次建立。",
+        "渲染新母版后逐帧抽查每个状态切换点、中点和稳定终态。"
+      ],
+      "acceptance": {
+        "machine": "新候选的原空屏帧均有可辨主画面，且不存在双状态半透明叠压；证据绑定新母版 SHA。",
+        "human": "人工完整观看确认章节切换是连续的，不出现标题、字幕单独悬在深色背景上的无意义停留。",
+        "scopeBoundary": "抽帧只能证明指定切点；full_film 状态仍需完整观看结论。"
+      },
+      "evidence": [
+        {
+          "scope": "full_film",
+          "kind": "transition_state_machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate.mp4",
+          "mediaSha256": "30beba4aacb0e95f0a818d86617343f4913fbaa2089f3ab9ebcec05f602401fe",
+          "motionReview": "final/rebuild-v8/full-transition-motion-review/motion-review.json",
+          "motionReviewSha256": "f86a2ca11f88f03689f97f7d08d8e9c9dae4badc44613ba5b51b2e5050ed37f7",
+          "detail": "v8 已抽取每个持续变化的前、中、后三帧，以及 13 个建立态。该证据能定位空屏或双状态问题，但不能把抽帧替代为完整观看结论。"
+        },
+        {
+          "scope": "full_film",
+          "kind": "machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v5/master-v5-full-review-r6-outro-hold/unitree-master-v5-full-review-r6-outro-hold-audio-sync-candidate.mp4",
+          "mediaSha256": "1998a00ae82a362fd513282be302013c8b7b54b161a50cf629bf7c972a605584",
+          "qaFile": "final/rebuild-v5/master-v5-full-review-r6-outro-hold/unitree-master-v5-full-review-r6-outro-hold-audio-sync-candidate-qa.json",
+          "qaSha256": "c3941aa3c13cf7f61bc3909d34902af0697dbf0f0235008a38e668cd83fae82e",
+          "motionReview": "final/rebuild-v5/master-v5-full-review-r6-outro-hold/motion-review-sustained-r6/motion-review.json",
+          "motionReviewSha256": "1824a393123c68faa6d0bb1d7828921bd7a351643a585b12d63698aa5e5b6013",
+          "detail": "原空屏帧附近与片尾逐帧已重新提取。B2 在 366.600 秒入场，371.333–371.400 秒仍为同一机器人动作画面；机器全解码、五窗口同步 0ms、瞬时脉冲 0。未据此关闭问题，仍待全片连续人工观看。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R013",
+      "title": "开场缺少 2025 年春晚真实连续表演视频",
+      "severity": "major",
+      "status": "open",
+      "scope": "opening_and_full_film",
+      "confirmedObservation": {
+        "basis": "用户审看与镜头实现审计",
+        "timecodes": [
+          "00:00-00:03.867"
+        ],
+        "detail": "开场文案以春晚舞台建立认知入口，但实际实现只有官网活动静帧，未展示用户要求的 2025 年春晚连续表演；旧记录还曾把一个 2026 年宇树工厂视频误认成春晚回顾候选。"
+      },
+      "repairPlan": [
+        "只使用可核验的 CGTN 2025 年春晚公开视频 `Fw_dSNxhhY4`，不使用网传搬运片或误标的 2026 年视频。",
+        "开场改用原片 72.0-75.2 秒的单一节目镜头，末态在同一派生文件内保持约 0.68 秒后硬切到 G1 官网动作；节目镜头与 G1 不做 Morph 或型号暗示。",
+        "因当前可稳定取得的源文件仅 640×360，作为清晰标注的节目窗口使用，不全屏伪装为高清素材；若以后取得可核验的高清版本，须作为新动态源重新扫描并复审。"
+      ],
+      "acceptance": {
+        "machine": "派生视频、源视频、闪屏报告和实际 usedRange 的 SHA 一致；开场渲染实际使用该动态文件，不再回退为静帧。",
+        "human": "1080p 与 480px 审看均能清楚看见连续表演，标题、来源和字幕不盖住画面主体；节目镜头到 G1 的硬切不闪、不叠读且不让人误以为是同一型号。",
+        "scopeBoundary": "开场通过只能关闭开场素材缺失；不能替代全片节奏、音色或终审。"
+      },
+      "evidence": [
+        {
+          "scope": "opening_and_full_film",
+          "kind": "full_film_machine_qa",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate.mp4",
+          "mediaSha256": "30beba4aacb0e95f0a818d86617343f4913fbaa2089f3ab9ebcec05f602401fe",
+          "qaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate-qa.json",
+          "qaSha256": "d5ba7f5e98de20c945ffb6cedbe60e11cbccc50d7c12e0411e3766813b29b151",
+          "motionReview": "final/rebuild-v8/full-transition-motion-review/motion-review.json",
+          "motionReviewSha256": "f86a2ca11f88f03689f97f7d08d8e9c9dae4badc44613ba5b51b2e5050ed37f7",
+          "detail": "v8 前 3.867 秒实际播放同一 CGTN 2025 春晚连续节目窗口，随后硬切至 G1 官网动作；全片扫描无瞬时脉冲。节目窗口清晰度、H1/G1 不混淆、字幕安全区和编辑性引用边界仍待人工确认。"
+        },
+        {
+          "kind": "source_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "assets/official-video/cgtn-unitree-2025-spring-gala-safe-hold-v1.mp4",
+          "mediaSha256": "d0b152105c5153e90179fbbcaa37bbd074b70fa7ba72bd3f0429163a44c35393",
+          "sourceUrl": "https://www.youtube.com/watch?v=Fw_dSNxhhY4",
+          "sourceDate": "2025-01-28",
+          "sourcePublisher": "CGTN",
+          "visualFlashReport": "production-docs/source-qa/cgtn-unitree-2025-spring-gala-safe-hold-v1-visual-flash-scan.json",
+          "visualFlashReportSha256": "c4188120a9b28902f4b016e98313c69f4e9fa44649e9ffbcb952a9f13b3a7e10",
+          "candidateFile": "final/rebuild-v6/opening-spring-g1-candidate.mp4",
+          "candidateSha256": "6274e882ffaca8422d679f4a823791a53943554256fc845864234e34c0620f3a",
+          "candidateQaFile": "final/rebuild-v6/opening-spring-g1-candidate-qa.json",
+          "candidateQaSha256": "586eb6af8a7ede2f69b593a307f8e6bc97785fd913a4a767fd3d6d6015d7af8e",
+          "motionReview": "final/rebuild-v6/opening-spring-g1-motion-review/motion-review.json",
+          "motionReviewSha256": "7b99191188f1829a6d6db02b69d45775226336bc1bf8a5557e0a9af44db8dded",
+          "detail": "原片 72.0-75.2 秒为连续舞台镜头，派生总时长 3.88 秒，源扫描为 0 个 transient_pulse、0 个阈值变化。开头候选完成 1920×1080 全解码与闪屏预检：瞬时脉冲 0，2 个持续变化待人工复核；已抽取 0、46、92、112、115、116、117、135、185、242、302 帧。尚未绑定新全片母版 SHA。"
+        },
+        {
+          "kind": "full_film_machine_qa",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v7/unitree-deep-dive-master-v5-remux-candidate.mp4",
+          "mediaSha256": "9f7efdee5a1888823c630922c562fe58eef9549f06b0df0c150011182cfec30c",
+          "qaFile": "final/rebuild-v7/unitree-deep-dive-master-v5-remux-candidate-qa.json",
+          "qaSha256": "bddb005757a3a1d7de46c1a96969b306feb418df019660fc378d70cd74d8fa46",
+          "visualFlashReport": "final/rebuild-v7/unitree-deep-dive-master-v5-remux-candidate-qa-visual-flash-scan.json",
+          "visualFlashReportSha256": "87a16ff242bb707d262a1c9745e838257e28bf9665c875fb5b9fa2a3d7df3028",
+          "motionReview": "final/rebuild-v7/opening-spring-v5-motion-review/motion-review.json",
+          "motionReviewSha256": "251eb75e70b4b3301a23602c32d2666eba7f054ef9c69ad6d09ee08f2dda2a8f",
+          "sourceBinding": "历史 v7 渲染中，motion-runtime/src/UnitreeDeepDiveMasterV5.tsx 的 OpeningScene 通过 shot-01-spring-gala-question 解析并播放 cgtn-unitree-2025-spring-gala-safe-hold-v1.mp4；当前全片候选须以 `currentCandidate` 的 v8 SHA 单独审阅。",
+          "detail": "历史 v7 候选完整解码通过，五个音画同步窗口均为 0ms，瞬时闪屏为 0；它不能代替 v8 的开头人工复核或 33 个持续变化处置。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R014",
+      "title": "白屏、亮暗硬切与画面抖动没有在新全片中完成闭环",
+      "severity": "release_blocker",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "用户逐帧审看与历史候选失败复盘",
+        "timecodes": [
+          "约 00:01",
+          "约 00:14",
+          "多处转场"
+        ],
+        "detail": "用户在不同候选中反复看见一两帧白屏、亮暗硬切或画面抖动。历史问题已定位到加载帧、跨深浅页面、透明叠页、跨解码冻结和未裁掉的源片内部硬切；旧候选的瞬时脉冲为 0 或同步为 0ms，均不能证明新版完整母版不存在该问题。"
+      },
+      "repairPlan": [
+        "所有新动态源先裁成单一连续镜位，并在同一派生文件内完成安全末帧停留；重编码、裁切后都重新扫描。",
+        "不同事实对象或明暗场景之间，前一对象先保持可读，再以不透明承接层或明确硬切进入下一稳定状态；禁止半透明叠读和跨解码冻结。",
+        "新母版对每个章节交接、动态源入出点和亮暗变化中点抽取全分辨率帧；自动扫描拦截瞬时脉冲，人工连续观看判断低对比度抖动与节奏。"
+      ],
+      "acceptance": {
+        "machine": "所有动态素材的源片、派生文件、实际 usedRange 与闪屏报告 SHA 一致；新母版全帧扫描无 transient_pulse，持续变化均有承接机制、理由和中点帧。",
+        "human": "人工从头连续观看新母版，确认不再出现白闪、暗闪、加载帧、回跳、双画面叠读或无意义抖动。",
+        "scopeBoundary": "开场或单一产品段通过只能说明该段；只有绑定新 full_film SHA 的完整观看才能关闭本项。"
+      },
+      "evidence": [
+        {
+          "scope": "full_film",
+          "kind": "flash_scan_machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate.mp4",
+          "mediaSha256": "30beba4aacb0e95f0a818d86617343f4913fbaa2089f3ab9ebcec05f602401fe",
+          "qaFile": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate-qa.json",
+          "qaSha256": "d5ba7f5e98de20c945ffb6cedbe60e11cbccc50d7c12e0411e3766813b29b151",
+          "visualFlashReport": "final/rebuild-v8/unitree-deep-dive-master-v5-brand-remux-candidate-qa-visual-flash-scan.json",
+          "visualFlashReportSha256": "f0863652406214bd60075ca6c4f1d33576c283de72e168b84a46e4f046b891c7",
+          "motionReview": "final/rebuild-v8/full-transition-motion-review/motion-review.json",
+          "motionReviewSha256": "f86a2ca11f88f03689f97f7d08d8e9c9dae4badc44613ba5b51b2e5050ed37f7",
+          "detail": "v8 全帧扫描 11,329 帧，transient_pulse=0；33 项持续变化全部在 final-review.json 中登记了理由、承接机制和中点帧。低对比度抖动、节奏和主观闪感必须由连续人工观看确认，因此本项保持 open。"
+        }
+      ]
+    },
+    {
+      "id": "UNITREE-R011",
+      "title": "母版响度偏轻，混音仍待人工确认",
+      "severity": "refinement",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "final/qa.json",
+        "timecodes": [],
+        "detail": "当前母版综合响度约 -22.7 LUFS、真峰值约 -4.8 dBTP，低于方法论中的试运行可听度目标；尚无移动端人工听感结论。"
+      },
+      "repairPlan": [
+        "先完成新旁白和画面，不用 BGM 掩盖声音问题。",
+        "在不削波、不改变声线和停顿的前提下做轻量响度与动态处理。",
+        "开头、中段、结尾在普通手机音量下直听。"
+      ],
+      "acceptance": {
+        "machine": "新母版记录综合响度与真峰值，无削波，音频 SHA 与正式旁白一致。",
+        "human": "移动端直听人声清楚、不过轻、不过压，也没有明显房间混响或处理痕迹。",
+        "scopeBoundary": "响度数值只作辅助，不能替代全片真人试听。"
+      },
+      "evidence": []
+    },
+    {
+      "id": "UNITREE-R015",
+      "title": "同行产品画面沿用旧比例，未与当前旁白时间锚点一致",
+      "severity": "major",
+      "status": "open",
+      "scope": "full_film",
+      "confirmedObservation": {
+        "basis": "v11 全片抽帧与当前字幕时间线",
+        "timecodes": [
+          "03:20.800 左右"
+        ],
+        "detail": "v11 在云深处绝影 X30 标题和画面已经建立时，底部仍显示上一句“越疆的 CRA 是协作机械臂产品线”。根因是旧同行试片按比例缩放到新时长，而不是直接绑定当前 captions.json 的实测时间点。"
+      },
+      "repairPlan": [
+        "产品、图表和比较边界的切点直接绑定当前正式字幕的起始时间，不再按旧试片比例缩放。",
+        "每次改变正式音频或当前字幕时钟后，重新抽查所有具名产品切换和数据图表进入点。",
+        "新候选逐帧确认 Walker S、CRA、X30、KUAVO、同行图表和比较边界各自只对应当前口播对象。"
+      ],
+      "acceptance": {
+        "machine": "当前候选的同行时间锚点、全片同行抽帧和字幕源绑定同一视频 SHA。",
+        "human": "人工连续观看同行段，确认没有“画面已换、口播或字幕仍指上一对象”的错配。",
+        "scopeBoundary": "同行段抽帧不能替代全片连续观看或其他章节的对象时钟审查。"
+      },
+      "evidence": [
+        {
+          "scope": "full_film",
+          "kind": "caption_clock_machine_preflight",
+          "status": "machine_pass_pending_human_review",
+          "mediaFile": "final/rebuild-v12/unitree-deep-dive-master-v5-b-streamcopy-candidate.mp4",
+          "mediaSha256": "ac96d421561e58c4312f7e068aa810e320cfdd4b98609d4f0d3350ed5804e296",
+          "qaFile": "final/rebuild-v12/qa-v12.json",
+          "qaSha256": "b2b59ab8c7ed05bb5ddb63ce274331f4eeeec16065ffbee410d342c14918ffe5",
+          "motionReview": "final/rebuild-v12/motion-review-peer-v12/motion-review.json",
+          "motionReviewSha256": "6d397f3eb27d23f03b615ee2d3af2dec4755a2a9e3da0a73d8f4f421f3374656",
+          "detail": "v12 在 197.133、201.067、205.000、209.133 与 233.067 秒的全片帧中，CRA、X30、KUAVO、同行图表和比较边界分别与当前字幕对象一致。机器抽帧不能替代连续观看。"
+        }
+      ]
+    }
+  ]
+}

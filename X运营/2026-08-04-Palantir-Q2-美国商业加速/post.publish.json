@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T09:36:45+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-04-Palantir-Q2-美国商业加速/post.md",
+    "sha256": "4c3a7deb502f39576e6ed66b3bad841c1381bc522e1311d39c792c9bd338c41b"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Palantir Q2 美国商业收入同比增长 149%",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "681e1f7a5c7a1739063077c7009a907a2e8b11570ab86dafbc6e174507797484",
+    "body_start_sentinel": "Palantir Q2 的数出来了：美国商业收入 7.64 亿美元，同比 +149%，环比还涨了 28%。",
+    "body_end_sentinel": "上述均为公司披露口径。",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "Palantir Q2 2026 美国收入增速，纯纯AI原创制图",
+        "source": "images/palantir-q2-2026-us-growth.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/2026-08-04-Palantir-Q2-美国商业加速/images/palantir-q2-2026-us-growth.png",
+        "exists": true,
+        "sha256": "3f6957a989dec2faf9ac09f8fda9bdb005cbba02a7a984238648f5e5f006f109"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

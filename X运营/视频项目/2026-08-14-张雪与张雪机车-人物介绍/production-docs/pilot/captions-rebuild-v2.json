@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "pilot-caption-map@1",
+  "scope": "person_story_rebuild_v2",
+  "sourceRole": "reviewed_narration",
+  "authoritativeText": "production-docs/pilot/narration-rebuild-v2.txt",
+  "authoritativeTextSha256": "4dfbb8890a5a494187f95fbe93acc8a4bc027a124570f7461351a4140263e044",
+  "timingAuthority": "production-docs/pilot/timeline-rebuild-v2.json",
+  "timingMethod": "临时单轨实测 19.248 秒；句末静音由实际 TTS 波形定位，字幕文本不使用 ASR。",
+  "segments": [
+    {
+      "beatId": "pilot-rebuild-kove-founded",
+      "startSec": 0,
+      "endSec": 4.2,
+      "text": "2017 年，他和合伙人共同创立凯越机车。",
+      "sourceTextStart": 0,
+      "sourceTextEnd": 21,
+      "displayLines": ["2017 年，他和合伙人", "共同创立凯越机车"],
+      "displayPosition": { "mode": "top", "topPx": 72, "centerXPx": 960 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "顶部天空为字幕安全区；照片水印与车体细节位于右下。"
+    },
+    {
+      "beatId": "pilot-rebuild-kove-dakar",
+      "startSec": 4.2,
+      "endSec": 9.72,
+      "text": "2023 年，凯越第一次参加达喀尔，三辆赛车全部完赛。",
+      "sourceTextStart": 23,
+      "sourceTextEnd": 50,
+      "displayLines": ["2023 年，凯越第一次参加达喀尔，", "三辆赛车全部完赛"],
+      "displayPosition": { "mode": "top", "topPx": 72, "centerXPx": 960 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "顶部深色岩壁为字幕安全区；右下保留照片水印与沙地。"
+    },
+    {
+      "beatId": "pilot-rebuild-zxmoto-chongqing",
+      "startSec": 9.72,
+      "endSec": 13.25,
+      "text": "2024 年，他在重庆创立张雪机车。",
+      "sourceTextStart": 52,
+      "sourceTextEnd": 70,
+      "displayLines": ["2024 年，他在重庆", "创立张雪机车"],
+      "displayPosition": { "mode": "top", "topPx": 72, "centerXPx": 960 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "字幕位于照片上方，不进入人物面部、手势和摩托车。"
+    },
+    {
+      "beatId": "pilot-rebuild-worldssp-double",
+      "startSec": 13.25,
+      "endSec": 19.248,
+      "text": "不到两年，法国车手德比斯驾驶 820RR，在葡萄牙站连赢两场。",
+      "sourceTextStart": 72,
+      "sourceTextEnd": 103,
+      "displayLines": ["不到两年，法国车手德比斯驾驶 820RR，", "在葡萄牙站连赢两场"],
+      "displayPosition": { "mode": "top", "topPx": 72, "centerXPx": 960 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "字幕位于官方照片上方安全区，不覆盖赛车、终点线与画面内赛事信息。"
+    }
+  ]
+}

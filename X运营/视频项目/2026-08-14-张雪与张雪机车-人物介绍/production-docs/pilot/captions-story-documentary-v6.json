@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v6_story_documentary_pilot",
+  "authoritativeText": "production-docs/pilot/narration-v6-voice-*.txt",
+  "policy": "只给临时 TTS 段烧录本片字幕。2006 原声、WorldSBK 原声和 2006 节目片尾都不叠本片字幕；KOVE 源片的本片字幕固定在顶部，避开它的底部源文字。显示层保留审核旁白原词，只去掉每条的末尾标点。",
+  "segments": [
+    {"startSec": 6.7, "endSec": 12.1, "displayLines": ["2006 年，十九岁的张雪在怀化", "开着一家摩托车修理店"], "position": "bottom"},
+    {"startSec": 12.1, "endSec": 17.7, "displayLines": ["镜头只是他找到车队的一扇门", "他盼着有车队能看见自己"], "position": "bottom"},
+    {"startSec": 17.7, "endSec": 21.2, "displayLines": ["给他一次比赛的机会"], "position": "bottom"},
+    {"startSec": 21.2, "endSec": 27.604, "displayLines": ["那几年，他修车，也练车", "十四岁开始独立生活", "十六岁修车，十七岁开起车行"], "position": "bottom"},
+    {"startSec": 28.067, "endSec": 34.9, "displayLines": ["车队后来给了他机会", "他做过特技车手，也做过机械师"], "position": "bottom"},
+    {"startSec": 34.9, "endSec": 41.7, "displayLines": ["2009 年到 2012 年，他在浙江的摩托车工厂工作", "2013 年，他去了重庆造车"], "position": "bottom"},
+    {"startSec": 41.7, "endSec": 45.5, "displayLines": ["车队知道一辆车怎样上场", "工厂知道一辆车怎样造出来"], "position": "bottom"},
+    {"startSec": 45.5, "endSec": 49.211, "displayLines": ["这两段经历，后来都留在", "他自己的造车路上"], "position": "bottom"},
+    {"startSec": 49.7, "endSec": 55.4, "displayLines": ["2017 年，张雪和合伙人", "共同创立凯越机车"], "position": "bottom"},
+    {"startSec": 55.4, "endSec": 60.6, "displayLines": ["2023 年，凯越第一次参加达喀尔"], "position": "source_top"},
+    {"startSec": 60.6, "endSec": 64, "displayLines": ["三辆赛车全部抵达终点"], "position": "source_top"},
+    {"startSec": 64, "endSec": 68.54, "displayLines": ["沙漠里的这段路", "是凯越车手团队跑出来的"], "position": "bottom"},
+    {"startSec": 69.033, "endSec": 74.3, "displayLines": ["2024 年 4 月，重庆张雪机车", "工业有限公司成立，品牌叫 ZXMOTO"], "position": "bottom"},
+    {"startSec": 74.3, "endSec": 79.2, "displayLines": ["这一次，他在重庆为新品牌", "重新起线"], "position": "bottom"},
+    {"startSec": 79.2, "endSec": 83.4, "displayLines": ["820RR，是这条新品牌线上的", "三缸运动型摩托车"], "position": "bottom"},
+    {"startSec": 83.4, "endSec": 87.633, "displayLines": ["车间里要做出来的，是一台", "真正能上赛场的车"], "position": "bottom"},
+    {"startSec": 88.133, "endSec": 95.1, "displayLines": ["2026 年 3 月 28 日和 29 日", "法国车手瓦伦丁·德比斯驾驶 820RR"], "position": "bottom"},
+    {"startSec": 95.1, "endSec": 102.6, "displayLines": ["为 ZXMOTO Factory Evan Bros Racing", "连赢两场"], "position": "bottom"},
+    {"startSec": 102.6, "endSec": 107.5, "displayLines": ["第一场，被中国摩博会称为中国摩托车厂商", "在 WorldSSP 的首胜"], "position": "bottom"},
+    {"startSec": 107.5, "endSec": 112.205, "displayLines": ["二十年前，他想让车队看见自己", "二十年后，这辆车先被世界赛场看见了"], "position": "bottom"}
+  ]
+}

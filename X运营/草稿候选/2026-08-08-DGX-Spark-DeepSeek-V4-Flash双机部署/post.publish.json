@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-09T10:28:05+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-DGX-Spark-DeepSeek-V4-Flash双机部署/post.md",
+    "sha256": "21800d939749ab2150af9de83c0352df33728dbc8f7dbe3902ea4a4190cb30dd"
+  },
+  "content": {
+    "kind": "report",
+    "title": "别被“13B 激活”带偏：DeepSeek-V4-Flash 家用部署为何可能要两台 DGX Spark？",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "c6c9e7277713ff5fa6c13e73cf84fbc317b89cef1c4ad5768ca8767334d35580",
+    "body_start_sentinel": "想在家里跑 DeepSeek-V4-Flash，先算清一笔内存账，再决定要不要买机器。",
+    "body_end_sentinel": "仓库结果、吞吐数字和权重大小均保留原始来源口径，不代表普遍采用或生产性能。",
+    "sections": [
+      "一、先看模型卡：四个数字分别代表什么",
+      "二、家用路线怎么选",
+      "三、两台 DGX Spark 怎么部署：一条能复现的流程",
+      "四、1M 上下文和吞吐，应该怎样读",
+      "五、常见故障排查：先看表象，再查版本",
+      "六、家用决策建议：别把两台机器当成入场券"
+    ],
+    "expected_image_count": 2,
+    "images": [
+      {
+        "index": 1,
+        "alt": "封面：NVIDIA DGX Spark 官方产品图",
+        "source": "images/00-dgx-spark-official.jpg",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-DGX-Spark-DeepSeek-V4-Flash双机部署/images/00-dgx-spark-official.jpg",
+        "exists": true,
+        "sha256": "e1ebbda8aa122a77e2d2bc150c02efa223c9ce328f8a9e7017ba734f86f9c6bc"
+      },
+      {
+        "index": 2,
+        "alt": "正文图：DeepSeek-V4-Flash 官方模型卡性能图",
+        "source": "images/01-dsv4-official-performance.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-DGX-Spark-DeepSeek-V4-Flash双机部署/images/01-dsv4-official-performance.png",
+        "exists": true,
+        "sha256": "8fd472981a4c8d40c1845c51c5e8961fc4ef3ac22e7ec77801f534c239c1b30f"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "发布后重复检查命中同一公开 URL；发布前检查已通过，当前命中属于本次文章自重复。"
+    ],
+    "validatedAt": "2026-08-09T02:38:23.809Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

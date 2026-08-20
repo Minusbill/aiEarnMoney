@@ -1,0 +1,31 @@
+{
+  "platform": "x",
+  "content_kind": "x-reply",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-05T18:53:26.000Z",
+  "public_url": "https://x.com/memegoai/status/2085076730780537246",
+  "in_reply_to": "https://x.com/memegoai/status/2085056848999379020",
+  "official_source_urls": [
+    "https://status.openai.com/incidents/01KZ9DMQD2GJ8JJWDN7572RH78"
+  ],
+  "image_count": 0,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "body_matches_post_md": true,
+    "visible_self_uploaded_media_count": 0,
+    "apidance_endpoint": "UserTweets",
+    "apidance_captured_at": "2026-08-05T20:56:40.000Z",
+    "apidance_metrics": {
+      "views": 19,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "bookmarks": null,
+      "follows": null
+    },
+    "note": "已通过 Apidance UserTweets 更新公开指标；书签和关注数据未由该接口提供。当前观测距发布时间约 2 小时，作为最近可用指标记录。"
+  }
+}

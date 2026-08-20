@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "Qwen-Image-3.0-Pro 又多了一条可直接试的入口：fal。\n\nQwen 官方刚转发 fal 的上线帖。fal 帖称它已可用，并列出复杂排版、文字渲染和局部编辑等能力；这是平台方描述，不是我的实测结论。\n\n对开发者更实在的是入口变了：可以从 Qwen Cloud 之外比较 fal 的 API、价格和限额。当前我还没跑这条链路，先把“能在哪调用”和“效果到底怎样”分开。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

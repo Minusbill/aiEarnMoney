@@ -1,0 +1,597 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot/timeline-story-documentary-v9.json",
+  "storyContract": "production-docs/pilot/story-spine-v9-plan.md",
+  "methodBoundary": "V9 沿用 V4 像素人物、V5 资料展开收回、V6 底部安全路线，并把 14/16/17 岁并入同一条九节点路线。像素人物与概念摩托只解释时间推进，具名人物、公司、产品与赛事由真实资料或来源关系动画承担。第三方动态素材只限内部候选。",
+  "shots": [
+    {
+      "id": "v9-cover-and-2006-original",
+      "timelineBeatIds": [
+        "v9-cover",
+        "v9-2006-original",
+        "v9-opaque-bridge-in"
+      ],
+      "renderer": "remotion",
+      "narrativeAction": "从用户确认的标题概念封面进入 2006 年采访的原始音画，再通过不透明桥接回到同一条时间线。",
+      "mainMotion": "封面稳定停留；2006 原始采访连续播放；纸白/墨绿桥接自下而上覆盖。",
+      "sourceAssets": [
+        {
+          "file": "assets/cover-video-1920x1080.png",
+          "kind": "generated_concept_cover",
+          "evidenceRole": "nonfactual_concept",
+          "subject": "纯纯、无名修车人和概念摩托的共同维修动作",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "3b6cc9703325bb38ab760cf74a90286467d9e1a8387ac56bf97457656e955e61",
+          "rightsBoundary": "只提出故事问题，不证明张雪、820RR 或赛果。"
+        },
+        {
+          "file": "assets/safe/interview-2006-29.3-33.4-landscape.mp4",
+          "kind": "primary_record_video_derivative",
+          "evidenceRole": "factual_subject",
+          "subject": "2006 年采访中的十九岁张雪与进入车队愿望",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "4de463c4c1437ec4ebeb813671080a57fc1ab93ef900da775782e557c5f0ec8f",
+          "rightsBoundary": "项目用户于 2026-08-18 确认已获本项目视频号发布授权；仅限本片必要短引及其中同步原声，不含二次分发、其他项目或其他平台。",
+          "visualFlashSource": {
+            "sourceSha256": "4de463c4c1437ec4ebeb813671080a57fc1ab93ef900da775782e557c5f0ec8f",
+            "reportFile": "production-docs/pilot/source-qa/interview-2006-visual-flash-scan.json",
+            "reportSha256": "7da3fbfe60dfdb8d08cc12478ceaaaa02add6fe7a2140e9248216a0012ef7125",
+            "usedRange": {
+              "startSec": 0,
+              "endSec": 4.1
+            },
+            "entryStrategy": "opaque_cover_cut",
+            "exitStrategy": "opaque_paper_green_bridge",
+            "sustainedChanges": []
+          }
+        },
+        {
+          "file": "assets/safe/interview-2006-29.3-33.4-original-audio-internal.m4a",
+          "kind": "primary_record_audio_derivative",
+          "evidenceRole": "factual_context",
+          "subject": "同一段 2006 年采访的原始同期声",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "bf219ab1c0d20c35f731b6193cff7957597128635cce5b17076e189f7a0b8d65",
+          "rightsBoundary": "项目用户于 2026-08-18 确认已获本项目视频号发布授权；仅限本片必要短引及其中同步原声，不含二次分发、其他项目或其他平台。"
+        }
+      ],
+      "startState": "标题概念封面稳定可读。",
+      "endState": "采访完全退出，从 14 岁开始的完整九节点路线成为唯一主要可读状态。",
+      "camera": {
+        "kind": "source_static",
+        "vector": "封面与采访不加二次推镜；桥接纵向覆盖。"
+      },
+      "sharedObjectIds": [
+        "journey-route"
+      ],
+      "transitionOut": {
+        "mechanism": "opaque_bridge",
+        "reason": "从真实采访回到编辑时间线，不叠页。"
+      },
+      "hold": {
+        "minSec": 0.6,
+        "reviewFrames": [
+          0,
+          72,
+          120,
+          194,
+          218
+        ]
+      },
+      "audioAnchor": {
+        "kind": "source_audio",
+        "cue": "独立冻结的 2006 采访同期声与无声视频逐帧同步，结束后才进入旁白。"
+      }
+    },
+    {
+      "id": "v9-hook-route-future-window",
+      "timelineBeatIds": [
+        "v9-hook-route"
+      ],
+      "renderer": "remotion",
+      "narrativeAction": "先把 2006 标成十九岁的目标锚点，2026 的 820RR 资料从终点节点展开，读完后收回完整路线。",
+      "mainMotion": "九节点路线稳定建立；钩子段不显示人物，2026 节点窗放大并沿同一路径收回。",
+      "sourceAssets": [
+        {
+          "file": "assets/research-xinhua-20260404/05-worldssp-debise-820rr.jpg",
+          "kind": "reliable_media_event_photo",
+          "evidenceRole": "factual_context",
+          "subject": "ZXMOTO Factory Evan Bros Racing 与 820RR 团队合影",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "5bb4636ff6041fcaebc36e00eaab7a61719e756bdb7bc0e14d62f5fadb4af663",
+          "rightsBoundary": "内部人物片候选；不以照片中的任何无具名人员推定车手或创始人身份。"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-teen-v4-20260817.png",
+          "kind": "generated_pixel_rider",
+          "evidenceRole": "editorial_explanation",
+          "subject": "后续早年路线使用的少年推车概念精灵；钩子段隐藏人物",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "157e1b92691442648c9d46ab1bd7978692f107259099245ea85e4b78ce7c2c8c",
+          "rightsBoundary": "概念精灵不代表张雪真实肖像或具体摩托型号；不暗示 14 岁已拥有摩托车。"
+        }
+      ],
+      "startState": "完整路线可读，2006 目标锚点已点亮，人物尚未进入。",
+      "endState": "820RR 资料缩回 2026 节点，完整九节点路线恢复。",
+      "camera": {
+        "kind": "node_expand_contract",
+        "vector": "2026 节点向画布中心放大，再沿相同向量收回。"
+      },
+      "sharedObjectIds": [
+        "journey-route",
+        "node-2026"
+      ],
+      "transitionOut": {
+        "mechanism": "same_node_contract",
+        "reason": "未来结果只作钩子，故事回到起点继续。"
+      },
+      "hold": {
+        "minSec": 6,
+        "reviewFrames": [
+          300,
+          520,
+          650,
+          900,
+          1120
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "修车行里那个想被车队看见的年轻人，怎样把愿望做成一辆真正上场的车？"
+      }
+    },
+    {
+      "id": "v9-early-years-and-skill-route",
+      "timelineBeatIds": [
+        "v9-early-years",
+        "v9-skill-route"
+      ],
+      "renderer": "remotion",
+      "narrativeAction": "2006 练车资料展开并收回后，从 14 岁开始走完整路线：16 岁车出现，17 岁推到车行，2006 年上车，再经过职业车队、浙江工厂和重庆造车。",
+      "mainMotion": "14 岁只点亮独立生活节点，不显示车辆；16 岁推车精灵淡入，17 岁继续推行，抵达 2006 后以像素块遮罩完成单人物换姿；职业车队将骑手推至 2009–2013 节点，“2009 年到 2012 年”起句时已落点，浙江工厂、重庆造车与造车理解再各推动一段右行，72.108 秒到达 2017 并稳定停留。",
+      "sourceAssets": [
+        {
+          "file": "assets/safe/interview-2006-681.6-684.5-practice-original-audio-internal.mp4",
+          "kind": "primary_record_video_derivative",
+          "evidenceRole": "factual_context",
+          "subject": "2006 年江边练车同期画面",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "6022877b31f08300ac122530fa3ae9b56d7c08c3eda4e4ad413bac5844cda4d1",
+          "rightsBoundary": "项目用户于 2026-08-18 确认已获本项目视频号发布授权；仅限本片必要短引及其中同步原声，不含二次分发、其他项目或其他平台。",
+          "visualFlashSource": {
+            "sourceSha256": "6022877b31f08300ac122530fa3ae9b56d7c08c3eda4e4ad413bac5844cda4d1",
+            "reportFile": "production-docs/pilot/source-qa/interview-2006-practice-v7-safe-visual-flash-scan.json",
+            "reportSha256": "1f6785fd30be700f80344a4f6df9e500ebc5bf42b01ce99a90b2a69bf3735ac6",
+            "usedRange": {
+              "startSec": 0,
+              "endSec": 2.9
+            },
+            "entryStrategy": "node_expand",
+            "exitStrategy": "same_node_contract",
+            "sustainedChanges": []
+          }
+        },
+        {
+          "file": "production-docs/claim-ledger.md",
+          "kind": "editorial_timeline",
+          "evidenceRole": "editorial_explanation",
+          "subject": "14/16/17 岁与 2009–2013 职业积累的日期关系",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "89b30bd8c26c863e64c0cab005a962eafad10dd68ab0c6cf5741e1b94e24427c",
+          "rightsBoundary": "代码重绘关系；不使用后期照片冒充同期影像。"
+        }
+      ],
+      "startState": "14 岁节点点亮，人物与车辆尚未出现。",
+      "endState": "职业积累节点全部稳定，骑手停在 2017 节点。",
+      "camera": {
+        "kind": "fixed_route",
+        "vector": "路线水平向右；事实区固定在上方。"
+      },
+      "sharedObjectIds": [
+        "journey-route",
+        "pixel-rider"
+      ],
+      "transitionOut": {
+        "mechanism": "continuous_route",
+        "reason": "同一骑手和路线进入共同创业节点。"
+      },
+      "hold": {
+        "minSec": 1.2,
+        "reviewFrames": [
+          1490,
+          1575,
+          1659,
+          1734,
+          1755,
+          1780,
+          1815,
+          2377,
+          2485,
+          2509,
+          2520
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "车队让他知道怎样上场，工厂让他知道怎样造出来。"
+      }
+    },
+    {
+      "id": "v9-kove-node-evidence-return",
+      "timelineBeatIds": [
+        "v9-kove"
+      ],
+      "renderer": "remotion",
+      "narrativeAction": "2017 双主体关系先建立；骑手到 2023 停车，凯越团队资料放大接管，资料收回后三车完赛结果落稳。",
+      "mainMotion": "关系线汇合；骑手在节点完成年龄与摩托的单帧换装后，从 2017 向 2023 平滑前进；同一资料窗内部顺序播放两段凯越资料后收回。",
+      "sourceAssets": [
+        {
+          "file": "assets/safe/kove-2023-dakar-26.95-28.95-v7-hold.mp4",
+          "kind": "official_event_video_derivative",
+          "evidenceRole": "factual_context",
+          "subject": "2023 年同届凯越车手团队与赛车",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "d7fe50321228760a89b8d732590a6534bbb49f47281a37e69748a73a11e9401f",
+          "rightsBoundary": "项目用户于 2026-08-18 确认已获本项目视频号发布授权；仅限本片必要短引及其中同步原声，不含二次分发、其他项目或其他平台。",
+          "visualFlashSource": {
+            "sourceSha256": "d7fe50321228760a89b8d732590a6534bbb49f47281a37e69748a73a11e9401f",
+            "reportFile": "production-docs/pilot/source-qa/kove-2023-dakar-26.95-28.95-v7-hold-visual-flash-scan.json",
+            "reportSha256": "62661a6a036c1a06ae6e6ebcfe43b6624073e7adb9f81bcd837f23f48a734418",
+            "usedRange": {
+              "startSec": 0,
+              "endSec": 5.433
+            },
+            "entryStrategy": "node_expand",
+            "exitStrategy": "same_portal_source_switch",
+            "sustainedChanges": []
+          }
+        },
+        {
+          "file": "assets/safe/kove-2023-dakar-42.8-44.8-v7-long-hold.mp4",
+          "kind": "official_event_video_derivative",
+          "evidenceRole": "factual_context",
+          "subject": "2023 年凯越达喀尔团队后续资料",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "5430b365d45670e83d845ab1b3ab99cd1832a7236c673b8aa35e5ad267c113b2",
+          "rightsBoundary": "项目用户于 2026-08-18 确认已获本项目视频号发布授权；仅限本片必要短引及其中同步原声，不含二次分发、其他项目或其他平台。",
+          "visualFlashSource": {
+            "sourceSha256": "5430b365d45670e83d845ab1b3ab99cd1832a7236c673b8aa35e5ad267c113b2",
+            "reportFile": "production-docs/pilot/source-qa/kove-2023-dakar-42.8-44.8-v7-long-hold-visual-flash-scan.json",
+            "reportSha256": "92016d34a578cee267cee915ec8344662a77ef05f38c7fc35eaf19f351fec5ec",
+            "usedRange": {
+              "startSec": 0,
+              "endSec": 6.567
+            },
+            "entryStrategy": "same_portal_opaque_switch",
+            "exitStrategy": "node_contract",
+            "sustainedChanges": [
+              {
+                "startFrame": 8,
+                "endFrame": 9,
+                "status": "pending_human_review",
+                "narrativeReason": "源片内部构图变化。",
+                "handoffMechanism": "同一派生文件连续播放。",
+                "midpointFrame": 8
+              },
+              {
+                "startFrame": 66,
+                "endFrame": 67,
+                "status": "pending_human_review",
+                "narrativeReason": "源片内部构图变化后保持安全末帧。",
+                "handoffMechanism": "同一派生文件连续播放。",
+                "midpointFrame": 66
+              }
+            ]
+          }
+        }
+      ],
+      "startState": "2017 共同创业关系可读。",
+      "endState": "2023 三车完赛结果和凯越团队归属可读，路线恢复。",
+      "camera": {
+        "kind": "node_expand_contract",
+        "vector": "2023 节点向中心放大，内部资料切换后沿原向量收回。"
+      },
+      "sharedObjectIds": [
+        "journey-route",
+        "node-2023"
+      ],
+      "transitionOut": {
+        "mechanism": "continuous_route",
+        "reason": "凯越铜线停住，下一章从 2023 节点分出 ZXMOTO 新线。"
+      },
+      "hold": {
+        "minSec": 1.4,
+        "reviewFrames": [
+          2540,
+          2640,
+          2740,
+          2880,
+          3020,
+          3060
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "沙漠里的这段路，是凯越车手团队跑出来的。"
+      }
+    },
+    {
+      "id": "v9-zxmoto-branch-and-product",
+      "timelineBeatIds": [
+        "v9-zxmoto-branch"
+      ],
+      "renderer": "remotion",
+      "narrativeAction": "2024.04 从凯越历史节点分出墨绿新线，建立重庆张雪机车和 ZXMOTO；2026.01 A 轮融资作为公司次级里程碑落位；2026 工厂回访从节点展开后收回，并明确不冒充成立现场。",
+      "mainMotion": "绿色分支线生长；骑手抵达 2024 节点；融资里程碑稳定落位；工厂回访资料窗放大并收回。",
+      "sourceAssets": [
+        {
+          "file": "assets/research-xinhua-20260404/06-zxmoto-820rr-product.jpg",
+          "kind": "reliable_media_factory_photo",
+          "evidenceRole": "factual_context",
+          "subject": "2026 年重庆工厂回访中的 ZXMOTO 装配线",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "75be9dd0431e9d8cecfcc80cb7ea14d8360a0b4f7f3781464a5a6d7b550c9bb2",
+          "rightsBoundary": "后期工厂回访资料；明确标注不冒充 2024 成立现场，也不单独证明画面中的车型。"
+        },
+        {
+          "file": "production-docs/claim-ledger.md",
+          "kind": "verified_claim_backend",
+          "evidenceRole": "editorial_explanation",
+          "subject": "2026 年 1 月浙创投完成 A 轮领投的公司融资里程碑",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "89b30bd8c26c863e64c0cab005a962eafad10dd68ab0c6cf5741e1b94e24427c",
+          "rightsBoundary": "仅重绘已核验的月份、轮次与领投方；不显示金额、估值，不与赛事胜利建立因果。"
+        }
+      ],
+      "startState": "骑手停在 2023 凯越节点。",
+      "endState": "工厂回访资料收回，A 轮融资作为公司里程碑留在关系中，绿色路线指向 2026；820RR 车型由下一章真实赛事资料建立。",
+      "camera": {
+        "kind": "branch_then_node_expand",
+        "vector": "铜线停止；绿色线水平向右；产品从 2024 节点向中心展开。"
+      },
+      "sharedObjectIds": [
+        "journey-route",
+        "node-2024",
+        "zxmoto-820rr"
+      ],
+      "transitionOut": {
+        "mechanism": "same_object_route",
+        "reason": "820RR 从产品资料收回路线后继续指向赛场。"
+      },
+      "hold": {
+        "minSec": 2,
+        "reviewFrames": [
+          3090,
+          3210,
+          3330,
+          3460,
+          3570
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "从重庆车间里做出来的产品，直接朝着赛场走去。"
+      }
+    },
+    {
+      "id": "v9-race-attribution-and-originals",
+      "timelineBeatIds": [
+        "v9-race-setup",
+        "v9-race-original",
+        "v9-celebration",
+        "v9-route-return"
+      ],
+      "renderer": "remotion",
+      "narrativeAction": "先把 Debise、820RR、Evan Bros、Race 1/2 关系读清，再暂停旁白，让冲线与庆祝原声接管；最后用不透明桥接回路线。",
+      "mainMotion": "骑手抵达 2026；双日期钉依次落位；官方原声全屏播放；纸白路线桥接重建。",
+      "sourceAssets": [
+        {
+          "file": "assets/research-xinhua-20260404/04-zxmoto-workshop-detail.jpg",
+          "kind": "reliable_media_event_photo",
+          "evidenceRole": "factual_context",
+          "subject": "2026 WorldSSP 葡萄牙站的赛车与赛道",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "5bc89bb1c6c6cfe53945ebd86ffcc3670970d9add2dedab37c19abcf615430c9",
+          "rightsBoundary": "内部候选；不从照片单独推定具体车手，车手与赛果由 WorldSBK 官方赛报关系建立。"
+        },
+        {
+          "file": "assets/safe/worldsbk-portimao-race2-finish-and-pit-138.4-151.6-original-audio-internal.mp4",
+          "kind": "official_event_video_derivative",
+          "evidenceRole": "factual_subject",
+          "subject": "WorldSSP 葡萄牙站 Race 2 冲线与 pit lane",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3855b02c9d3f7cf6879e221c8b03d07b15e376733597488f683aca0e8de2da2a",
+          "rightsBoundary": "项目用户于 2026-08-18 确认已获本项目视频号发布授权；仅限本片必要短引及其中同步原声，不含二次分发、其他项目或其他平台。",
+          "visualFlashSource": {
+            "sourceSha256": "3855b02c9d3f7cf6879e221c8b03d07b15e376733597488f683aca0e8de2da2a",
+            "reportFile": "production-docs/pilot/source-qa/worldsbk-race2-finish-and-pit-v6-visual-flash-scan.json",
+            "reportSha256": "d054d0c2d2ecb5d16ea8360481944f6fc5a262ee9678c16bee0120ba3cd252b1",
+            "usedRange": {
+              "startSec": 0,
+              "endSec": 13.2
+            },
+            "entryStrategy": "opaque_green_bridge",
+            "exitStrategy": "opaque_cut_to_celebration",
+            "sustainedChanges": [
+              {
+                "startFrame": 115,
+                "endFrame": 115,
+                "status": "pending_human_review",
+                "narrativeReason": "源内转播构图变化。",
+                "handoffMechanism": "同一源片连续播放。",
+                "midpointFrame": 115
+              }
+            ]
+          }
+        },
+        {
+          "file": "assets/safe/worldsbk-portimao-double-celebration-7.2-17.4-original-audio-internal.mp4",
+          "kind": "official_event_video_derivative",
+          "evidenceRole": "factual_context",
+          "subject": "WorldSBK 官方发布的 ZXMOTO double 庆祝现场",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "594e65a0681c41892eb09ba1859636b529db98fe5bf222cc7563b16fc9e58a2d",
+          "rightsBoundary": "项目用户于 2026-08-18 确认已获本项目视频号发布授权；仅限本片必要短引及其中同步原声，不含二次分发、其他项目或其他平台。",
+          "visualFlashSource": {
+            "sourceSha256": "594e65a0681c41892eb09ba1859636b529db98fe5bf222cc7563b16fc9e58a2d",
+            "reportFile": "production-docs/pilot/source-qa/worldsbk-portimao-double-celebration-v6-visual-flash-scan.json",
+            "reportSha256": "68c6eabfa76d99311221cf0fe038a9c75cfbd0b8adb09d302822e4cfa8bc03e7",
+            "usedRange": {
+              "startSec": 0,
+              "endSec": 6.8
+            },
+            "entryStrategy": "opaque_cut",
+            "exitStrategy": "opaque_paper_route_bridge",
+            "sustainedChanges": []
+          }
+        }
+      ],
+      "startState": "2026 关系和双赛果稳定可读。",
+      "endState": "赛事与庆祝完全退出，完整路线重新建立。",
+      "camera": {
+        "kind": "fixed_fact_layout_then_source_take",
+        "vector": "事实关系固定；原声资料全屏；回路线时纵向不透明覆盖。"
+      },
+      "sharedObjectIds": [
+        "node-2026",
+        "zxmoto-820rr",
+        "journey-route"
+      ],
+      "transitionOut": {
+        "mechanism": "opaque_route_return",
+        "reason": "不从庆祝直接硬切 2006，先回到完整二十年路线。"
+      },
+      "hold": {
+        "minSec": 1.5,
+        "reviewFrames": [
+          3630,
+          3980,
+          4400,
+          4563,
+          4585,
+          4700,
+          4977,
+          5050,
+          5181,
+          5217
+        ]
+      },
+      "audioAnchor": {
+        "kind": "source_audio_pause",
+        "cue": "赛果归因结束后暂停旁白，冲线和庆祝原声接管。"
+      }
+    },
+    {
+      "id": "v9-full-route-recap-and-program-ending",
+      "timelineBeatIds": [
+        "v9-recap",
+        "v9-closing-original"
+      ],
+      "renderer": "remotion",
+      "narrativeAction": "骑手保持停在 2026 终点；人物路径与公司、赛事里程碑按日期依次亮起；2006 节点重新点亮，标题先留出阅读停顿，骑手随后向右驶离画布，再从该节点展开节目片尾原始音画，完成首尾回扣。",
+      "mainMotion": "终点骑手和片尾标题先稳定；标题读完后，骑手以一次右行驶离动作退出，不重跑、不反向移动时间线，也不新增 2026 年后的事实节点；随后节目片尾由 2006 节点小窗沿同一节点慢起慢落地向中心展开。原片成为主阅读状态前路线退出，并在同源安全末帧停留。",
+      "sourceAssets": [
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-sport-v4-20260817.png",
+          "kind": "generated_pixel_rider",
+          "evidenceRole": "editorial_explanation",
+          "subject": "停在 2026 终点的成年阶段概念骑手",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "370babdcfd54c1ccade03905852178d4d80a23610efdcc5334aaa49e0ad95be7",
+          "rightsBoundary": "概念精灵只解释人物时间阶段与前进方向，不代表张雪真实肖像或具体摩托型号。"
+        },
+        {
+          "file": "assets/safe/interview-2006-1088.9-1091.1-phrase-hold-v9r7.mp4",
+          "kind": "primary_record_video_derivative",
+          "evidenceRole": "factual_context",
+          "subject": "2006 年节目片尾张雪骑行与有梦想就去追原始字幕",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "4605e2151cd0a9278143bdb876c32acc68a469a39241e99646419df21f84aef0",
+          "rightsBoundary": "项目用户于 2026-08-18 确认已获本项目视频号发布授权；仅限本片必要短引及其中同步原声，不含二次分发、其他项目或其他平台。",
+          "visualFlashSource": {
+            "sourceSha256": "4605e2151cd0a9278143bdb876c32acc68a469a39241e99646419df21f84aef0",
+            "reportFile": "production-docs/pilot/source-qa/interview-2006-1088.9-1091.1-phrase-hold-v9r7-visual-flash-scan.json",
+            "reportSha256": "548f63e8804baf9d7f119a0813e67f311e6bf4c84e7a6f38f7ecb0a8e75e28f7",
+            "usedRange": {
+              "startSec": 0,
+              "endSec": 8.2
+            },
+            "entryStrategy": "node_expand_from_2006_callback",
+            "exitStrategy": "same_file_safe_hold",
+            "sustainedChanges": []
+          }
+        }
+      ],
+      "startState": "完整路线重新建立，骑手已停在 2026 终点，片尾标题可完整阅读。",
+      "endState": "节目片尾原始字幕和同源末帧稳定停留。",
+      "camera": {
+        "kind": "rider_depart_then_node_expand_callback",
+        "vector": "完整路线与终点骑手先固定，标题稳定停留；骑手沿路线右端驶离画布后，2006 节点再展开节目片尾。节目文字进入主阅读状态前，路线整体退出。"
+      },
+      "sharedObjectIds": [
+        "journey-route",
+        "pixel-rider",
+        "node-2006",
+        "node-2026"
+      ],
+      "transitionOut": {
+        "mechanism": "source_end",
+        "reason": "内部候选在节目原始片尾结束。"
+      },
+      "hold": {
+        "minSec": 7.5,
+        "reviewFrames": [
+          5220,
+          5380,
+          5600,
+          5820,
+          5950,
+          5963,
+          6011,
+          6017,
+          6041,
+          6065,
+          6095,
+          6201,
+          6274
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_then_source_audio",
+        "cue": "最后四句完成回望；2006 节点先建立回扣语境，再让节目片尾原始声音和字幕收住。"
+      }
+    }
+  ]
+}

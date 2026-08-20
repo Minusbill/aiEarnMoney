@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "purpose": "用正式 B 旁白的经营质量段，验证数据能按口播逐步建立：原始披露页只短暂建立出处，主营毛利率、归母与扣非口径、2026Q1 反差分别进入画面，不以整页 PDF 或完整静态图承载解释。",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 47.805,
+  "timingAuthority": {
+    "file": "audio/pilots/operating-chapter-v1-152.427-200.232.wav",
+    "sha256": "5e1fe59b245a0b6c0259fc9bc70efce6d0e942a7e05c646b5560b6e1c94676a7",
+    "durationSec": 47.805,
+    "sourceRangeSec": { "start": 152.427, "end": 200.232 },
+    "sourceAudio": "audio/narration.mp3",
+    "sourceAudioSha256": "18b3da2988648e44a050b422758739a041ec9650684c2c2833df5714ca0f7461",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "performance": "B：成熟、亲近、思路型科技讲解。"
+  },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "sourceRole": "reviewed_narration",
+    "authoritativeText": "production-docs/narration.txt",
+    "authoritativeTextSha256": "6ff4f8810b195c74b77c06fd8211a063a806dc3251a2820d5e824e961e9f15c5",
+    "captionsFile": "production-docs/captions.json",
+    "asr": { "role": "timing_only", "file": "audio/auditions/single-request-v4-listener-package/timing-only.json" }
+  },
+  "renderer": "remotion:UnitreeOperatingChapterPilotV1",
+  "beats": [
+    { "id": "operating-2025-build", "startSec": 0, "endSec": 20.422, "intent": "建立 2025 年营收、主营业务毛利率、归母与扣非归母两种利润口径，并解释股份支付使它们不能混读。" },
+    { "id": "q1-contrast-build", "startSec": 20.422, "endSec": 35.768, "intent": "以经审阅一季度数据建立收入同比增长与扣非归母同比下降 52.55% 的反差。" },
+    { "id": "operating-observation-boundary", "startSec": 35.768, "endSec": 47.805, "intent": "回收为可观察问题：一季度反差不是全年结论，等待后续报告验证。" }
+  ]
+}

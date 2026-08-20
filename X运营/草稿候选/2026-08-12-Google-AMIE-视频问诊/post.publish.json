@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T21:26:47+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Google-AMIE-视频问诊/post.md",
+    "sha256": "80b20d02022310c3d0de94f163ed7d563e2ff7f6c43b15870fc577d7af800fed"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Google AMIE 视频问诊",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "2bc0955496a8af2c86c86872cb95d95d697f8887304afdda86d34c7a0323ac36",
+    "body_start_sentinel": "医疗 AI 的下一步，不只是听你说什么，还要看你怎么咳嗽、怎么走路、能不能完成一个动作。",
+    "body_end_sentinel": "信息边界：研究使用的是模拟病例。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2087531276081532943 2026-08-12-Google-AMIE-视频问诊 SIMILAR 1 https://x.com/memegoai/status/2087531276081532943 2026-08-12-Google-AMIE-视频问诊 SIMILAR 0.0217 https://x.com/memegoai/status/2087032496907321819 2026-08-11-Aptoide-Google-Pl"
+      },
+      {
+        "gate": "record_schema",
+        "detail": "ERROR: ENOENT: no such file or directory, stat '/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Google-AMIE-视频问诊/发布记录.md' Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/X运营/运营系统/record_schema.mjs check /Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Google-"
+      },
+      {
+        "gate": "candidate_evidence",
+        "detail": "cannot read 候选台账.md: ENOENT"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-12T15:51:17.346Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "caption-source-proof@1",
+  "authoritativeText": "production-docs/pilot-peer/narration.txt",
+  "authoritativeTextSha256": "123b7c47456578fb539d6fdee6af506f0e2ecaa3187487c157ad13715ebb0ccf",
+  "segments": [
+    { "startSec": 0, "endSec": 3.5, "text": "单看一家公司，容易被增长速度带着走。", "sourceTextStart": 0, "sourceTextEnd": 18 },
+    { "startSec": 3.5, "endSec": 6.9, "text": "我们拿招股书里列出的五家公司放一起看。", "sourceTextStart": 18, "sourceTextEnd": 37 },
+    { "startSec": 6.9, "endSec": 10.3, "text": "2025 年，优必选收入大约 20 亿元，", "sourceTextStart": 39, "sourceTextEnd": 60 },
+    { "startSec": 10.3, "endSec": 13, "text": "宇树大约 17 亿元，排在第二。", "sourceTextStart": 60, "sourceTextEnd": 76 },
+    { "startSec": 13, "endSec": 15.9, "text": "后面是越疆、云深处和乐聚。", "sourceTextStart": 76, "sourceTextEnd": 89 },
+    { "startSec": 15.9, "endSec": 17.5, "text": "盈利差距更大。", "sourceTextStart": 91, "sourceTextEnd": 98 },
+    { "startSec": 17.5, "endSec": 20.7, "text": "宇树的扣非净利率大约 35%。", "sourceTextStart": 100, "sourceTextEnd": 115 },
+    { "startSec": 20.7, "endSec": 22.8, "text": "云深处大约 4%。", "sourceTextStart": 115, "sourceTextEnd": 124 },
+    { "startSec": 22.8, "endSec": 26.7, "text": "优必选、越疆和乐聚当年都是扣非亏损。", "sourceTextStart": 124, "sourceTextEnd": 142 },
+    { "startSec": 26.7, "endSec": 29.8, "text": "宇树的综合毛利率 60.44%，", "sourceTextStart": 144, "sourceTextEnd": 160 },
+    { "startSec": 29.8, "endSec": 31.3, "text": "也高于这四家。", "sourceTextStart": 160, "sourceTextEnd": 167 },
+    { "startSec": 31.3, "endSec": 33.7, "text": "这组数字比的是经营结果。", "sourceTextStart": 169, "sourceTextEnd": 181 },
+    { "startSec": 33.7, "endSec": 37, "text": "优必选覆盖教育、物流和消费机器人。", "sourceTextStart": 183, "sourceTextEnd": 200 },
+    { "startSec": 37, "endSec": 39.3, "text": "越疆主要做协作机器人。", "sourceTextStart": 200, "sourceTextEnd": 211 },
+    { "startSec": 39.3, "endSec": 42.1, "text": "云深处更聚焦四足和轮足。", "sourceTextStart": 211, "sourceTextEnd": 223 },
+    { "startSec": 42.1, "endSec": 44.7, "text": "乐聚的人形产品结构也不同。", "sourceTextStart": 223, "sourceTextEnd": 236 },
+    { "startSec": 44.7, "endSec": 48.3, "text": "同一年的收入和利润率，能看出经营好坏。", "sourceTextStart": 238, "sourceTextEnd": 257 },
+    { "startSec": 48.3, "endSec": 49.5, "text": "技术站在哪，", "sourceTextStart": 257, "sourceTextEnd": 263 },
+    { "startSec": 49.5, "endSec": 52.1, "text": "还得回到具体任务和客户结构。", "sourceTextStart": 263, "sourceTextEnd": 277 }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T16:57:17+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/MiniMax-H3-视频大模型-公众号-2026-08-06/公众号文章.md",
+    "sha256": "f2384c5eba85f7017be707e9e4b5b03e896f1b9e2a0e651063807e70776e1ba8"
+  },
+  "content": {
+    "kind": "report",
+    "title": "MiniMax H3、Seedance与可灵：全民漫剧进入前夜",
+    "summary": "MiniMax H3开放权重，Seedance与可灵继续把视频生成做成云端产品。三条路线分别解决什么问题？漫剧为什么可能从少数人的尝试，变成更多人能做的内容形态？",
+    "body_heading": "公众号正文",
+    "body_sha256": "e4c566a96f553064ef5a420c67f496769fd57fe28065406a0da700695b0faa59",
+    "body_start_sentinel": "封面底图：可灵官网“AI漫剧”栏目；纯纯AI编辑制图。",
+    "body_end_sentinel": "我相信它会成为大趋势。模型离完美还很远，但每一次工具进步，都在把“我也能做一部故事”变成更具体的现实。",
+    "sections": [
+      "一、MiniMax H3：把音画生成带到开放权重路线",
+      "二、Seedance和可灵：把“会用”放在“会部署”前面",
+      "三、为什么我相信漫剧会成为大趋势",
+      "四、离“稳定出剧”，还差什么",
+      "结语：先做出第一集"
+    ],
+    "expected_image_count": 6,
+    "images": [
+      {
+        "index": 1,
+        "alt": "MiniMax H3、Seedance与可灵：全民漫剧的前夜",
+        "source": "images/01-cover.png",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/MiniMax-H3-视频大模型-公众号-2026-08-06/images/01-cover.png",
+        "exists": true,
+        "sha256": "593153da971477b959c735f77f2afb1ae7c04529722df6c5ff1e9b96ec46fd77"
+      },
+      {
+        "index": 2,
+        "alt": "MiniMax H3官方发布视觉",
+        "source": "images/public/11-minimax-h3-banner.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/MiniMax-H3-视频大模型-公众号-2026-08-06/images/public/11-minimax-h3-banner.png",
+        "exists": true,
+        "sha256": "1a56c7c128b99cec70fd12653d0dc136dbdc63fa130f9e2886dd5c3177f01c10"
+      },
+      {
+        "index": 3,
+        "alt": "MiniMax H3官方多模态输入示例",
+        "source": "images/public/12-minimax-h3-input.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/MiniMax-H3-视频大模型-公众号-2026-08-06/images/public/12-minimax-h3-input.png",
+        "exists": true,
+        "sha256": "860a6f302e51e431dec33f6420bc10bec67f9d66a885576c6f696343c145c9c6"
+      },
+      {
+        "index": 4,
+        "alt": "Seedance官方页面示例帧：户外运动场景",
+        "source": "images/public/05-seedance-sample-1.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/MiniMax-H3-视频大模型-公众号-2026-08-06/images/public/05-seedance-sample-1.jpg",
+        "exists": true,
+        "sha256": "5fb008fe1a827541226a584b2aceba02acb8451192fcf4d6b573f2bbcc25eae4"
+      },
+      {
+        "index": 5,
+        "alt": "可灵官网“AI漫剧”栏目视频截帧",
+        "source": "images/public/13-kling-ai-manju-frame.jpg",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/MiniMax-H3-视频大模型-公众号-2026-08-06/images/public/13-kling-ai-manju-frame.jpg",
+        "exists": true,
+        "sha256": "7e71f2a6395b4d025b4e2e8059c1fa35a72644298c29cf9545790752ee1c2b0d"
+      },
+      {
+        "index": 6,
+        "alt": "漫剧制作从角色设定到成片的五步流程",
+        "source": "images/03-workflow.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/MiniMax-H3-视频大模型-公众号-2026-08-06/images/03-workflow.png",
+        "exists": true,
+        "sha256": "90c360f4c1300d833adab0490fd5c153c682f86f6958dc59c90db71581750861"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "wechat",
+      "mode": "draft",
+      "account": "纯纯AI"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "id": "supertoken-operator-scale-20260817",
+  "sourceType": "authorized_internal_business_statement",
+  "authoritativeParty": "SuperToken 系统负责人",
+  "receivedAt": "2026-08-17T00:00:00+08:00",
+  "releaseScope": "仅授权用于本支 SuperToken 产品介绍视频的定性规模介绍。",
+  "claims": [
+    {
+      "claim": "SuperToken 已服务多家企业。",
+      "claimType": "qualitative_business_scale",
+      "publicWording": "已服务多家企业",
+      "precision": "不披露企业名称、精确数量、合同金额或留存情况。"
+    },
+    {
+      "claim": "SuperToken 已有上千名用户。",
+      "claimType": "user_count_lower_bound",
+      "publicWording": "已有上千名用户",
+      "lowerBound": 1000,
+      "precision": "不披露精确人数、活跃口径、付费口径、地区或增长率。"
+    }
+  ],
+  "limitations": [
+    "该口径来自负责人提供的后台业务信息，非官网公开统计页。",
+    "它不构成对未来用户规模、收入、留存或服务能力的承诺。",
+    "本片不得将该口径改写为精确企业数、精确用户数、市场份额或客户背书。"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v7_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v7-pilot-craft",
+    "delivery": "讲职业积累时稳健、具体，像把一段经历讲给熟悉摩托的人听，不念简历。最后一句落到车怎样走上赛道。",
+    "emphasisPhrases": [
+      "职业车队",
+      "重庆造车",
+      "走上赛道"
+    ],
+    "pausePolicy": "年份之间自然分句；最后一句前短停。",
+    "contextTexts": [
+      "讲职业积累时稳健、具体，像把一段经历讲给熟悉摩托的人听，不念简历。最后一句落到车怎样走上赛道。",
+      "需要自然强调的词语：职业车队、重庆造车、走上赛道。",
+      "停顿策略：年份之间自然分句；最后一句前短停。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v7-voice-b.txt",
+  "sourceTextSha256": "240cc29acee976209755b64c6dbdb1fdb9d25856e5891801ad9504acf20b45d5",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "bfa4bab3a2571efff903e6a48df5fd2941cef8f1a725c7a5e8922ff42240f9f6",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v7-voice-b.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "9e55474aabaffa140a4784b7d90c5a440d9fad25dbaa9c5eb56284a99e95f378"
+  },
+  "measured": {
+    "durationSec": 17.328,
+    "sha256": "29b04fb1a5b74ac5b974c924c48355546001a81c8ab4b378cc4bbf3677188f74",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T16:49:52.981Z",
+  "ttsChars": 90,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "240cc29acee976209755b64c6dbdb1fdb9d25856e5891801ad9504acf20b45d5",
+    "reconstructedTextSha256": "240cc29acee976209755b64c6dbdb1fdb9d25856e5891801ad9504acf20b45d5",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 90,
+      "sourceSegmentSha256": "240cc29acee976209755b64c6dbdb1fdb9d25856e5891801ad9504acf20b45d5",
+      "requestChars": 90,
+      "requestText": "后来，他进了职业车队，也做过特技车手和机械师。2009 年到 2012 年，他在浙江的摩托车工厂工作；2013 年，又到重庆造车。车队、维修和工厂，让他慢慢摸到一辆车走上赛道的路。",
+      "requestTextSha256": "240cc29acee976209755b64c6dbdb1fdb9d25856e5891801ad9504acf20b45d5",
+      "ttsChars": 90,
+      "sectionId": "zhangxue-v7-pilot-craft"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T19:38:22+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/腾讯Q2-公众号配图-2026-08-12/腾讯Q2-公众号总结.md",
+    "sha256": "582f651b1e23b2d9d24a1a45680320241feb44a8b6ab0a00e963e8e26fb590ae"
+  },
+  "content": {
+    "kind": "report",
+    "title": "腾讯Q2：AI投入先落在现金流",
+    "summary": "：腾讯二季度资本开支同比增长约176%，自由现金流转负。剔除算力预付款后，调整口径仍为正；按项目拆分粗算，AI相关产品对经营利润的拖累也已出现。",
+    "body_heading": "公众号正文",
+    "body_sha256": "d4c7a9612817a9c69882b65b49e104e08bffaa572a5927e2d75765f1f4d33b45",
+    "body_start_sentinel": "封面概念层使用纯纯 chibi 角色，仅用于表达“查看一份季度账本”；它不代表腾讯办公场景、产品界面或公司背书。",
+    "body_end_sentinel": "信息截止：2026 08 12 18:00（北京时间）。本文引用的媒体报道与拆解均已在文首列出；数字中的调整项和分析值按文中口径标注。",
+    "sections": [
+      "一、527.8亿元先花在哪里",
+      "二、两个自由现金流数字，口径不同",
+      "三、AI项目的账还没有单独列出来",
+      "结语：现金还在，AI先占用了它"
+    ],
+    "expected_image_count": 2,
+    "images": [
+      {
+        "index": 1,
+        "alt": "腾讯 Q2：AI投入先落在现金流",
+        "source": "images/00-cover-article.png",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/腾讯Q2-公众号配图-2026-08-12/images/00-cover-article.png",
+        "exists": true,
+        "sha256": "a1a5c33f338820c79b5a7943e328e24db6f8d97286a9af4172ab5342cc429f1f"
+      },
+      {
+        "index": 2,
+        "alt": "腾讯 Q2 现金流与 AI 投入口径",
+        "source": "images/01-cashflow-chart.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/腾讯Q2-公众号配图-2026-08-12/images/01-cashflow-chart.png",
+        "exists": true,
+        "sha256": "193153766896e9dbcf2960381c8a07468fdbb6cc9788b71817517c3350897dba"
+      }
+    ],
+    "cover": {
+      "contract": "/Users/bill/Documents/AI赚钱/腾讯Q2-公众号配图-2026-08-12/cover.json",
+      "contract_sha256": "118a77ea3a0eccd2a57692e501aac2e97a0ed2ca729e664ae1ed732e7f221bdf",
+      "profile": "article",
+      "output_path": "/Users/bill/Documents/AI赚钱/腾讯Q2-公众号配图-2026-08-12/images/00-cover-article.png",
+      "output_sha256": "a1a5c33f338820c79b5a7943e328e24db6f8d97286a9af4172ab5342cc429f1f"
+    }
+  },
+  "targets": [
+    {
+      "platform": "wechat",
+      "mode": "draft",
+      "account": "纯纯AI"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact",
+    "cover_contract_exact",
+    "cover_is_first_image"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

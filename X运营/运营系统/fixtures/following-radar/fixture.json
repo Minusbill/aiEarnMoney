@@ -1,0 +1,105 @@
+{
+  "followingPages": [
+    {
+      "requestCursor": "",
+      "cursor": "fixture-page-2",
+      "users": [
+        {"id": "100", "handle": "OpenAI", "name": "OpenAI", "verified": true},
+        {"id": "101", "handle": "builderlab", "name": "Builder Lab"},
+        {"id": "102", "handle": "spammer", "name": "Spam Account"},
+        {"id": "103", "handle": "policyhot", "name": "Policy Hot"}
+      ]
+    },
+    {
+      "requestCursor": "fixture-page-2",
+      "cursor": "",
+      "users": [
+        {"id": "104", "handle": "quietwatch", "name": "Quiet Watch"},
+        {"id": "105", "handle": "replyaccount", "name": "Reply Account"}
+      ]
+    }
+  ],
+  "timelines": {
+    "openai": {
+      "posts": [
+        {
+          "id": "9001",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "createdAt": "2026-08-12T20:00:00.000Z",
+          "text": "Today we released a new API feature with a documented rollout.",
+          "media": [{"type": "photo", "url": "https://example.com/official.png"}],
+          "metrics": {"likes": 100, "replies": 5, "retweets": 12, "views": 1000}
+        }
+      ]
+    },
+    "builderlab": {
+      "posts": [
+        {
+          "id": "9002",
+          "handle": "builderlab",
+          "createdAt": "2026-08-12T19:00:00.000Z",
+          "text": "We published the benchmark harness and the exact test settings for our coding-agent release.",
+          "media": [],
+          "metrics": {"likes": 21, "replies": 4, "retweets": 2, "views": 300}
+        }
+      ]
+    },
+    "spammer": {
+      "posts": [
+        {
+          "id": "9003",
+          "handle": "spammer",
+          "createdAt": "2026-08-12T18:00:00.000Z",
+          "text": "RT @other: Giveaway and airdrop. Mint now for 100x.",
+          "media": [],
+          "metrics": {"likes": 999, "replies": 99, "retweets": 50, "views": 10000}
+        }
+      ]
+    },
+    "policyhot": {
+      "posts": [
+        {
+          "id": "9004",
+          "handle": "policyhot",
+          "createdAt": "2026-08-12T17:00:00.000Z",
+          "text": "Trump election discussion is trending again.",
+          "media": [],
+          "metrics": {"likes": 80, "replies": 60, "retweets": 20, "views": 5000}
+        }
+      ]
+    },
+    "quietwatch": {
+      "posts": [
+        {
+          "id": "9005",
+          "handle": "quietwatch",
+          "createdAt": "2026-08-12T16:00:00.000Z",
+          "text": "A thoughtful note about compiler ergonomics.",
+          "media": [],
+          "metrics": {"likes": 3, "replies": 1, "retweets": 0, "views": 40}
+        },
+        {
+          "id": "9007",
+          "handle": "quietwatch",
+          "createdAt": "2026-07-20T16:00:00.000Z",
+          "text": "We released an old version outside the requested time window.",
+          "media": [],
+          "metrics": {"likes": 1, "replies": 0, "retweets": 0, "views": 20}
+        }
+      ]
+    },
+    "replyaccount": {
+      "posts": [
+        {
+          "id": "9006",
+          "handle": "replyaccount",
+          "createdAt": "2026-08-12T15:00:00.000Z",
+          "text": "@otheraccount this release looks interesting.",
+          "media": [],
+          "metrics": {"likes": 2, "replies": 1, "retweets": 0, "views": 10}
+        }
+      ]
+    }
+  }
+}

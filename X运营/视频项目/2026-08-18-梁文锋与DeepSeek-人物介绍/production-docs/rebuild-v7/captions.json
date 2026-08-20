@@ -1,0 +1,587 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "caption-source-proof@1",
+  "generatedBy": "build-captions-from-asr.mjs",
+  "timingMethod": "ASR timing_only: ASR 文本只按字符密度分配句群时间，所有显示文字逐字来自审核旁白。",
+  "authoritativeText": "production-docs/narration.txt",
+  "authoritativeTextSha256": "8b36cabb3cf4fd3bf6a427aae351845fb61ab82c74ddd8ed3a5772ac74cb3ba2",
+  "asrTimingFile": "production-docs/rebuild-v7/asr-timing.json",
+  "asrTimingSha256": "1f89dca12ef736a26b0b405518a36a9c35911b6fb0e9ccf7fa1a47b58e3fcea6",
+  "maxChars": 26,
+  "segments": [
+    {
+      "startSec": 0.22,
+      "endSec": 2.251,
+      "text": "2025 年 1 月 27 日，",
+      "sourceTextStart": 0,
+      "sourceTextEnd": 16
+    },
+    {
+      "startSec": 2.251,
+      "endSec": 4.467,
+      "text": "DeepSeek 的 App ",
+      "sourceTextStart": 16,
+      "sourceTextEnd": 31
+    },
+    {
+      "startSec": 4.467,
+      "endSec": 8.529,
+      "text": "在美国苹果应用商店下载量超过 ChatGPT。",
+      "sourceTextStart": 31,
+      "sourceTextEnd": 54
+    },
+    {
+      "startSec": 8.529,
+      "endSec": 12.222,
+      "text": "一周前，这家杭州公司刚发布推理模型 R1。",
+      "sourceTextStart": 56,
+      "sourceTextEnd": 77
+    },
+    {
+      "startSec": 12.222,
+      "endSec": 15.545,
+      "text": "很多人第一次听到梁文锋，就在这一周。",
+      "sourceTextStart": 77,
+      "sourceTextEnd": 95
+    },
+    {
+      "startSec": 15.545,
+      "endSec": 19.607,
+      "text": "他自己说，外界看到的是 2015 年以后的幻方，",
+      "sourceTextStart": 97,
+      "sourceTextEnd": 121
+    },
+    {
+      "startSec": 19.607,
+      "endSec": 22.008,
+      "text": "可他们其实已经做了十六年。",
+      "sourceTextStart": 121,
+      "sourceTextEnd": 134
+    },
+    {
+      "startSec": 22.008,
+      "endSec": 25.7,
+      "text": "一个做量化的人，为什么转向基础模型研究？",
+      "sourceTextStart": 136,
+      "sourceTextEnd": 156
+    },
+    {
+      "startSec": 25.7,
+      "endSec": 30.316,
+      "text": "1985 年，梁文锋出生在广东湛江，父亲是小学老师。",
+      "sourceTextStart": 163,
+      "sourceTextEnd": 189
+    },
+    {
+      "startSec": 30.316,
+      "endSec": 33.64,
+      "text": "十七岁进入浙江大学电子信息工程专业，",
+      "sourceTextStart": 189,
+      "sourceTextEnd": 207
+    },
+    {
+      "startSec": 33.64,
+      "endSec": 37.517,
+      "text": "后来攻读信息与通信工程硕士，研究机器视觉。",
+      "sourceTextStart": 207,
+      "sourceTextEnd": 228
+    },
+    {
+      "startSec": 37.517,
+      "endSec": 41.21,
+      "text": "后来，他把算法带进股票市场，做量化交易。",
+      "sourceTextStart": 230,
+      "sourceTextEnd": 250
+    },
+    {
+      "startSec": 41.21,
+      "endSec": 45.272,
+      "text": "2008 年起，创始团队从零摸索全自动化交易，",
+      "sourceTextStart": 250,
+      "sourceTextEnd": 273
+    },
+    {
+      "startSec": 45.272,
+      "endSec": 49.334,
+      "text": "没有金融履历，就从数据、模型和程序一点点试。",
+      "sourceTextStart": 273,
+      "sourceTextEnd": 295
+    },
+    {
+      "startSec": 49.334,
+      "endSec": 53.581,
+      "text": "2015 年，梁文锋和浙大校友共同创立幻方量化。",
+      "sourceTextStart": 302,
+      "sourceTextEnd": 326
+    },
+    {
+      "startSec": 53.581,
+      "endSec": 56.905,
+      "text": "几年里，量化策略几乎全换成 AI 模型，",
+      "sourceTextStart": 326,
+      "sourceTextEnd": 346
+    },
+    {
+      "startSec": 56.905,
+      "endSec": 59.305,
+      "text": "算力从一张卡走到万卡规模。",
+      "sourceTextStart": 346,
+      "sourceTextEnd": 359
+    },
+    {
+      "startSec": 59.305,
+      "endSec": 61.705,
+      "text": "外界看到的是一家量化基金。",
+      "sourceTextStart": 361,
+      "sourceTextEnd": 374
+    },
+    {
+      "startSec": 61.705,
+      "endSec": 64.475,
+      "text": "幻方内部却长出了一支 AI 团队、",
+      "sourceTextStart": 374,
+      "sourceTextEnd": 391
+    },
+    {
+      "startSec": 64.475,
+      "endSec": 66.321,
+      "text": "训练系统和实验集群。",
+      "sourceTextStart": 391,
+      "sourceTextEnd": 401
+    },
+    {
+      "startSec": 66.321,
+      "endSec": 70.014,
+      "text": "这些给后来的 DeepSeek 准备了起点。",
+      "sourceTextStart": 401,
+      "sourceTextEnd": 423
+    },
+    {
+      "startSec": 70.014,
+      "endSec": 74.446,
+      "text": "到 2022 年，美国开始管制部分先进计算芯片出口，",
+      "sourceTextStart": 425,
+      "sourceTextEnd": 451
+    },
+    {
+      "startSec": 74.446,
+      "endSec": 78.138,
+      "text": "2023 年又收紧。算力的门槛，被抬高了。",
+      "sourceTextStart": 451,
+      "sourceTextEnd": 472
+    },
+    {
+      "startSec": 78.138,
+      "endSec": 80.908,
+      "text": "2023 年，量化业务仍在运行，",
+      "sourceTextStart": 479,
+      "sourceTextEnd": 495
+    },
+    {
+      "startSec": 80.908,
+      "endSec": 84.416,
+      "text": "梁文锋决定再往前走一步。他在采访里说，",
+      "sourceTextStart": 495,
+      "sourceTextEnd": 514
+    },
+    {
+      "startSec": 84.416,
+      "endSec": 88.294,
+      "text": "团队独立建立了一家新公司，名字叫深度求索，",
+      "sourceTextStart": 514,
+      "sourceTextEnd": 535
+    },
+    {
+      "startSec": 88.294,
+      "endSec": 89.955,
+      "text": "幻方是出资方之一。",
+      "sourceTextStart": 535,
+      "sourceTextEnd": 544
+    },
+    {
+      "startSec": 89.955,
+      "endSec": 94.202,
+      "text": "新公司没有先追一款容易变现的应用。目标很直接：",
+      "sourceTextStart": 546,
+      "sourceTextEnd": 569
+    },
+    {
+      "startSec": 94.202,
+      "endSec": 96.049,
+      "text": "“做研究，做探索。”",
+      "sourceTextStart": 569,
+      "sourceTextEnd": 579
+    },
+    {
+      "startSec": 96.049,
+      "endSec": 99.188,
+      "text": "梁文锋说，创新首先是一个信念问题：",
+      "sourceTextStart": 581,
+      "sourceTextEnd": 598
+    },
+    {
+      "startSec": 99.188,
+      "endSec": 102.88,
+      "text": "“为什么硅谷那么有创新精神？首先是敢。”",
+      "sourceTextStart": 598,
+      "sourceTextEnd": 618
+    },
+    {
+      "startSec": 102.88,
+      "endSec": 105.65,
+      "text": "2023 年 7 月，深度求索成立。",
+      "sourceTextStart": 620,
+      "sourceTextEnd": 638
+    },
+    {
+      "startSec": 105.65,
+      "endSec": 109.897,
+      "text": "量化业务给了他入场券，他把这张券押在了研究上。",
+      "sourceTextStart": 638,
+      "sourceTextEnd": 661
+    },
+    {
+      "startSec": 109.897,
+      "endSec": 114.328,
+      "text": "DeepSeek 的成果不是梁文锋一个人做出来的。",
+      "sourceTextStart": 668,
+      "sourceTextEnd": 693
+    },
+    {
+      "startSec": 114.328,
+      "endSec": 118.39,
+      "text": "他定方向、找人、调资源，给研究留出试错空间。",
+      "sourceTextStart": 693,
+      "sourceTextEnd": 715
+    },
+    {
+      "startSec": 118.39,
+      "endSec": 122.268,
+      "text": "梁文锋说，做出 V2 的团队没有海外归国成员：",
+      "sourceTextStart": 717,
+      "sourceTextEnd": 740
+    },
+    {
+      "startSec": 122.268,
+      "endSec": 126.514,
+      "text": "应届生、没毕业的博士，还有工作才几年的年轻人。",
+      "sourceTextStart": 740,
+      "sourceTextEnd": 763
+    },
+    {
+      "startSec": 126.514,
+      "endSec": 130.023,
+      "text": "他招人只看热爱和好奇心。一个想法出现，",
+      "sourceTextStart": 765,
+      "sourceTextEnd": 784
+    },
+    {
+      "startSec": 130.023,
+      "endSec": 133.161,
+      "text": "有人愿意做就先聚起来；显示出潜力，",
+      "sourceTextStart": 784,
+      "sourceTextEnd": 801
+    },
+    {
+      "startSec": 133.161,
+      "endSec": 135.192,
+      "text": "公司再集中算力和人员。",
+      "sourceTextStart": 801,
+      "sourceTextEnd": 812
+    },
+    {
+      "startSec": 135.192,
+      "endSec": 138.147,
+      "text": "论文、代码和模型权重被陆续公开。",
+      "sourceTextStart": 814,
+      "sourceTextEnd": 830
+    },
+    {
+      "startSec": 138.147,
+      "endSec": 140.547,
+      "text": "他把长期价值放在团队身上。",
+      "sourceTextStart": 830,
+      "sourceTextEnd": 843
+    },
+    {
+      "startSec": 140.547,
+      "endSec": 142.947,
+      "text": "2024 年 5 月，V2 登场，",
+      "sourceTextStart": 850,
+      "sourceTextEnd": 867
+    },
+    {
+      "startSec": 142.947,
+      "endSec": 146.086,
+      "text": "API 价格直接压了下来。国内大厂，",
+      "sourceTextStart": 867,
+      "sourceTextEnd": 885
+    },
+    {
+      "startSec": 146.086,
+      "endSec": 147.933,
+      "text": "一家接一家跟着降价。",
+      "sourceTextStart": 885,
+      "sourceTextEnd": 895
+    },
+    {
+      "startSec": 147.933,
+      "endSec": 150.518,
+      "text": "高端算力的获取环境更受约束。",
+      "sourceTextStart": 897,
+      "sourceTextEnd": 911
+    },
+    {
+      "startSec": 150.518,
+      "endSec": 154.58,
+      "text": "训练效率也成了这条路线绕不开的问题：卡更少，",
+      "sourceTextStart": 911,
+      "sourceTextEnd": 933
+    },
+    {
+      "startSec": 154.58,
+      "endSec": 156.98,
+      "text": "模型能不能照样训得足够强？",
+      "sourceTextStart": 933,
+      "sourceTextEnd": 946
+    },
+    {
+      "startSec": 156.98,
+      "endSec": 160.119,
+      "text": "年底，V3 用它回答：一次正式训练，",
+      "sourceTextStart": 948,
+      "sourceTextEnd": 966
+    },
+    {
+      "startSec": 160.119,
+      "endSec": 163.258,
+      "text": "约 278.8 万 H800 GPU 小时；",
+      "sourceTextStart": 966,
+      "sourceTextEnd": 988
+    },
+    {
+      "startSec": 163.258,
+      "endSec": 165.843,
+      "text": "按常用估算，约 560 万美元。",
+      "sourceTextStart": 988,
+      "sourceTextEnd": 1004
+    },
+    {
+      "startSec": 165.843,
+      "endSec": 170.459,
+      "text": "这笔钱只算一次正式训练。前期研究、基础设施、人员，",
+      "sourceTextStart": 1006,
+      "sourceTextEnd": 1031
+    },
+    {
+      "startSec": 170.459,
+      "endSec": 171.936,
+      "text": "都在另一本账上。",
+      "sourceTextStart": 1031,
+      "sourceTextEnd": 1039
+    },
+    {
+      "startSec": 171.936,
+      "endSec": 175.444,
+      "text": "但这张账本已经让全世界看见：训练效率，",
+      "sourceTextStart": 1041,
+      "sourceTextEnd": 1060
+    },
+    {
+      "startSec": 175.444,
+      "endSec": 177.475,
+      "text": "能把一支团队推到多远。",
+      "sourceTextStart": 1060,
+      "sourceTextEnd": 1071
+    },
+    {
+      "startSec": 177.475,
+      "endSec": 180.429,
+      "text": "2025 年 1 月 20 日，R1 上线。",
+      "sourceTextStart": 1073,
+      "sourceTextEnd": 1095
+    },
+    {
+      "startSec": 180.429,
+      "endSec": 184.307,
+      "text": "DeepSeek 技术报告把它和 OpenAI ",
+      "sourceTextStart": 1095,
+      "sourceTextEnd": 1119
+    },
+    {
+      "startSec": 184.307,
+      "endSec": 188.554,
+      "text": "当时的 o1 放在同一张表里：有的任务接近或略高，",
+      "sourceTextStart": 1119,
+      "sourceTextEnd": 1144
+    },
+    {
+      "startSec": 188.554,
+      "endSec": 189.846,
+      "text": "也有项目落后。",
+      "sourceTextStart": 1144,
+      "sourceTextEnd": 1151
+    },
+    {
+      "startSec": 189.846,
+      "endSec": 194.093,
+      "text": "官方报告没有写“全面超越”，但这张表足够说明，",
+      "sourceTextStart": 1153,
+      "sourceTextEnd": 1176
+    },
+    {
+      "startSec": 194.093,
+      "endSec": 197.601,
+      "text": "这支中国团队走进了头部模型的讨论中心。",
+      "sourceTextStart": 1176,
+      "sourceTextEnd": 1195
+    },
+    {
+      "startSec": 197.601,
+      "endSec": 200.555,
+      "text": "从一张卡，到万卡集群，再到 R1。",
+      "sourceTextStart": 1197,
+      "sourceTextEnd": 1214
+    },
+    {
+      "startSec": 200.555,
+      "endSec": 205.171,
+      "text": "这条原本藏在量化公司里的研究路线，真正走到了台前。",
+      "sourceTextStart": 1214,
+      "sourceTextEnd": 1239
+    },
+    {
+      "startSec": 205.171,
+      "endSec": 207.572,
+      "text": "为了这一天，他攒了十六年。",
+      "sourceTextStart": 1239,
+      "sourceTextEnd": 1252
+    },
+    {
+      "startSec": 207.572,
+      "endSec": 208.68,
+      "text": "2025 年，",
+      "sourceTextStart": 1259,
+      "sourceTextEnd": 1266
+    },
+    {
+      "startSec": 208.68,
+      "endSec": 212.003,
+      "text": "下载变化和市场震动让 DeepSeek ",
+      "sourceTextStart": 1266,
+      "sourceTextEnd": 1286
+    },
+    {
+      "startSec": 212.003,
+      "endSec": 213.296,
+      "text": "被更多人看见，",
+      "sourceTextStart": 1286,
+      "sourceTextEnd": 1293
+    },
+    {
+      "startSec": 213.296,
+      "endSec": 217.358,
+      "text": "开发者从公开代码和权重里直接接住了这条路线。",
+      "sourceTextStart": 1293,
+      "sourceTextEnd": 1315
+    },
+    {
+      "startSec": 217.358,
+      "endSec": 221.42,
+      "text": "同年，R1 训练方法论文登上《Nature》，",
+      "sourceTextStart": 1317,
+      "sourceTextEnd": 1340
+    },
+    {
+      "startSec": 221.42,
+      "endSec": 224.189,
+      "text": "进入正式同行讨论。2026 年，",
+      "sourceTextStart": 1340,
+      "sourceTextEnd": 1356
+    },
+    {
+      "startSec": 224.189,
+      "endSec": 227.328,
+      "text": "DeepSeek 完成首轮外部融资，",
+      "sourceTextStart": 1356,
+      "sourceTextEnd": 1374
+    },
+    {
+      "startSec": 227.328,
+      "endSec": 231.206,
+      "text": "第二轮仍在推进——外界愿意为这条路线下注。",
+      "sourceTextStart": 1374,
+      "sourceTextEnd": 1395
+    },
+    {
+      "startSec": 231.206,
+      "endSec": 235.822,
+      "text": "V2、V3、R1 都是团队的成果。梁文锋的关键决定，",
+      "sourceTextStart": 1397,
+      "sourceTextEnd": 1423
+    },
+    {
+      "startSec": 235.822,
+      "endSec": 239.515,
+      "text": "是把量化时期攒下的资金、工程能力和算力，",
+      "sourceTextStart": 1423,
+      "sourceTextEnd": 1443
+    },
+    {
+      "startSec": 239.515,
+      "endSec": 242.469,
+      "text": "交给短期回报并不清楚的基础研究。",
+      "sourceTextStart": 1443,
+      "sourceTextEnd": 1459
+    },
+    {
+      "startSec": 242.469,
+      "endSec": 244.869,
+      "text": "他在 2024 年的采访里说：",
+      "sourceTextStart": 1461,
+      "sourceTextEnd": 1476
+    },
+    {
+      "startSec": 244.869,
+      "endSec": 248.377,
+      "text": "“中国 AI 不可能永远处在跟随的位置。”",
+      "sourceTextStart": 1476,
+      "sourceTextEnd": 1497
+    },
+    {
+      "startSec": 248.377,
+      "endSec": 250.039,
+      "text": "到 2026 年 8 月，",
+      "sourceTextStart": 1499,
+      "sourceTextEnd": 1512
+    },
+    {
+      "startSec": 250.039,
+      "endSec": 252.395,
+      "text": "V4-Flash 与 V4-Pro ",
+      "sourceTextStart": 1512,
+      "sourceTextEnd": 1530
+    },
+    {
+      "startSec": 252.395,
+      "endSec": 256.052,
+      "text": "已在官方文档列出，说明这条路线仍在更新。",
+      "sourceTextStart": 1530,
+      "sourceTextEnd": 1550
+    },
+    {
+      "startSec": 256.052,
+      "endSec": 259.893,
+      "text": "十六年后，这支中国团队用论文、代码和模型，",
+      "sourceTextStart": 1552,
+      "sourceTextEnd": 1573
+    },
+    {
+      "startSec": 259.893,
+      "endSec": 263.55,
+      "text": "让全球同行认真读一条来自中国的 AI 路线。",
+      "sourceTextStart": 1573,
+      "sourceTextEnd": 1595
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T14:01:59+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/X文章.md",
+    "sha256": "eb4b9de0f18d83b068585d00ea38858cb08cc9ef2ad3502bf62dc21a588813d1"
+  },
+  "content": {
+    "kind": "report",
+    "title": "威斯布鲁克退役：他把三双打成日常，也把争论留了十八年",
+    "summary": "",
+    "body_heading": "X 正文",
+    "body_sha256": "11e4ce7713a04c6c17f40f4e6eb588ec18602c0198ebbf966d393799ffafd996",
+    "body_start_sentinel": "“有时你甚至不知道，自己已经看完了结尾。”",
+    "body_end_sentinel": "om/NBA/status/2087709470587560018 雷霆官方致敬：https://x.com/okcthunder/status/2087705901079691469 Basketball-Reference 生涯数据：https://www.basketball-reference.com/players/w/westbru01.html",
+    "sections": [
+      "丹佛那一夜，数字和戏剧性同时抵达",
+      "当奇迹变成日常",
+      "“刷出来的”三个字，解释不了全部",
+      "为什么还有人愿意飞 6000 英里看他",
+      "他没有解决那场争论",
+      "来源"
+    ],
+    "expected_image_count": 6,
+    "images": [
+      {
+        "index": 1,
+        "alt": "封面：威斯布鲁克退役人物专题",
+        "source": "images/cover-article-2400x960.png",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/images/cover-article-2400x960.png",
+        "exists": true,
+        "sha256": "b017ba95b337ba1bbfb692d2c3820726ead12e1bf5b2e85113f5b4a7ee444540"
+      },
+      {
+        "index": 2,
+        "alt": "2017 年丹佛经典比赛：50 分、第 42 次三双与压哨三分",
+        "source": "images/01-denver-2017.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/images/01-denver-2017.png",
+        "exists": true,
+        "sha256": "059386016cfa901592e0d4f6084d6f4e4366e1a3de5999e9ba8040ff513948b5"
+      },
+      {
+        "index": 3,
+        "alt": "威斯布鲁克四次赛季场均三双时间线",
+        "source": "images/02-four-triple-double-seasons.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/images/02-four-triple-double-seasons.png",
+        "exists": true,
+        "sha256": "e60c3f1237bb5823d48bea0f52fb709d9eca5c8ceab1930af8e2d86036343e8e"
+      },
+      {
+        "index": 4,
+        "alt": "威斯布鲁克的纪录与效率争议对照",
+        "source": "images/03-record-and-debate.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/images/03-record-and-debate.png",
+        "exists": true,
+        "sha256": "39c56d1c200415639abdb17769565c87d3273792b85a00f218d02c8c3b3bf84a"
+      },
+      {
+        "index": 5,
+        "alt": "雷霆官方威斯布鲁克生涯致敬图",
+        "source": "images/okc-official-tribute.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/images/okc-official-tribute.jpg",
+        "exists": true,
+        "sha256": "5f1e9f4820f3fa5d3282080c3059c01b052e675fce1f4891e101730e7622a06d"
+      },
+      {
+        "index": 6,
+        "alt": "结尾：十八季的速度在终点线后静止",
+        "source": "images/04-ending.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/images/04-ending.png",
+        "exists": true,
+        "sha256": "7b4f88c897ecfa4908e56b1750fe2d32fe9dcf9093526099478526de2d504b53"
+      }
+    ],
+    "cover": {
+      "contract": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/cover.json",
+      "contract_sha256": "17e8fdcefa7caf547acfc8282f8511193b8a1da86cb11f0de3fd3fa0e95397ad",
+      "profile": "article",
+      "output_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-威斯布鲁克退役专题/images/cover-article-2400x960.png",
+      "output_sha256": "b017ba95b337ba1bbfb692d2c3820726ead12e1bf5b2e85113f5b4a7ee444540"
+    }
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact",
+    "cover_contract_exact",
+    "cover_is_first_image"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

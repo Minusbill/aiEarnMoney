@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "product_representative_segment_only",
+  "status": "pending_human_review",
+  "candidate": {
+    "file": "final/pilot-product/rebuild-v3/unitree-product-rebuild-v3-b-sync-v2-candidate.mp4",
+    "sha256": "4ec61efcbea2de96ac2db700fed3f996fee54205417509087911b2bec7ec7c90",
+    "durationSec": 23.421,
+    "renderer": "remotion:UnitreeRebuildV3ProductPilot"
+  },
+  "machineEvidence": {
+    "qa": {
+      "file": "final/pilot-product/rebuild-v3/sync-v2-qa.json",
+      "sha256": "1eff112e559afe71338abd4587cfa4ee3196745bf650c5fe4295a0f91a8f4e1f",
+      "fullDecode": "pass",
+      "audioSync": {
+        "referenceAudio": "audio/pilot-rebuild-v3/product-intro-b.wav",
+        "referenceAudioSha256": "369e3ac5543589744d67cc20c65cfc829a246c524ae8bb560a5e48bd403ad373",
+        "maxAbsoluteOffsetMs": 0,
+        "offsetRangeMs": 0,
+        "toleranceMs": 20
+      }
+    },
+    "visualFlash": {
+      "file": "final/pilot-product/rebuild-v3/sync-v2-visual-flash-scan.json",
+      "sha256": "e017b730ac62ad334d478da1b8ad3bcb9c4f6ef8260a4ba02b05ac5ae589b0d0",
+      "transientCount": 0,
+      "sustainedChanges": [
+        { "frame": 161, "reason": "G1 公开动作直接切到同一型号官网页。" },
+        { "frame": 252, "reason": "G1 官网页直接切到 Go2 公开动作。" },
+        { "frameRange": [268, 311], "reason": "Go2 连续公开动作本身的画面变化，末端接入 Go2 官网页。" },
+        { "frameRange": [416, 425], "reason": "B2 公开楼梯演示开始后的连续画面变化。" },
+        { "frame": 428, "reason": "B2 同一连续演示内的亮度变化。" },
+        { "frame": 456, "reason": "B2 动作直接切到同一型号官网页。" },
+        { "frame": 545, "reason": "B2 官网页直接切到 Go2/B2 真实官网页并列对照。" }
+      ]
+    },
+    "frameReview": {
+      "file": "final/pilot-product/rebuild-v3/motion-preflight-sync-v2/motion-review.json",
+      "sha256": "1a8764cb9fa111184a376958b4d23d658c4a1c039778254f88989b53c2d0d754",
+      "frames": [0, 150, 160, 161, 250, 251, 252, 310, 311, 415, 416, 455, 456, 544, 545, 630, 698, 701]
+    },
+    "contracts": {
+      "captionTextExact": true,
+      "captionAuthority": "production-docs/narration.txt",
+      "beatRecipeOneToOne": true
+    }
+  },
+  "automatedAndAgentInspection": {
+    "status": "not_a_human_approval",
+    "observed": [
+      "抽取的切换前后帧没有底色空帧或两套页面叠读。",
+      "G1 页面使用同源安全末帧派生，避免 1.76 秒源片提前结束。",
+      "Go2/B2 结尾对照保留两个真实官网首屏及底部单行字幕。"
+    ]
+  },
+  "requiredHumanReview": [
+    "观看完整 23 秒，确认快速直接切换读起来不是白闪、黑闪或突兀跳页。",
+    "确认 G1、Go2、B2 的每款产品都有足够观看时间，官网页内容可读。",
+    "确认 Go2 与 B2 同屏比较没有让产品图片、标签和字幕互相遮挡。",
+    "确认当前 B 声线的口播节奏、气口与产品段字幕时序自然。"
+  ],
+  "scopeBoundary": "本记录只为产品代表段提供候选证据；不关闭全片 R001、R002、R005、R009、R010 或步骤 7、9。"
+}

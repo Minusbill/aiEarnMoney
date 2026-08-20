@@ -1,0 +1,38 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "public_url": "https://x.com/memegoai/status/2084729721573773765",
+  "published_at": "2026-08-04T19:54:32.000Z",
+  "verified_at": "2026-08-04T19:55:27.000Z",
+  "content_kind": "quote-post",
+  "body_text": "太空数据中心还没上天，GPU 和 CPU 的位置先定了。\n\nSpaceX 说，正与 NVIDIA 为 Starmind AI1 设计卫星计算载荷：每颗计划采用 Rubin GPU 和 Vera CPU。\n\n公开信息目前只到“合作与载荷设计”。发射时间、星座规模和算力怎么对外提供，都还没有答案。",
+  "image_count": 0,
+  "quoted_post_url": "https://x.com/SpaceX/status/2084723854534951218",
+  "quoted_original_media_count": 3,
+  "media_provenance": "SpaceX 官方原帖原生媒体（2 张图片、1 段视频）；本帖零上传媒体。",
+  "performance_checks": [
+    {
+      "checkpoint": "1h",
+      "observed_at": "2026-08-04T20:58:44.958Z",
+      "post_age_minutes": 64,
+      "reader": "Apidance UserTweets",
+      "metrics": {
+        "views": 65,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0
+      },
+      "note": "仅作同帖龄后续比较样本；单条早期数据不归因。"
+    }
+  ],
+  "verification": {
+    "reader": "Apidance UserTweets",
+    "verified_handle": "memegoai",
+    "verified_status_id": "2084729721573773765",
+    "verified_text_exact": true,
+    "verified_direct_media_count": 0,
+    "verified_quoted_status_id": "2084723854534951218",
+    "verified_quoted_handle": "SpaceX",
+    "verified_quoted_media_count": 3
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "liang-deepseek-full-v2-threejs-hyperframes",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "three": "0.179.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.9"
+  },
+  "scripts": {
+    "bundle": "esbuild three-scene-source.js --bundle --format=iife --global-name=ThreeNarrative --outfile=three-scene-bundle.js",
+    "dev": "npx --yes hyperframes@0.8.3 preview",
+    "check": "npx --yes hyperframes@0.8.3 check",
+    "render": "npx --yes hyperframes@0.8.3 render"
+  }
+}

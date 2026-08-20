@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b0a"/>
+      <stop offset="0.52" stop-color="#0d1210"/>
+      <stop offset="1" stop-color="#090d0c"/>
+    </linearGradient>
+    <linearGradient id="header" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1210"/>
+      <stop offset="1" stop-color="#090d0c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1536" height="1024" fill="url(#bg)"/>
+  <rect width="1536" height="184" fill="url(#header)"/>
+  <rect x="0" y="182" width="1536" height="2" fill="#24E39A" opacity="0.75"/>
+
+  <rect x="0" y="184" width="512" height="840" fill="#080c0b" opacity="0.34"/>
+  <rect x="512" y="184" width="512" height="840" fill="#111614" opacity="0.22"/>
+  <rect x="1024" y="184" width="512" height="840" fill="#080c0b" opacity="0.34"/>
+  <line x1="512" y1="222" x2="512" y2="954" stroke="#F4F7F5" stroke-opacity="0.12"/>
+  <line x1="1024" y1="222" x2="1024" y2="954" stroke="#F4F7F5" stroke-opacity="0.12"/>
+
+  <image href="logos/supertoken-symbol.png" x="62" y="45" width="72" height="78"/>
+  <text x="158" y="111" fill="#F4F7F5" font-family="SF Pro Display, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="0">SuperToken</text>
+
+  <image href="logos/label-llm.png" x="72" y="232" width="103" height="43"/>
+  <image href="logos/label-video.png" x="584" y="232" width="70" height="43"/>
+  <image href="logos/label-image.png" x="1096" y="232" width="70" height="43"/>
+  <g stroke="#24E39A" stroke-width="3">
+    <line x1="72" y1="298" x2="112" y2="298"/>
+    <line x1="584" y1="298" x2="624" y2="298"/>
+    <line x1="1096" y1="298" x2="1136" y2="298"/>
+  </g>
+
+  <g fill="#F4F7F5" font-family="SF Pro Display, Helvetica, Arial, sans-serif" font-weight="700" letter-spacing="0">
+    <image href="logos/openai-blossom-white.png" x="72" y="326" width="78" height="78"/>
+    <text x="72" y="486" font-size="104">GPT</text>
+    <line x1="72" y1="532" x2="440" y2="532" stroke="#F4F7F5" stroke-opacity="0.12"/>
+    <image href="logos/claude.png" x="72" y="592" width="72" height="72"/>
+    <text x="168" y="658" font-size="92">Claude</text>
+
+    <image href="logos/jimeng.png" x="584" y="326" width="196" height="59"/>
+    <text x="584" y="486" font-size="72">Seedance 2</text>
+    <line x1="584" y1="532" x2="952" y2="532" stroke="#F4F7F5" stroke-opacity="0.12"/>
+    <image href="logos/kling-transparent.png" x="584" y="590" width="74" height="74"/>
+    <text x="680" y="658" font-size="92">Kling</text>
+
+    <image href="logos/openai-blossom-white.png" x="1096" y="326" width="78" height="78"/>
+    <text x="1096" y="486" font-size="98">Image2</text>
+    <line x1="1096" y1="532" x2="1464" y2="532" stroke="#F4F7F5" stroke-opacity="0.12"/>
+    <image href="logos/gemini-official.png" x="1096" y="590" width="74" height="74"/>
+    <text x="1188" y="656" font-size="54">Nano Banana</text>
+  </g>
+
+  <rect x="0" y="758" width="1536" height="266" fill="#070a09" opacity="0.96"/>
+  <line x1="62" y1="758" x2="1474" y2="758" stroke="#F4F7F5" stroke-opacity="0.14"/>
+  <image href="logos/tagline-1.png" x="72" y="812" width="504" height="51"/>
+  <image href="logos/tagline-2.png" x="72" y="884" width="594" height="51"/>
+  <circle cx="1099" cy="828" r="4" fill="#24E39A"/>
+  <image href="logos/contact-site.png" x="1120" y="810" width="178" height="37"/>
+  <circle cx="1099" cy="886" r="4" fill="#24E39A"/>
+  <image href="logos/contact-wechat.png" x="1120" y="870" width="167" height="32"/>
+</svg>

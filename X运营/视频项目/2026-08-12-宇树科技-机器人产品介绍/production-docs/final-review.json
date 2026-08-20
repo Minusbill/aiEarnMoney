@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "verdict": "pending",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "video": "final/video.mp4",
+  "videoSha256": "",
+  "gates": {
+    "facts": { "status": "pending", "timecode": "", "note": "" },
+    "spoken": { "status": "pending", "timecode": "", "note": "" },
+    "rhythm": { "status": "pending", "timecode": "", "note": "" },
+    "sync": { "status": "pending", "timecode": "", "note": "" },
+    "visual": { "status": "pending", "timecode": "", "note": "" },
+    "mix": { "status": "pending", "timecode": "", "note": "" }
+  }
+}

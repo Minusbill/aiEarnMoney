@@ -1,0 +1,75 @@
+{"kind":"slide","id":"sl/vwclp8","slide":1,"title":"纯纯AI  ·  技术科普","textShapes":5}
+{"kind":"textbox","id":"sh/6lo3ux4v","slide":1,"text":"纯纯AI  ·  技术科普","textPreview":"纯纯AI  ·  技术科普","textChars":13,"textLines":1,"bbox":[92,52,500,40]}
+{"kind":"textbox","id":"sh/tof2pcnm","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1740,52,90,40]}
+{"kind":"textbox","id":"sh/ep83yh47","slide":1,"text":"Pi 不是模型，\n它是模型的工作台","textPreview":"Pi 不是模型， | 它是模型的工作台","textChars":17,"textLines":2,"bbox":[148,170,870,260]}
+{"kind":"textbox","id":"sh/1sz2tc3y","slide":1,"text":"模型负责思考，Pi 负责把任务落到代码和命令上。","textPreview":"模型负责思考，Pi 负责把任务落到代码和命令上。","textChars":24,"textLines":1,"bbox":[150,490,770,120]}
+{"kind":"textbox","id":"sh/grql0rmd","slide":1,"text":"Pi Agent · 60 秒入门","textPreview":"Pi Agent · 60 秒入门","textChars":17,"textLines":1,"bbox":[150,760,720,70]}
+{"kind":"image","id":"im/jmlsjedo","slide":1,"name":"","geometry":"roundRect","alt":"Pi 官方产品视觉","bbox":[1120,186,610,680]}
+{"kind":"notes","id":"nt/vwclp8","slide":1,"text":"先说结论。Pi 不是新的大模型，它是一套代码代理工作台。模型负责思考，Pi 负责读文件、改代码和运行命令。\n\n[Sources]\n- https://pi.dev/\n- https://github.com/earendil-works/pi/tree/main/packages/coding-agent"}
+{"kind":"slide","id":"sl/oyudob","slide":2,"title":"纯纯AI  ·  技术科普","textShapes":17}
+{"kind":"textbox","id":"sh/q1sfqd8n","slide":2,"text":"纯纯AI  ·  技术科普","textPreview":"纯纯AI  ·  技术科普","textChars":13,"textLines":1,"bbox":[92,52,500,40]}
+{"kind":"textbox","id":"sh/d43e18re","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1740,52,90,40]}
+{"kind":"textbox","id":"sh/3y1wvy9c","slide":2,"text":"默认只有四个工具","textPreview":"默认只有四个工具","textChars":8,"textLines":1,"bbox":[92,138,920,120]}
+{"kind":"textbox","id":"sh/2xsfmt8r","slide":2,"text":"极简不是少做事，而是让每一步更容易检查。","textPreview":"极简不是少做事，而是让每一步更容易检查。","textChars":20,"textLines":1,"bbox":[96,270,1080,72]}
+{"kind":"textbox","id":"sh/p0jex8r2","slide":2,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[96,420,100,50]}
+{"kind":"textbox","id":"sh/ozaxo3qx","slide":2,"text":"read","textPreview":"read","textChars":4,"textLines":1,"bbox":[96,492,350,96]}
+{"kind":"textbox","id":"sh/e98vitsf","slide":2,"text":"读取文件","textPreview":"读取文件","textChars":4,"textLines":1,"bbox":[96,662,330,64]}
+{"kind":"textbox","id":"sh/cfmd87e1","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[534,420,100,50]}
+{"kind":"textbox","id":"sh/xgvuhcv6","slide":2,"text":"write","textPreview":"write","textChars":5,"textLines":1,"bbox":[534,492,350,96]}
+{"kind":"textbox","id":"sh/bedcf2dg","slide":2,"text":"写入文件","textPreview":"写入文件","textChars":4,"textLines":1,"bbox":[534,662,330,64]}
+{"kind":"textbox","id":"sh/obmd47ep","slide":2,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[972,420,100,50]}
+{"kind":"textbox","id":"sh/pcvudsva","slide":2,"text":"edit","textPreview":"edit","textChars":4,"textLines":1,"bbox":[972,492,350,96]}
+{"kind":"textbox","id":"sh/3qdcb2d4","slide":2,"text":"局部修改","textPreview":"局部修改","textChars":4,"textLines":1,"bbox":[972,662,330,64]}
+{"kind":"textbox","id":"sh/876dgret","slide":2,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1410,420,100,50]}
+{"kind":"textbox","id":"sh/98fepwve","slide":2,"text":"bash","textPreview":"bash","textChars":4,"textLines":1,"bbox":[1410,492,350,96]}
+{"kind":"textbox","id":"sh/g32d0r6d","slide":2,"text":"运行命令","textPreview":"运行命令","textChars":4,"textLines":1,"bbox":[1410,662,330,64]}
+{"kind":"textbox","id":"sh/v2tc7m5s","slide":2,"text":"工具边界清楚，复盘 agent 行为会简单很多。","textPreview":"工具边界清楚，复盘 agent 行为会简单很多。","textChars":24,"textLines":1,"bbox":[96,840,1200,70]}
+{"kind":"notes","id":"nt/oyudob","slide":2,"text":"它默认只有四个工具。读取和写入处理文件；编辑负责局部修改，终端负责运行命令。工具少，过程更容易检查。\n\n[Sources]\n- https://pi.dev/docs/latest\n- https://github.com/earendil-works/pi/tree/main/packages/coding-agent"}
+{"kind":"slide","id":"sl/c4kveg","slide":3,"title":"纯纯AI  ·  技术科普","textShapes":9}
+{"kind":"textbox","id":"sh/0jatwrip","slide":3,"text":"纯纯AI  ·  技术科普","textPreview":"纯纯AI  ·  技术科普","textChars":13,"textLines":1,"bbox":[92,52,500,40]}
+{"kind":"textbox","id":"sh/zi1c3m1k","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1740,52,90,40]}
+{"kind":"textbox","id":"sh/dgju1cje","slide":3,"text":"两个能力最值得关注","textPreview":"两个能力最值得关注","textChars":9,"textLines":1,"bbox":[92,138,880,120]}
+{"kind":"textbox","id":"sh/cfats72t","slide":3,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[98,350,80,52]}
+{"kind":"textbox","id":"sh/re1cz218","slide":3,"text":"任务中随时换模型","textPreview":"任务中随时换模型","textChars":8,"textLines":1,"bbox":[98,410,690,80]}
+{"kind":"textbox","id":"sh/qdsbqhkn","slide":3,"text":"成本、速度和能力可以按阶段调整。","textPreview":"成本、速度和能力可以按阶段调整。","textChars":16,"textLines":1,"bbox":[98,505,670,100]}
+{"kind":"textbox","id":"sh/xcnudgji","slide":3,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[98,670,80,52]}
+{"kind":"textbox","id":"sh/wbud4bix","slide":3,"text":"会话从旧节点分叉","textPreview":"会话从旧节点分叉","textChars":8,"textLines":1,"bbox":[98,730,690,80]}
+{"kind":"textbox","id":"sh/idsnm1kf","slide":3,"text":"两套方案都能保留，不必覆盖原路线。","textPreview":"两套方案都能保留，不必覆盖原路线。","textChars":17,"textLines":1,"bbox":[98,825,680,100]}
+{"kind":"image","id":"im/nyp83ulo","slide":3,"name":"","geometry":"roundRect","alt":"Pi 官方会话树界面","bbox":[950,194,820,700]}
+{"kind":"notes","id":"nt/c4kveg","slide":3,"text":"Pi 有两个实用能力。任务中可以随时切换模型；会话也能从旧节点分叉。你可以同时试两套方案，原来的路线还在。\n\n[Sources]\n- https://pi.dev/docs/latest\n- https://github.com/earendil-works/pi/tree/main/packages/coding-agent"}
+{"kind":"slide","id":"sl/34ce2z","slide":4,"title":"纯纯AI  ·  技术科普","textShapes":13}
+{"kind":"textbox","id":"sh/zq5gzu58","slide":4,"text":"纯纯AI  ·  技术科普","textPreview":"纯纯AI  ·  技术科普","textChars":13,"textLines":1,"bbox":[92,52,500,40]}
+{"kind":"textbox","id":"sh/krexsz6t","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1740,52,90,40]}
+{"kind":"textbox","id":"sh/alcfmpor","slide":4,"text":"三步就能跑起来","textPreview":"三步就能跑起来","textChars":7,"textLines":1,"bbox":[92,138,800,120]}
+{"kind":"textbox","id":"sh/bm5gvu5w","slide":4,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[98,330,80,70]}
+{"kind":"textbox","id":"sh/cnexoz6h","slide":4,"text":"安装","textPreview":"安装","textChars":2,"textLines":1,"bbox":[200,333,190,62]}
+{"kind":"textbox","id":"sh/2hcfy5of","slide":4,"text":"npm install -g @earendil-works/pi-coding-agent","textPreview":"npm install -g @earendil-works/pi-coding-agent","textChars":46,"textLines":1,"bbox":[426,346,470,50]}
+{"kind":"textbox","id":"sh/nilwra50","slide":4,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[98,535,80,70]}
+{"kind":"textbox","id":"sh/j2hgf2hs","slide":4,"text":"启动","textPreview":"启动","textChars":2,"textLines":1,"bbox":[200,538,190,62]}
+{"kind":"textbox","id":"sh/54jyhczy","slide":4,"text":"cd your-project  →  pi","textPreview":"cd your-project  →  pi","textChars":22,"textLines":1,"bbox":[426,551,470,50]}
+{"kind":"textbox","id":"sh/k3ah87id","slide":4,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[98,740,80,70]}
+{"kind":"textbox","id":"sh/7610jmh4","slide":4,"text":"选模型","textPreview":"选模型","textChars":3,"textLines":1,"bbox":[200,743,190,62]}
+{"kind":"textbox","id":"sh/tsjilwzu","slide":4,"text":"/login  →  /model","textPreview":"/login  →  /model","textChars":17,"textLines":1,"bbox":[426,756,470,50]}
+{"kind":"textbox","id":"sh/srahcrip","slide":4,"text":"第一次只给一个范围明确的小任务。","textPreview":"第一次只给一个范围明确的小任务。","textChars":16,"textLines":1,"bbox":[98,930,780,60]}
+{"kind":"image","id":"im/hsfa50ni","slide":4,"name":"","geometry":"roundRect","alt":"Pi 官方交互界面","bbox":[1048,192,724,704]}
+{"kind":"notes","id":"nt/34ce2z","slide":4,"text":"上手分三步。安装 Pi，进入测试仓库运行命令，再登录并选择模型。第一次只给它一个范围明确的小任务。\n\n[Sources]\n- https://www.npmjs.com/package/@earendil-works/pi-coding-agent\n- https://github.com/earendil-works/pi/tree/main/packages/coding-agent"}
+{"kind":"slide","id":"sl/l7u8qn","slide":5,"title":"纯纯AI  ·  技术科普","textShapes":8}
+{"kind":"textbox","id":"sh/n25sv29s","slide":5,"text":"纯纯AI  ·  技术科普","textPreview":"纯纯AI  ·  技术科普","textChars":13,"textLines":1,"bbox":[92,52,500,40]}
+{"kind":"textbox","id":"sh/o3e947qd","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1740,52,90,40]}
+{"kind":"textbox","id":"sh/zyl8r29w","slide":5,"text":"选 Pi","textPreview":"选 Pi","textChars":4,"textLines":1,"bbox":[98,170,700,110]}
+{"kind":"textbox","id":"sh/0zu907qh","slide":5,"text":"想自由换模型\n想控制工具边界\n想组装自己的工作流","textPreview":"想自由换模型 | 想控制工具边界 | 想组装自己的工作流","textChars":24,"textLines":3,"bbox":[98,350,720,310]}
+{"kind":"textbox","id":"sh/10nqtcr2","slide":5,"text":"自由更多，也要自己维护配置。","textPreview":"自由更多，也要自己维护配置。","textChars":14,"textLines":1,"bbox":[98,800,720,70]}
+{"kind":"textbox","id":"sh/q9crud8f","slide":5,"text":"选成熟产品","textPreview":"选成熟产品","textChars":5,"textLines":1,"bbox":[1060,170,720,110]}
+{"kind":"textbox","id":"sh/rul8ni9k","slide":5,"text":"更看重开箱即用\n更看重统一权限\n更看重完整生态","textPreview":"更看重开箱即用 | 更看重统一权限 | 更看重完整生态","textChars":23,"textLines":3,"bbox":[1060,350,720,310]}
+{"kind":"textbox","id":"sh/rq5cfa9w","slide":5,"text":"Claude Code  ·  Codex","textPreview":"Claude Code  ·  Codex","textChars":21,"textLines":1,"bbox":[1060,800,680,70]}
+{"kind":"notes","id":"nt/l7u8qn","slide":5,"text":"如果你想自己控制模型、工具和工作流，Pi 值得试。只想开箱即用，Claude Code 或 Codex 通常更省时间。\n\n[Sources]\n- https://github.com/earendil-works/pi/tree/main/packages/coding-agent\n- https://code.claude.com/docs/en/overview\n- https://developers.openai.com/codex/cli"}
+{"kind":"slide","id":"sl/f5bvg5","slide":6,"title":"纯纯AI  ·  技术科普","textShapes":8}
+{"kind":"textbox","id":"sh/5gvmhkvy","slide":6,"text":"纯纯AI  ·  技术科普","textPreview":"纯纯AI  ·  技术科普","textChars":13,"textLines":1,"bbox":[92,52,500,40]}
+{"kind":"textbox","id":"sh/id436pcn","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1740,52,90,40]}
+{"kind":"textbox","id":"sh/s3mlczup","slide":6,"text":"先在测试仓库\n试一次","textPreview":"先在测试仓库 | 试一次","textChars":10,"textLines":2,"bbox":[98,170,860,260]}
+{"kind":"textbox","id":"sh/t4fml4va","slide":6,"text":"Pi 能执行终端命令。先确认权限和行为，再接真实项目。","textPreview":"Pi 能执行终端命令。先确认权限和行为，再接真实项目。","textChars":27,"textLines":1,"bbox":[102,550,780,160]}
+{"kind":"textbox","id":"sh/72d4jud4","slide":6,"text":"01  测试仓库或容器","textPreview":"01  测试仓库或容器","textChars":11,"textLines":1,"bbox":[1180,250,590,72]}
+{"kind":"textbox","id":"sh/g76lgjul","slide":6,"text":"02  限定目录和权限","textPreview":"02  限定目录和权限","textChars":11,"textLines":1,"bbox":[1180,450,590,72]}
+{"kind":"textbox","id":"sh/h8fmpov6","slide":6,"text":"03  小任务验证行为","textPreview":"03  小任务验证行为","textChars":11,"textLines":1,"bbox":[1180,650,590,72]}
+{"kind":"textbox","id":"sh/xkbmt0nq","slide":6,"text":"验证清楚，再扩大范围。","textPreview":"验证清楚，再扩大范围。","textChars":11,"textLines":1,"bbox":[1180,840,560,60]}
+{"kind":"notes","id":"nt/f5bvg5","slide":6,"text":"最后提醒一句，Pi 能执行终端命令。第一次请放在测试仓库或容器里，先确认权限和行为，再接真实项目。\n\n[Sources]\n- https://github.com/earendil-works/pi/tree/main/packages/coding-agent"}

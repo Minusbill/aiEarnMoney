@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.1",
+  "purpose": "同稿盲听选择已授权成年女声；仅用于选声，不替换正式旁白。",
+  "input": "production-docs/pilot/narration.txt",
+  "baseManifest": "production-docs/pilot/narration.json",
+  "speedRatio": -5,
+  "output": "audio/auditions/pilot-index.json",
+  "takes": [
+    {
+      "id": "xiaohe-directed",
+      "label": "E",
+      "voice": "xiaohe2",
+      "performance": {
+        "delivery": "自然、专业的成年女性科技讲解者，像向朋友解释一个刚看到的产品。开场问题轻微好奇上扬；两种机器人形态清楚对照。不要播音腔、不要拖字、不要抢语速。",
+        "emphasisPhrases": ["什么公司", "四足的 Go2", "人形的 G1", "公开产品线"],
+        "pausePolicy": "问句后和形态对照处留自然短气口；每句末只停 0.2–0.4 秒。"
+      }
+    },
+    {
+      "id": "linjianvhai-directed",
+      "label": "F",
+      "voice": "linjianvhai2",
+      "performance": {
+        "delivery": "自然、专业的成年女性科技讲解者，像向朋友解释一个刚看到的产品。开场问题轻微好奇上扬；两种机器人形态清楚对照。不要播音腔、不要拖字、不要抢语速。",
+        "emphasisPhrases": ["什么公司", "四足的 Go2", "人形的 G1", "公开产品线"],
+        "pausePolicy": "问句后和形态对照处留自然短气口；每句末只停 0.2–0.4 秒。"
+      }
+    },
+    {
+      "id": "nuanyang-directed",
+      "label": "G",
+      "voice": "nuanyangnv2",
+      "performance": {
+        "delivery": "自然、专业的成年女性科技讲解者，像向朋友解释一个刚看到的产品。开场问题轻微好奇上扬；两种机器人形态清楚对照。不要播音腔、不要拖字、不要抢语速。",
+        "emphasisPhrases": ["什么公司", "四足的 Go2", "人形的 G1", "公开产品线"],
+        "pausePolicy": "问句后和形态对照处留自然短气口；每句末只停 0.2–0.4 秒。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "id": "ke-pu-koubo-runbook",
+  "methodology": "科普视频口播方法论-v2.md",
+  "version": "2.9.9",
+  "updated": "2026-08-15",
+  "timezone": "Asia/Shanghai",
+  "scope": {
+    "format": "16:9 horizontal explainer",
+    "durationPolicy": {
+      "minimumSec": 60,
+      "defaultProfile": "short_explainer",
+      "noGlobalMaximum": true,
+      "profiles": {
+        "short_explainer": { "minSec": 60, "maxSec": 180 },
+        "standard_feature": { "minExclusiveSec": 180, "maxExclusiveSec": 600 },
+        "deep_dive": { "minSec": 600 }
+      },
+      "chapterPlanRequiredAboveSec": 180,
+      "splitDecisionRequiredAboveSec": 900
+    },
+    "language": "zh-CN",
+    "visualFlashPolicy": {
+      "candidateQa": "verify-video.mjs 自动生成并校验同 SHA 的 visual-flash-scan.json",
+      "transientPulse": "hard_fail",
+      "sustainedChange": "候选预检先逐条记录理由、不透明承接和中点帧；对外签收前再补人工结论、姓名和时间",
+      "dynamicSourceAdmission": "新建或主动重做的 shot-recipes schema 1.3：每个动态素材绑定源片 SHA、扫描报告 SHA、实际 usedRange、入场/出场稳定策略；使用区间内的 transient_pulse 不可豁免，sustained_change 须人工逐条处置。原片内部镜位硬切先导出单镜头安全派生并重扫；需要冻结时在同一派生文件内复制安全末帧，禁止运行时跨解码源切换"
+    },
+    "revisionPolicy": {
+      "optionalRegister": "production-docs/repair-register.json",
+      "blockingSeverities": ["release_blocker", "major"],
+      "acceptedStatuses": ["verified", "waived"],
+      "principle": "人工否决后按问题逐项绑定机器与人工证据；代表段通过不能自动代表完整成片完成"
+    }
+  },
+  "nonGoals": [
+    "play_count_kpi",
+    "completion_rate_promise",
+    "pixel_perfect_replica_claim_without_full_frame_evidence",
+    "dark_saas_or_typewriter_default_skin",
+    "manipulative_hooks"
+  ],
+  "techTiers": {
+    "A": "讲解型：PPT/本地合成 + 页内节拍",
+    "B": "产品操作型：真实 UI 采集 + 局部动效",
+    "C": "高运动复刻：可编程视频；仅主张视觉/风格保真"
+  },
+  "requiredFourSignatures": [
+    "question",
+    "viewerDecision",
+    "motionThesis",
+    "factBoundary"
+  ],
+  "steps": [
+    {
+      "id": 0,
+      "name": "选题闸门",
+      "deliverables": ["production-docs/framework.json", "production-docs/type-study.md"],
+      "machineGate": {
+        "all": ["production-docs/framework.json"],
+        "validators": ["framework-signatures", "content-contract", "duration-contract", "comparison-contract"]
+      },
+      "checklist": "checklists/00-选题与四签.md",
+      "gateFail": "missing_question_or_fact_boundary",
+      "onFail": "stop_draft"
+    },
+    {
+      "id": 1,
+      "name": "运动主命题",
+      "deliverables": ["production-docs/motion-thesis.md"],
+      "machineGate": {
+        "all": ["production-docs/motion-thesis.md"],
+        "validators": ["meaningful-text"]
+      },
+      "checklist": "checklists/01-运动主命题.md",
+      "gateFail": "thesis_is_page_list_only",
+      "onFail": "back_to_0"
+    },
+    {
+      "id": 2,
+      "name": "钩子三选一",
+      "deliverables": ["production-docs/script-review.md", "production-docs/cover.json"],
+      "machineGate": {
+        "all": ["production-docs/script-review.md", "production-docs/cover.json"],
+        "validators": ["hook-review", "cover-contract"]
+      },
+      "checklist": "checklists/02-钩子与口播.md",
+      "gateFail": "no_hook_with_question_and_visible_object_in_8s",
+      "onFail": "back_to_0_or_1"
+    },
+    {
+      "id": 3,
+      "name": "逐字稿",
+      "deliverables": ["production-docs/script.md", "production-docs/script-review.md"],
+      "machineGate": {
+        "all": ["production-docs/script.md", "production-docs/script-review.md"],
+        "validators": ["script-beats"]
+      },
+      "checklist": "checklists/02-钩子与口播.md",
+      "gateFail": "unreadable_or_unsourced_claims",
+      "onFail": "revise_script"
+    },
+    {
+      "id": 4,
+      "name": "连续节拍图",
+      "deliverables": ["production-docs/beat-map.md"],
+      "machineGate": {
+        "all": ["production-docs/beat-map.md"],
+        "validators": ["beat-map"]
+      },
+      "checklist": "checklists/03-节拍与反PPT.md",
+      "gateFail": "two_consecutive_object_clears_or_anti_ppt",
+      "onFail": "back_to_3_or_4",
+      "note": "must precede page beautification"
+    },
+    {
+      "id": 5,
+      "name": "代表段试片",
+      "deliverables": [
+        "production-docs/pilot/shot-recipes.json",
+        "production-docs/pilot/timeline.json",
+        "production-docs/pilot/pilot-notes.md",
+        "production-docs/pilot/pilot-review.json"
+      ],
+      "machineGate": {
+        "all": [
+          "production-docs/pilot/shot-recipes.json",
+          "production-docs/pilot/timeline.json",
+          "production-docs/pilot/pilot-plan.md",
+          "production-docs/pilot/pilot-notes.md",
+          "production-docs/pilot/pilot-review.json"
+        ],
+        "validators": ["shot-recipe-proof", "pilot-proof"]
+      },
+      "checklist": "checklists/04-代表段.md",
+      "gateFail": "pilot_any_fail",
+      "onPreflight": "allow_chapter_preparation_no_master_render",
+      "onApproval": "unlock_master_render",
+      "hard": "事实素材、媒体 SHA、瞬时闪屏和明确人工否决；创作签收单列为 review_required"
+    },
+    {
+      "id": 6,
+      "name": "全片画面与采集",
+      "deliverables": [
+        "production-docs/scene-plan.md",
+        "production-docs/asset-manifest.md",
+        "production-docs/reference-study.json"
+      ],
+      "machineGate": {
+        "all": ["production-docs/scene-plan.md", "production-docs/asset-manifest.md", "production-docs/reference-study.json"],
+        "validators": ["meaningful-text", "ui-capture-proof", "reference-study-proof"]
+      },
+      "optionalByTier": {
+        "B": ["ui-capture/"],
+        "C": ["ui-capture/"]
+      },
+      "checklist": "checklists/05-视觉与采集.md",
+      "gateFail": "layout_or_capture_contract",
+      "onFail": "fix_visuals_no_final_mix"
+    },
+    {
+      "id": 7,
+      "name": "单轨TTS与对齐",
+      "deliverables": [
+        "production-docs/narration.json",
+        "production-docs/narration.txt",
+        "production-docs/timeline.json",
+        "production-docs/shot-recipes.json",
+        "audio/narration.mp3",
+        "audio/tts-review.json"
+      ],
+      "machineGate": {
+        "all": [
+          "production-docs/narration.json",
+          "production-docs/narration.txt",
+          "production-docs/timeline.json",
+          "production-docs/shot-recipes.json",
+          "audio/narration.mp3",
+          "audio/tts-review.json"
+        ],
+        "validators": ["shot-recipe-proof", "narration-proof", "caption-source-proof"]
+      },
+      "checklist": "checklists/06-声音与同步.md",
+      "gateFail": "tts_drift_or_desync",
+      "onFail": "back_to_3_or_resynthesize",
+      "clock": "measured_audio_duration"
+    },
+    {
+      "id": 8,
+      "name": "SFX/BGM可选",
+      "deliverables": ["production-docs/sfx-map.json"],
+      "machineGate": {
+        "all": ["production-docs/sfx-map.json"],
+        "validators": ["sfx-map"],
+        "optional": true
+      },
+      "checklist": "checklists/06-声音与同步.md",
+      "gateFail": "masks_voice_or_no_license",
+      "onFail": "remove_sfx_layer",
+      "optional": true,
+      "explicitSkip": "本片无人造音效"
+    },
+    {
+      "id": 9,
+      "name": "六道终审 + 平台封面预检",
+      "deliverables": [
+        "production-docs/frame-review.md",
+        "production-docs/final-review.json",
+        "final/video.mp4",
+        "final/qa.json"
+      ],
+      "machineGate": {
+        "all": [
+          "production-docs/frame-review.md",
+          "production-docs/final-review.json",
+          "final/video.mp4",
+          "final/qa.json"
+        ],
+        "validators": ["final-review-proof", "release-cover-proof", "repair-proof"]
+      },
+      "checklist": "checklists/07-六道终审.md",
+      "gateFail": "any_of_six_gates",
+      "onFail": "no_publish",
+      "releaseGate": "对实际发布目标运行 node cover-release-check.mjs <视频目录>；每个目标需专用封面、人工视觉审核和平台预览截图"
+    },
+    {
+      "id": 10,
+      "name": "发布后复盘",
+      "deliverables": ["production-docs/failure-entry.md"],
+      "machineGate": {
+        "all": ["production-docs/failure-entry.md"],
+        "validators": ["meaningful-text"]
+      },
+      "alsoAppend": ["failure-log.md"],
+      "checklist": "checklists/08-失败复盘.md",
+      "gateFail": "none",
+      "onFail": "n/a"
+    }
+  ],
+  "pilotMustPass": [
+    "hook_question_plus_visible_object",
+    "at_least_two_non_entrance_state_changes",
+    "one_main_motion_per_shot",
+    "readable_type_and_no_english_midword_break",
+    "human_voice_not_obvious_reading",
+    "evidence_sourced_in_pilot"
+  ],
+  "trialRulesThisBatchMax": 6,
+  "checkCommand": "node check-project.mjs <videoDir>"
+}

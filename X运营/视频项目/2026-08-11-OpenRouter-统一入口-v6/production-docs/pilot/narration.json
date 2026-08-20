@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration.txt",
+  "audioFile": "audio/pilot-female.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "zhixingnv2",
+    "label": "知性女声 2.0"
+  },
+  "speedRatio": -5,
+  "measured": {
+    "durationSec": 16.872,
+    "sha256": "8a5a5585b5337cf9d4e780a23d7651975f519da94a4abec8e7363d51b926b131",
+    "codec": "mp3"
+  },
+  "beats": [
+    {
+      "id": "beat-01",
+      "purpose": "hook"
+    },
+    {
+      "id": "beat-02",
+      "purpose": "split"
+    },
+    {
+      "id": "beat-03",
+      "purpose": "trace"
+    },
+    {
+      "id": "beat-04",
+      "purpose": "converge"
+    }
+  ],
+  "generatedAt": "2026-08-11T15:20:58.546Z",
+  "ttsChars": 79
+}

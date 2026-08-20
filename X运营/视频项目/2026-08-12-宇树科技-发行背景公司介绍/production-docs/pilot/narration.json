@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration.txt",
+  "audioFile": "audio/auditions/unitree-pilot-xiaohe-directed.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "E / 小荷 2.0（用户已选；本段须按 E 重渲染）"
+  },
+  "speedRatio": -2,
+  "performance": {
+    "delivery": "自然、有好奇心、带一点讲故事节奏的成年女性科技讲解者。像纯纯AI把一份刚看到的机器人公司文件讲给朋友听。开场轻微上扬，转折清楚，结尾干净收住。不要播音腔、不要拖字、不要男声。",
+    "emphasisPhrases": [
+      "它到底是一家什么公司",
+      "不只做人形",
+      "拆开看"
+    ],
+    "pausePolicy": "首句后留短气口，问句后约 0.35 秒；结尾不拖慢。",
+    "contextTexts": [
+      "自然、有好奇心、带一点讲故事节奏的成年女性科技讲解者。像纯纯AI把一份刚看到的机器人公司文件讲给朋友听。开场轻微上扬，转折清楚，结尾干净收住。不要播音腔、不要拖字、不要男声。",
+      "需要自然强调的词语：它到底是一家什么公司、不只做人形、拆开看。",
+      "停顿策略：首句后留短气口，问句后约 0.35 秒；结尾不拖慢。"
+    ],
+    "sectionId": "unitree-issuer-pilot-chunchun-female-e-v3"
+  },
+  "measured": {
+    "durationSec": 15.552,
+    "sha256": "d017d44f98b7859f689d51a8d5a63c51a02e54ef2154c5475a07e4a6d67713f6",
+    "codec": "mp3"
+  },
+  "beats": [],
+  "sourceTextSha256": "3f851ebe8eb25be02c878bed2207b8e7a786c99e9ba87ec3cf1f8bf825d9a501",
+  "generatedAt": "2026-08-12T17:15:18.274Z",
+  "ttsChars": 97,
+  "replacesCandidate": {
+    "voice": "linjianvhai2",
+    "audioFile": "audio/pilot-narration-working-f.mp3",
+    "sha256": "183ea071d6e4e1dd9049243bce8baf9e0e825fccb7a35065476c407a2ce66a55",
+    "reason": "用户选择 E；旧 F 文件和其对应试片保留为历史证据，不可作为 E 版本的时序依据。"
+  }
+}

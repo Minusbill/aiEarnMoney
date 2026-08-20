@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.2",
+  "purpose": "V9r13 代表段签收后，按当前 narration.txt 重新生成同稿盲听。三条候选仅比较声线与自然讲述感，不覆盖旧稿试听或正式旁白。",
+  "generationGate": {
+    "pilotReviewFile": "production-docs/pilot/pilot-review.json",
+    "coverContractFile": "production-docs/cover.json"
+  },
+  "input": "production-docs/narration.txt",
+  "baseManifest": "production-docs/narration.json",
+  "speedRatio": -5,
+  "output": "audio/auditions/current-script-v9r13-20260818/index.json",
+  "takes": [
+    {
+      "id": "zhangxue-v9r13-xiaohe",
+      "label": "A",
+      "voice": "xiaohe2",
+      "performance": {
+        "delivery": "自然、成熟、有温度的成年女性人物讲解者。像一位做过资料核对的编辑，坐在观众旁边讲一个真实创业故事。开头有好奇和力量，少年段克制，赛事段清楚有热度，事实边界平静落下。不要新闻播报、朗诵、带货或逐句重新起势。",
+        "emphasisPhrases": ["进入车队", "法国车手德比斯", "世界赛场"],
+        "pausePolicy": "开场问题后留 0.35 到 0.50 秒；时间跨越和章节转折留自然气口；外文主体分句读清；结论后留 0.55 到 0.80 秒。不拖尾音、不吞型号、不为了热血加快语速。"
+      }
+    },
+    {
+      "id": "zhangxue-v9r13-linjianvhai",
+      "label": "B",
+      "voice": "linjianvhai2",
+      "performance": {
+        "delivery": "自然、成熟、有温度的成年女性人物讲解者。像一位做过资料核对的编辑，坐在观众旁边讲一个真实创业故事。开头有好奇和力量，少年段克制，赛事段清楚有热度，事实边界平静落下。不要新闻播报、朗诵、带货或逐句重新起势。",
+        "emphasisPhrases": ["进入车队", "法国车手德比斯", "世界赛场"],
+        "pausePolicy": "开场问题后留 0.35 到 0.50 秒；时间跨越和章节转折留自然气口；外文主体分句读清；结论后留 0.55 到 0.80 秒。不拖尾音、不吞型号、不为了热血加快语速。"
+      }
+    },
+    {
+      "id": "zhangxue-v9r13-nuanyang",
+      "label": "C",
+      "voice": "nuanyangnv2",
+      "performance": {
+        "delivery": "自然、成熟、有温度的成年女性人物讲解者。像一位做过资料核对的编辑，坐在观众旁边讲一个真实创业故事。开头有好奇和力量，少年段克制，赛事段清楚有热度，事实边界平静落下。不要新闻播报、朗诵、带货或逐句重新起势。",
+        "emphasisPhrases": ["进入车队", "法国车手德比斯", "世界赛场"],
+        "pausePolicy": "开场问题后留 0.35 到 0.50 秒；时间跨越和章节转折留自然气口；外文主体分句读清；结论后留 0.55 到 0.80 秒。不拖尾音、不吞型号、不为了热血加快语速。"
+      }
+    }
+  ]
+}

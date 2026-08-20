@@ -1,0 +1,535 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot/timeline.json",
+  "methodBoundary": "真实首页动态只承担产品可见对象的事实回证；模型生态的七个供应商标识严格对应 2026-08-17 公开模型广场当前可见状态，空间编排、任务卡和成本底座均是编辑解释，不是官网界面、完整目录、自动路由、真实调用、价格比较或性能承诺。",
+  "shots": [
+    {
+      "id": "pilot-v5-01-ai-tools",
+      "timelineBeatId": "pilot-v5-01-ai-tools",
+      "narrativeAction": "官方首页完整动态 Hero 从安全首帧建立产品语境。",
+      "mainMotion": "official-hero-hold",
+      "factualSubjects": [
+        {
+          "id": "supertoken-home-hero",
+          "label": "SuperToken 官方首页动态 Hero",
+          "assetFile": "ui-capture/supertoken-home-2026-08-17/hero-1920x1080/homepage-hero-animation.mp4"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "ui-capture/supertoken-home-2026-08-17/hero-1920x1080/homepage-hero-animation.mp4",
+          "kind": "public_ui_animation",
+          "evidenceRole": "factual_subject",
+          "subjectId": "supertoken-home-hero",
+          "subject": "SuperToken 首页中心令牌、模型环绕、产品名和主标语",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "ec6c426880164f7f456fa2753115f435304f2550c4ccb5f20e3213a05bb003cc",
+          "source": "https://supertoken.cc/",
+          "rightsBoundary": "只证明采集时的官方公开首页 Hero；不从环绕模型推断模型数量、价格、长期可用性或合作关系。",
+          "visualFlashSource": {
+            "reportFile": "ui-capture/supertoken-home-2026-08-17/hero-1920x1080/homepage-hero-animation-visual-flash-scan.json",
+            "sourceSha256": "ec6c426880164f7f456fa2753115f435304f2550c4ccb5f20e3213a05bb003cc",
+            "reportSha256": "ef641bbfbde16d77d757319487d402e4a0ce1aafa8d10c058f97e5eceb0dcc48",
+            "usedRange": {
+              "startSec": 0,
+              "endSec": 3.466
+            },
+            "entryStrategy": "direct_safe_range",
+            "entryStrategyNote": "源片首帧已是完整可见 Hero，不进入加载态或空白导航。",
+            "exitStrategy": "continuous_same_source",
+            "exitStrategyNote": "本节结束时仍保持同一安全 Hero 源，交由下一节继续。",
+            "sustainedChanges": []
+          }
+        }
+      ],
+      "startState": "首页 Hero 已从完整安全首帧可读呈现。",
+      "endState": "中心令牌与产品名保持清晰，准备延续到下一句。",
+      "camera": {
+        "kind": "locked-official-hero",
+        "vector": "保持官方原始构图与完整品牌信息，不裁切、不叠字。"
+      },
+      "sharedObjectIds": [
+        "hero-center-token"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "hero-center-token",
+        "reason": "同一真实首页对象继续承担下一句的产品语境。"
+      },
+      "hold": {
+        "minSec": 1.8,
+        "reviewFrames": [
+          18,
+          54
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "AI 工具越来越多。"
+      }
+    },
+    {
+      "id": "pilot-v5-02-not-one-model",
+      "timelineBeatId": "pilot-v5-02-not-one-model",
+      "narrativeAction": "同一真实首页持续显示，强化模型选择的复杂性。",
+      "mainMotion": "official-hero-continuation",
+      "factualSubjects": [
+        {
+          "id": "supertoken-home-hero",
+          "label": "SuperToken 官方首页动态 Hero",
+          "assetFile": "ui-capture/supertoken-home-2026-08-17/hero-1920x1080/homepage-hero-animation.mp4"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "ui-capture/supertoken-home-2026-08-17/hero-1920x1080/homepage-hero-animation.mp4",
+          "kind": "public_ui_animation",
+          "evidenceRole": "factual_subject",
+          "subjectId": "supertoken-home-hero",
+          "subject": "SuperToken 首页中心令牌、模型环绕、产品名和主标语",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "ec6c426880164f7f456fa2753115f435304f2550c4ccb5f20e3213a05bb003cc",
+          "source": "https://supertoken.cc/",
+          "rightsBoundary": "只证明采集时的官方公开首页 Hero；不从环绕模型推断模型数量、价格、长期可用性或合作关系。",
+          "visualFlashSource": {
+            "reportFile": "ui-capture/supertoken-home-2026-08-17/hero-1920x1080/homepage-hero-animation-visual-flash-scan.json",
+            "sourceSha256": "ec6c426880164f7f456fa2753115f435304f2550c4ccb5f20e3213a05bb003cc",
+            "reportSha256": "ef641bbfbde16d77d757319487d402e4a0ce1aafa8d10c058f97e5eceb0dcc48",
+            "usedRange": {
+              "startSec": 0,
+              "endSec": 3.466
+            },
+            "entryStrategy": "direct_safe_range",
+            "entryStrategyNote": "镜头从前一节同一安全 Hero 连续进入，不重置或闪切。",
+            "exitStrategy": "continuous_same_source",
+            "exitStrategyNote": "本节结束时仍保持同一安全 Hero 源，交由下一节完成退出。",
+            "sustainedChanges": []
+          }
+        }
+      ],
+      "startState": "官方首页的中心令牌和模型环绕延续可见。",
+      "endState": "真实 Hero 仍完整，为桥接到编辑任务卡保留中心位置。",
+      "camera": {
+        "kind": "locked-official-hero",
+        "vector": "不摇移或推拉，保留原始首页的动态节奏。"
+      },
+      "sharedObjectIds": [
+        "hero-center-token"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "hero-center-token",
+        "reason": "同一中心令牌将被下一节的安全退出承接。"
+      },
+      "hold": {
+        "minSec": 1.5,
+        "reviewFrames": [
+          76,
+          108
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "麻烦不是少一个模型。"
+      }
+    },
+    {
+      "id": "pilot-v5-03-too-many",
+      "timelineBeatId": "pilot-v5-03-too-many",
+      "narrativeAction": "真实首页经不透明暗场退出，为编辑任务卡让出画面。",
+      "mainMotion": "hero-to-dark-bridge",
+      "factualSubjects": [
+        {
+          "id": "supertoken-home-hero",
+          "label": "SuperToken 官方首页动态 Hero",
+          "assetFile": "ui-capture/supertoken-home-2026-08-17/hero-1920x1080/homepage-hero-animation.mp4"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "ui-capture/supertoken-home-2026-08-17/hero-1920x1080/homepage-hero-animation.mp4",
+          "kind": "public_ui_animation",
+          "evidenceRole": "factual_subject",
+          "subjectId": "supertoken-home-hero",
+          "subject": "SuperToken 首页中心令牌、模型环绕、产品名和主标语",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "ec6c426880164f7f456fa2753115f435304f2550c4ccb5f20e3213a05bb003cc",
+          "source": "https://supertoken.cc/",
+          "rightsBoundary": "只证明采集时的官方公开首页 Hero；不从环绕模型推断模型数量、价格、长期可用性或合作关系。",
+          "visualFlashSource": {
+            "reportFile": "ui-capture/supertoken-home-2026-08-17/hero-1920x1080/homepage-hero-animation-visual-flash-scan.json",
+            "sourceSha256": "ec6c426880164f7f456fa2753115f435304f2550c4ccb5f20e3213a05bb003cc",
+            "reportSha256": "ef641bbfbde16d77d757319487d402e4a0ce1aafa8d10c058f97e5eceb0dcc48",
+            "usedRange": {
+              "startSec": 0,
+              "endSec": 3.466
+            },
+            "entryStrategy": "direct_safe_range",
+            "entryStrategyNote": "延续前两节确认过的安全首屏区间。",
+            "exitStrategy": "opaque_bridge",
+            "exitStrategyNote": "真实 UI 在编辑对象进入前完全淡至不透明暗场，避免伪造同一界面。",
+            "sustainedChanges": []
+          }
+        }
+      ],
+      "startState": "首页 Hero 仍完整可读，暗场尚未覆盖。",
+      "endState": "真实首页已完全退出，编辑任务卡可在独立空间开始。",
+      "camera": {
+        "kind": "opaque-bridge",
+        "vector": "只沿中心轴稳定压暗，不把真实网页和编辑卡片叠成同一界面。"
+      },
+      "sharedObjectIds": [
+        "hero-center-token"
+      ],
+      "transitionOut": {
+        "mechanism": "opaque_bridge",
+        "reason": "真实首页与编辑任务卡没有事实对象连续性，必须隔离转换。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          142,
+          160
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "而是模型多到。"
+      }
+    },
+    {
+      "id": "pilot-v5-04-where-to-start",
+      "timelineBeatId": "pilot-v5-04-where-to-start",
+      "narrativeAction": "三张任务卡在独立暗场排开，先将问题落到任务本身。",
+      "mainMotion": "task-cards-arrange",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "代码、图像和视频任务的编辑解释",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "25a5829d0b8d02c348d4d0d53ea0839075458081d678e4a73557144ed3b749cf",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "25a5829d0b8d02c348d4d0d53ea0839075458081d678e4a73557144ed3b749cf",
+          "rightsBoundary": "任务卡只解释观众面对的任务差异，不代表官网 UI、模型推荐、自动路由或调用结果。"
+        }
+      ],
+      "startState": "独立暗场已经建立，三张任务卡尚未形成清晰层级。",
+      "endState": "代码、图像和视频三卡各自可读，等待依次点亮。",
+      "camera": {
+        "kind": "forward-card-arrangement",
+        "vector": "沿单一中心轴微幅前推，画面不抖动、不模拟网页滚动。"
+      },
+      "sharedObjectIds": [
+        "editorial-task-cards"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "editorial-task-cards",
+        "reason": "同一组三任务卡在下一节继续点亮。"
+      },
+      "hold": {
+        "minSec": 1.2,
+        "reviewFrames": [
+          180,
+          201
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "不知道该从哪里开始用。"
+      }
+    },
+    {
+      "id": "pilot-v5-05-task-types",
+      "timelineBeatId": "pilot-v5-05-task-types",
+      "narrativeAction": "三张任务卡依次点亮，提供代码、图像和视频的可视锚点。",
+      "mainMotion": "task-cards-highlight",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "代码、图像和视频任务的编辑解释",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "25a5829d0b8d02c348d4d0d53ea0839075458081d678e4a73557144ed3b749cf",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "25a5829d0b8d02c348d4d0d53ea0839075458081d678e4a73557144ed3b749cf",
+          "rightsBoundary": "任务卡只解释观众面对的任务差异，不代表官网 UI、模型推荐、自动路由或调用结果。"
+        }
+      ],
+      "startState": "三张任务卡已排开，但都处于同等亮度。",
+      "endState": "三项任务均已被点亮，准备收束成一个选择入口。",
+      "camera": {
+        "kind": "locked-task-highlight",
+        "vector": "保持稳定构图，仅让当前任务亮起，避免多余旋转或摆动。"
+      },
+      "sharedObjectIds": [
+        "editorial-task-cards"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "editorial-task-cards",
+        "reason": "三张任务卡将在下一节合成为主任务卡。"
+      },
+      "hold": {
+        "minSec": 0.65,
+        "reviewFrames": [
+          224,
+          241
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "写代码、做图、做视频。"
+      }
+    },
+    {
+      "id": "pilot-v5-06-switching-entry",
+      "timelineBeatId": "pilot-v5-06-switching-entry",
+      "narrativeAction": "三张任务卡沿同一轨道收束成主任务卡，表达入口会随任务变化。",
+      "mainMotion": "task-cards-gather",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "任务卡收束为选择入口的编辑解释",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "25a5829d0b8d02c348d4d0d53ea0839075458081d678e4a73557144ed3b749cf",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "25a5829d0b8d02c348d4d0d53ea0839075458081d678e4a73557144ed3b749cf",
+          "rightsBoundary": "主任务卡是任务关系的编辑解释，不代表 SuperToken 的实际模型选择界面或自动路由。"
+        }
+      ],
+      "startState": "三张任务卡都可读，仍各自占据不同景别。",
+      "endState": "三卡已收束为一个主任务卡，准备交给有限模型生态。",
+      "camera": {
+        "kind": "task-card-handoff",
+        "vector": "任务卡向画面中心平稳收束，结束时不保留任何真实网页或假 UI。"
+      },
+      "sharedObjectIds": [
+        "editorial-task-cards",
+        "editorial-task-master-card"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "editorial-task-master-card",
+        "reason": "同一主任务卡在下一节将多模型选择面引入。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          266,
+          288
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "每种任务，都可能换一次入口。"
+      }
+    },
+    {
+      "id": "pilot-v5-07-brand-name",
+      "timelineBeatId": "pilot-v5-07-brand-name",
+      "narrativeAction": "主任务卡退出后，当前公开模型广场可见供应商标识开始围绕 SuperToken 建立有限生态。",
+      "mainMotion": "provider-ecosystem-enter",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/model-ecosystem-source.json",
+          "kind": "official_product_ui_observation",
+          "evidenceRole": "evidence_context",
+          "subject": "公开模型广场当前可见的 OpenAI、Anthropic、Google、xAI、MiniMax、即梦和可灵标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "38d435347a33b789690e2987f548e1bf5c9e7c8e81091394de568f2d221f4f52",
+          "source": "https://supertoken.cc/pricing",
+          "rightsBoundary": "仅以当前页面可见标识建立有限生态；空间位置和进入节奏是编辑解释，不构成完整目录、价格、可用性或合作关系承诺。"
+        }
+      ],
+      "startState": "主任务卡仍在中心，供应商标识尚未形成可读生态。",
+      "endState": "有限供应商标识均已出现，中心 SuperToken 稳定可读。",
+      "camera": {
+        "kind": "provider-ecosystem-forward",
+        "vector": "从主卡退出的中心轴平稳前推到七项标识，不模拟模型广场网页或筛选动作。"
+      },
+      "sharedObjectIds": [
+        "editorial-task-master-card",
+        "editorial-model-ecosystem"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "editorial-model-ecosystem",
+        "reason": "同一有限模型生态将在下一节稳定停留。"
+      },
+      "hold": {
+        "minSec": 1.2,
+        "reviewFrames": [
+          320,
+          344
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "SuperToken。"
+      }
+    },
+    {
+      "id": "pilot-v5-08-one-platform",
+      "timelineBeatId": "pilot-v5-08-one-platform",
+      "narrativeAction": "有限模型生态稳定停留，让观众读到多模型集中在一个入口的关系。",
+      "mainMotion": "provider-ecosystem-hold",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/model-ecosystem-source.json",
+          "kind": "official_product_ui_observation",
+          "evidenceRole": "evidence_context",
+          "subject": "公开模型广场当前可见的 OpenAI、Anthropic、Google、xAI、MiniMax、即梦和可灵标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "38d435347a33b789690e2987f548e1bf5c9e7c8e81091394de568f2d221f4f52",
+          "source": "https://supertoken.cc/pricing",
+          "rightsBoundary": "仅以当前页面可见标识建立有限生态；空间位置和进入节奏是编辑解释，不构成完整目录、价格、可用性或合作关系承诺。"
+        }
+      ],
+      "startState": "七个来源可追溯的标识和中心产品名都已清晰可读。",
+      "endState": "模型生态在退场前保持一段可读停留，没有新增文字或小图标。",
+      "camera": {
+        "kind": "locked-provider-ecosystem",
+        "vector": "保持空间生态稳定，不转圈、不缩放到单个厂商，也不堆叠说明文字。"
+      },
+      "sharedObjectIds": [
+        "editorial-model-ecosystem"
+      ],
+      "transitionOut": {
+        "mechanism": "opaque_bridge",
+        "reason": "模型生态和成本底座都是编辑解释，但必须先清空前景再转换。"
+      },
+      "hold": {
+        "minSec": 1,
+        "reviewFrames": [
+          371,
+          391
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "把多家模型集中到一个平台。"
+      }
+    },
+    {
+      "id": "pilot-v5-09-fit-task",
+      "timelineBeatId": "pilot-v5-09-fit-task",
+      "narrativeAction": "有限模型生态完全退出，三个任务体开始落到无数字的成本底座。",
+      "mainMotion": "cost-base-task-landing",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "任务匹配与成本更可控的 3D 关系解释",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "25a5829d0b8d02c348d4d0d53ea0839075458081d678e4a73557144ed3b749cf",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "25a5829d0b8d02c348d4d0d53ea0839075458081d678e4a73557144ed3b749cf",
+          "rightsBoundary": "3D 底座和三任务体只解释任务匹配与成本更可控，不代表固定价格、折扣、竞品比较、自动选模或真实节省金额。"
+        }
+      ],
+      "startState": "模型生态已不可读，底座与任务体尚未完成落位。",
+      "endState": "三种任务体已在无数字底座上落位，等待稳定结论出现。",
+      "camera": {
+        "kind": "three-quarter-cost-stage",
+        "vector": "相机微幅俯视并随任务体落位轻推，不摇摆或突然拉近。"
+      },
+      "sharedObjectIds": [
+        "editorial-cost-base"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "editorial-cost-base",
+        "reason": "同一成本底座继续承接下一句的稳定结论。"
+      },
+      "hold": {
+        "minSec": 1,
+        "reviewFrames": [
+          426,
+          450
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "选择更贴近任务。"
+      }
+    },
+    {
+      "id": "pilot-v5-10-cost-control",
+      "timelineBeatId": "pilot-v5-10-cost-control",
+      "narrativeAction": "三个任务体停在同一底座，成本更可控作为定性结论稳定出现。",
+      "mainMotion": "cost-base-settle",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "任务匹配与成本更可控的 3D 关系解释",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "25a5829d0b8d02c348d4d0d53ea0839075458081d678e4a73557144ed3b749cf",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "25a5829d0b8d02c348d4d0d53ea0839075458081d678e4a73557144ed3b749cf",
+          "rightsBoundary": "3D 底座和三任务体只解释任务匹配与成本更可控，不代表固定价格、折扣、竞品比较、自动选模或真实节省金额。"
+        }
+      ],
+      "startState": "三任务体已经落位，结论文字尚未完全出现。",
+      "endState": "成本更可控的定性结论稳定可读，代表段在该状态结束。",
+      "camera": {
+        "kind": "settled-cost-stage",
+        "vector": "镜头只作小幅收束，给三任务体和结论足够停留，不增加装饰性运动。"
+      },
+      "sharedObjectIds": [
+        "editorial-cost-base"
+      ],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "代表段在完整的编辑解释稳定态结束，供人工审看。"
+      },
+      "hold": {
+        "minSec": 1.2,
+        "reviewFrames": [
+          492,
+          540
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "成本才更可控。"
+      }
+    }
+  ],
+  "status": "ready_for_current_renderer_build"
+}

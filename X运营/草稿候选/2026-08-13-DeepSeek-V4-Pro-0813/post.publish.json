@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T00:49:11+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-DeepSeek-V4-Pro-0813/post.md",
+    "sha256": "4549c57ece6633c777df725fec6aebd41f54734863e718d410830025866684fa"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "f9cd65ab61c17679289360d3d8b8da4cee6b70c0ee0292cb3c12051de9c547fb",
+    "body_start_sentinel": "DeepSeek V4 Pro 0813 已经上到官方 API。",
+    "body_end_sentinel": "https://api docs.deepseek.com/quick start/pricing",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "body_start_present",
+        "detail": "body does not start with body_start_sentinel"
+      },
+      {
+        "gate": "body_end_present",
+        "detail": "body does not end with body_end_sentinel"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "x.observed.json body_text does not match post.md"
+      },
+      {
+        "gate": "record_schema",
+        "detail": "ERROR: ENOENT: no such file or directory, stat '/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-DeepSeek-V4-Pro-0813/发布记录.md' Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/X运营/运营系统/record_schema.mjs check /Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-Dee"
+      },
+      {
+        "gate": "candidate_evidence",
+        "detail": "cannot read 候选台账.md: ENOENT"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-13T11:54:17.439Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

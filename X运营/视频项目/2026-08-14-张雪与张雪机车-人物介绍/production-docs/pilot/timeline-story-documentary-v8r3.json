@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.3",
+  "id": "zhangxue-story-documentary-v8r3",
+  "scope": "internal_candidate_only",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 138.733,
+  "timingAuthority": "V8 r3 的五段临时 TTS 实测时长、原声资料实测时长和 30 fps 向上取整帧边界；只服务内部候选。",
+  "captionContract": {
+    "authoritativeText": "production-docs/pilot/narration-v8r3-voice-*.txt",
+    "policy": "临时旁白段显示本片白色字幕；所有原声资料都不叠本片字幕。"
+  },
+  "beats": [
+    {"id": "cover", "startSec": 0, "endSec": 1.6, "mode": "editorial_cover", "asset": "assets/cover-video-1920x1080.png"},
+    {"id": "2006-wish", "startSec": 1.6, "endSec": 5.7, "mode": "source_audio_only", "text": "2006 年张雪关于进入摩托车队的同期原话"},
+    {"id": "2006-practice", "startSec": 5.7, "endSec": 8.6, "mode": "source_audio_only", "text": "2006 年张雪雨中练车同期资料"},
+    {"id": "wish-and-repair", "startSec": 8.6, "endSec": 25.333, "mode": "temporary_tts", "audio": "audio/pilot/v8r3-voice-a.mp3"},
+    {"id": "craft", "startSec": 25.333, "endSec": 42.633, "mode": "temporary_tts", "audio": "audio/pilot/v8r3-voice-b.mp3"},
+    {"id": "kove-dakar", "startSec": 42.633, "endSec": 57.833, "mode": "temporary_tts", "audio": "audio/pilot/v8r3-voice-c.mp3"},
+    {"id": "zxmoto-820rr", "startSec": 57.833, "endSec": 76.233, "mode": "temporary_tts", "audio": "audio/pilot/v8r3-voice-d.mp3"},
+    {"id": "worldssp-result", "startSec": 76.233, "endSec": 109.633, "mode": "temporary_tts", "audio": "audio/pilot/v8r3-voice-e.mp3"},
+    {"id": "race-two", "startSec": 109.633, "endSec": 122.833, "mode": "source_audio_only", "text": "WorldSBK Race 2 冲线和 pit lane 原声"},
+    {"id": "celebration", "startSec": 122.833, "endSec": 133.033, "mode": "source_audio_only", "text": "WorldSBK 官方 ZXMOTO 双胜庆祝原声"},
+    {"id": "2006-closing", "startSec": 133.033, "endSec": 138.733, "mode": "source_audio_only", "text": "2006 年节目片尾张雪骑行和原始字幕“有梦想就去追”；不归因为张雪本人语录"}
+  ]
+}

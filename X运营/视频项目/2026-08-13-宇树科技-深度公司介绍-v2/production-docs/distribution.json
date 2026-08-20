@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0",
+  "videoDeliveries": [
+    {
+      "id": "landscape_16_9_master",
+      "purpose": "唯一横版母版。抖音、视频号和小红书也上传此文件；三个竖屏展示位只使用独立竖封，不制作竖版正片。",
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": "16:9",
+      "targets": ["youtube", "x", "bilibili", "douyin", "wechat_channels", "xiaohongshu"],
+      "status": "pending_human_review",
+      "file": "final/rebuild-v19-v10-patched-full-candidate/unitree-deep-dive-v10-patched-full-loudness-candidate.mp4",
+      "candidateSha256": "8fab3ccc9a2d9f131f82c604308d24813921a7fd545ccad055745a78a5a6e55f",
+      "reviewRecord": "final/rebuild-v19-v10-patched-full-candidate/REVIEW.md",
+      "releaseRequirement": "v19 仅为横版待审候选。完成同一 SHA 的音画、闪屏、字幕、权利、全片人工终审和各平台后台预览后，才可上传。抖音、视频号、小红书还须在各自后台验证能够上传对应自定义竖封，且横版正片预览未出现不可接受的裁切或版式问题；任一平台不支持外部竖封时，该平台保持未发布。"
+    }
+  ],
+  "targets": [
+    {
+      "platform": "youtube",
+      "videoDelivery": "landscape_16_9_master",
+      "profile": "youtube_thumbnail_16_9",
+      "preview": {
+        "status": "pending",
+        "reviewer": "",
+        "reviewedAt": "",
+        "evidenceFile": "release-previews/youtube-thumbnail.png"
+      },
+      "platformFeatures": {
+        "autoChapters": {
+          "status": "enabled",
+          "observedAt": "2026-08-16T20:45:28+08:00",
+          "evidence": "YouTube Studio 该草稿的详细信息 > 显示高级设置中，“允许自动划分章节”在当前后台显示为已勾选。该项仅记录平台自动建议，不替代 framework.json.chapterPlan 或人工章节审校。"
+        }
+      }
+    },
+    { "platform": "x", "videoDelivery": "landscape_16_9_master", "profile": "x_video_first_frame_16_9", "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "release-previews/x-first-frame.png" } },
+    {
+      "platform": "bilibili",
+      "videoDelivery": "landscape_16_9_master",
+      "profile": "bilibili_home_4_3",
+      "preview": {
+        "status": "pending",
+        "reviewer": "",
+        "reviewedAt": "",
+        "evidenceFile": "release-previews/bilibili-home.png"
+      },
+      "platformFeatures": {
+        "autoChapters": {
+          "status": "available_not_enabled",
+          "observedAt": "2026-08-16T20:45:28+08:00",
+          "evidence": "B站创作中心该草稿的更多设置显示“章节管理”和“智能章节上线啦，快去试试吧～”；当前“编辑章节”按钮仍为禁用，未记录为本稿已生成或已启用章节。"
+        }
+      }
+    },
+    { "platform": "bilibili", "videoDelivery": "landscape_16_9_master", "profile": "bilibili_profile_16_9", "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "release-previews/bilibili-profile.png" } },
+    { "platform": "douyin", "videoDelivery": "landscape_16_9_master", "profile": "douyin_vertical_3_4", "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "release-previews/douyin-vertical.png", "requirement": "上传横版母版并在后台上传竖封；保存实际列表预览。" } },
+    { "platform": "wechat_channels", "videoDelivery": "landscape_16_9_master", "profile": "wechat_channels_vertical_preview_9_16", "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "release-previews/wechat-channels-vertical.png", "requirement": "上传横版母版并在后台选择或上传竖封；保存实际列表预览。" } },
+    { "platform": "xiaohongshu", "videoDelivery": "landscape_16_9_master", "profile": "xiaohongshu_feed_preview_3_4", "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "release-previews/xiaohongshu-feed.png", "requirement": "上传横版母版并在后台上传竖封；保存实际信息流预览。" } }
+  ]
+}

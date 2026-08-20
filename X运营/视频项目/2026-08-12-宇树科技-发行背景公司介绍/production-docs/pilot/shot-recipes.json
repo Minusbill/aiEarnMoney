@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "timingAuthority": "production-docs/pilot/timeline.json",
+  "methodBoundary": "代表段只验证纯纯AI主持人、公开文件、真实产品和数据图的连续解释；不等同于王兴兴人物段、同业路线比较、完整片节奏或真人口播通过。",
+  "shots": [
+    {
+      "id": "pilot-shot-01-chunchun-question",
+      "timelineBeatId": "pilot-01-chunchun-question",
+      "renderer": "remotion:UnitreeIssuerPilot",
+      "narrativeAction": "从观众熟悉的翻跟头动作印象提出“宇树到底是什么公司”的问题，纯纯作为右侧主持人短暂停住，左下官方 G1 事实窗口开始点亮。",
+      "mainMotion": "semantic-focus-on-official-evidence-window",
+      "sourceAssets": [
+        {
+          "file": "assets/cover-video-1920x1080.png",
+          "kind": "deterministic_chunchun_cover_and_official_g1_window",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "纯纯是本项目无字概念层和讲解者；左下 G1 来自宇树官网公开页的编辑性引用，只证明采集时的产品呈现。"
+        }
+      ],
+      "startState": "标题、右侧纯纯全身、两类概念机器人和左下官方 G1 事实窗口都完整且可读。",
+      "endState": "问题落下后，官方 G1 事实窗口被轻量强调并保持；不出现第二套可读页面。",
+      "camera": { "kind": "static-brand-host", "vector": "不推拉纯纯；仅让左下事实窗口由低到高建立焦点。" },
+      "sharedObjectIds": ["issuer-line"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "issuer-line", "reason": "首帧标题下划线延展为发行文件中的强调线，品牌首帧把问题交给独立文件证据。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [75, 94] },
+      "audioAnchor": { "kind": "narration", "cue": "“第一次知道宇树科技”句末，事实窗口已建立。" }
+    },
+    {
+      "id": "pilot-shot-02-filing-focus",
+      "timelineBeatId": "pilot-02-filing-question",
+      "renderer": "remotion:UnitreeIssuerPilot",
+      "narrativeAction": "让公开招股意向书成为唯一可读对象，强调线从公司名落到文件日期，让“它是什么公司”的问题落在文件上。",
+      "mainMotion": "document-focus-push",
+      "sourceAssets": [
+        {
+          "file": "assets/prospectus-first-page.png",
+          "kind": "exchange_filing_page",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "上交所公开发行材料的编辑性引用；只说明文件披露时点和主体，不表示已上市、已挂牌或适合交易。"
+        }
+      ],
+      "startState": "纯纯首帧已退出，整页文件在深色阅读台上完整建立。",
+      "endState": "公司名、文件标题与日期被同一根强调线串起后停住，字幕留在底部安全区；不暗示挂牌结果。",
+      "camera": { "kind": "camera_2d", "vector": "从整页轻推向页眉，强调线由左向右落下，终态静止。" },
+      "sharedObjectIds": ["issuer-line"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "issuer-line", "reason": "文件页眉的一根强调线继续向右展开为三条产品线。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [190, 231] },
+      "audioAnchor": { "kind": "narration", "cue": "“它到底是一家什么公司”问句落点与文件标题落稳。" }
+    },
+    {
+      "id": "pilot-shot-03-product-lines",
+      "timelineBeatId": "pilot-03-product-lines",
+      "renderer": "remotion:UnitreeIssuerPilot",
+      "narrativeAction": "让同一根文件强调线分成四足、人形和组件三条支线，并用 B2 与 G1 的真实官网画面把前两条落到可见产品上。",
+      "mainMotion": "line-unfold-to-products",
+      "sourceAssets": [
+        {
+          "file": "assets/official-b2-industry.jpg",
+          "kind": "official_product_image",
+          "source": "https://www.unitree.com/b2",
+          "rightsBoundary": "宇树官网公开 B2 产品图的编辑性引用；只说明公开产品形态，不证明具体任务、部署或长期可靠性。"
+        },
+        {
+          "file": "assets/official-g1-cover.png",
+          "kind": "official_product_page_capture",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "宇树官网公开 G1 页面截图的编辑性引用；只说明公开产品形态，不证明通用任务能力或商业化规模。"
+        }
+      ],
+      "startState": "发行文件已退出可读区，只保留同一根强调线作为连续载体。",
+      "endState": "四足 B2、人形 G1 和机器人组件三条分支均已建立，B2/G1 实物图完整停住。",
+      "camera": { "kind": "orthographic-relationship-stage", "vector": "线条从左向右展开；真实产品图从对应分支的终点展开，不做额外卡片飞入。" },
+      "sharedObjectIds": ["issuer-line", "product-line"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "product-line", "reason": "三条产品线会收束为收入结构图的三段颜色，保留关系而不滑页。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [340, 384] },
+      "audioAnchor": { "kind": "narration", "cue": "“四足机器人和组件”中第三条组件线落稳。" }
+    },
+    {
+      "id": "pilot-shot-04-revenue-answer",
+      "timelineBeatId": "pilot-04-revenue-preview",
+      "renderer": "remotion:UnitreeIssuerPilot",
+      "narrativeAction": "让三条产品线收成基于招股书的收入结构编辑图，建立“接下来从文件拆开看”的承诺并停住。",
+      "mainMotion": "product-lines-converge-to-revenue-map",
+      "sourceAssets": [
+        {
+          "file": "assets/editorial-2025-revenue-mix.png",
+          "kind": "editorial_chart_from_exchange_filing",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "纯纯AI依据宇树招股书产品收入表绘制的编辑图；不等同于行业份额、公司预测、估值或交易建议。"
+        }
+      ],
+      "startState": "三条产品线保持完整，可辨认的 B2/G1 实物图开始退为对应颜色。",
+      "endState": "收入结构图完整建立、来源标识可读并至少停住半秒，作为代表段的审看终态。",
+      "camera": { "kind": "camera_2d", "vector": "产品线沿原路径收拢到收入结构图，落稳后无额外抖动或镜头漂移。" },
+      "sharedObjectIds": ["product-line", "revenue-map"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段在公司产品结构结论处结束；完整片下一段才进入交付口径。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [447, 462] },
+      "audioAnchor": { "kind": "narration", "cue": "“拆开看”收束后保持收入图。" }
+    }
+  ]
+}

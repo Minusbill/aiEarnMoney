@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-02T22:48:19+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-Karpathy长时程Agent/X正文.md",
+    "sha256": "c59371fa1d7e5b2457babdb40a5a07c4583e7cf32709b150b107099a0b0a7ec3"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "AI 测试的单位，正在变",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "9db771aaf72877da4284155f0450cf726286b6e2e94cde29f7d438ac2702913d",
+    "body_start_sentinel": "Karpathy 今天把 LLM 测试往前推了一步：给 Opus 5 一段《指环王》、100 万 token 预算（他说约 10 美元），让它自己跑约 2 小时，用 Three.js 写出约 5500 行程序化渲染代码。",
+    "body_end_sentinel": "来源：@karpathy 公开实验 https://x.com/karpathy/status/2083749667410727319",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "AI测试的单位正在变化",
+        "source": "images/01-agent-evaluation-unit.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-Karpathy长时程Agent/images/01-agent-evaluation-unit.png",
+        "exists": true,
+        "sha256": "2372e3121ec4a0091a9fb96248d0fb4aef81cc4f97f2e23a9cbf8afc1abff466"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T09:30:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084451896547328406",
+  "official_source_url": "https://www.nasa.gov/technology/space-comms/nasa-delivers-navigation-system-for-commercial-lunar-relay/",
+  "attached_media_count": 0,
+  "official_link_card_preserved": true,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "SuperToken @memegoai",
+    "visible_body_start": "月球也要“蹭”GPS 了。",
+    "visible_body_end": "月球导航，先从把地球的信号听清开始。",
+    "visible_link_card_domain": "nasa.gov",
+    "visible_self_uploaded_media_count": 0
+  }
+}

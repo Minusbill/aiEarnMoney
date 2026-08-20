@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T12:48:55+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-Nature智利木乃伊天花DNA/post.md",
+    "sha256": "4bbd2a6b1076789e75202d8ea55c2b84c642fe74df3c675751a641205d65873d"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "智利木乃伊提供早期天花基因证据：纯纯AI X帖",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "31284f40e3b141036de969406870634d26c9a56f7f8dcf12971f0f7045a6a2f4",
+    "body_start_sentinel": "两具智利木乃伊，替一段殖民史补上了病毒 DNA 证据。",
+    "body_end_sentinel": "最妙的一点：团队原本只是在测试人类 DNA 分析软件。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T21:26:47+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-中国汽车出口-104万辆/post.md",
+    "sha256": "d8f96fde048de38e7ce0906529d7698af974c3ca5dc330d6fbe957ef22f982da"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "中国汽车出口 104 万辆",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "6c87120f076cfb5cdcca0ddbcc6d8271216749f3e6256b8a768e75d7c1cd7078",
+    "body_start_sentinel": "7 月，中国汽车单月出口超过 100 万辆。",
+    "body_end_sentinel": "来源：https://x.com/yicaichina/status/2087440680100810864",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "style_check",
+        "detail": "✗ X运营/草稿候选/2026-08-12-中国汽车出口-104万辆/post.md (正文 156 字) 清单收尾 1 处（上限 0） 例：三件事 → 轮换收尾：留一个具体动作、留一个待验证的疑问，或写完最后一个事实直接停 1 篇，1 篇需改写。 Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/运营系统/文风检查.mjs /Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-中国汽车出口-104万辆/post.md"
+      },
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2087531436547207302 2026-08-12-中国汽车出口-104万辆 SIMILAR 1 https://x.com/memegoai/status/2087531436547207302 2026-08-12-中国汽车出口-104万辆 SIMILAR 0.0173 https://x.com/memegoai/status/2087438659184472472 2026-08-12-中国人形机器人出货占比 SIMILAR 0.013"
+      },
+      {
+        "gate": "record_schema",
+        "detail": "ERROR: ENOENT: no such file or directory, stat '/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-中国汽车出口-104万辆/发布记录.md' Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/X运营/运营系统/record_schema.mjs check /Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-中国汽车出口-104万"
+      },
+      {
+        "gate": "candidate_evidence",
+        "detail": "cannot read 候选台账.md: ENOENT"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-12T15:51:17.903Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

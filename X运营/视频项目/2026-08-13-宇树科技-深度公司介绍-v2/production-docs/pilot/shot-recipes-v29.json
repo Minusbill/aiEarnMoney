@@ -1,0 +1,403 @@
+{
+  "schemaVersion": "1.1",
+  "timingAuthority": "production-docs/pilot/timeline-v29.json",
+  "methodBoundary": "代表段只验证新版口播从春晚标签进入公司身份问题、再落到两种官网真实产品形态的连续解释：封面与 H1 春晚回顾，编辑标签的放大和收束，H1 节点向 B2、G1、IM6014 三个真实产品对象展开，以及 G1、Go2 官网公开视频。H1 与 G1 是不同型号，不做伪 Morph；G1 与 Go2 的环形揭示是明确的编辑转场，不是假装同一连续现场。关系线、亮度、暂停动作和环形遮罩均为编辑解释。本段不证明工业任务、复购、技术排名、上市完成或估值。",
+  "shots": [
+    {
+      "id": "pilot-shot-01-cover-to-h1-establish",
+      "timelineBeatId": "pilot-01-cover-to-h1-establish",
+      "renderer": "remotion:UnitreeDeepDivePilot",
+      "narrativeAction": "第一帧保留纯纯主持人与 Unitree G1、Go2 真实产品主体的专用封面，在旁白开始前用不透明幕帘揭示 H1 春晚官方回顾图并停稳。",
+      "mainMotion": "opaque-curtain-from-cover-to-official-h1",
+      "factualSubjects": [
+        { "id": "unitree-g1", "label": "Unitree G1 人形机器人", "assetFile": "assets/official-g1-cover.png" },
+        { "id": "spring-gala-h1", "label": "Unitree H1 春晚官方回顾对象", "assetFile": "assets/official-h1-spring-gala.jpg" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/cover-video-1920x1080.png",
+          "kind": "deterministic_cover_with_separated_concept_and_fact_layers",
+          "evidenceRole": "editorial_explanation",
+          "subject": "纯纯主持人、标题、Unitree G1 与 Go2 真实产品主体的确定性封面排版",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "1f4fad1636a259f44ed27596c2d5c34d93ef021b29d7b2898af9aa8e339dd27c",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "production-docs/cover.json 的确定性合成；纯纯只作主持人，G1 与 Go2 仍来自官网真实素材；封面不证明功能、春晚现场或公司背书。"
+        },
+        {
+          "file": "assets/official-g1-cover.png",
+          "kind": "official_g1_product_capture",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-g1",
+          "subject": "Unitree G1 人形机器人",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "c13461b2e0c0463a84314fff8bf9e077f12e146d10539eba0e26736a28fab714",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "G1 官网公开产品画面；与后续春晚 H1 分开，不暗示同一型号。"
+        },
+        {
+          "file": "assets/official-h1-spring-gala.jpg",
+          "kind": "official_spring_gala_review_still",
+          "evidenceRole": "factual_subject",
+          "subjectId": "spring-gala-h1",
+          "subject": "Unitree H1 春晚官方回顾对象",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "81c5a92d7803872199c4c38a114c5ee31eeaca8ff36345dc281ce25f8eb7d372",
+          "source": "https://www.unitree.com/news/31",
+          "rightsBoundary": "Unitree 官网公开 H1 春晚回顾图的编辑性引用，只证明公开表演与公司发布的回顾对象。"
+        }
+      ],
+      "startState": "1920×1080 专用封面完整显示，标题、纯纯、G1 与 Go2 均未裁切。",
+      "endState": "H1 春晚回顾图完整铺满并停稳，旁白尚未进入。",
+      "camera": { "kind": "opaque-curtain", "vector": "封面从下向上被不透明幕帘移出；H1 底图只在末段由 1.8% 轻推回稳。" },
+      "sharedObjectIds": ["spring-gala-h1"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "spring-gala-h1", "reason": "下一镜保留同一张 H1 春晚事实图，只增加招股书来源与品牌影响焦点。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [0, 27, 44, 59] },
+      "audioAnchor": { "kind": "silence", "cue": "前置 2.000 秒 PCM 静音；不得伪造央视现场声。" }
+    },
+    {
+      "id": "pilot-shot-02-spring-gala-reach",
+      "timelineBeatId": "pilot-02-spring-gala-reach",
+      "renderer": "remotion:UnitreeDeepDivePilot",
+      "narrativeAction": "把 H1 春晚事实对象收进右侧主体窗，把招股意向书披露放进左侧浅色阅读区；原图自带英文不承担片内文字阅读。",
+      "mainMotion": "opaque-evidence-layout-expand-and-line-reveal",
+      "factualSubjects": [
+        { "id": "spring-gala-h1", "label": "Unitree H1 春晚官方回顾对象", "assetFile": "assets/official-h1-spring-gala.jpg" },
+        { "id": "prospectus-brand-disclosure", "label": "宇树招股意向书品牌影响披露", "assetFile": "assets/unitree-prospectus-20260731.pdf" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/official-h1-spring-gala.jpg",
+          "kind": "official_spring_gala_review_still",
+          "evidenceRole": "factual_subject",
+          "subjectId": "spring-gala-h1",
+          "subject": "Unitree H1 春晚官方回顾对象",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "81c5a92d7803872199c4c38a114c5ee31eeaca8ff36345dc281ce25f8eb7d372",
+          "source": "https://www.unitree.com/news/31",
+          "rightsBoundary": "画面只证明 H1 春晚公开回顾；品牌影响程度来自公司招股意向书披露。"
+        },
+        {
+          "file": "assets/unitree-prospectus-20260731.pdf",
+          "kind": "exchange_filing",
+          "evidenceRole": "factual_subject",
+          "subjectId": "prospectus-brand-disclosure",
+          "subject": "宇树招股意向书品牌影响披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "e4853787132a0030649ffe4ca6608b281e59aed0d6e3d0fe8667cfb1cdcff01f",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "招股意向书可证明公司作出该品牌影响解释，不等于独立舆情调查。"
+        }
+      ],
+      "startState": "H1 证据图作为连续背景保持不动，没有第二套可读页面叠加。",
+      "endState": "左侧浅色阅读区中的深色披露文字、来源与底线完整落稳；右侧 H1 主体窗裁出原图自带英文，H1 仍是唯一事实主对象。",
+      "camera": { "kind": "static-evidence-stage", "vector": "不透明浅色阅读区从左展开，右侧 H1 主体窗同步定位；底线从左向右绘出后停止。" },
+      "sharedObjectIds": ["spring-gala-h1"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "spring-gala-h1", "reason": "下一镜继续保留 H1 图，把讨论对象转为明确标注的编辑标签。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [72, 112, 148, 184] },
+      "audioAnchor": { "kind": "narration", "cue": "00:02.00 开始首句；00:05.90 句末后才切入反问。" }
+    },
+    {
+      "id": "pilot-shot-03-question-the-label",
+      "timelineBeatId": "pilot-03-question-the-label",
+      "renderer": "remotion:UnitreeDeepDivePilot",
+      "narrativeAction": "把“会跳舞”明确标成纯纯AI编辑观察，并用反问把单一印象置于质疑状态。",
+      "mainMotion": "editorial-label-lock-and-question-reveal",
+      "factualSubjects": [{ "id": "spring-gala-h1", "label": "Unitree H1 春晚官方回顾对象", "assetFile": "assets/official-h1-spring-gala.jpg" }],
+      "sourceAssets": [{
+        "file": "assets/official-h1-spring-gala.jpg",
+        "kind": "official_spring_gala_review_still",
+        "evidenceRole": "factual_subject",
+        "subjectId": "spring-gala-h1",
+        "subject": "Unitree H1 春晚官方回顾对象",
+        "sourceAuthenticity": "official_public",
+        "depictsClaimedObject": true,
+        "placeholder": false,
+        "fileSha256": "81c5a92d7803872199c4c38a114c5ee31eeaca8ff36345dc281ce25f8eb7d372",
+        "source": "https://www.unitree.com/news/31",
+        "rightsBoundary": "H1 回顾图为事实背景；“会跳舞”与反问为编辑图层，不代表公司原话或公众调查。"
+      }],
+      "startState": "H1 官方图完整可辨，编辑标签尚未进入。",
+      "endState": "“编辑观察 / 会跳舞”标签和反问同时完整可读，无事实页面叠压。",
+      "camera": { "kind": "orthographic-label-stage", "vector": "标签沿 x 轴进入并锁定；反问从右侧一次揭示，镜头本体静止。" },
+      "sharedObjectIds": ["spring-gala-h1", "performance-label"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "performance-label", "reason": "下一镜保留同一编辑标签，镜头只转变标签的视觉权重。" },
+      "hold": { "minSec": 0.4, "reviewFrames": [197, 218, 234] },
+      "audioAnchor": { "kind": "narration", "cue": "00:05.90 开始反问；00:07.90 反问完整结束后标签保持可读。" }
+    },
+    {
+      "id": "pilot-shot-04-dance-dominates",
+      "timelineBeatId": "pilot-04-dance-dominates",
+      "renderer": "remotion:UnitreeDeepDivePilot",
+      "narrativeAction": "让同一“会跳舞”标签在 H1 官方回顾图上变成唯一强焦点，对应“最醒目的画面”。",
+      "mainMotion": "editorial-label-spotlight-expand",
+      "factualSubjects": [{ "id": "spring-gala-h1", "label": "Unitree H1 春晚官方回顾对象", "assetFile": "assets/official-h1-spring-gala.jpg" }],
+      "sourceAssets": [{
+        "file": "assets/official-h1-spring-gala.jpg",
+        "kind": "official_spring_gala_review_still",
+        "evidenceRole": "factual_subject",
+        "subjectId": "spring-gala-h1",
+        "subject": "Unitree H1 春晚官方回顾对象",
+        "sourceAuthenticity": "official_public",
+        "depictsClaimedObject": true,
+        "placeholder": false,
+        "fileSha256": "81c5a92d7803872199c4c38a114c5ee31eeaca8ff36345dc281ce25f8eb7d372",
+        "source": "https://www.unitree.com/news/31",
+        "rightsBoundary": "H1 回顾图是唯一事实对象；标签焦点、亮度与描边均为编辑解释，不描述受众比例。"
+      }],
+      "startState": "同一“会跳舞”编辑标签停在左侧，H1 事实图仍完整可辨。",
+      "endState": "标签放大并锁定为画面最强编辑焦点，H1 图只作真实事件背景。",
+      "camera": { "kind": "orthographic-spotlight-stage", "vector": "不推拉事实图片；仅对标签做一次放大和光圈收束，终态停住。" },
+      "sharedObjectIds": ["performance-label"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "performance-label", "reason": "下一镜继续保留同一标签，显示其如何遮住公司问题。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [252, 286, 320] },
+      "audioAnchor": { "kind": "narration", "cue": "00:07.90 开始“那一夜”；00:11.20 画面只留下稳定的强焦点。" }
+    },
+    {
+      "id": "pilot-shot-05-label-too-bright",
+      "timelineBeatId": "pilot-05-label-too-bright",
+      "renderer": "remotion:UnitreeDeepDivePilot",
+      "narrativeAction": "把“标签太亮”落成醒目的编辑亮度，而非增加第二个可读页面或产品替身。",
+      "mainMotion": "editorial-brightness-pulse-and-hold",
+      "factualSubjects": [{ "id": "spring-gala-h1", "label": "Unitree H1 春晚官方回顾对象", "assetFile": "assets/official-h1-spring-gala.jpg" }],
+      "sourceAssets": [{
+        "file": "assets/official-h1-spring-gala.jpg",
+        "kind": "official_spring_gala_review_still",
+        "evidenceRole": "factual_subject",
+        "subjectId": "spring-gala-h1",
+        "subject": "Unitree H1 春晚官方回顾对象",
+        "sourceAuthenticity": "official_public",
+        "depictsClaimedObject": true,
+        "placeholder": false,
+        "fileSha256": "81c5a92d7803872199c4c38a114c5ee31eeaca8ff36345dc281ce25f8eb7d372",
+        "source": "https://www.unitree.com/news/31",
+        "rightsBoundary": "亮度和“标签太亮”是编辑隐喻；H1 真实回顾图不被替换、不外推为公司全部产品。"
+      }],
+      "startState": "醒目的“会跳舞”标签已锁定，背景 H1 保留来源角标。",
+      "endState": "亮度短促加强后完全停住，不出现循环闪烁或继续漂移。",
+      "camera": { "kind": "editorial-light-stage", "vector": "只做一次亮度呼吸并回到稳定曝光，镜头不移动。" },
+      "sharedObjectIds": ["performance-label"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "performance-label", "reason": "下一镜以相同标签形状解释公司问题为何被遮住。" },
+      "hold": { "minSec": 0.45, "reviewFrames": [353, 372, 386] },
+      "audioAnchor": { "kind": "narration", "cue": "00:11.20 开始“标签太亮”；00:12.95 亮度已经回稳，不抢下一句。" }
+    },
+    {
+      "id": "pilot-shot-06-company-obscured",
+      "timelineBeatId": "pilot-06-company-obscured",
+      "renderer": "remotion:UnitreeDeepDivePilot",
+      "narrativeAction": "保留同一编辑标签，让“公司”问题被其光圈局部遮住，表达“更容易看不清”而不伪造公司页面。",
+      "mainMotion": "editorial-occlusion-reveal",
+      "factualSubjects": [{ "id": "spring-gala-h1", "label": "Unitree H1 春晚官方回顾对象", "assetFile": "assets/official-h1-spring-gala.jpg" }],
+      "sourceAssets": [{
+        "file": "assets/official-h1-spring-gala.jpg",
+        "kind": "official_spring_gala_review_still",
+        "evidenceRole": "factual_subject",
+        "subjectId": "spring-gala-h1",
+        "subject": "Unitree H1 春晚官方回顾对象",
+        "sourceAuthenticity": "official_public",
+        "depictsClaimedObject": true,
+        "placeholder": false,
+        "fileSha256": "81c5a92d7803872199c4c38a114c5ee31eeaca8ff36345dc281ce25f8eb7d372",
+        "source": "https://www.unitree.com/news/31",
+        "rightsBoundary": "“公司”问题与遮住关系均为编辑图层；H1 官方图继续只证明春晚回顾对象。"
+      }],
+      "startState": "标签保持醒目，画面尚未出现公司问题文字。",
+      "endState": "公司问题文字局部被标签光圈压暗后停住，保持可读但不与字幕重叠。",
+      "camera": { "kind": "editorial-occlusion-stage", "vector": "不推拉；公司问题淡入，标签光圈在同一位置扩张后停住。" },
+      "sharedObjectIds": ["performance-label"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "performance-label", "reason": "下一镜让同一标签由暂停动作收束为 H1 春晚节点。" },
+      "hold": { "minSec": 0.4, "reviewFrames": [424, 447, 462] },
+      "audioAnchor": { "kind": "narration", "cue": "00:12.95 开始公司观察句；00:15.40 结束时编辑关系已停稳。" }
+    },
+    {
+      "id": "pilot-shot-07-pause-the-label",
+      "timelineBeatId": "pilot-07-pause-the-label",
+      "renderer": "remotion:UnitreeDeepDivePilot",
+      "narrativeAction": "暂停键命中同一“会跳舞”编辑标签，并用不透明 H1 纹理收束为“春晚表演节点”。",
+      "mainMotion": "pause-hit-and-label-collapse-to-h1-node",
+      "factualSubjects": [{ "id": "spring-gala-h1", "label": "Unitree H1 春晚官方回顾对象", "assetFile": "assets/official-h1-spring-gala.jpg" }],
+      "sourceAssets": [{
+        "file": "assets/official-h1-spring-gala.jpg",
+        "kind": "official_spring_gala_review_still",
+        "evidenceRole": "factual_subject",
+        "subjectId": "spring-gala-h1",
+        "subject": "Unitree H1 春晚官方回顾对象",
+        "sourceAuthenticity": "official_public",
+        "depictsClaimedObject": true,
+        "placeholder": false,
+        "fileSha256": "81c5a92d7803872199c4c38a114c5ee31eeaca8ff36345dc281ce25f8eb7d372",
+        "source": "https://www.unitree.com/news/31",
+        "rightsBoundary": "暂停键与标签收束为纯纯AI编辑动作；H1 纹理保持型号边界，不与 G1 混同。"
+      }],
+      "startState": "编辑标签、局部光圈与暂停键完整可见。",
+      "endState": "旧标签已被 H1 纹理完全遮罩，同一几何位置只剩“春晚表演节点”，无双层文字。",
+      "camera": { "kind": "orthographic-label-stage", "vector": "标签收束到固定节点坐标；镜头不做额外推拉。" },
+      "sharedObjectIds": ["performance-label", "capability-chain"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "capability-chain", "reason": "H1 节点在下一镜保持同一坐标和尺寸，关系链从其右缘展开。" },
+      "hold": { "minSec": 0.3, "reviewFrames": [470, 495, 507] },
+      "audioAnchor": { "kind": "narration", "cue": "00:15.40 开始“按下暂停”；00:17.04 句末节点已经落稳。" }
+    },
+    {
+      "id": "pilot-shot-08-expand-the-company",
+      "timelineBeatId": "pilot-08-expand-the-company",
+      "renderer": "remotion:UnitreeDeepDivePilot",
+      "narrativeAction": "保留 H1 春晚节点，依次展开 B2 四足、G1 人形与 IM6014 关节电机三个官网真实产品对象，把问题从舞台印象转向公司产品范围。",
+      "mainMotion": "capability-chain-expand-to-real-products",
+      "factualSubjects": [
+        { "id": "spring-gala-h1", "label": "Unitree H1 春晚官方回顾对象", "assetFile": "assets/official-h1-spring-gala.jpg" },
+        { "id": "unitree-b2", "label": "Unitree B2 四足机器人", "assetFile": "assets/official-b2-industry.jpg" },
+        { "id": "unitree-g1", "label": "Unitree G1 人形机器人", "assetFile": "assets/official-g1-cover.png" },
+        { "id": "unitree-im6014", "label": "Unitree IM6014 仿生机器人关节电机", "assetFile": "assets/official-im6014-joint-motor.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/official-h1-spring-gala.jpg",
+          "kind": "official_spring_gala_review_still",
+          "evidenceRole": "factual_subject",
+          "subjectId": "spring-gala-h1",
+          "subject": "Unitree H1 春晚官方回顾对象",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "81c5a92d7803872199c4c38a114c5ee31eeaca8ff36345dc281ce25f8eb7d372",
+          "source": "https://www.unitree.com/news/31",
+          "rightsBoundary": "只作为 H1 春晚表演节点缩略图；不与 G1 混同。"
+        },
+        {
+          "file": "assets/official-b2-industry.jpg",
+          "kind": "official_b2_product_photo",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-b2",
+          "subject": "Unitree B2 四足机器人",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "541cabe7590e736e93fa2e6018117d3ab1806adf17ea3e6c797b0a30f2393c36",
+          "source": "https://www.unitree.com/b2",
+          "rightsBoundary": "Unitree 官网公开 B2 产品实拍的编辑性引用；只证明该具体四足产品对象。"
+        },
+        {
+          "file": "assets/official-g1-cover.png",
+          "kind": "official_g1_product_capture",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-g1",
+          "subject": "Unitree G1 人形机器人",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "c13461b2e0c0463a84314fff8bf9e077f12e146d10539eba0e26736a28fab714",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "G1 官网公开产品画面；与春晚 H1 分开标注，不声称是同一型号。"
+        },
+        {
+          "file": "assets/official-im6014-joint-motor.png",
+          "kind": "official_im6014_product_image",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-im6014",
+          "subject": "Unitree IM6014 仿生机器人关节电机",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3f50d099401852a6a8156f84ebeab7154694ef61b62c0df0daeae65b6f0852fa",
+          "source": "https://www.unitree.com/IM6014",
+          "rightsBoundary": "Unitree 官网 Components 分类下 IM6014 产品页主视觉的编辑性引用；不外推为全部组件。"
+        }
+      ],
+      "startState": "左侧只有落稳的 H1 春晚节点，产品类别尚未获得视觉焦点。",
+      "endState": "H1、B2、G1、IM6014 四个具名真实对象完整分开，关系线只连接卡片边缘；字幕和来源均在安全区。",
+      "camera": { "kind": "orthographic-relationship-stage", "vector": "关系线从 H1 右缘沿 x 轴展开；节点按固定缓动依次就地建立，最后至少 0.8 秒完全静止。" },
+      "sharedObjectIds": ["capability-chain", "product-line"],
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "H1 春晚节点、B2/G1/组件关系图已经完成自己的解释，下一镜需让 G1 官网连续实拍承担真实动作证据；两种画面之间没有同一可诚实交接的对象。" },
+      "hold": { "minSec": 0.55, "reviewFrames": [542, 559, 572] },
+      "audioAnchor": { "kind": "narration", "cue": "00:17.04 开始公司问题；00:19.30 句末前产品链已经完整并静止。" }
+    },
+    {
+      "id": "pilot-shot-09-real-product-entry",
+      "timelineBeatId": "pilot-09-real-product-entry",
+      "renderer": "remotion:UnitreeDeepDivePilot",
+      "narrativeAction": "在公司问题之后硬切到 G1 官网连续室内动作，让真实产品本体而不是生成插图承担“两种产品形态”的第一个对象。",
+      "mainMotion": "official-g1-continuous-motion-with-single-slow-establish",
+      "factualSubjects": [
+        { "id": "unitree-g1-motion", "label": "Unitree G1 人形机器人官网连续动作", "assetFile": "assets/official-video/g1-learning.mp4" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/official-video/g1-learning.mp4",
+          "kind": "official_g1_product_page_video",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-g1-motion",
+          "subject": "Unitree G1 人形机器人官网连续动作",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "50c7396cac40c59d3ca6b83a3262261e015831409dd23ae92160e2abc93f08e1",
+          "source": "https://www.unitree.com/images/fadc6f0bc26747d6b4110fd5e5657857.mp4",
+          "rightsBoundary": "Unitree G1 产品页公开视频的编辑性引用；只展示原片 00:00.000–00:03.100 的连续室内动作，不表示性能复现、工业验收、客户任务、转授权或公司背书。"
+        }
+      ],
+      "startState": "上一镜的关系图已经完全停住；本镜硬切后 G1 官网连续实拍立即铺满，不把 H1、G1 或产品卡重叠为同一实物。",
+      "endState": "G1 在连续动作中保持完整可见，型号与官网来源角标稳定可读，底部只保留系统字幕安全区。",
+      "camera": { "kind": "bounded-editorial-establish", "vector": "只做从 1.035 到 1.010 的一次缓慢回稳取景；机器人动作来自原视频，不在镜头内叠加额外推拉或框选。" },
+      "sharedObjectIds": ["unitree-g1-motion"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "unitree-g1-motion", "reason": "下一镜从同一 G1 原视频的紧接帧继续，先保留同一型号和连续动作，再由明确编辑遮罩切到 Go2。" },
+      "hold": { "minSec": 0.65, "reviewFrames": [594, 622, 649] },
+      "audioAnchor": { "kind": "narration", "cue": "00:19.30 开始“答案先从两种真实产品形态开始看”；00:22.40 前 G1 已完整建立，不抢后一句型号点名。" }
+    },
+    {
+      "id": "pilot-shot-10-g1-go2-official-motion",
+      "timelineBeatId": "pilot-10-g1-go2-official-motion",
+      "renderer": "remotion:UnitreeDeepDivePilot",
+      "narrativeAction": "先延续上一镜的 G1 官网连续动作，再用不透明、硬边的环形编辑遮罩切到 Go2 官网连续动作；G1 标签先退出，Go2 标签在遮罩完成后才出现。",
+      "mainMotion": "g1-continuation-to-opaque-editorial-ring-reveal-of-go2",
+      "factualSubjects": [
+        { "id": "unitree-g1-motion", "label": "Unitree G1 人形机器人官网连续动作", "assetFile": "assets/official-video/g1-learning.mp4" },
+        { "id": "unitree-go2-motion", "label": "Unitree Go2 四足机器人官网连续动作", "assetFile": "assets/official-video/go2-hero-4-7.mp4" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/official-video/g1-learning.mp4",
+          "kind": "official_g1_product_page_video",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-g1-motion",
+          "subject": "Unitree G1 人形机器人官网连续动作",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "50c7396cac40c59d3ca6b83a3262261e015831409dd23ae92160e2abc93f08e1",
+          "source": "https://www.unitree.com/images/fadc6f0bc26747d6b4110fd5e5657857.mp4",
+          "rightsBoundary": "延续原片 00:03.100 起的连续室内动作；G1 标签在 Go2 画面出现前完全退出，编辑遮罩不意味着两款产品同处一个真实现场。"
+        },
+        {
+          "file": "assets/official-video/go2-hero-4-7.mp4",
+          "kind": "official_go2_product_page_video",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-go2-motion",
+          "subject": "Unitree Go2 四足机器人官网连续动作",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "713b1457ff4c85db745d7c50b066eda4a1ef18253973fc4081116c5131b06452",
+          "source": "https://oss-global-cdn.unitree.com/static/b666bad5b37742cb940f210eb097ac37.mp4",
+          "rightsBoundary": "Unitree Go2 产品页公开视频的编辑性引用；展示原片 00:00.000–00:02.800 的连续动作并冻结最后一帧约 0.848 秒，不外推为环境适应、客户任务或性能验证。"
+        }
+      ],
+      "startState": "G1 动作从上一镜原片时间 00:03.100 连续接入，G1 型号与来源角标可读；Go2、环形遮罩和 Go2 标签都未出现。",
+      "endState": "Go2 官网实拍铺满，Go2 标签落在暗色可读性底上；原片、编辑取景、字幕和来源在冻结末态至少 0.7 秒内同时静止。",
+      "camera": { "kind": "explicit-editorial-ring-transition", "vector": "G1 仅做细微回稳；在 00:23.33–00:24.17 用不透明硬边环形遮罩从中心揭示 Go2，不存在两段实拍的半透明叠影。Go2 由 1.070 缓慢回稳到 1.015，并在原片冻结前完成；末态不再继续缩放。" },
+      "sharedObjectIds": ["unitree-g1-motion"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段在两种真实产品形态建立后结束；完整片下一章才进入公司经营与产品参数，不在此处伪造更多连续现场。" },
+      "hold": { "minSec": 0.7, "reviewFrames": [675, 700, 724, 742, 760, 781] },
+      "audioAnchor": { "kind": "narration", "cue": "00:22.40 开始“G1 人形机器人，和 Go2 四足机器人”；G1 标签在约 00:23.33 前退出，Go2 标签在约 00:24.30 后出现，00:25.20 后保持 Go2 终态直到 00:26.048。" }
+    }
+  ]
+}

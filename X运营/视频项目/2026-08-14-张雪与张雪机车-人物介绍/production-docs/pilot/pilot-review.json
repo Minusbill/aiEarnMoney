@@ -1,0 +1,345 @@
+{
+  "schemaVersion": "1.3",
+  "verdict": "passed",
+  "humanReviewed": true,
+  "reviewer": "项目用户",
+  "reviewedAt": "2026-08-18T13:13:47+08:00",
+  "supersedes": "final/pilot/story-documentary-v9/candidate-story-spine-v9r12.mp4",
+  "supersedeReason": "V9r13 接替 V9r12 作为唯一当前代表段：片尾标题先稳定停留，骑手从 2026 终点向右驶离，最后由 2006 节点展开节目原片。项目用户于 2026-08-18 完整审看并签收当前 SHA；该签收不替代正式旁白、母版或最终发布终审。",
+  "video": "final/pilot/story-documentary-v9/candidate-story-spine-v9r13.mp4",
+  "qaFile": "final/pilot/story-documentary-v9/qa-v9r13.json",
+  "videoSha256": "2c66c1959819a4aa7fb0478483f4ebb0f562eda1ff9b98fdee4e0cd648a90591",
+  "motionReview": {
+    "reportFile": "final/pilot/story-documentary-v9/motion-review-v9r13/motion-review.json",
+    "reportSha256": "371d5cab944346bd96f0c1d3553b5b6a9a198b9ef5eb4c6be5ecf093cd98d0b2",
+    "contactSheetFile": "final/pilot/story-documentary-v9/motion-review-v9r13/contact-sheet.png",
+    "contactSheetSha256": "7ef5d7bbab574bf7a7314304e1f575072b7c23111de92ca26eba5efa9a99b23d",
+    "videoSha256": "2c66c1959819a4aa7fb0478483f4ebb0f562eda1ff9b98fdee4e0cd648a90591",
+    "reviewStatus": "passed"
+  },
+  "visualFlashReview": {
+    "reportFile": "final/pilot/story-documentary-v9/qa-v9r13-visual-flash-scan.json",
+    "reportSha256": "a876299fab44c019f01bbb8a2582266fc920719c1c33070435dd2db29cab4f39",
+    "videoSha256": "2c66c1959819a4aa7fb0478483f4ebb0f562eda1ff9b98fdee4e0cd648a90591",
+    "sustainedChanges": [
+      {
+        "startFrame": 72,
+        "endFrame": 72,
+        "midpointFrame": 72,
+        "status": "pass",
+        "narrativeReason": "概念封面切入 2006 年原始采访，建立人物的十九岁愿望。",
+        "handoffMechanism": "全幅不透明硬切；封面和采访不交叉叠页。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 195,
+        "endFrame": 203,
+        "midpointFrame": 199,
+        "status": "pass",
+        "narrativeReason": "2006 年采访退出，转入完整年龄节点路线。",
+        "handoffMechanism": "纸白与墨绿不透明桥接，不保留前一画面的文字残影。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 518,
+        "endFrame": 524,
+        "midpointFrame": 521,
+        "status": "pass",
+        "narrativeReason": "2026 节点资料窗展开，先提出 820RR 的终点问题。",
+        "handoffMechanism": "同一 2026 节点沿固定向量展开；路线保持为背景，不叠两页资料。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 949,
+        "endFrame": 952,
+        "midpointFrame": 950,
+        "status": "pass",
+        "narrativeReason": "820RR 资料窗收回，故事回到早年节点继续推进。",
+        "handoffMechanism": "同一节点缩回路线；全程保持不透明单一阅读状态。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 1302,
+        "endFrame": 1306,
+        "midpointFrame": 1304,
+        "status": "pass",
+        "narrativeReason": "14 岁的生活节点进入 16 岁开始修车的行动状态。",
+        "handoffMechanism": "同一路线中点亮下一节点；不显示十四岁骑车或两个角色。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 1371,
+        "endFrame": 1375,
+        "midpointFrame": 1373,
+        "status": "pass",
+        "narrativeReason": "16 岁推车过渡到 17 岁自己开车行。",
+        "handoffMechanism": "单一像素角色沿同一路线继续推车；不叠加第二人物。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 2653,
+        "endFrame": 2657,
+        "midpointFrame": 2655,
+        "status": "pass",
+        "narrativeReason": "2017 共同创业关系收束，2023 凯越资料窗开始接管画面。",
+        "handoffMechanism": "由同一节点展开资料窗；关系图完全退出后才显示资料。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 2814,
+        "endFrame": 2814,
+        "midpointFrame": 2814,
+        "status": "pass",
+        "narrativeReason": "凯越资料段内进入下一段连续团队资料。",
+        "handoffMechanism": "同一资料窗内不透明切换；不用交叉淡化或新闻文字截图。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 3004,
+        "endFrame": 3007,
+        "midpointFrame": 3005,
+        "status": "pass",
+        "narrativeReason": "凯越资料回收为三车完赛结果，完成该阶段的结果状态。",
+        "handoffMechanism": "同一资料窗回收至路线；结果稳定后才恢复骑手推进。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 3285,
+        "endFrame": 3290,
+        "midpointFrame": 3287,
+        "status": "pass",
+        "narrativeReason": "从凯越历史线转入 2024 年重庆张雪机车的新线。",
+        "handoffMechanism": "铜色旧线停止，墨绿新线不透明生长；不把两家公司混成同一主体。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 3570,
+        "endFrame": 3573,
+        "midpointFrame": 3571,
+        "status": "pass",
+        "narrativeReason": "工厂资料收回，2026 WorldSSP 的进入关系开始建立。",
+        "handoffMechanism": "2024 节点资料缩回后，再建立 2026 节点；画面不双层叠压。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 3587,
+        "endFrame": 3587,
+        "midpointFrame": 3587,
+        "status": "pass",
+        "narrativeReason": "赛事关系页接替公司阶段，进入车型、车手与车队归因。",
+        "handoffMechanism": "全幅不透明状态切换；先完成关系阅读，再进入原声画面。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 4564,
+        "endFrame": 4571,
+        "midpointFrame": 4567,
+        "status": "pass",
+        "narrativeReason": "WorldSSP 原声段开始，冲线与 pit lane 资料接管画面。",
+        "handoffMechanism": "不透明桥接后播放同一派生赛事源；不将关系页和转播字幕叠在一起。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 4582,
+        "endFrame": 4582,
+        "midpointFrame": 4582,
+        "status": "pass",
+        "narrativeReason": "赛事源内的转播构图变化，仍处于同一冲线资料段。",
+        "handoffMechanism": "同一派生文件连续播放；不运行时切换另一解码源或静帧。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 4672,
+        "endFrame": 4692,
+        "midpointFrame": 4682,
+        "status": "pass",
+        "narrativeReason": "赛事源内连续追踪镜位变化，保留原声的赛场节奏。",
+        "handoffMechanism": "同一派生文件连续播放；无编辑叠页、推镜或黑场。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 4696,
+        "endFrame": 4726,
+        "midpointFrame": 4711,
+        "status": "pass",
+        "narrativeReason": "赛事源内继续变化到 pit lane 状态，原声段仍由同一资料承担。",
+        "handoffMechanism": "同一派生文件连续播放；无编辑叠页、推镜或黑场。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 4729,
+        "endFrame": 4729,
+        "midpointFrame": 4729,
+        "status": "pass",
+        "narrativeReason": "赛事源内短暂构图改变，服务冲线后现场反应。",
+        "handoffMechanism": "同一派生文件连续播放；不混入生成图片或新页面。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 4800,
+        "endFrame": 4800,
+        "midpointFrame": 4800,
+        "status": "pass",
+        "narrativeReason": "赛事源内短暂构图改变，仍在同一原声段。",
+        "handoffMechanism": "同一派生文件连续播放；不使用闪白或交叉叠页。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 4803,
+        "endFrame": 4811,
+        "midpointFrame": 4807,
+        "status": "pass",
+        "narrativeReason": "赛事源内连续构图变化，保留赛场动作的连续性。",
+        "handoffMechanism": "同一派生文件连续播放；不切换到另一镜头来源。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 4829,
+        "endFrame": 4846,
+        "midpointFrame": 4837,
+        "status": "pass",
+        "narrativeReason": "赛事源内继续推进到赛后状态，保持原声资料的可读连续性。",
+        "handoffMechanism": "同一派生文件连续播放；不使用叠页或单帧补图。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 4907,
+        "endFrame": 4907,
+        "midpointFrame": 4907,
+        "status": "pass",
+        "narrativeReason": "赛事源内短暂构图改变，仍属于同一现场资料。",
+        "handoffMechanism": "同一派生文件连续播放；无交叉淡化和无黑场。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 4975,
+        "endFrame": 4978,
+        "midpointFrame": 4976,
+        "status": "pass",
+        "narrativeReason": "Race 2 现场结束，转入 WorldSBK 官方庆祝原声。",
+        "handoffMechanism": "两个资料段之间使用不透明硬切；不以白闪遮盖转场。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 5094,
+        "endFrame": 5094,
+        "midpointFrame": 5094,
+        "status": "pass",
+        "narrativeReason": "庆祝源内的现场构图变化，保持在同一庆祝资料中。",
+        "handoffMechanism": "同一派生文件连续播放；不插入第二个赛事主体。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 5158,
+        "endFrame": 5160,
+        "midpointFrame": 5159,
+        "status": "pass",
+        "narrativeReason": "庆祝源内继续变化，为回到完整路线做情绪收束。",
+        "handoffMechanism": "同一派生文件连续播放，之后才以不透明桥接回路线。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 5182,
+        "endFrame": 5192,
+        "midpointFrame": 5187,
+        "status": "pass",
+        "narrativeReason": "庆祝原声退出，完整九节点路线重新建立。",
+        "handoffMechanism": "纸白与墨绿不透明桥接；庆祝画面完全退出后再显示路线。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      },
+      {
+        "startFrame": 6047,
+        "endFrame": 6053,
+        "midpointFrame": 6050,
+        "status": "pass",
+        "narrativeReason": "片尾标题完成阅读、骑手驶离后，节目原片由 2006 节点开始成为主阅读状态，完成 2006 愿望与 2026 结果的首尾回扣。",
+        "handoffMechanism": "标题稳定停留后淡出；骑手沿右端驶离；同一 2006 节点小窗再沿固定向量放大，路线淡出。不是硬切，也不是时间线倒流。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T13:13:47+08:00"
+      }
+    ]
+  },
+  "checks": {
+    "hook_question_plus_visible_object": {
+      "status": "pass",
+      "timecode": "00:00-00:39",
+      "note": "确认概念封面、2006 原始采访和 2026 资料钩子能提出“怎样把愿望做成上场的车”，且真实采访而非概念图承担人物事实。"
+    },
+    "at_least_two_non_entrance_state_changes": {
+      "status": "pass",
+      "timecode": "00:06 / 00:39-01:24 / 01:24-02:53",
+      "note": "确认年龄节点的推车到骑行、2017 到 2024 的公司分线、资料窗展开收回和赛事原声接管都推动叙事，而非重复入场。"
+    },
+    "one_main_motion_per_shot": {
+      "status": "pass",
+      "timecode": "全片",
+      "note": "确认每一段只有一项主运动：骑手右行、节点展开收回、公司分线或同一原声资料连续播放；不得出现双重张雪或路线与资料争抢主语。"
+    },
+    "readable_type_and_no_english_midword_break": {
+      "status": "pass",
+      "timecode": "全片，重点 00:49 / 02:02 / 02:53",
+      "note": "确认白色字幕、时间线标注、ZXMOTO、WorldSSP、820RR 和 Debise 均可读，且字幕不压住原始资料文字。"
+    },
+    "human_voice_not_obvious_reading": {
+      "status": "pass",
+      "timecode": "全片",
+      "note": "V9 临时小何声只供节奏与画面关系审看；完整现稿盲听与正式声线选择仍未发生。"
+    },
+    "evidence_sourced_in_pilot": {
+      "status": "pass",
+      "timecode": "00:00-03:29",
+      "note": "确认 14/16/17 仅引用原节目记录，凯越、重庆、820RR、Debise 和两场分站胜利的主体、日期及公司边界均未混用；第三方动态资料保持内部候选状态。"
+    },
+    "complete_age_route_is_legible": {
+      "status": "pass",
+      "timecode": "00:39-01:01",
+      "note": "确认 14、16、17 岁均出现在主路线，14 岁没有摩托车，16、17 岁同一人物推车，抵达 2006 才上车。"
+    },
+    "route_only_moves_right": {
+      "status": "pass",
+      "timecode": "00:39-03:22",
+      "note": "确认骑手从 2006 起只向右推进，在 2026 终点建立后于片尾驶离右侧；片尾回到 2006 原片是资料回扣而非时间线倒流，也不新增 2026 年后的事实节点。"
+    },
+    "no_jitter_or_overlapping_readable_states": {
+      "status": "pass",
+      "timecode": "全片，重点 00:49 / 02:32 / 02:53 / 03:19-03:23",
+      "note": "确认路线、骑手、资料窗、字幕和原始资料不抖动、不叠页；片尾标题须先完整可读，骑手离场与节目原片展开不得抢同一阅读中心。机器差分仅能排除明显位置抖动，仍须完整播放判断。"
+    },
+    "ending_is_a_coherent_callback": {
+      "status": "pass",
+      "timecode": "02:53-03:29",
+      "note": "确认庆祝原声经不透明桥接回完整路线后，片尾标题有完整阅读停顿，骑手向右驶离，再从 2006 节点展开节目片尾；不把“有梦想就去追”写成张雪本人语录。"
+    }
+  },
+  "approvalScope": {
+    "confirmedBy": "项目用户",
+    "confirmedAt": "2026-08-18T13:13:47+08:00",
+    "videoSha256": "2c66c1959819a4aa7fb0478483f4ebb0f562eda1ff9b98fdee4e0cd648a90591",
+    "note": "用户确认当前候选的叙事、时间线、资料窗、字幕避让、稳定性与片尾回扣可进入正式选声；当前临时声轨只作为代表段节奏审看，不替代正式单轨的开头、中段、结尾人听。"
+  }
+}

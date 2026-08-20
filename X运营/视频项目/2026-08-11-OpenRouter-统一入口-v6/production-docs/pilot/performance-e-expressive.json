@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/performance-audition-full.txt",
+  "audioFile": "audio/performance-auditions/e-expressive.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "nuanyangnv2",
+    "label": "暖阳女声 2.0"
+  },
+  "speedRatio": -4,
+  "audioSampleRate": 48000,
+  "performance": {
+    "sectionId": "openrouter-pilot-performance-e-expressive-v1",
+    "contextTexts": [
+      "像一位自然、有经验的成年女性科技博主在当面讲解。保持温暖和清晰，但不要平铺直叙；让听众听见思考、反差和结论。",
+      "表演曲线：首句轻快地抛出问题；第二句压低一点，在‘不只是’制造反差；三项关系逐项加重但不喊；最后一句松下来，把‘一个入口’当作答案落稳。",
+      "避免客服腔和新闻播报腔。不要每句同速同高，不要拖长尾音；停顿来自语义，不要机械分句。"
+    ]
+  },
+  "audition": {
+    "id": "e-expressive",
+    "label": "B",
+    "purpose": "single-track expressive performance"
+  },
+  "measured": {
+    "durationSec": 14.184,
+    "sha256": "734c870943e322f04041a59483e2a63fe8532b215bd8b9f0e9096909709db1cd",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-11T21:07:27.298Z",
+  "ttsChars": 83
+}

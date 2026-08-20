@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.3",
+  "title": "SuperToken 多模型产品介绍代表段 v5",
+  "audioFile": "audio/auditions/pilot-v5/pilot-narration.mp3",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "renderer": "remotion:SuperTokenProductPilotV5",
+  "timingStatus": "measured_audio_locked",
+  "timingSource": {
+    "text": "production-docs/pilot/narration.txt",
+    "textSha256": "1469d0be6df38fc891e67f340f925a6c3dfc66b6b8029cf489a59f1f30537991",
+    "audioManifest": "production-docs/pilot/narration.json",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "audioSha256": "2dbed73f2db0011213706626e5496bb396089601217bff443b907dae8c9d9941",
+    "spokenDurationSec": 18.624,
+    "durationSec": 18.624,
+    "alignmentMethod": "音轨静音边界复核：每句群在实际发声前后的自然停顿处切分；显示文字逐字来自审核旁白。"
+  },
+  "captionContract": {
+    "language": "zh-CN",
+    "authoritativeText": "production-docs/pilot/narration.txt",
+    "authoritativeTextSha256": "1469d0be6df38fc891e67f340f925a6c3dfc66b6b8029cf489a59f1f30537991",
+    "renderPolicy": "终端句末标点不显示；字幕置于独立深色安全带，不压住真实网页窗口或编辑对象。"
+  },
+  "beats": [
+    {
+      "id": "pilot-v5-01-ai-tools",
+      "startSec": 0,
+      "endSec": 2.207,
+      "caption": "AI 工具越来越多。",
+      "captionLines": ["AI 工具越来越多"],
+      "sourceStatus": "首页真实动态 Hero 从安全首帧进入。"
+    },
+    {
+      "id": "pilot-v5-02-not-one-model",
+      "startSec": 2.207,
+      "endSec": 4.05,
+      "caption": "麻烦不是少一个模型。",
+      "captionLines": ["麻烦不是少一个模型"],
+      "sourceStatus": "首页真实动态 Hero 持续可见；不叠加假模型元素。"
+    },
+    {
+      "id": "pilot-v5-03-too-many",
+      "startSec": 4.05,
+      "endSec": 5.392,
+      "caption": "而是模型多到，",
+      "captionLines": ["而是模型多到"],
+      "sourceStatus": "首页退入不透明桥接，编辑任务卡开始进入。"
+    },
+    {
+      "id": "pilot-v5-04-where-to-start",
+      "startSec": 5.392,
+      "endSec": 7.335,
+      "caption": "不知道该从哪里开始用。",
+      "captionLines": ["不知道该从哪里开始用"],
+      "sourceStatus": "编辑任务卡在独立暗场完成三卡排布。"
+    },
+    {
+      "id": "pilot-v5-05-task-types",
+      "startSec": 7.335,
+      "endSec": 8.171,
+      "caption": "写代码、做图、做视频。",
+      "captionLines": ["写代码、做图、做视频"],
+      "sourceStatus": "三张编辑任务卡依次点亮；不代表官网 UI 或自动选模。"
+    },
+    {
+      "id": "pilot-v5-06-switching-entry",
+      "startSec": 8.171,
+      "endSec": 9.899,
+      "caption": "每种任务，都可能换一次入口。",
+      "captionLines": ["每种任务，都可能换一次入口"],
+      "sourceStatus": "三卡沿同一轨道收束成主卡，准备交给真实产品页面。"
+    },
+    {
+      "id": "pilot-v5-07-brand-name",
+      "startSec": 9.899,
+      "endSec": 12.437,
+      "caption": "SuperToken，",
+      "captionLines": ["SuperToken"],
+      "sourceStatus": "主卡退出后，当前公开模型广场可见的供应商标识进入有限模型生态；空间关系是编辑解释。"
+    },
+    {
+      "id": "pilot-v5-08-one-platform",
+      "startSec": 12.437,
+      "endSec": 13.469,
+      "caption": "把多家模型集中到一个平台。",
+      "captionLines": ["把多家模型集中到一个平台"],
+      "sourceStatus": "有限模型生态稳定可读；不朗读模型数量、价格、筛选字段或完整清单。"
+    },
+    {
+      "id": "pilot-v5-09-fit-task",
+      "startSec": 13.469,
+      "endSec": 15.78,
+      "caption": "选择更贴近任务，",
+      "captionLines": ["选择更贴近任务"],
+      "sourceStatus": "模型生态退场后，编辑任务体在 3D 底座上落位。"
+    },
+    {
+      "id": "pilot-v5-10-cost-control",
+      "startSec": 15.78,
+      "endSec": 18.624,
+      "caption": "成本才更可控。",
+      "captionLines": ["成本才更可控"],
+      "sourceStatus": "三任务体平衡停留，画面只给出“成本更可控”这一定性结论。"
+    }
+  ],
+  "supersedes": {
+    "timeline": "production-docs/pilot/timeline.json 的 v2 筛选器方案",
+    "reason": "旧方案以 Provider、Endpoint type 筛选和 Key/Token 叙事为中心，违背当前轻量客户介绍主线；旧时长及旧音频不得复用。"
+  }
+}

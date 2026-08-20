@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T18:20:02+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-马斯克-Grok-Build-v0.2.119/post.md",
+    "sha256": "0ba0e41a99a1e9477fba2e0e5f9580d29b85b650dfdbc2d738d4a697808b9a37"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "马斯克转发的 Grok Build v0.2.119",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "63ec69ed673bd078be01450ea9ed7ad3e2f92cd19d3e24636ec9c90df6ac960b",
+    "body_start_sentinel": "马斯克转了 Grok Build v0.2.119 🛠️",
+    "body_end_sentinel": "Agent 好不好用，很多时候就卡在这些小地方。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

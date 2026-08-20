@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T02:53:26+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-OpenAI-Custom-GPT-Actions-状态更正/post.md",
+    "sha256": "86a2a52abc06336202f6172c92d4a1b6d511d78361595891cef78cf9ec60b657"
+  },
+  "content": {
+    "kind": "x-reply",
+    "title": "OpenAI Custom GPT Actions 状态更正",
+    "summary": "更正原帖中已过时的 investigating 状态；官方更新为 identified，仍在实施缓解。",
+    "body_heading": "X正文",
+    "body_sha256": "36d46347f98eac1ab380f5f6fc006f88053409670cbb738e4eeaf31bccbdeda7",
+    "body_start_sentinel": "更新（北京时间 02:28）：OpenAI 状态页已把 Custom GPT Actions 从 investigating 更新为 identified，官方说仍在实施缓解，尚未宣布恢复。原帖中的“仍在 investigating”已过时。",
+    "body_end_sentinel": "https://status.openai.com/incidents/01KZ9DMQD2GJ8JJWDN7572RH78",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "reply": {
+    "in_reply_to": "https://x.com/memegoai/status/2085056848999379020"
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "zero_placeholders",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "image_hashes_exact",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "image_count_exact",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "zero_local_or_base64_references",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "section_order_preserved",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json exists but body_text is missing"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:57.324Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T20:24:38+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-宇树IPO-发行定价/post.md",
+    "sha256": "a5fae4ad5a0f598fd6b507ffdc7d98afaea3948d07aac8cc4f55bfd034425be6"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "宇树科技 IPO 发行定价",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "3d56676bed538bd02ba083e564a41f7485601287674d08f48df59a1e17b76368",
+    "body_start_sentinel": "宇树科技今天把机器人送上了公开市场的定价台。",
+    "body_end_sentinel": "上交所公告：https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-06/688836_20260806_1MAL.pdf",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T12:26:05.127Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

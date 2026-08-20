@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.2",
+  "title": "SuperToken 产品介绍｜一个入口，接入多模型",
+  "audioFile": "audio/narration.mp3",
+  "durationSec": 72.72,
+  "openingPreRollSec": 1.2,
+  "timingAuthority": "正式单轨 xiaohe2 旁白实测 71.52 秒（SHA 7436dce99787740fd65c1125e281c22eeb83045c04d9197c9cd2217013558a08），加封面无旁白动效 1.20 秒。",
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "authoritativeText": "production-docs/narration.txt",
+    "sourceRole": "reviewed_narration",
+    "captionsFile": "production-docs/captions.json",
+    "asr": {
+      "role": "timing_only",
+      "file": "production-docs/alignment/timing-with-cover-prelude-v7.json"
+    }
+  },
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "transition": {
+    "type": "opaque_bridge",
+    "durationSec": 0.45
+  },
+  "beats": [
+    {
+      "id": "beat-00-cover-token",
+      "startSec": 0,
+      "endSec": 1.2,
+      "caption": "",
+      "sourceStatus": "approved_cover_candidate_pending_human_visual_review",
+      "visual": {
+        "kind": "editorial_motion",
+        "renderer": "remotion:SuperTokenCoverHeroIntroV3"
+      }
+    },
+    {
+      "id": "beat-01-problem",
+      "startSec": 1.2,
+      "endSec": 13.16,
+      "caption": "AI 工具越来越多。麻烦不是少一个模型。而是模型多到，不知道该从哪里开始用。写代码、做图、做视频。每种任务，都可能换一次入口。",
+      "sourceStatus": "editorial_task_cards_no_product_ui",
+      "visual": {
+        "kind": "mixed",
+        "renderer": "remotion:SuperTokenProductFullV1"
+      }
+    },
+    {
+      "id": "beat-02-one-platform",
+      "startSec": 13.16,
+      "endSec": 28.72,
+      "caption": "SuperToken，把多家模型集中到一个平台。现在，已经服务多家企业，也有上千名用户。开发、创作和团队使用，都从同一个地方开始。不必先记住一长串模型名。先把手上的事做出来。",
+      "sourceStatus": "editorial_unbranded_model_field_and_authorized_scale",
+      "visual": {
+        "kind": "editorial_motion",
+        "renderer": "remotion:SuperTokenProductFullV1"
+      }
+    },
+    {
+      "id": "beat-03-task-fit",
+      "startSec": 28.72,
+      "endSec": 40.64,
+      "caption": "模型多，不是为了堆选择。是让不同任务，可以用更合适的能力来完成。不用每件事，都上最重的工具。选择更贴近任务，成本才更可控。",
+      "sourceStatus": "editorial_3d_task_cost_relationship",
+      "visual": {
+        "kind": "editorial_motion",
+        "renderer": "remotion:SuperTokenProductFullV1"
+      }
+    },
+    {
+      "id": "beat-04-work-modes",
+      "startSec": 40.64,
+      "endSec": 50.48,
+      "caption": "写代码时，把模型接进常用的开发工具。做图和做视频时，再切到对应的创作能力。一套平台，接住不同的工作方式。",
+      "sourceStatus": "editorial_3d_structure_and_storyboard_workflow",
+      "visual": {
+        "kind": "editorial_motion",
+        "renderer": "remotion:SuperTokenProductFullV1"
+      }
+    },
+    {
+      "id": "beat-05-scale",
+      "startSec": 50.48,
+      "endSec": 64.24,
+      "caption": "一个人，可以先把工作跑通。团队使用时，再管理权限、额度和费用。业务量继续增长，也可以进入企业方案。高并发场景、私有化和专属线路，按业务需要继续扩展。",
+      "sourceStatus": "editorial_scale_gates",
+      "visual": {
+        "kind": "editorial_motion",
+        "renderer": "remotion:SuperTokenProductFullV1"
+      }
+    },
+    {
+      "id": "beat-06-lockup",
+      "startSec": 64.24,
+      "endSec": 72.72,
+      "caption": "模型会继续变多。真正重要的，是你能不能更快把它们用起来。SuperToken，让多模型不再是一堆名字。",
+      "sourceStatus": "editorial_brand_lockup",
+      "visual": {
+        "kind": "editorial_motion",
+        "renderer": "remotion:SuperTokenProductFullV1"
+      }
+    }
+  ]
+}

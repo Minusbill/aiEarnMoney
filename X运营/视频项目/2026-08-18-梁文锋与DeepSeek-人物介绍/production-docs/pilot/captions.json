@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "pilot-caption-map@1",
+  "scope": "pilot_opening_v7_only",
+  "sourceRole": "reviewed_narration",
+  "authoritativeText": "production-docs/pilot/narration-opening-v5.txt",
+  "authoritativeTextSha256": "c91da642062d2893aa62f6f571d86a809cbac323691f56e65249489adb94c05c",
+  "timingAuthority": "production-docs/pilot/timeline.json",
+  "timingMethod": "v7 单轨旁白实测 20.256 秒；每个字幕区间按句群停顿与画面可读停留切分，不使用 ASR。",
+  "segments": [
+    {
+      "beatId": "pilot-person-arrival",
+      "startSec": 0,
+      "endSec": 4.1,
+      "text": "很多人第一次听到梁文锋，是在 2025 年 1 月。",
+      "sourceTextStart": 0,
+      "sourceTextEnd": 26,
+      "displayLines": ["很多人第一次听到梁文锋，是在 2025 年 1 月"],
+      "displayMode": "cover_headline",
+      "displayBoundary": "已签收封面完整显示人物、片名和十六年主题，不叠加重复底部字幕。"
+    },
+    {
+      "beatId": "pilot-r1-market-reaction",
+      "startSec": 4.1,
+      "endSec": 9.05,
+      "text": "DeepSeek-R1 发布一周后，英伟达一天损失了 5930 亿美元市值。",
+      "sourceTextStart": 28,
+      "sourceTextEnd": 66,
+      "displayLines": ["DeepSeek-R1 发布一周后，", "英伟达一天损失了 5930 亿美元市值"],
+      "displayPosition": { "mode": "top", "topPx": 760, "centerXPx": 520 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "置于论文标题页左侧的空白，不覆盖右侧真实论文标题、蓝鲸标识或底部来源锚点。"
+    },
+    {
+      "beatId": "pilot-sixteen-year-2019",
+      "startSec": 9.05,
+      "endSec": 12.4,
+      "text": "梁文锋说，外界看到的是 2015 年后的幻方，",
+      "sourceTextStart": 68,
+      "sourceTextEnd": 91,
+      "displayLines": ["梁文锋说，外界看到的是 2015 年", "后的幻方，"],
+      "displayPosition": { "mode": "top", "topPx": 804, "centerXPx": 970 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "幻方官网的年份、标题与正文均保留在上半部，字幕置于下方空白。"
+    },
+    {
+      "beatId": "pilot-sixteen-year-2021",
+      "startSec": 12.4,
+      "endSec": 15.7,
+      "text": "他们其实做了十六年。",
+      "sourceTextStart": 91,
+      "sourceTextEnd": 101,
+      "displayLines": ["他们其实做了十六年"],
+      "displayPosition": { "mode": "top", "topPx": 844, "centerXPx": 930 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "幻方官网的年份、标题与正文均保留在上半部，字幕置于下方空白。"
+    },
+    {
+      "beatId": "pilot-career-question",
+      "startSec": 15.7,
+      "endSec": 20.256,
+      "text": "一个做机器视觉的人，为什么从量化交易走向基础模型？",
+      "sourceTextStart": 103,
+      "sourceTextEnd": 128,
+      "displayLines": ["一个做机器视觉的人，为什么从", "量化交易走向基础模型"],
+      "displayPosition": { "mode": "top", "topPx": 812, "centerXPx": 600 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "原始人物照没有片内字幕；字幕位于左侧暗场，不压人物脸、手势或讲台。"
+    }
+  ]
+}

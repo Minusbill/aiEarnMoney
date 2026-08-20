@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "timelineAuthority": "production-docs/pilot-data/rebuild-v1/timeline.json",
+  "renderer": "remotion:UnitreeDataChapterPilotV1",
+  "masterDeliveryVisual": {
+    "file": "final/pilot-data/rebuild-v1/unitree-data-chapter-v1-candidate.mp4",
+    "fileSha256": "f249cbb061c48533e54504501004a8d9b288a4311a9a20e4d2305b656d130155",
+    "usedRange": { "startSec": 18.433, "endSec": 44.2 },
+    "entryStrategy": "the parent runtime rebuilds the 2025 revenue canvas from the corrected source-label component, then enters this same candidate at its approved opaque quantity-price state without a crossfade.",
+    "exitStrategy": "the parent chapter ends on the candidate's stable final hold; the next chapter must establish its own opaque start state.",
+    "visualFlashReport": {
+      "file": "final/pilot-data/rebuild-v1/visual-flash-scan.json",
+      "fileSha256": "7c6d67ebdff0b04a52e2e74438b4448828fa9fc42bce1d2f4fe789423747c347",
+      "sourceSha256": "f249cbb061c48533e54504501004a8d9b288a4311a9a20e4d2305b656d130155",
+      "reviewedSustainedChange": "frame 553 is the approved opaque revenue-to-volume-price state change; no transient pulse was found."
+    },
+    "audioPolicy": "video is muted in the parent runtime; only audio/narration.mp3 provides program sound.",
+    "captionPolicy": "the corrected runtime renders reviewed simplified-Chinese captions for the revenue beat; this candidate keeps its reviewed captions only for the quantity-price beat. The parent caption layer is suppressed only from 50.354s to 94.535s to prevent double text."
+  },
+  "scopeBoundary": "收入构成、销量和平均售价均只对应招股意向书披露的期间与产品组合。3D 深度仅是编辑关系层，不承载产品尺寸、性能或任何预测。",
+  "shots": [
+    {
+      "id": "revenue-mix-build",
+      "timelineBeatIds": ["revenue-mix-build"],
+      "narrativeAction": "先建立 2025 年主营业务收入总额，再把人形、四足、组件及其他按旁白顺序推进。",
+      "mainMotion": "progressive_product_revenue_structure",
+      "startState": "深色数据画布、期间和单位已经可读，没有完整静态图先占据画面。",
+      "endState": "三类收入卡、金额、占比和主营业务收入总额均稳定可读。",
+      "cameraVector": "固定二维数据平面；每张卡独立进入，不用无意义漂移缩放。",
+      "handoff": "same_dark_canvas_hard_cut_to_3d_quantity_price_relation",
+      "hold": { "minSec": 2.8, "reviewFrames": [0, 90, 190, 330, 500, 545] },
+      "audioAnchor": "把产品放进收入结构，轮廓就出来了。／人形和四足，两条整机线都在贡献收入。",
+      "dataEvidence": [
+        {
+          "file": "assets/source-pages/data-chapter-v1/prospectus-p145-humanoid-sales.png",
+          "fileSha256": "f9bd131f55d0edc8f32b2850c796484288c16e680ad32a7d47d8bdf0eb5ecf6e",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "period": "2025",
+          "unit": "万元 / %",
+          "definition": "主营业务收入按产品分类；组件及其他为机器人组件 6.19% 与其他 0.41% 的合并显示。",
+          "rightsBoundary": "编辑关系图只解释该页表格，不把主营业务收入与总营收、销量或出货量混成同一指标。"
+        }
+      ]
+    },
+    {
+      "id": "quadruped-volume-price-3d",
+      "timelineBeatIds": ["quadruped-volume-price-3d"],
+      "narrativeAction": "依次建立 2023、2024、2025 年四足销量，再以独立红线加入同期间产品组合平均售价。",
+      "mainMotion": "limited_3d_volume_bars_with_separate_price_line",
+      "startState": "收入结构已完全退出；深色 3D 数据空间先标出销量单位，价格线未出现。",
+      "endState": "三年销量柱、三年组合均价线和“不等于同型号统一降价”的边界同时可读。",
+      "cameraVector": "相机只做一次向最终 2025 年柱体的缓慢前推；柱体只编码销量，售价始终保留独立 2D 刻度。",
+      "handoff": "chapter_hard_cut_after_stable_hold",
+      "hold": { "minSec": 2.5, "reviewFrames": [554, 650, 795, 930, 1090, 1250, 1320] },
+      "audioAnchor": "再看量和价。／它反映的是产品组合在变化。",
+      "dataEvidence": [
+        {
+          "file": "assets/source-pages/data-chapter-v1/prospectus-p144-production-and-sales.png",
+          "fileSha256": "e56b097f76af8beaab275d47a8bfdfc6e2599c45d43c1f8eec98d87a5fc8b6c6",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "period": "2023-2025",
+          "unit": "台",
+          "definition": "四足机器人销量为 3,121、7,136、23,037 台。",
+          "rightsBoundary": "销量不是收入，也不表示单一型号或客户数量。"
+        },
+        {
+          "file": "assets/source-pages/data-chapter-v1/prospectus-p145-humanoid-sales.png",
+          "fileSha256": "f9bd131f55d0edc8f32b2850c796484288c16e680ad32a7d47d8bdf0eb5ecf6e",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "period": "2023-2025",
+          "unit": "万元 / 台",
+          "definition": "四足机器人产品组合平均售价为 3.83、3.23、3.03 万元/台。",
+          "rightsBoundary": "产品组合平均售价不等于同一型号连续降价，也不允许由此推断制造成本或单品价格。"
+        }
+      ]
+    }
+  ]
+}

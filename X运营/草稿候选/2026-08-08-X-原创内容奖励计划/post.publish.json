@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-08T19:50:42+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-X-原创内容奖励计划/post.md",
+    "sha256": "cba3e0e5a385e73be0fd69798e2e36f835ef090a441fa3ca48c8041cba89db37"
+  },
+  "content": {
+    "kind": "report",
+    "title": "X 创作者分成换挡：50 万次曝光，才够资格申请新奖励",
+    "summary": "X 已公布 Original Content Rewards 规则：旧计划 9 月 7 日结束，新计划看原创内容带来的合格曝光。50 万次门槛，和旧计划的 500 万次不是同一个口径。 平台：X Article 模式：publish 账号：@memegoai 图片：3（X Help Center 官方页面截图） 图片权属：X Help Center，截图保留官方标题与规则原文；正文附来源链接",
+    "body_heading": "X正文",
+    "body_sha256": "5d0d01228f224c080817eb02b0075b30b9f324844994f2b642a59bdf2a578f27",
+    "body_start_sentinel": "图：X Help Center 官方 Eligibility Requirements 页面截图，访问时间：2026 年 8 月 8 日。",
+    "body_end_sentinel": "信息截至：2026 年 8 月 8 日 19:00（Asia/Shanghai）。本文是规则解读，不构成收入承诺或投资建议。",
+    "sections": [
+      "先看结论",
+      "时间线：旧钱什么时候停，新申请什么时候来",
+      "对比卡 1：申请门槛到底变了什么",
+      "对比卡 2：平台现在把什么算作“合格曝光”",
+      "对比卡 3：什么才叫原创",
+      "这次变化对创作者的实际影响",
+      "三个最容易误读的地方",
+      "结论：门槛看似降低，计量方式其实更窄",
+      "来源与信息边界"
+    ],
+    "expected_image_count": 3,
+    "images": [
+      {
+        "index": 1,
+        "alt": "封面：X 官方 Original Content Rewards Program 页面",
+        "source": "images/00-official-original-content-rewards.jpg",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-X-原创内容奖励计划/images/00-official-original-content-rewards.jpg",
+        "exists": true,
+        "sha256": "c27c38b613ed8585b075a15dbf9c3c45d2f726cc5dbe9e6bb84e176e7c884648"
+      },
+      {
+        "index": 2,
+        "alt": "证据图：X 官方对合格曝光的定义",
+        "source": "images/01-official-qualified-impressions.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-X-原创内容奖励计划/images/01-official-qualified-impressions.jpg",
+        "exists": true,
+        "sha256": "66945b4928a2ee1b7973b4579e6f6ecfd3cddec32b7f0f31725005de8013e539"
+      },
+      {
+        "index": 3,
+        "alt": "证据图：X 官方付款周期与最低支付额",
+        "source": "images/02-official-payouts.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-X-原创内容奖励计划/images/02-official-payouts.jpg",
+        "exists": true,
+        "sha256": "469d4c8609e36991793980b154738713fbaa9c2dfb7bce1ba60f90c97f4fbd6d"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "title_exact",
+        "detail": "unsupported required gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "body_end_present",
+        "detail": "body does not end with body_end_sentinel"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "x.observed.json body_text does not match post.md"
+      },
+      {
+        "gate": "record_schema",
+        "detail": "FAIL: records=1 invalid=1 fixed=0 FAIL X运营/草稿候选/2026-08-08-X-原创内容奖励计划/发布记录.md topic: must be one of frontier_models | china_ai | chips_compute | robotics_autonomy | company_disclosures | ai_policy | research_benchmarks | science_engineering | consumer_tech | crypto_supplement contentRole: must be on"
+      },
+      {
+        "gate": "candidate_evidence",
+        "detail": "候选台账.md is missing 证据状态"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-08T15:33:42.206Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

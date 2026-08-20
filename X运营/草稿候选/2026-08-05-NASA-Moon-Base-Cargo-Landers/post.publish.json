@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T15:37:34+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-NASA-Moon-Base-Cargo-Landers/post.md",
+    "sha256": "176d54eee8c2c6e333d64dd697e21cd02b70e15ab8021b8ab894dfb123ac1536"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "NASA 月球基地货运着陆器进度",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "371933b49c66fa6a2d739e058aecf85caebae5774dfd2863b8e6406ba9f5dedf",
+    "body_start_sentinel": "月球基地先落地的，不是居住舱，是一套反复送货的系统。",
+    "body_end_sentinel": "发射时间和任务成败仍待后续任务验证。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.574Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

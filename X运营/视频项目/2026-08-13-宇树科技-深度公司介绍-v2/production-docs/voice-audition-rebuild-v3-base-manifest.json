@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/narration.txt",
+  "sourceScript": "production-docs/script.md",
+  "sourceDerivation": "rebuild-v3-blind-audition@1",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "performance": {},
+  "requestPolicy": {
+    "providerTextCache": false
+  },
+  "status": "audition_only_not_formal_narration"
+}

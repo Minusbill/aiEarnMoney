@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0",
+  "channel": "video",
+  "topicClass": "ai_tool",
+  "headline": "模型越来越多，接入为什么更复杂？",
+  "subtitle": "OpenRouter 能替你省掉哪一层",
+  "layout": {
+    "kind": "product_explainer",
+    "headlineLines": ["模型越来越多，", "接入为什么更复杂？"],
+    "eyebrow": "OPENROUTER · 产品解释",
+    "factLabel": "官方产品界面"
+  },
+  "visualMetaphor": "纯纯把多张无字模型卡通过一座门整理成一条入口，解释关系被收拢，不把插画当作产品证据。",
+  "verifiedClaims": [
+    {
+      "claim": "OpenRouter 官方公开首页把产品定位为统一的 LLM 接口。",
+      "source": "https://openrouter.ai/",
+      "sourceType": "official"
+    }
+  ],
+  "characterMode": "chunchun",
+  "officialAssets": [
+    {
+      "file": "assets/openrouter-official-home.png",
+      "source": "https://openrouter.ai/",
+      "role": "封面内的官方产品界面；只证明公开采集时的页面状态"
+    }
+  ],
+  "conceptAssets": [
+    {
+      "file": "assets/chunchun-openrouter-source.png",
+      "role": "无字角色概念插画，表达多卡汇入一个入口；不是产品功能或官方背书"
+    }
+  ],
+  "evidenceBoundary": "角色插画只解释“多张模型卡汇入一个入口”的概念。产品事实画面来自 OpenRouter 官方公开页面；封面不证明功能效果、实际使用体验或任何第三方背书。",
+  "output": {
+    "file": "assets/cover-video-1920x1080.png",
+    "width": 1920,
+    "height": 1080
+  },
+  "qa": {
+    "sha256": "0ad4d39751d013b7fc7f05707f282a5916b001c89b3078c11262f45dca323a0e",
+    "sourceExperiment": "X运营/封面试验/2026-08-12-纯纯-OpenRouter/qa.md",
+    "status": "pending_human_review"
+  }
+}

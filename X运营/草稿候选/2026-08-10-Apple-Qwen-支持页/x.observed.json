@@ -1,0 +1,15 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "苹果中国支持渠道短暂出现了一份 Qwen 指南，随后被撤下。\n\n据 AppleInsider 8 月 10 日报道，这份指南面向中国 Mac 用户，介绍如何配合 Siri 使用阿里通义千问。页面出现又消失，说明苹果至少准备过一套面向中国用户的具体说明。\n\n这还不是国行 Apple Intelligence 正式上线公告。现在能确认的进展，是 Qwen 已经出现在苹果支持内容里。",
+  "image_count": 0,
+  "quoted_media_count": 0,
+  "quoted_post_url": "https://x.com/appleinsider/status/2086773056714793319",
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

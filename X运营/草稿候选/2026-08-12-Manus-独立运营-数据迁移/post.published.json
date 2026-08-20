@@ -1,0 +1,25 @@
+{
+  "public_url": "https://x.com/memegoai/status/2087431604922875938",
+  "body_text": "Manus 恢复独立运营后，受影响用户要先备份数据，再处理其他事情。\n\n官方通知称，受影响账号要在新加坡时间 8 月 23 日 7:59 前完成备份，8 月 25 日 8:00 起再进入恢复门户。Manus 会通过邮件和 App 通知受影响用户；没有收到通知的账号不用操作。\n\n这次更新涉及账号归属和数据迁移。对 Agent 产品来说，除了会不会执行任务，还要看服务切换时数据能不能带走、账号能不能继续用。\n\n官方公告：https://x.com/ManusAI/status/2087162893796327868 备份入口：https://manus.im/backup",
+  "verifiedAt": "2026-08-12T06:51:25.721Z",
+  "textMatch": true,
+  "linkMap": [
+    {
+      "placeholder": "<URL_1>",
+      "sourceUrl": "https://x.com/ManusAI/status/2087162893796327868",
+      "publishedUrl": "https://t.co/cbMieTGK1N",
+      "platformRewritten": true
+    },
+    {
+      "placeholder": "<URL_2>",
+      "sourceUrl": "https://manus.im/backup",
+      "publishedUrl": "https://t.co/N1SE6UBKys",
+      "platformRewritten": true
+    }
+  ],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

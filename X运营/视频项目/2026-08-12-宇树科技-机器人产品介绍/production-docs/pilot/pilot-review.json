@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "verdict": "pending",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "video": "final/pilot/pilot.mp4",
+  "videoSha256": "f6d869f947bcaca041eeb7309ea77e5962b86194c7fc3f145f97dc2db016c3ac",
+  "checks": {
+    "hook_question_plus_visible_object": { "status": "pending", "timecode": "", "note": "" },
+    "at_least_two_non_entrance_state_changes": { "status": "pending", "timecode": "", "note": "" },
+    "one_main_motion_per_shot": { "status": "pending", "timecode": "", "note": "" },
+    "readable_type_and_no_english_midword_break": { "status": "pending", "timecode": "", "note": "" },
+    "human_voice_not_obvious_reading": { "status": "pending", "timecode": "", "note": "" },
+    "evidence_sourced_in_pilot": { "status": "pending", "timecode": "", "note": "" }
+  }
+}

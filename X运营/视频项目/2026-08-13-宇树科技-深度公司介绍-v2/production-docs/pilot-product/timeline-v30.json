@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "1.1",
+  "title": "宇树科技深度介绍 v30 - 产品到底卖什么 - 真实官网浏览代表段",
+  "renderer": "remotion:UnitreeProductEvidencePilotV30",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationSec": 40.066667,
+  "timingStatus": "measured_xiaohe2_minus12_product_excerpt_pending_human_review",
+  "timingSource": {
+    "text": "production-docs/narration.txt (chapter 01: 它到底卖什么)",
+    "audioFile": "audio/auditions/v29/pilot-product-v30-source-xiaohe-minus12.wav",
+    "audioSha256": "8a165870b32faed018b978f712d2ab07c341cc145cabac70b6bc2dc9c69f7435",
+    "derivedTimelineAudio": "motion-runtime/public/unitree-product-v30/narration-v30.wav",
+    "voice": "xiaohe2",
+    "speedRatio": -12,
+    "spokenDurationSec": 40.05,
+    "durationSec": 40.066667,
+    "boundary": "音频从已生成的完整 xiaohe2 -12 单轨中无损截取 40.050 秒；成片为 30fps 对齐在末尾补 1 帧 PCM 静音。不得重新合成、变速、变调或更换声音。",
+    "alignmentArtifact": "production-docs/alignment/full-minus12-whisper-small.json",
+    "asrBoundary": "ASR 只提供句群时间；成片字幕一律使用本文件审核文案，不使用 Whisper 的误识别文字。"
+  },
+  "beats": [
+    {
+      "id": "product-01-g1-public-page",
+      "startSec": 0,
+      "endSec": 3.64,
+      "caption": "我们挑三台最容易看出差异的产品。",
+      "captionTheme": "dark",
+      "captionBottom": 52,
+      "sourceStatus": "真实公开网页受控录制：Unitree G1 产品页。页面先停在完整产品首屏，再执行一次原始滚动；编辑层不把网页美元标价改写为人民币。",
+      "visual": { "kind": "public_ui_operation", "src": "ui-capture/unitree-g1-2026-08-13/operations/g1-product-scroll/operation.mp4", "fit": "contain" }
+    },
+    {
+      "id": "product-02-g1-product-position",
+      "startSec": 3.64,
+      "endSec": 5.72,
+      "caption": "G1 是中型人形。",
+      "captionTheme": "light",
+      "captionBottom": 52,
+      "sourceStatus": "G1 实物来自 Unitree 公开产品页；“中型人形”来自招股意向书产品演变描述。",
+      "visual": { "kind": "official_public_product_plus_primary_record", "sources": ["ui-capture/unitree-g1-2026-08-13/full.png", "assets/source-pages/prospectus-p101-g1-product-parameters.png"], "fit": "contain" }
+    },
+    {
+      "id": "product-03-g1-price",
+      "startSec": 5.72,
+      "endSec": 9.04,
+      "caption": "基础版 8.5 万元。",
+      "captionTheme": "light",
+      "captionBottom": 52,
+      "sourceStatus": "8.5 万元为公司在招股意向书中披露的 G1 基础版本起售价；与 G1 网页的美元标价分层显示。",
+      "visual": { "kind": "sourced_editorial_metric", "src": "assets/source-pages/prospectus-p136-g1-go2-price-context.png", "fit": "contain" }
+    },
+    {
+      "id": "product-04-g1-dimensions",
+      "startSec": 9.04,
+      "endSec": 13.4,
+      "caption": "约 1.32 米、35 公斤。",
+      "captionTheme": "light",
+      "captionBottom": 52,
+      "sourceStatus": "约 132cm、35kg 来自招股意向书 G1 产品参数表；参数会随型号与配置变化。",
+      "visual": { "kind": "sourced_editorial_metric", "src": "assets/source-pages/prospectus-p101-g1-product-parameters.png", "fit": "contain" }
+    },
+    {
+      "id": "product-05-go2-public-page",
+      "startSec": 13.4,
+      "endSec": 15.84,
+      "caption": "Go2 偏消费和科研。",
+      "captionTheme": "dark",
+      "captionBottom": 52,
+      "sourceStatus": "真实公开网页受控录制：Unitree Go2 产品页；“消费和科研”是招股意向书的产品定位口径。",
+      "visual": { "kind": "public_ui_operation", "src": "ui-capture/unitree-go2-2026-08-13/operations/go2-product-scroll/operation.mp4", "fit": "contain" }
+    },
+    {
+      "id": "product-06-go2-air-price",
+      "startSec": 15.84,
+      "endSec": 18.64,
+      "caption": "Air 版本万元以内。",
+      "captionTheme": "dark",
+      "captionBottom": 52,
+      "sourceStatus": "Go2 Air 起售价万元以内来自招股意向书。网页截图只作为 Go2 事实对象，不承担人民币价格证据。",
+      "visual": { "kind": "public_ui_operation_with_sourced_label", "src": "ui-capture/unitree-go2-2026-08-13/operations/go2-product-scroll/operation.mp4", "fit": "contain" }
+    },
+    {
+      "id": "product-07-b2-public-page",
+      "startSec": 18.64,
+      "endSec": 22.12,
+      "caption": "B2 对准巡检、救援等行业场景。",
+      "captionTheme": "dark",
+      "captionBottom": 52,
+      "sourceStatus": "真实公开网页受控录制：Unitree B2 产品页。行业场景来自招股意向书对行业级四足机器人的描述，不代表客户已经验收。",
+      "visual": { "kind": "public_ui_operation", "src": "ui-capture/unitree-b2-2026-08-13/operations/b2-product-scroll/operation.mp4", "fit": "contain" }
+    },
+    {
+      "id": "product-08-b2-payload",
+      "startSec": 22.12,
+      "endSec": 25.92,
+      "caption": "持续行走负载超过 40 公斤。",
+      "captionTheme": "dark",
+      "captionBottom": 52,
+      "sourceStatus": "B2 持续行走负载超过 40kg 来自招股意向书 B2 参数表；公司参数不等于独立环境验收。",
+      "visual": { "kind": "public_ui_operation_with_sourced_label", "src": "ui-capture/unitree-b2-2026-08-13/operations/b2-product-scroll/operation.mp4", "fit": "contain" }
+    },
+    {
+      "id": "product-09-b2-ip68-primary-record",
+      "startSec": 25.92,
+      "endSec": 28.56,
+      "caption": "最高防护等级是 IP68。",
+      "captionTheme": "light",
+      "captionBottom": 52,
+      "sourceStatus": "IP68 来自招股意向书 B2 参数表；不与 B2-W 的 IP67 混用。",
+      "visual": { "kind": "primary_record_focus", "src": "assets/source-pages/prospectus-p103-b2-product-parameters.png", "fit": "contain" }
+    },
+    {
+      "id": "product-10-parameter-boundary",
+      "startSec": 28.56,
+      "endSec": 32.2,
+      "caption": "这些是公司自己给的参数，配置不同，数字会变。",
+      "captionTheme": "light",
+      "captionBottom": 52,
+      "sourceStatus": "编辑边界：参数来自公司披露；截图保留 B2 实物和参数表出处。",
+      "visual": { "kind": "editorial_boundary_on_real_evidence", "sources": ["assets/official-b2-industry.jpg", "assets/source-pages/prospectus-p103-b2-product-parameters.png"], "fit": "contain" }
+    },
+    {
+      "id": "product-11-position-not-proof",
+      "startSec": 32.2,
+      "endSec": 34.96,
+      "caption": "先用来看定位。",
+      "captionTheme": "light",
+      "captionBottom": 52,
+      "sourceStatus": "编辑结论：参数可用于识别产品定位，不承担续航、可靠性或客户验收结论。",
+      "visual": { "kind": "editorial_boundary_on_real_evidence", "sources": ["ui-capture/unitree-g1-2026-08-13/full.png", "ui-capture/unitree-go2-2026-08-13/full.png", "ui-capture/unitree-b2-2026-08-13/full.png"], "fit": "contain" }
+    },
+    {
+      "id": "product-12-external-validation",
+      "startSec": 34.96,
+      "endSec": 40.066667,
+      "caption": "真实能跑多久，还得看第三方测试和客户运行记录。",
+      "captionTheme": "light",
+      "captionBottom": 52,
+      "sourceStatus": "明确未知项：当前公开材料不足以证明连续运行、客户验收或复购；画面不伪造第三方数据或客户界面。",
+      "visual": { "kind": "editorial_boundary_on_real_evidence", "sources": ["ui-capture/unitree-g1-2026-08-13/full.png", "ui-capture/unitree-go2-2026-08-13/full.png", "ui-capture/unitree-b2-2026-08-13/full.png"], "fit": "contain" }
+    }
+  ]
+}

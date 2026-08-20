@@ -1,0 +1,23 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085206405682958633",
+  "account": "@memegoai",
+  "quotedPostUrl": "https://x.com/NASA/status/2085101081260904717",
+  "content_kind": "x-post",
+  "body_text": "这次不是登月，是 Falcon 9 上面级撞上了月球。\n\nNASA 已确认：8 月 5 日凌晨，一部分 SpaceX 火箭撞击月面。对应的是 2025 年 Blue Ghost 1 任务留下的 Falcon 9 上面级；NASA 称，太阳活动和引力让它发生了非计划回返。\n\nNASA 估计会留下约 60 英尺宽、12 英尺深的撞击坑。撞击点的后续成像，还要等地面望远镜和轨道器的观测条件。\n\nNASA 说明：https://www.nasa.gov/humans-in-space/commercial-space/nasa-will-attempt-to-observe-rocket-parts-lunar-impact/",
+  "image_count": 0,
+  "verifiedAt": "2026-08-06T03:29:32.371Z",
+  "textMatch": true,
+  "linkMap": [
+    {
+      "placeholder": "<URL_1>",
+      "sourceUrl": "https://www.nasa.gov/humans-in-space/commercial-space/nasa-will-attempt-to-observe-rocket-parts-lunar-impact/",
+      "publishedUrl": "https://t.co/Z3l5TDa6OV",
+      "platformRewritten": true
+    }
+  ],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

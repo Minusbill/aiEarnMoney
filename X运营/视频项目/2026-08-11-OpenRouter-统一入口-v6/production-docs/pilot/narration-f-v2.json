@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration.txt",
+  "audioFile": "audio/auditions/linjianvhai-directed.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "speedRatio": -12,
+  "audioSampleRate": 48000,
+  "performance": {
+    "contextTexts": [
+      "请以一位自然、专业的成年女性科技讲解者的语气说话，像在向朋友解释。保持平稳、从容和轻微好奇；问句自然上扬，转折轻微强调；每个句群之间留出自然停顿。不要播音腔、不要拖字、不要过快。"
+    ]
+  },
+  "reuse": {
+    "reason": "The approved F audition already uses the corrected 83-character pilot text and identical voice, speed, sample rate and delivery instruction.",
+    "sourceManifest": "audio/auditions/linjianvhai-directed.json"
+  },
+  "measured": {
+    "durationSec": 16.224,
+    "sha256": "a8329c441e26fec286ce13e78afe3d2c34ac6d13d157a98aa5757a747c766a6b",
+    "codec": "mp3"
+  },
+  "ttsChars": 83
+}

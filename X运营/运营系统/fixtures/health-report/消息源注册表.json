@@ -1,0 +1,7 @@
+{
+  "sources": [
+    { "id": "healthy", "enabled": true, "scanEveryMinutes": 10 },
+    { "id": "failing", "enabled": true, "scanEveryMinutes": 10 },
+    { "id": "silent", "enabled": true, "scanEveryMinutes": 10 }
+  ]
+}

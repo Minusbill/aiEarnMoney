@@ -1,0 +1,26 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "content_kind": "x-post",
+  "form": "quote",
+  "public_url": "https://x.com/memegoai/status/2084800650840535117",
+  "published_at": "2026-08-05T08:36:00+08:00",
+  "quoted_post_url": "https://x.com/MistralAI/status/2084684735725379637",
+  "body_text": "审核规则改了，先别急着重训。\n\nShieldstral 把审核策略做成自然语言问题：文本、图片和图文都能判断，Apache 2.0 开放权重。\n\n做 Agent 或社区工具，先改策略和阈值再复验。",
+  "uploaded_image_count": 0,
+  "quoted_native_media": true,
+  "publish_gate": "PASS",
+  "public_verification": {
+    "body_verified": true,
+    "quote_verified": true,
+    "native_media_verified": true,
+    "initial_metrics": {
+      "views": 4,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "bookmarks": 0,
+      "captured_at": "2026-08-05T08:37:00+08:00"
+    }
+  }
+}

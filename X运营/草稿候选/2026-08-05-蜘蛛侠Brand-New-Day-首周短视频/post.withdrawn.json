@@ -1,0 +1,9 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "status": "withdrawn_before_editorial_correction",
+  "published_at": "2026-08-05T01:00:00+08:00",
+  "withdrawal_observed_at": "2026-08-05T01:05:00+08:00",
+  "reason": "The public copy contained internal conversation framing and was not retained as a valid editorial publication.",
+  "original_public_url": "https://x.com/memegoai/status/2084685959929724941"
+}

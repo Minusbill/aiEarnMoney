@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v8r3_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v8r3-wish",
+    "delivery": "接住年轻张雪的同期原声，先讲愿望，再落到修车和练车的日常。语气朴实，不渲染苦难。",
+    "emphasisPhrases": [
+      "真正的比赛机会",
+      "江边的沙洲",
+      "一辆辆摩托车"
+    ],
+    "pausePolicy": "第一句后稍停；两处年龄信息逐句说清；最后一句落稳。",
+    "contextTexts": [
+      "接住年轻张雪的同期原声，先讲愿望，再落到修车和练车的日常。语气朴实，不渲染苦难。",
+      "需要自然强调的词语：真正的比赛机会、江边的沙洲、一辆辆摩托车。",
+      "停顿策略：第一句后稍停；两处年龄信息逐句说清；最后一句落稳。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v8r3-voice-a.txt",
+  "sourceTextSha256": "e54410df07992e06311e1e29f784e1c3901533adaa5a23fdd799d10d5b0e145f",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "3cfb97eb8d04cefad1f26420a36855aa4f94e1827b7711255b421f0d532d1651",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v8r3-voice-a.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "71ce79a9d37ea125b34b41ce9f04750f01373fe5bf6e5a1c9d7c7c6e028fbe7c"
+  },
+  "measured": {
+    "durationSec": 16.728,
+    "sha256": "96b36b0f121aa2b3d081054df4f65d587f1944a84984d406e1de445074cd3f9a",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T18:02:30.654Z",
+  "ttsChars": 85,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "e54410df07992e06311e1e29f784e1c3901533adaa5a23fdd799d10d5b0e145f",
+    "reconstructedTextSha256": "e54410df07992e06311e1e29f784e1c3901533adaa5a23fdd799d10d5b0e145f",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 85,
+      "sourceSegmentSha256": "e54410df07992e06311e1e29f784e1c3901533adaa5a23fdd799d10d5b0e145f",
+      "requestChars": 85,
+      "requestText": "张雪那年的愿望很直接：进车队，拿一次真正的比赛机会。为了靠近它，他在修车行里干活，江边的沙洲练车。十六岁修车，十七岁开车行。那时候，他所能做的，就是把一辆辆摩托车弄明白。",
+      "requestTextSha256": "e54410df07992e06311e1e29f784e1c3901533adaa5a23fdd799d10d5b0e145f",
+      "ttsChars": 85,
+      "sectionId": "zhangxue-v8r3-wish"
+    }
+  ]
+}

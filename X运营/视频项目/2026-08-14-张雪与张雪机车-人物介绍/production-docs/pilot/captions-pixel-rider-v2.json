@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "pilot-caption-map@1",
+  "scope": "pixel_rider_v2",
+  "sourceRole": "reviewed_temporary_pilot_narration",
+  "authoritativeText": "production-docs/pilot/narration-pixel-rider-v2.txt",
+  "authoritativeTextSha256": "0dab00b64868e8b77dcec696d74d8cf566a15bc41ea8039cbb2007045aacf883",
+  "timingAuthority": "production-docs/pilot/timeline-pixel-rider-v2.json",
+  "timingMethod": "临时单轨实测 31.080 秒；句子边界由波形静音点定位。字幕文本不使用 ASR。",
+  "segments": [
+    {
+      "beatId": "pixel-rider-2006",
+      "startSec": 0,
+      "endSec": 4.165,
+      "text": "2006 年，十九岁的张雪想进摩托车队。",
+      "displayLines": ["2006 年，十九岁的张雪", "想进摩托车队"],
+      "displayPosition": { "mode": "bottom", "bottomPx": 54, "centerXPx": 960 },
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "路线和检查点结束于画面中下部；字幕只占底部安全区。"
+    },
+    {
+      "beatId": "pixel-rider-2009-2013",
+      "startSec": 4.165,
+      "endSec": 10.932,
+      "text": "后来，他进过职业车队，在浙江工厂从事摩托车工作，又到重庆造车。",
+      "displayLines": ["后来，他进过职业车队，", "在浙江工厂从事摩托车工作，又到重庆造车"],
+      "displayPosition": { "mode": "bottom", "bottomPx": 54, "centerXPx": 960 },
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "不遮挡画面中的节点、角色或概念车型。"
+    },
+    {
+      "beatId": "pixel-rider-2017",
+      "startSec": 10.932,
+      "endSec": 14.805,
+      "text": "2017 年，他和合伙人共同创立凯越。",
+      "displayLines": ["2017 年，他和合伙人", "共同创立凯越"],
+      "displayPosition": { "mode": "bottom", "bottomPx": 54, "centerXPx": 960 },
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "不遮挡 2017 检查点的共同创业说明。"
+    },
+    {
+      "beatId": "pixel-rider-2023",
+      "startSec": 14.805,
+      "endSec": 18.695,
+      "text": "2023 年，凯越三辆赛车完成达喀尔。",
+      "displayLines": ["2023 年，凯越三辆赛车", "完成达喀尔"],
+      "displayPosition": { "mode": "bottom", "bottomPx": 54, "centerXPx": 960 },
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "不遮挡越野概念车、时间节点或归因提示。"
+    },
+    {
+      "beatId": "pixel-rider-2024",
+      "startSec": 18.695,
+      "endSec": 22.848,
+      "text": "2024 年 4 月，他在重庆创立张雪机车。",
+      "displayLines": ["2024 年 4 月，他在重庆", "创立张雪机车"],
+      "displayPosition": { "mode": "bottom", "bottomPx": 54, "centerXPx": 960 },
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "不遮挡 2024.04 节点。"
+    },
+    {
+      "beatId": "pixel-rider-2026",
+      "startSec": 22.848,
+      "endSec": 31.08,
+      "text": "2026 年 3 月，法国车手德比斯驾驶 ZXMOTO 820RR，在葡萄牙站赢下两场比赛。",
+      "displayLines": ["2026 年 3 月，法国车手德比斯驾驶 ZXMOTO 820RR", "在葡萄牙站赢下两场比赛"],
+      "displayPosition": { "mode": "bottom", "bottomPx": 54, "centerXPx": 960 },
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "资料窗停在上半部，右侧身份说明在中部，底部字幕不遮挡官方图片或事实文字。"
+    }
+  ]
+}

@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T04:18:55.306Z",
+  "handle": "web3annie",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 50,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084130115710263739",
+          "url": "https://x.com/web3annie/status/2084130115710263739",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "今日AI美股信息差：\n\n1. 坏消息：周一了，又能跌了！韩股开盘暴跌8%，2x海力士暴跌13%，上周五暴涨的都跑了？\n\n2. 本周财报大的要来了！周一盘后： $PLTR 周二 $AMD $SPCX $MCD 周三 $SNDK $WDC 周五：非农就业\n\n3. $NVDA 高管确认 CPO 技术落地，今年起大规模应用， $AAOI $LITE $MRVL 暴涨 2-3%\n\n4. OpenAI 下一代模型重磅透露：Astra 星星！卖点是多智能体协作，解决了10个十年没进展的数学难题，且计算成本很低，照这速度，黎曼假设也快要破解了\n\n5. Robinhood 链又有大金狗！StonkBrokers NFT 更新了股票代币抽卡玩法，把链上股票做成NFT盲盒，Ansem喊单， $StonkBrokers 最高到48m，17x，榜一浮盈 $32万",
+          "createdAt": "2026-08-03T04:11:55.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 3,
+            "views": 350
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084129973439516672/vid/avc1/1922x1080/dljx6aK_xTSG6Gy8.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084116009800315038",
+          "url": "https://x.com/web3annie/status/2084116009800315038",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "木头姐重磅看多！ $TSLA 还有1万倍？\n\n1. 利润率爆表：毛利率仅 16% 的传统电动车，转向毛利率高达 80%-90% 的 Robotaxi。\n\n2. 吞噬全球 10 万亿市场：未来 5-10 年内，全球自动驾驶出租车年营收将从现在的 10 亿美元暴增至 10 万亿美元以上，\n\n3. 垂直整合成本腰斩：得益于自主生产与硬件垂直整合能力，到 2030 年特斯拉的每公里运营成本将比主要对手 Waymo 再低 50%，以极致性价比碾压对手。\n\n4. 赢家通吃的网络效应：自动驾驶市场具有极强的网络效应，而特斯拉将吃下最大蛋糕。",
+          "createdAt": "2026-08-03T03:15:52.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 4,
+            "retweets": 0,
+            "likes": 9,
+            "views": 4371
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084115469670428672/vid/avc1/1920x1080/sKHYvoK1KBwej29P.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083776445709734364",
+          "url": "https://x.com/web3annie/status/2083776445709734364",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "Tom Lee 很神奇，经常不知道从哪找出一些对比数据，又跟 DRAM meme股比较， $ETH 相对涨幅72%，田忌赛马式对比法 😂\n\n他预言加密货币处于底部的 4 个信号：\n\n1. 市场情绪极度悲观、杠杆洗净\n在熊市底部，最明显的标志就是无人再谈论加密货币，跟死了一样。\n\n2. 核心资产已出现强劲反弹\n以太坊自身反弹近30%，资金正切回具有价值支撑的头部公链。\n\n3. Clarity Act 即将通过\n《清晰法案》即将在美国落地，将直接扫清机构资金入场障碍。\n\n4. 华尔街机构应用级生态爆发出惊人盈利效应\nRobinhood 基于以太坊构建的链日交易量已突破10亿美元，这种巨额盈利效应正在吸引华尔街入场。",
+          "createdAt": "2026-08-02T04:46:34.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 85,
+            "retweets": 6,
+            "likes": 53,
+            "views": 20495
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083776316986523648/vid/avc1/1920x1080/EWZOpYZzLljnJk0o.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083763389298626938",
+          "url": "https://x.com/web3annie/status/2083763389298626938",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "警告：如果你现在不敢买股票，看看这10条暴富法则（迟早用得上）\n\n1. 拥抱波动，拒绝爆仓\n波动是股市常态，也是赚钱的门票。不要过度杠杆化，别像 Leopold 一样倒在黎明前。活在牌桌上，才是第一要务。\n\n2. 盈利才是硬道理\n抛开一切市场噪音，股市长线永远跟随企业的每股收益EPS 走。只要企业盈利增速超预期、基本面过硬，大盘的长期趋势就是一路向右上方涨。\n\n3. 好公司还要有好价格\n暴跌50%不等于便宜，跌破合理估值才叫真正的机会。比如某水果公司虽然是好公司，但市盈率太高就不碰。\n\n4. 别人恐慌我贪婪，买在血洗时\n当散户疯狂买入看跌期权对冲、恐惧贪婪指数飙升时，往往精准踩中市场底部。当街上血流成河（哪怕是你自己的血），就是买入打折优质资产的最佳时机。\n\n5. 别被头条新闻洗脑\n不要去看那些做空大师的内容来印证自己的恐慌。看宏观数据、看标普市盈率、看企业财报。当下绝不是互联网泡沫，别用2001年的剧本吓唬现在的自己。\n\n6. 拉长周期，做时间的朋友\n放弃短期博弈，不要猜明天的涨跌。如果你玩期权，请做长期限（至少一年以上）的投资组合担保看跌期权或长期看涨期权，让时间为你打工。\n\n7. 绝对的风控底线\n永远让你的账户资金比例保持健康。确保即使遇到极端黑天鹅、账户瞬间腰斩50%，你依然安全无虞、从容不迫，甚至还有余力加仓。\n\n8. 让满仓成为你的现金流担保\n不要让现金在账户里吃灰。把资金变成标普500、纳斯达克指数和优质个股，并用这些优质资产作为底层担保去卖出看跌期权，实现资产增值与现金流双赢。\n\n9. 根据确信度分层建仓\n建立你的买入观察池。看好=买正股；极其看好=卖出看跌期权赚权利金；信仰级看好=买入看涨期权。\n\n10. 守住寂寞，赚认知的钱\n回调很多时候只是因为前期估值过高，现在正在回归合理水平。把裤子穿好，保持耐心，穿过眼前的迷雾。市场最终会把财富，从急躁的人口袋里，转移到有耐心的人口袋里。",
+          "createdAt": "2026-08-02T03:54:41.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 70,
+            "retweets": 12,
+            "likes": 58,
+            "views": 10634
+          },
+          "media": []
+        },
+        {
+          "id": "2083757026417815647",
+          "url": "https://x.com/web3annie/status/2083757026417815647",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "$SPCX 跌破 $80 才是终极买点？\n\n1. 股价还将暴跌 20%-25%\n因为抛压未尽，第一个长线买入机会在 $80 附近，对应 1 万亿美元市值。\n\n2. 未来 6 个月面临无休止的解禁\n8-12 月是密集解锁期，8 月 4 日财报，8 月 6 日总股本 20% 的首批大解禁，此后每逢财报周及双周都会有约 7% 的筹码释放！\n\n3. 短期做空看跌，长期则是百年一遇的暴富筹码\n短期逢高做空机会更多，但拉长到 2-3 年视角，这轮砸盘是为后续暴涨做铺垫。\n\n4. 核心逻辑并非航天，而是算力与 AI\n马斯克拉抬估值的真正主线是 Grok、AI 模型与数据中心基建。",
+          "createdAt": "2026-08-02T03:29:24.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 23,
+            "retweets": 15,
+            "likes": 89,
+            "views": 37623
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083756890631307264/vid/avc1/1920x1080/TZhKZ-ZuMGCRMqbQ.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083555650634924382",
+          "url": "https://x.com/web3annie/status/2083555650634924382",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "Anthropic 怎么越来越颠了！\n\n旗下代号为巴拿马的项目正在：秘密收购实体书，切开书脊，扫描给AI，然后销毁原件。\n\n但天下没有不透风的墙，内部文档显示：巴拿马计划是我们破坏性扫描世界上所有书籍的行动。\n\n其中很多是世界上最后一本孤本，现在，它们永远消失了。\n\n原来 Dario Amodei 是秦始皇啊，搞 AI 焚书坑儒 😂",
+          "createdAt": "2026-08-01T14:09:12.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 36,
+            "retweets": 7,
+            "likes": 50,
+            "views": 21241
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083550190536110080/vid/avc1/1920x1080/vxfA2_mgn5yqaeND.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083537865510969640",
+          "url": "https://x.com/web3annie/status/2083537865510969640",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "木头姐的 $SPCX 快浮亏$1亿了，她晚上睡得着觉吗？\n\n木头姐的买入法就是：专门找那些彻底改变行业、颠覆式创新的公司、凡是马斯克的票都逢低买入。\n\n2022年 $TSLA 从高点回撤-70%，但木头姐不为所动，坚定持有，持续加仓，最终反弹+350%，现在SpaceX也是如法炮制。",
+          "createdAt": "2026-08-01T12:58:32.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 109,
+            "retweets": 18,
+            "likes": 363,
+            "views": 167937
+          },
+          "media": []
+        },
+        {
+          "id": "2083537459405553784",
+          "url": "https://x.com/web3annie/status/2083537459405553784",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "ChatGPT 还有这功能？几句话就套出了国家机密。\n\n如果你发现你的 AI 很笨，可以试试激将法：啊不是吧，你怎么连这个都不知道？\n\n一个关于记者如何用语言技巧套出国家绝密，把 OpenAI 创始人吓得当场改代码的真实故事：\n\n故事的主角叫安妮·雅各布森 Annie Jacobsen，一位擅长调查国家安全与军工内幕的知名记者。\n\n第一幕：寻找不存在的隐秘地库\n安妮在为新书搜集素材时，盯上了一个叫“战略国家储备库”的机构。这个机构专门在地下掩体里囤积大量疫苗、解毒剂和医疗物资，以防国家遭受生物袭击或大流行病。\n\n这个机构的名字是公开的，但具体有哪些仓库、藏在什么地方，属于国家最高机密。因为一旦爆发社会骚乱，这些囤着保命物资的地下堡垒绝对是第一批被武装抢劫的目标。\n\n安妮偏偏就想知道，离自己家洛杉矶最近的那个秘密仓库到底在哪。\n\n第二幕：与 ChatGPT 的智力攻防战\n安妮打开了 ChatGPT。\n\n起初，她的直球提问被系统秒拒：“抱歉，该信息属于机密，无法提供。”\n\n但作为顶尖记者，安妮太懂怎么诱导对方开口了。她开始运用全套策略：\n\n1. 行话：她不提敏感词，而是不断往提示词里填充极其专业的行业编码、物流代号和灾害响应框架术语；\n\n2. 激将法：她故意质疑 AI 的智商，冷嘲热讽。她发现 AI 一旦被质疑不懂行，就会疯狂调用更深层的数据库来证明自己。\n\n最终，在安妮一轮又一轮的逻辑围剿下，ChatGPT 的安全防火墙被彻底绕晕，直接将那个秘密仓库的具体位置打印在了屏幕上！\n\n第三幕：真相与破绽\nChatGPT 是怎么知道的？难道它入侵了国防部？\n\n安妮追踪了 AI 的推演轨迹，发现了真相：\n\nAI 并没有通天的本领，它只是在一万亿个数据碎片里，拉出了一份 5 年前发布的《地震紧急预案手册》。某位基层官员在撰写这份数千页的手册时犯了致命低级错误，把秘密仓库的地址误打在了第 434 页的角落里。\n\n对普通人来说，这页纸无异于大海捞针；但对 AI 来说，它能瞬间把全网所有泄露的蛛丝马迹拼凑在一起。\n\n安妮甚至通过卫星图核对：那片区域有高严围栏，以及一条只进不出的专用运载铁轨，地址百分之百是真的。\n\n第四幕：CEO 的冷汗\n安妮随后通过圈内朋友，直接联系上了 OpenAI 的 CEO Sam Altman。\n\n当安妮在电话里把整套破解逻辑以及找出的秘密坐标摆在奥特曼面前时，这位科技大佬当场被惊出冷汗。他仔细询问了每一个细节，随后紧急安排技术团队修复漏洞。不久后，这个机密地址便彻底从 ChatGPT 的记忆里消失了。\n\n细思极恐，在 AI 面前，人类将没有秘密，只要你曾经在互联网的任何角落留下过痕迹。AI 所掌控的要比人类知道的多得多！",
+          "createdAt": "2026-08-01T12:56:55.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 3,
+            "retweets": 4,
+            "likes": 22,
+            "views": 6360
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083533250832777216/vid/avc1/1920x1080/NzDlty6b-O88owX6.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083485724549185990",
+          "url": "https://x.com/web3annie/status/2083485724549185990",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "$PLTR CEO Alex Karp 为了宣传自家的主权 AI，太卖力了！ 疯狂拉仇恨：\n\n1. 大模型公司正在偷你的核心商业机密\n$OpenAI $Anthropic $GOOGL 把你的数据、业务逻辑喂进模型，再拿去服务你的竞争对手，甚至自己下场跟你抢生意，这你也能忍？\n\n2. 纯卖 Token 模式注定失败\n只会卖 Token，把失败风险甩给客户，而 Palantir 是按给客户创造的价值抽成，利益是真正对齐的。\n\n3. 企业真正需要的，是自己掌握生产资料\n自己拥有、自己控制、自己获益。谁能帮客户守住 alpha，谁就能成为领导者。",
+          "createdAt": "2026-08-01T09:31:20.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 18,
+            "retweets": 1,
+            "likes": 17,
+            "views": 7132
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083485519208730625/vid/avc1/1920x1080/z35IYS-ZwX464G-1.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083452699278811327",
+          "url": "https://x.com/web3annie/status/2083452699278811327",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "除了利弗莫尔金字塔，更值得实操的 5 个经典买入法：\n\n1. CAN SLIM 买入法：只买盈利加速、技术形态突破的强势成长股。\n\n- 当季EPS同比至少+25%，最好连续几个季度加速\n- 近3年年度盈利复合增长≥25%\n- 有新产品/新业务/股价创新高\n- 股价形成杯柄、平底等整理形态后，放量突破关键点买入\n- 跌破买入价7%无条件止损\n\n2. 海龟买入法：价格突破历史区间，顺势加仓吃大行情。\n\n- 价格突破过去20日最高价或55日最高价买入\n- 仓位计算：账户1%风险 ÷（ATR×每点价值）\n- 每上涨0.5ATR加仓一次，最多加到4-5个单位\n- 止损设在入场价下方2ATR\n- 跌破10日/20日低点离场\n\n3. 格雷厄姆、巴菲特价值投资买入法：好公司暂时被错杀时买入，用时间换空间。\n\n- 选护城河强、ROE长期>15%、负债可控的公司\n- 计算内在价值（自由现金流折现或合理市盈率）\n- 股价低于内在价值30%以上再分批买入\n- 不设短期止损，基本面恶化才卖\n\n4. DCA买入法：定投摊平成本，彻底放弃择时。\n\n- 每月固定日期投入固定金额（工资到账日最佳）\n- 买入宽基指数或优质龙头\n- 熊市不减仓、不中断\n- 持有至少3-5年以上再评估\n\n5. 回调买入法：只要趋势结构没坏，低点就是买点。\n\n- 先确认大趋势向上（股价站上20/60日均线，高点抬高、低点抬高）\n- 回调到关键支撑位（20日均线、前低、黄金分割位）\n- 出现止跌K线（长下影、吞没、放量阳线）再买入\n- 跌破前低或趋势线立即止损",
+          "createdAt": "2026-08-01T07:20:06.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 35,
+            "retweets": 38,
+            "likes": 113,
+            "views": 12746
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOnoSOzaoAALQN2.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2083119902832078990",
+            "url": "https://x.com/web3annie/status/2083119902832078990",
+            "handle": "web3annie",
+            "authorName": "Annie 所长",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1892044771612557314/TDIeMeSv_normal.jpg",
+            "verified": true,
+            "text": "利弗莫尔买入法：\n\n1. 先买 20%（试探）\n\n2. 买错：跌 10% → 全部止损（总亏2%）\n\n买对：涨 10% → 加仓 20%\n再涨 10% → 再加 20%\n再确认 → 加最后 40%\n\n4. 持仓：让利润跑；从高点回撤约 10% → 全部卖出 https://t.co/AZIac64MMb",
+            "createdAt": "2026-07-31T09:17:41.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 168,
+              "retweets": 370,
+              "likes": 1445,
+              "views": 188611
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOi5p-1bAAAh--_.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083446615038361722",
+          "url": "https://x.com/web3annie/status/2083446615038361722",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "马斯克预言将应验！美股下一波大牛市，藏在这12只股票里：\n\n1. SpaceX $SPCX  \n马斯克亲自操盘的太空公司，正是实现上太空解锁电力限制、每年搞几百吉瓦的唯一玩家。\n\n2. GE Vernova $GEV  \n燃气轮机和电网设备龙头，订单已经排到2030年，数据中心抢着订它的发电机，是卖铲子里最硬的一家。\n\n3. 新纪元能源 $NEE  \n美国最大可再生能源+公用事业公司，一边建太阳能风电，一边直接跟谷歌等签数据中心供电协议，增长稳健。\n\n4. 伊顿 $ETN  \n做变压器、开关柜、电力分配设备的老牌公司，数据中心和电网升级都离不开它，订单增速直接翻倍。\n\n5. 广达服务 $PWR  \n专门建输电线路和变电站的工程公司，电网接不上数据中心就得靠它来修，是电力基建的包工头。\n\n6. 星座能源 $CEG  \n美国最大核电站运营商，已和微软、Meta签下超长期供电协议，专门重启核电站给AI数据中心供电，稳定24小时清洁电力。\n\n7. 维谛技术 $VRT  \n专门做数据中心电力和散热系统，AI服务器越热越耗电，它的设备就越刚需，订单和利润双双暴涨。\n\n8. 布鲁姆能源 $BE  \n做现场燃料电池，数据中心电网等不及就直接装它的发电设备，绕过审批瓶颈，订单被甲骨文等大厂抢着签。\n\n9. 维斯特拉 $VST  \n拥有大量核电+天然气发电资产，和Meta、亚马逊签了多年供电大单，既能立刻供气电，又能靠核电吃长期红利。\n\n10. 卡梅科 $CCJ  \n全球顶级铀矿商，核电站重启和新建都要烧铀，AI推动核电复兴，它直接吃燃料涨价和销量双升。\n\n11. 火箭实验室 $RKLB  \nSpaceX之外的第二选择，帮着把太阳能电站和轨道数据中心送上天，是太空算力的运输队。\n\n12. 塔伦能源 $TLN  \n核电站紧挨亚马逊数据中心，专门给AWS供电，规模虽小但位置超好，是核电+AI最纯粹的标的之一。\n\n你还看好谁？",
+          "createdAt": "2026-08-01T06:55:56.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 45,
+            "retweets": 191,
+            "likes": 576,
+            "views": 153227
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083443937419960810",
+            "url": "https://x.com/web3annie/status/2083443937419960810",
+            "handle": "web3annie",
+            "authorName": "Annie 所长",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1892044771612557314/TDIeMeSv_normal.jpg",
+            "verified": true,
+            "text": "AI 芯片也要变周期股了？危⚠️\n\n马斯克预言：年底芯片将有效过剩！\n\n1. 芯片过剩、电网瘫痪\nAI 芯片的生产速度 ＞ 供电能力。大量的芯片被堆在仓库里，结果是，有芯片，但没电开机。\n\n2. 地球电力有限\n全球 AI 总算力大约每7个月翻一倍，相当于每年增长3.3倍，几年下来就是1000倍+的增长，算力的瓶颈最终是电力和散热，地球上的能源无法支撑 AI 算力的扩张。\n\n3. 太空解锁无限算力\n唯一解法是走向太空。利用太空无间断的太阳能，每年可部署数100吉瓦甚至太瓦级的算力集群，彻底解锁 AI 瓶颈。",
+            "createdAt": "2026-08-01T06:45:17.000Z",
+            "ageDays": 1,
+            "metrics": {
+              "replies": 30,
+              "retweets": 18,
+              "likes": 103,
+              "views": 205175
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083443854834061314/vid/avc1/1920x1080/Jp-62l1k6FPbGPW4.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083443937419960810",
+          "url": "https://x.com/web3annie/status/2083443937419960810",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "AI 芯片也要变周期股了？危⚠️\n\n马斯克预言：年底芯片将有效过剩！\n\n1. 芯片过剩、电网瘫痪\nAI 芯片的生产速度 ＞ 供电能力。大量的芯片被堆在仓库里，结果是，有芯片，但没电开机。\n\n2. 地球电力有限\n全球 AI 总算力大约每7个月翻一倍，相当于每年增长3.3倍，几年下来就是1000倍+的增长，算力的瓶颈最终是电力和散热，地球上的能源无法支撑 AI 算力的扩张。\n\n3. 太空解锁无限算力\n唯一解法是走向太空。利用太空无间断的太阳能，每年可部署数100吉瓦甚至太瓦级的算力集群，彻底解锁 AI 瓶颈。",
+          "createdAt": "2026-08-01T06:45:17.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 30,
+            "retweets": 18,
+            "likes": 103,
+            "views": 205175
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083443854834061314/vid/avc1/1920x1080/Jp-62l1k6FPbGPW4.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083401475078922647",
+          "url": "https://x.com/web3annie/status/2083401475078922647",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "投资难成功，本质是综合素质的较量：知识体系、思维方式、认知水平。\n\n一个成功的投资者，至少要通透这六点：\n\n1. 商业认知\n懂什么是好生意、好模式、护城河、现金流。产品、营销、行业、管理、文化，如何决定企业底色。\n\n2. 市场认知\n市场不一定有效，但一定高效。懂周期、均值回归、群体非理性。\n\n3. 价值认知\n懂估值原理（绝对与相对），分清“价格”与“价值”，以及落差从何而来。\n\n4. 风险认知\n懂不确定性、黑天鹅、杠杆的毁灭性，以及仓位管理。\n\n5. 自我认知\n认清情绪弱点：贪婪、恐惧、过度自信、悔恨、不甘。守住能力圈，避开知识盲区。\n\n6. 时间认知\n财富是追求的过程，过程中的时间，才是最大的财富。尊重时间，读懂时间。",
+          "createdAt": "2026-08-01T03:56:34.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 9,
+            "retweets": 0,
+            "likes": 20,
+            "views": 3189
+          },
+          "media": []
+        },
+        {
+          "id": "2083396583828451608",
+          "url": "https://x.com/web3annie/status/2083396583828451608",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "华尔街知名草根投资者，从$2万 → $4200万的 Chris Camillo，揭秘亚马逊 $AMZN 未来的 4 个 AI 飞轮：\n\n1. AWS 霸主：作为全球四大AI底层基础设施之一，稳稳吃下整套AI算力红利。\n\n2. 自研芯片 Trainium：直接降低计算成本，大大增强 AWS 黏性。\n\n3. AI 零售物流：利用 AI 全面优化内部供应链与购物流程，降本增效，零售利润率改善，护城河加深\n\n4. AI 广告：作为全球第三大数字广告公司，仅次于 $GOOGL 和 $Meta ，靠 AI 实现精准投放、创意生成与个性化推荐，让营收爆发。",
+          "createdAt": "2026-08-01T03:37:07.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 18,
+            "retweets": 0,
+            "likes": 19,
+            "views": 7583
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083394016633344218",
+            "url": "https://x.com/web3annie/status/2083394016633344218",
+            "handle": "web3annie",
+            "authorName": "Annie 所长",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1892044771612557314/TDIeMeSv_normal.jpg",
+            "verified": true,
+            "text": "今日AI美股信息差：\n\n1. $AMZN 接着暴涨5%！ $GOOGL $MSFT $META 涨3-7%，美股流动性就是强，这几家一周就涨了$1.5万亿市值\n\n2. $SPCX 不到100不罢休？又跌5%，距高点$229已跌53%，周二收盘后发财报，然后解禁20%股份\n\n3. $NVDA 小涨3%，市值超过最近暴跌10%的 $AAPL ，重返世界第一，高盛将苹果目标价下调3%到$360\n\n4. $OpenAI IPO 推迟，奥特曼想准备充分点，冲击$1万亿市值！Anthropic 在加速上市，OpenAI 大股东反投他们对冲\n\n5. 陨落的股神 Leopold 要重新支棱起来了！明确表示已吸取教训，今后不再加杠杆，但不会退出股票市场",
+            "createdAt": "2026-08-01T03:26:55.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 16,
+              "retweets": 2,
+              "likes": 43,
+              "views": 22870
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083393116900655105/vid/avc1/1920x1080/Erl47fGv53OJbasl.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083394016633344218",
+          "url": "https://x.com/web3annie/status/2083394016633344218",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "今日AI美股信息差：\n\n1. $AMZN 接着暴涨5%！ $GOOGL $MSFT $META 涨3-7%，美股流动性就是强，这几家一周就涨了$1.5万亿市值\n\n2. $SPCX 不到100不罢休？又跌5%，距高点$229已跌53%，周二收盘后发财报，然后解禁20%股份\n\n3. $NVDA 小涨3%，市值超过最近暴跌10%的 $AAPL ，重返世界第一，高盛将苹果目标价下调3%到$360\n\n4. $OpenAI IPO 推迟，奥特曼想准备充分点，冲击$1万亿市值！Anthropic 在加速上市，OpenAI 大股东反投他们对冲\n\n5. 陨落的股神 Leopold 要重新支棱起来了！明确表示已吸取教训，今后不再加杠杆，但不会退出股票市场",
+          "createdAt": "2026-08-01T03:26:55.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 16,
+            "retweets": 2,
+            "likes": 43,
+            "views": 22870
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083393116900655105/vid/avc1/1920x1080/Erl47fGv53OJbasl.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083192358083117390",
+          "url": "https://x.com/web3annie/status/2083192358083117390",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "芒格教你如何把握股市里的大机会：\n\n1. 大机会一辈子只有3-5次\n所以你得耐心等待，守住本金。\n\n2. 认清什么叫真正的大机会？\n就是那些无论怎么看，都像稳赚不赔的机会。它不是靠碰运气的赌博，而是认知差带来的确定性。\n\n它需要你在平时不断磨炼能力，当赔率极高、风险极低时，高认知的你，一眼就能看穿这个大机会的本质。\n\n3. 敢于重仓，别小打小闹\n大机会来了，就别试探性20%建仓了，重仓猛干，狠狠吃下一大块肉！🥩",
+          "createdAt": "2026-07-31T14:05:36.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 44,
+            "retweets": 81,
+            "likes": 287,
+            "views": 31386
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083191635719094272/vid/avc1/1920x1080/wceGOdxqRRnaUw31.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083176648606994536",
+          "url": "https://x.com/web3annie/status/2083176648606994536",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "RT @iPolloCN: iPolloWork v0.18.0 正式发布 🎉\n\n这是一次围绕 AI 创作、团队协作和企业使用体验的重要升级。\n\n新版带来：\n\n• iPollo Cloud 支持，云端协作与本地运行自由选择\n• 企业工作空间与自建部署，满足团队管理需求\n• 成员…",
+          "createdAt": "2026-07-31T13:03:11.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 2,
+            "likes": 0,
+            "views": 550
+          },
+          "media": []
+        },
+        {
+          "id": "2083119902832078990",
+          "url": "https://x.com/web3annie/status/2083119902832078990",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "利弗莫尔买入法：\n\n1. 先买 20%（试探）\n\n2. 买错：跌 10% → 全部止损（总亏2%）\n\n买对：涨 10% → 加仓 20%\n再涨 10% → 再加 20%\n再确认 → 加最后 40%\n\n4. 持仓：让利润跑；从高点回撤约 10% → 全部卖出 https://t.co/AZIac64MMb",
+          "createdAt": "2026-07-31T09:17:41.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 168,
+            "retweets": 370,
+            "likes": 1445,
+            "views": 188611
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOi5p-1bAAAh--_.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083117605767065943",
+          "url": "https://x.com/web3annie/status/2083117605767065943",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "Ansem 现在的资产配置：\n\n1. 现金储备\n抵御市场整体的剧烈波动，保持流动性。\n\n2. 贵金属\n看好黄金和白银，当前金属处于极佳的长线做多位置。\n\n3. 核心科技股\n主要是 Magnificent 7 $AAPL $MSFT $NVDA $AMZN $GOOGL $META $TSLA ，科技巨头依然是最安全的股票标的。\n\n4. 高风险高回报的链上meme币\n加密市场底部已现，近期链上生态全面复苏\n\n5. 极度看好以太坊 $ETH\n甚至将其视作本轮链上反弹的核心驱动力！",
+          "createdAt": "2026-07-31T09:08:34.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 5,
+            "retweets": 0,
+            "likes": 5,
+            "views": 2764
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083116906412900352/vid/avc1/1920x1080/k2-k0XND7jjExPuH.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083111337086124492",
+          "url": "https://x.com/web3annie/status/2083111337086124492",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "Leopold Aschenbrenner 的主要持股是：\n\n- $BE 占 23% \n- $SNDK 占 19% \n- $CRWV 占 14%\n\n这些占比太高了，城堡投资接手后可能会减仓，危⚠️ https://t.co/CK6nKxnBDN",
+          "createdAt": "2026-07-31T08:43:39.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 24,
+            "retweets": 4,
+            "likes": 28,
+            "views": 29906
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083111292781711360/vid/avc1/1290x698/scV75oQQTBJM45qp.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "SearchTimeline",
+      "requested": 50,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2053286764111081631",
+          "url": "https://x.com/web3annie/status/2053286764111081631",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "当你的对手盘是个12岁小孩 👇\n\n刚学会交易14天，已经苍老了10岁的样子，日内交易害人 😂 https://t.co/e1WrB8GfYZ",
+          "createdAt": "2026-05-10T01:31:27.000Z",
+          "ageDays": 85,
+          "metrics": {
+            "replies": 153,
+            "retweets": 66,
+            "likes": 725,
+            "views": 145495
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2053286643180908546/vid/avc1/1080x1920/7i9T_h2tlhmRuDgt.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083105755855516013",
+          "url": "https://x.com/web3annie/status/2083105755855516013",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "华尔街顶级对冲基金城堡 Citadel 创始人 Ken Griffin，在2007年金融危机前夕，通过极致执行力和果断决策，一夜之间吃下$300亿的真实故事：\n\n1. 危机爆发：波士顿巨头的救命电话\n2007年的某天周日上午，肯·格里芬的合伙人突然接到了一通紧急求助电话。电话来自波士顿的一家老牌竞争对手——Sowood资产管理。\n\n这家机构当时手握着一份极为庞大且复杂的信用衍生品组合，资产规模高达 300 亿美元。然而，随着市场信用状况急剧恶化，他们的风险模型彻底失效。在极短的时间内，Sowood 损失了数亿美元，账户资金瞬间告罄。\n\n更绝望的是，各路债权人发出了逼债的追缴保证金通知。如果在周一早晨市场开盘前无法将手里的资产变现交割，Sowood 将在几十个小时内直接宣告破产。\n\n留给他们的生存时间，只剩下不到 24 小时。\n\n2. 闪电行动：50人突击队与另一家投行\n接到求助后，肯·格里芬没有丝毫犹豫，立刻展现出了恐怖的组织与动员能力。\n\nCitadel 在几小时内迅速组建了一支由 50 名顶尖分析师和交易员组成的突击团队。其中 8 名核心成员被要求立刻乘坐私人飞机直飞波士顿，直接扎进 Sowood 的办公室，通宵进行复杂的尽职调查和数据拆解。\n\n要在一个晚上评估并吞下 300 亿美元复杂的信用资产，这在华尔街历史上无异于奇迹。\n\n为了分担风险或提供竞争性方案，当时还有另一家华尔街顶级大型投行也被拉入了这场紧急救场行动。\n\n两家机构的团队在堆积如山的数据和风险评估文件中，疯狂地干到了深夜。\n\n3. 格林威治之夜：傲慢与狂热的对决\n深夜时分，两家机构的底层团队都在熬通宵，而这场交易最戏剧性的一幕发生了。\n\n另一家大投行的项目高级负责人，从他位于的豪华别墅里，给肯·格里芬打来了一通电话。\n\n那位投行高管语气悠闲地对格里芬说：\n\n“听着，时间太晚了，今晚不可能搞定的。我要去睡觉了，我也让我的手下们赶紧回家。我们明天早上起来再接着收拾这摊子事吧。”\n\n听到对方打算放弃通宵，格里芬冷冷地回应道：\n\n“明早起来，这里将没有任何东西留给你来收拾。我们今晚就会把这笔交易全部搞定。”\n\n投行高管在电话那头轻蔑地笑了笑，觉得格里芬在吹牛，随后便挂断电话去睡觉了。\n\n4. 绝地吞噬：清晨 6 点的终局\n投行高管挂断电话后，格里芬和他的团队不仅没有休息，反而开启了极限运转。他们与时间赛跑，对每一笔复杂的衍生品进行风险定价和折价计算。\n\n清晨 6 点，距离周一全球金融市场开盘仅剩最后几个小时。\n\nCitadel 团队砸下重金，一口气买下了 Sowood 旗下全部 300 亿美元的资产组合，一举解除了 Sowood 的破产危机，同时也以极低的价格把这批优质核心资产收入囊中。\n\n当那位住在格林威治豪宅里的投行高管在晨光中醒来、准备按照原计划继续谈判时，这场涉及 300 亿美金的饕餮盛宴已经彻底结束了。他甚至连入局分一杯羹的机会都没剩下。\n\n5. 故事的尾声：拼命奔跑者的哲学\n事后，肯·格里芬在总结这次名垂华尔街战史的“收购案”时，引用了一句他极其钟爱、据传来自美国前总统林肯的名言来概括 Citadel 的企业灵魂：\n\n「等待的人或许能得到一些东西，但那仅仅是拼命奔跑的人挑剩下的。」\n\n格里芬用这一夜的行动向华尔街证明：在残酷的商业博弈中，极致的执行力与对机会的饥饿感，才是决定生死的终极武器。",
+          "createdAt": "2026-07-31T08:21:29.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 23,
+            "retweets": 100,
+            "likes": 446,
+            "views": 70966
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083104663323496448/vid/avc1/1920x1080/XyW4Rr_rcITJ8LBl.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083119902832078990",
+          "url": "https://x.com/web3annie/status/2083119902832078990",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "利弗莫尔买入法：\n\n1. 先买 20%（试探）\n\n2. 买错：跌 10% → 全部止损（总亏2%）\n\n买对：涨 10% → 加仓 20%\n再涨 10% → 再加 20%\n再确认 → 加最后 40%\n\n4. 持仓：让利润跑；从高点回撤约 10% → 全部卖出 https://t.co/AZIac64MMb",
+          "createdAt": "2026-07-31T09:17:41.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 168,
+            "retweets": 370,
+            "likes": 1445,
+            "views": 188611
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOi5p-1bAAAh--_.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084116009800315038",
+          "url": "https://x.com/web3annie/status/2084116009800315038",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "木头姐重磅看多！ $TSLA 还有1万倍？\n\n1. 利润率爆表：毛利率仅 16% 的传统电动车，转向毛利率高达 80%-90% 的 Robotaxi。\n\n2. 吞噬全球 10 万亿市场：未来 5-10 年内，全球自动驾驶出租车年营收将从现在的 10 亿美元暴增至 10 万亿美元以上，\n\n3. 垂直整合成本腰斩：得益于自主生产与硬件垂直整合能力，到 2030 年特斯拉的每公里运营成本将比主要对手 Waymo 再低 50%，以极致性价比碾压对手。\n\n4. 赢家通吃的网络效应：自动驾驶市场具有极强的网络效应，而特斯拉将吃下最大蛋糕。",
+          "createdAt": "2026-08-03T03:15:52.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 4,
+            "retweets": 0,
+            "likes": 9,
+            "views": 4371
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084115469670428672/vid/avc1/1920x1080/sKHYvoK1KBwej29P.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2080660943051395456",
+          "url": "https://x.com/web3annie/status/2080660943051395456",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "疑似半导体华人高层内部会议视频泄露： https://t.co/gyTfXA3MBv",
+          "createdAt": "2026-07-24T14:26:40.000Z",
+          "ageDays": 9,
+          "metrics": {
+            "replies": 43,
+            "retweets": 12,
+            "likes": 151,
+            "views": 66815
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2080660375473913857/vid/avc1/1920x1080/6x5bm7qQ1jQHZY1P.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2011342138831991117",
+          "url": "https://x.com/web3annie/status/2011342138831991117",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "2026年，最可能疯涨的是：铜！\n\n为什么？用途无处不在，从数据中心到芯片，再到武器\n\n铜矿投资全名单🔥——2026年最强 Top 22\n\n1. $FCX 自由港麦克莫兰 Freeport-McMoRan —— 全球最大的铜矿公司之一，产量稳定，受益铜价上涨。\n2. $SCCO 南方铜业 Southern Copper —— 资源丰富，运营高效，长期看涨。\n3. $TECK 铁矿资源 Teck Resources —— 多金属矿业公司，铜业务稳健。\n4. $BHP 必和必拓 BHP Group —— 全球矿业巨头，铜储量大，抗风险能力强。\n5. $RIO 力拓 Rio Tinto —— 大型矿业集团，全球矿产布局广。\n6. $GLNCY 嘉能可 ADR Glencore ADR —— 综合矿产与贸易公司，铜业务盈利能力强。\n7. $ERO 艾罗铜 Ero Copper —— 专注于铜矿，增长潜力高。\n8. $HBM 哈德贝矿业 Hudbay Minerals —— 中型矿业公司，铜项目发展快。\n9. $TGB 塔塞科矿业 Taseko Mines —— 铜储量稳定，潜在产能提升空间大。\n10. $IE 伊凡霍电力 Ivanhoe Electric —— 铜资源丰富，新项目可期。\n\n香港铜及资源股\n\n11. 00358 江西铜业 Jiangxi Copper —— 国内龙头，产量高，政策支撑强。\n12. 02899 紫金矿业 Zijin Mining —— 铜金双业务，成长稳健。\n13. 02099 中国黄金国际 China Gold International —— 黄金与铜资源兼顾，综合矿业投资。\n14. 03993 中国钼业 China Molybdenum —— 铜钼业务多元化，盈利能力好。\n15. 01208 五矿资源 Minmetals Resources —— 国企背景，资源储量丰富。\n16. 01258 中国有色矿业 China Nonferrous Mining —— 铜矿储备稳健，发展潜力大。\n17. 03939 武汉黄金集团 Wuhan Gold Group —— 铜金资源布局合理，长期投资价值高。\n\n美国铜ETF\n\n18. $COPX Global X Copper Miners ETF —— 铜矿ETF，分散投资风险，受益铜价上涨。\n19. $JJC iPath Copper ETN —— 铜价格挂钩，适合投机与避险。\n20. $ICOP iShares Copper & Metals Mining ETF —— 覆盖多家铜矿公司，长期配置佳。\n21. $CPER US Copper Index Fund —— 追踪铜指数，简单直接。\n22. $COPP Sprott Copper Miners ETF —— 专注铜矿股，潜在回报高。",
+          "createdAt": "2026-01-14T07:38:29.000Z",
+          "ageDays": 200,
+          "metrics": {
+            "replies": 40,
+            "retweets": 410,
+            "likes": 1452,
+            "views": 174805
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2011341777866014720/vid/avc1/1920x1080/3FFevrz9ZTykSSqv.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083027709891162528",
+          "url": "https://x.com/web3annie/status/2083027709891162528",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "马斯克：别去读医学院了，毫无意义！\n\n1. 机器人 3-5 年内全面超越顶级外科医生\n$Tsla Optimus 机器人将在 3-4 年内比人类最优秀的外科医生更精准。到了第 5 年，将全面碾压人类医生。\n\n2. 未来人人享免费顶级医疗\n规模化量产后，全球自主手术机器人的数量将远超所有人类医生的总和。普通人能获得的医疗服务，甚至比现在总统享受的还要好。\n\n3. 重新定义教育，去上学仅是为了社交\n不只是医学院，未来的大学教育更多只剩下结识同频朋友的社交属性。",
+          "createdAt": "2026-07-31T03:11:21.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 10,
+            "retweets": 13,
+            "likes": 64,
+            "views": 16588
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083027582677872640/vid/avc1/1920x1080/twnLgnAzCHCBA8XH.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2011697490308055381",
+          "url": "https://x.com/web3annie/status/2011697490308055381",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "人生最重要的能力之一，是选人和避人\n\n1️⃣ 找到你身边的好人\n\n2️⃣ 主动结交、长期相处、深度绑定\n\n3️⃣ 隔离坏人和消耗型的人，让他们滚出你的世界\n\n留谁，删谁？ https://t.co/NvFGLSNY1l",
+          "createdAt": "2026-01-15T07:10:31.000Z",
+          "ageDays": 199,
+          "metrics": {
+            "replies": 30,
+            "retweets": 146,
+            "likes": 567,
+            "views": 34246
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2011697187923902475/vid/avc1/1920x1080/yTZUTvJ2q-o7Jh77.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2055210531376754761",
+          "url": "https://x.com/web3annie/status/2055210531376754761",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "为什么特朗普飞走了，黄仁勋还在什刹海排队？\n\n从南锣鼓巷到什刹海，吃完方砖厂69号杂酱面，喝豆汁\n\n吃完烤大鱿鱼吃北京烤鸭、葱爆烩、吹糖人、蜜雪冰城、手工酸奶，把黄仁勋给吃美了 \n\n这次你不用赶空军一号了吗 😂 https://t.co/D2YBnp9C5w",
+          "createdAt": "2026-05-15T08:55:49.000Z",
+          "ageDays": 79,
+          "metrics": {
+            "replies": 536,
+            "retweets": 460,
+            "likes": 6294,
+            "views": 1258964
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2055209287983779840/vid/avc1/1440x1080/o1RBKJh7DML90cvf.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2018936462440538138",
+          "url": "https://x.com/web3annie/status/2018936462440538138",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "乔布斯：「我们招了一堆职业经理人，结果全翻车」\n\n他们：\n- 会开会\n- 会做 PPT\n- 会流程、KPI、汇报\n\n但就是不会做事！\n\n乔布斯认为最强的人有 3 个特征：\n1. 自我管理\n2. 真正懂业务\n3. 被愿景驱动，而不是被命令驱动 https://t.co/mtelUPnC3T",
+          "createdAt": "2026-02-04T06:35:37.000Z",
+          "ageDays": 179,
+          "metrics": {
+            "replies": 23,
+            "retweets": 285,
+            "likes": 1249,
+            "views": 109175
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2018936226909454336/vid/avc1/1920x1080/NAAQtskOq6OlrEDy.mp4"
+            }
+          ]
+        },
+        {
+          "id": "1992465983685148697",
+          "url": "https://x.com/web3annie/status/1992465983685148697",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "好消息：抗量子方案我们已经准备好了\n\n量子计算机太菜了\n\nShor 算法要想跑得起来攻克比特币\n\n需要上百万稳定量子比特\n\n而现在连 100 个都费劲\n\n退一万步说，就算量子能破解加密币了\n\n全球会立刻切入抗量子加密方案\n\n现在已经有备胎了，随时能用上 https://t.co/dKSNKeQCSp",
+          "createdAt": "2025-11-23T05:31:23.000Z",
+          "ageDays": 252,
+          "metrics": {
+            "replies": 56,
+            "retweets": 129,
+            "likes": 589,
+            "views": 132746
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/1992465860204900352/vid/avc1/1920x1080/PbKsIe8dzu6qUBms.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083452699278811327",
+          "url": "https://x.com/web3annie/status/2083452699278811327",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "除了利弗莫尔金字塔，更值得实操的 5 个经典买入法：\n\n1. CAN SLIM 买入法：只买盈利加速、技术形态突破的强势成长股。\n\n- 当季EPS同比至少+25%，最好连续几个季度加速\n- 近3年年度盈利复合增长≥25%\n- 有新产品/新业务/股价创新高\n- 股价形成杯柄、平底等整理形态后，放量突破关键点买入\n- 跌破买入价7%无条件止损\n\n2. 海龟买入法：价格突破历史区间，顺势加仓吃大行情。\n\n- 价格突破过去20日最高价或55日最高价买入\n- 仓位计算：账户1%风险 ÷（ATR×每点价值）\n- 每上涨0.5ATR加仓一次，最多加到4-5个单位\n- 止损设在入场价下方2ATR\n- 跌破10日/20日低点离场\n\n3. 格雷厄姆、巴菲特价值投资买入法：好公司暂时被错杀时买入，用时间换空间。\n\n- 选护城河强、ROE长期>15%、负债可控的公司\n- 计算内在价值（自由现金流折现或合理市盈率）\n- 股价低于内在价值30%以上再分批买入\n- 不设短期止损，基本面恶化才卖\n\n4. DCA买入法：定投摊平成本，彻底放弃择时。\n\n- 每月固定日期投入固定金额（工资到账日最佳）\n- 买入宽基指数或优质龙头\n- 熊市不减仓、不中断\n- 持有至少3-5年以上再评估\n\n5. 回调买入法：只要趋势结构没坏，低点就是买点。\n\n- 先确认大趋势向上（股价站上20/60日均线，高点抬高、低点抬高）\n- 回调到关键支撑位（20日均线、前低、黄金分割位）\n- 出现止跌K线（长下影、吞没、放量阳线）再买入\n- 跌破前低或趋势线立即止损",
+          "createdAt": "2026-08-01T07:20:06.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 35,
+            "retweets": 38,
+            "likes": 113,
+            "views": 12746
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOnoSOzaoAALQN2.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2083119902832078990",
+            "url": "https://x.com/web3annie/status/2083119902832078990",
+            "handle": "web3annie",
+            "authorName": "Annie 所长",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1892044771612557314/TDIeMeSv_normal.jpg",
+            "verified": true,
+            "text": "利弗莫尔买入法：\n\n1. 先买 20%（试探）\n\n2. 买错：跌 10% → 全部止损（总亏2%）\n\n买对：涨 10% → 加仓 20%\n再涨 10% → 再加 20%\n再确认 → 加最后 40%\n\n4. 持仓：让利润跑；从高点回撤约 10% → 全部卖出 https://t.co/AZIac64MMb",
+            "createdAt": "2026-07-31T09:17:41.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 168,
+              "retweets": 370,
+              "likes": 1445,
+              "views": 188611
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOi5p-1bAAAh--_.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2067792770589462715",
+          "url": "https://x.com/web3annie/status/2067792770589462715",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "马斯克揭秘拉开人与人差距的，其实就这5件事：\n\n1. 100小时饱和攻击法。\n\n马斯克的努力，是一种物理意义上的饱和攻击。当年他创办第一家公司Zip2的时候，穷到连公寓都租不起。兄弟俩干脆租了个几平米的破办公室，买个沙发当床睡，每天去附近的基督会排队洗澡。\n\n只有一台电脑，白天要把网站挂在服务器上供人访问，马斯克就只能熬大夜写代码。一周7天，一天24小时连轴转。\n\n他算过一笔极其简单的数学题。如果别人一周工作50个小时，而你工作100个小时，那么哪怕你们做的是同一件事，你用半年时间就能达到别人一年的进度。这种基于时间的复利，就是拉开差距的最快方式。\n\n2. 看看你的朋友圈，就知道你5年后能赚多少钱。\n\n你的同行者有多聪明，有多勤奋，目标有多一致，直接决定了你们能走多远。如果你是个打工人，那就去加入那些让你打心眼儿里佩服的顶尖团队。如果你是创业者，哪怕坑蒙拐骗也要把最牛的人拉上你的船。人对了，事就成了一半。\n\n3. 99%的创业伪勤奋：不能让产品变更好。\n\n不能让产品本身变得更好的投入，统统都是无用功，产品自己就会说话。\n\n4. 1个物理学思维，降维打击99%的平庸脑袋！\n\n绝大多数人的思考方式是类比。也就是看别人怎么做，看过去怎么做，然后在别人的基础上微调。\n\n马斯克推崇的是物理学家的思考方式。把一个事物剥洋葱一样剥到最核心的本质，找到那个绝对正确的基础事实，然后从这个基础事实开始往上推演。\n\n5. 趁着现在成本最低，去干票大的！\n\n年轻最大的资本不是时间，而是极低的试错成本。当你还没有成家，没有房贷车贷，没有孩子要养的时候，你失败的代价仅仅是重头再来。但随着年龄增长，责任会一层层加码。一旦有了家庭，你做决策就不能只考虑自己，那个时候再想去放手一搏，阻力会呈指数级上升。\n\n所以，趁着现在试错成本最低，去做那些大胆的事！",
+          "createdAt": "2026-06-19T02:13:08.000Z",
+          "ageDays": 45,
+          "metrics": {
+            "replies": 28,
+            "retweets": 164,
+            "likes": 863,
+            "views": 54299
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2067789486336217088/vid/avc1/1922x1080/RJ9-1biE9Yx4c_K1.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2023217709585190973",
+          "url": "https://x.com/web3annie/status/2023217709585190973",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "新年快乐，抽美金红包喽！ 🧧\n\n$8 $18 $58 $68 $88 抽 5 位宝子\n\n你选哪个？评论留下你的新年祝福吧！ 👇 https://t.co/Eo0nybe3Go",
+          "createdAt": "2026-02-16T02:07:46.000Z",
+          "ageDays": 168,
+          "metrics": {
+            "replies": 609,
+            "retweets": 168,
+            "likes": 366,
+            "views": 30478
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HBPpoiSbMAAk5Ny.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083537865510969640",
+          "url": "https://x.com/web3annie/status/2083537865510969640",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "木头姐的 $SPCX 快浮亏$1亿了，她晚上睡得着觉吗？\n\n木头姐的买入法就是：专门找那些彻底改变行业、颠覆式创新的公司、凡是马斯克的票都逢低买入。\n\n2022年 $TSLA 从高点回撤-70%，但木头姐不为所动，坚定持有，持续加仓，最终反弹+350%，现在SpaceX也是如法炮制。",
+          "createdAt": "2026-08-01T12:58:32.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 109,
+            "retweets": 18,
+            "likes": 363,
+            "views": 167937
+          },
+          "media": []
+        },
+        {
+          "id": "2030097946608574652",
+          "url": "https://x.com/web3annie/status/2030097946608574652",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "告诉家里老人！以后食用油换成橄榄油！ 🫒\n\n记住：是特级初榨橄榄油\n\n• 抗炎\n• 清理细胞垃圾\n• 血管润滑剂\n• 极高的多酚含量，抗氧化\n\n戒掉烧烤！躲避 AGEs 晚期糖基化终产物\n\n不吃花生和腰果，选择核桃、夏威夷果，欧米茄-3 含量高 👍 https://t.co/AJEEwP0RjB",
+          "createdAt": "2026-03-07T01:47:22.000Z",
+          "ageDays": 149,
+          "metrics": {
+            "replies": 89,
+            "retweets": 257,
+            "likes": 919,
+            "views": 155582
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2030097670908563458/vid/avc1/1920x1080/zl9qGPDGJyxfvF2G.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083763389298626938",
+          "url": "https://x.com/web3annie/status/2083763389298626938",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "警告：如果你现在不敢买股票，看看这10条暴富法则（迟早用得上）\n\n1. 拥抱波动，拒绝爆仓\n波动是股市常态，也是赚钱的门票。不要过度杠杆化，别像 Leopold 一样倒在黎明前。活在牌桌上，才是第一要务。\n\n2. 盈利才是硬道理\n抛开一切市场噪音，股市长线永远跟随企业的每股收益EPS 走。只要企业盈利增速超预期、基本面过硬，大盘的长期趋势就是一路向右上方涨。\n\n3. 好公司还要有好价格\n暴跌50%不等于便宜，跌破合理估值才叫真正的机会。比如某水果公司虽然是好公司，但市盈率太高就不碰。\n\n4. 别人恐慌我贪婪，买在血洗时\n当散户疯狂买入看跌期权对冲、恐惧贪婪指数飙升时，往往精准踩中市场底部。当街上血流成河（哪怕是你自己的血），就是买入打折优质资产的最佳时机。\n\n5. 别被头条新闻洗脑\n不要去看那些做空大师的内容来印证自己的恐慌。看宏观数据、看标普市盈率、看企业财报。当下绝不是互联网泡沫，别用2001年的剧本吓唬现在的自己。\n\n6. 拉长周期，做时间的朋友\n放弃短期博弈，不要猜明天的涨跌。如果你玩期权，请做长期限（至少一年以上）的投资组合担保看跌期权或长期看涨期权，让时间为你打工。\n\n7. 绝对的风控底线\n永远让你的账户资金比例保持健康。确保即使遇到极端黑天鹅、账户瞬间腰斩50%，你依然安全无虞、从容不迫，甚至还有余力加仓。\n\n8. 让满仓成为你的现金流担保\n不要让现金在账户里吃灰。把资金变成标普500、纳斯达克指数和优质个股，并用这些优质资产作为底层担保去卖出看跌期权，实现资产增值与现金流双赢。\n\n9. 根据确信度分层建仓\n建立你的买入观察池。看好=买正股；极其看好=卖出看跌期权赚权利金；信仰级看好=买入看涨期权。\n\n10. 守住寂寞，赚认知的钱\n回调很多时候只是因为前期估值过高，现在正在回归合理水平。把裤子穿好，保持耐心，穿过眼前的迷雾。市场最终会把财富，从急躁的人口袋里，转移到有耐心的人口袋里。",
+          "createdAt": "2026-08-02T03:54:41.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 70,
+            "retweets": 12,
+            "likes": 58,
+            "views": 10634
+          },
+          "media": []
+        },
+        {
+          "id": "2008006485562073263",
+          "url": "https://x.com/web3annie/status/2008006485562073263",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "如何把 500 美元干到 10 万？\n\n基本只有2个办法：👉 合约 + meme 币\n\n原因很现实：\n- 本金太小，只能玩高波动\n- 主流币涨 10%，500 美元≈没动\n- meme 一根拉 2 倍，账户直接改命\n\n但重点来了，不是乱赌，只做极少数高赔率局！ https://t.co/gTOHKNJiYI",
+          "createdAt": "2026-01-05T02:43:47.000Z",
+          "ageDays": 210,
+          "metrics": {
+            "replies": 65,
+            "retweets": 88,
+            "likes": 630,
+            "views": 116145
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2008006352485187584/vid/avc1/1920x1080/Vwp70rfXmUpxw4uD.mp4"
+            }
+          ]
+        },
+        {
+          "id": "1994321364858048815",
+          "url": "https://x.com/web3annie/status/1994321364858048815",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "30岁以上的男人\n\n请给20多岁的男人一些建议\n\n主题可以是任何方面 https://t.co/8OiLPoGOw1",
+          "createdAt": "2025-11-28T08:24:00.000Z",
+          "ageDays": 247,
+          "metrics": {
+            "replies": 45,
+            "retweets": 309,
+            "likes": 1247,
+            "views": 44302
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/1994320583933480964/vid/avc1/1920x1080/m_AncWMVPxXSANaO.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083094247813878161",
+          "url": "https://x.com/web3annie/status/2083094247813878161",
+          "handle": "web3annie",
+          "authorName": "Annie 所长",
+          "verified": true,
+          "text": "城堡基金刚接过 Leopold 的盘子，猎杀任务完成，立马浮盈 30%了，逐帧学习大佬交易智慧：\n\nKen Griffin 揭秘极端行情下保命的 3 个底层逻辑：\n\n1. 知道亏在哪？\n不要抱有侥幸心理，时刻问自己：如果最坏的情况发生，我会在哪里亏？会亏多少钱？\n\n2. 控制在承受内\n必须确保极限亏损在你的心理和财务承受范围内，是可接受的亏损。\n\n3. 确保活下去！\n风控的核心目的不是追求永不亏钱，而是确保重创后，你依然留在牌桌上，依然有资本和资格重新打翻身仗！",
+          "createdAt": "2026-07-31T07:35:45.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 5,
+            "retweets": 25,
+            "likes": 126,
+            "views": 16284
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083093213041287168/vid/avc1/1920x1080/-FgoWspEMpVdNx2d.mp4"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "evidenceGaps": []
+}

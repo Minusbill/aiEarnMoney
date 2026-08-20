@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "status": "passed_representative_only",
+  "candidate": {
+    "file": "final/pilot-data/rebuild-v1/unitree-data-chapter-v1-candidate.mp4",
+    "sha256": "f249cbb061c48533e54504501004a8d9b288a4311a9a20e4d2305b656d130155",
+    "qaFile": "final/pilot-data/rebuild-v1/qa.json",
+    "qaSha256": "37d896f95503c649b2180dd183d2d62668f17135bf4b6ef8db0dbc7f336173d1",
+    "flashScanFile": "final/pilot-data/rebuild-v1/visual-flash-scan.json",
+    "flashScanSha256": "7c6d67ebdff0b04a52e2e74438b4448828fa9fc42bce1d2f4fe789423747c347",
+    "motionReviewFile": "final/pilot-data/rebuild-v1/motion-review/motion-review.json",
+    "motionReviewSha256": "9c6ad08b3debc070c46953f42bdc2a0dd76661c99b258f93850955d14a9792a6",
+    "smallScreenReview": {
+      "file": "final/pilot-data/rebuild-v1/motion-review-480-v2/final-layout-frame-001250.png",
+      "candidateSha256": "f249cbb061c48533e54504501004a8d9b288a4311a9a20e4d2305b656d130155",
+      "scope": "480px 宽终态布局抽看，补充 motion-preflight 的 1080p 帧审。"
+    }
+  },
+  "reviewPlan": {
+    "frames": [0, 90, 190, 330, 500, 545, 554, 650, 795, 930, 1090, 1250, 1320],
+    "humanChecks": [
+      "收入构成按人形、四足、组件及其他逐步建立；金额、占比、期间和主营收入口径不混淆。",
+      "3D 柱体只表达销量；售价红线保留独立单位，观众不会读成同一坐标或同型号降价。",
+      "标题、来源、图表标签和底部单行字幕在 1080p 与 480px 小窗都没有遮挡。",
+      "收入卡到量价空间的切换没有白帧、黑帧、双重可读状态或闪烁。",
+      "音轨、字幕和当前正式 B 旁白 50.354–94.535 秒精确对应。"
+    ]
+  },
+  "machinePreflight": {
+    "durationSec": 44.2,
+    "audioOffsetMs": 0,
+    "transientPulseCount": 0,
+    "sustainedChangeCount": 1,
+    "notes": "帧 553 是收入结构退出、量价空间进入的有意深色硬切：前一收入卡在帧 545 仍完整可读，帧 554 仅出现单一深色量价空间。没有白帧、黑帧或两套可读状态叠加；标题、柱体和红线随后按旁白建立。"
+  },
+  "humanReview": {
+    "reviewer": "用户",
+    "reviewedAt": "2026-08-14T22:46:08+08:00",
+    "decision": "pass",
+    "scope": "仅签收本候选的数据代表段；不外推到完整母版、经营/行业/估值的其他图表或全片终审。",
+    "frameDecision": {
+      "revenueMixConstruction": "pass",
+      "volumePriceEncodingBoundary": "pass",
+      "chartCaptionLayout": "pass",
+      "transitionSingleReadableState": "pass",
+      "audioCaptionTiming": "pass"
+    },
+    "note": "用户确认数据代表段通过。机器检查仍只作为匹配 SHA 的辅助证据。"
+  },
+  "decision": "pass"
+}

@@ -1,0 +1,1196 @@
+{
+  "schemaVersion": 1,
+  "routes": {
+    "discovery-openai-status::http_json::https://status.openai.com/api/v2/incidents.json": {
+      "current": {
+        "capturedAt": "2026-08-14T17:02:43.188Z",
+        "fingerprint": "984bd34530d0030583bf20c1fb39aa4c7bbfc29b4e0d07951fc55db37587b868",
+        "items": [
+          {
+            "title": "Elevated errors in ChatGPT conversations for Free users",
+            "url": "https://status.openai.com/incidents/01KZXVAJQ5XFH7PTM43XVPQWGJ",
+            "publishedAt": "2026-08-13T23:58:22Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Error while creating custom RBAC roles for Enterprise users",
+            "url": "https://status.openai.com/incidents/01KZXPZD4KHMQQFF09PSNNEZT8",
+            "publishedAt": "2026-08-13T22:26:53Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Increase in errors on API, Codex and Work Mode",
+            "url": "https://status.openai.com/incidents/01KZSC0T66YTVM57N5T79SV8ZV",
+            "publishedAt": "2026-08-11T22:42:26Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Users unable to login to ads manager",
+            "url": "https://status.openai.com/incidents/01KZRXPE0NGXA12FJNP8WZF8D7",
+            "publishedAt": "2026-08-11T17:28:04Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Increased error rates",
+            "url": "https://status.openai.com/incidents/01KZRE6ZA1RE1ZH4HQ111CX1S8",
+            "publishedAt": "2026-08-11T15:01:38Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated errors affecting ChatGPT Go conversations",
+            "url": "https://status.openai.com/incidents/01KZRJHTR75WDXCMC0ZERX6YJC",
+            "publishedAt": "2026-08-11T14:20:28Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Increased error rates",
+            "url": "https://status.openai.com/incidents/01KZNZTPWMV06Z6TQNMY1R1QDR",
+            "publishedAt": "2026-08-11T02:48:20Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Increased errors for some ChatGPT users",
+            "url": "https://status.openai.com/incidents/01KZN8RYNZY8T4QQGB3JWMPYRW",
+            "publishedAt": "2026-08-10T08:09:19Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated errors with image generation",
+            "url": "https://status.openai.com/incidents/01KZ96S5HEWX0CX26W2WFYFKE6",
+            "publishedAt": "2026-08-05T23:22:45Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Issues with Custom GPT actions",
+            "url": "https://status.openai.com/incidents/01KZ9DMQD2GJ8JJWDN7572RH78",
+            "publishedAt": "2026-08-05T22:49:08Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated errors in ChatGPT conversations with files",
+            "url": "https://status.openai.com/incidents/01KZ9E7QD8WFJD5DMF73QGVYH8",
+            "publishedAt": "2026-08-05T20:19:28Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated ChatGPT conversation errors affecting Plus, Pro, Business, and Edu users",
+            "url": "https://status.openai.com/incidents/01KZ6CT9K9Q52S3707W75MNBGB",
+            "publishedAt": "2026-08-04T15:25:30Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Enterprise & Education Chat Errors",
+            "url": "https://status.openai.com/incidents/01KYVPNEY9736Z04D3X1NSFFF9",
+            "publishedAt": "2026-07-31T09:28:52Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated errors affecting ChatGPT conversations",
+            "url": "https://status.openai.com/incidents/01KYSQ7PC81PV3PZE3ZEVFK6K5",
+            "publishedAt": "2026-08-07T15:26:31Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated error rates with the invalid_prompt error code",
+            "url": "https://status.openai.com/incidents/01KYNNX2TQ3PV0KPJ9PTRRPX6C",
+            "publishedAt": "2026-07-29T02:20:19Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated Image Generation Error Rate in ChatGPT",
+            "url": "https://status.openai.com/incidents/01KYMJND2XYYBDVCF8DKA5DY3N",
+            "publishedAt": "2026-07-28T15:15:32Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Image generation unavailable in ChatGPT",
+            "url": "https://status.openai.com/incidents/01KYJFG4S86K8FMTB4N6BDZS7F",
+            "publishedAt": "2026-07-27T20:24:51Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "We’re seeing elevated latency, timeouts, and interrupted streaming across gpt 5.1 mini model and gpt 4.1 mini",
+            "url": "https://status.openai.com/incidents/01KYJC3TDHZVSQFFPTC8X9RAHC",
+            "publishedAt": "2026-07-27T20:52:18Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated errors affecting ChatGPT conversations",
+            "url": "https://status.openai.com/incidents/01KYDN6YPS6ARY1EC9089N089G",
+            "publishedAt": "2026-07-27T16:32:09Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated error rates",
+            "url": "https://status.openai.com/incidents/01KYCGY017EG43XZS6GFVXA8VH",
+            "publishedAt": "2026-07-28T21:43:57Z",
+            "summary": "",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-14T06:52:45.842Z",
+        "fingerprint": "984bd34530d0030583bf20c1fb39aa4c7bbfc29b4e0d07951fc55db37587b868",
+        "items": [
+          {
+            "title": "Elevated errors in ChatGPT conversations for Free users",
+            "url": "https://status.openai.com/incidents/01KZXVAJQ5XFH7PTM43XVPQWGJ",
+            "publishedAt": "2026-08-13T23:58:22Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Error while creating custom RBAC roles for Enterprise users",
+            "url": "https://status.openai.com/incidents/01KZXPZD4KHMQQFF09PSNNEZT8",
+            "publishedAt": "2026-08-13T22:26:53Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Increase in errors on API, Codex and Work Mode",
+            "url": "https://status.openai.com/incidents/01KZSC0T66YTVM57N5T79SV8ZV",
+            "publishedAt": "2026-08-11T22:42:26Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Users unable to login to ads manager",
+            "url": "https://status.openai.com/incidents/01KZRXPE0NGXA12FJNP8WZF8D7",
+            "publishedAt": "2026-08-11T17:28:04Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Increased error rates",
+            "url": "https://status.openai.com/incidents/01KZRE6ZA1RE1ZH4HQ111CX1S8",
+            "publishedAt": "2026-08-11T15:01:38Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated errors affecting ChatGPT Go conversations",
+            "url": "https://status.openai.com/incidents/01KZRJHTR75WDXCMC0ZERX6YJC",
+            "publishedAt": "2026-08-11T14:20:28Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Increased error rates",
+            "url": "https://status.openai.com/incidents/01KZNZTPWMV06Z6TQNMY1R1QDR",
+            "publishedAt": "2026-08-11T02:48:20Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Increased errors for some ChatGPT users",
+            "url": "https://status.openai.com/incidents/01KZN8RYNZY8T4QQGB3JWMPYRW",
+            "publishedAt": "2026-08-10T08:09:19Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated errors with image generation",
+            "url": "https://status.openai.com/incidents/01KZ96S5HEWX0CX26W2WFYFKE6",
+            "publishedAt": "2026-08-05T23:22:45Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Issues with Custom GPT actions",
+            "url": "https://status.openai.com/incidents/01KZ9DMQD2GJ8JJWDN7572RH78",
+            "publishedAt": "2026-08-05T22:49:08Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated errors in ChatGPT conversations with files",
+            "url": "https://status.openai.com/incidents/01KZ9E7QD8WFJD5DMF73QGVYH8",
+            "publishedAt": "2026-08-05T20:19:28Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated ChatGPT conversation errors affecting Plus, Pro, Business, and Edu users",
+            "url": "https://status.openai.com/incidents/01KZ6CT9K9Q52S3707W75MNBGB",
+            "publishedAt": "2026-08-04T15:25:30Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Enterprise & Education Chat Errors",
+            "url": "https://status.openai.com/incidents/01KYVPNEY9736Z04D3X1NSFFF9",
+            "publishedAt": "2026-07-31T09:28:52Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated errors affecting ChatGPT conversations",
+            "url": "https://status.openai.com/incidents/01KYSQ7PC81PV3PZE3ZEVFK6K5",
+            "publishedAt": "2026-08-07T15:26:31Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated error rates with the invalid_prompt error code",
+            "url": "https://status.openai.com/incidents/01KYNNX2TQ3PV0KPJ9PTRRPX6C",
+            "publishedAt": "2026-07-29T02:20:19Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated Image Generation Error Rate in ChatGPT",
+            "url": "https://status.openai.com/incidents/01KYMJND2XYYBDVCF8DKA5DY3N",
+            "publishedAt": "2026-07-28T15:15:32Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Image generation unavailable in ChatGPT",
+            "url": "https://status.openai.com/incidents/01KYJFG4S86K8FMTB4N6BDZS7F",
+            "publishedAt": "2026-07-27T20:24:51Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "We’re seeing elevated latency, timeouts, and interrupted streaming across gpt 5.1 mini model and gpt 4.1 mini",
+            "url": "https://status.openai.com/incidents/01KYJC3TDHZVSQFFPTC8X9RAHC",
+            "publishedAt": "2026-07-27T20:52:18Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated errors affecting ChatGPT conversations",
+            "url": "https://status.openai.com/incidents/01KYDN6YPS6ARY1EC9089N089G",
+            "publishedAt": "2026-07-27T16:32:09Z",
+            "summary": "",
+            "downloads": null
+          },
+          {
+            "title": "Elevated error rates",
+            "url": "https://status.openai.com/incidents/01KYCGY017EG43XZS6GFVXA8VH",
+            "publishedAt": "2026-07-28T21:43:57Z",
+            "summary": "",
+            "downloads": null
+          }
+        ]
+      }
+    },
+    "discovery-gemini-pricing::web_page::https://ai.google.dev/gemini-api/docs/pricing": {
+      "current": {
+        "capturedAt": "2026-08-17T01:56:16.897Z",
+        "fingerprint": "6c5edc274455393d0dc625e70919b3f8a00487a1ccec38db8abea0a5426de2ad",
+        "items": [
+          {
+            "title": "תמחור של Gemini Developer API &nbsp;|&nbsp; Gemini API &nbsp;|&nbsp; Google AI for Developers",
+            "url": "https://ai.google.dev/gemini-api/docs/pricing",
+            "publishedAt": null,
+            "summary": "התמחור של Gemini Developer API",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-14T15:01:12.200Z",
+        "fingerprint": "298172c811fd902f76055216b4de3ea2c976cfe891fe6692c83aa43cc1006a30",
+        "items": [
+          {
+            "title": "Gemini Developer API pricing &nbsp;|&nbsp; Gemini API &nbsp;|&nbsp; Google AI for Developers",
+            "url": "https://ai.google.dev/gemini-api/docs/pricing",
+            "publishedAt": null,
+            "summary": "Gemini Developer API Pricing",
+            "downloads": null
+          }
+        ]
+      }
+    },
+    "adoption-huggingface-downloads::http_json::https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20": {
+      "current": {
+        "capturedAt": "2026-08-17T01:59:29.432Z",
+        "fingerprint": "fbccdd1f8bf7fe39c86432984389e83d8664bc78f2f5a28b661a949485b11713",
+        "items": [
+          {
+            "title": "sentence-transformers/all-MiniLM-L6-v2",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "sentence-similarity",
+            "downloads": 258119855
+          },
+          {
+            "title": "google-bert/bert-base-uncased",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "fill-mask",
+            "downloads": 115691784
+          },
+          {
+            "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-ranking",
+            "downloads": 89701622
+          },
+          {
+            "title": "BAAI/bge-small-en-v1.5",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "feature-extraction",
+            "downloads": 74056744
+          },
+          {
+            "title": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "sentence-similarity",
+            "downloads": 56697927
+          },
+          {
+            "title": "google/electra-base-discriminator",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "",
+            "downloads": 56254790
+          },
+          {
+            "title": "amazon/chronos-2",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "time-series-forecasting",
+            "downloads": 38076670
+          },
+          {
+            "title": "lpiccinelli/unidepth-v2-vitl14",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "",
+            "downloads": 36718662
+          },
+          {
+            "title": "BAAI/bge-m3",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "sentence-similarity",
+            "downloads": 35568785
+          },
+          {
+            "title": "Qwen/Qwen3-0.6B",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-generation",
+            "downloads": 29244641
+          },
+          {
+            "title": "sentence-transformers/all-mpnet-base-v2",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "sentence-similarity",
+            "downloads": 25113264
+          },
+          {
+            "title": "google-t5/t5-small",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "translation",
+            "downloads": 22987105
+          },
+          {
+            "title": "openai/clip-vit-base-patch32",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "zero-shot-image-classification",
+            "downloads": 20985768
+          },
+          {
+            "title": "BAAI/bge-reranker-v2-m3",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-classification",
+            "downloads": 18896118
+          },
+          {
+            "title": "timm/mobilenetv3_small_100.lamb_in1k",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "image-classification",
+            "downloads": 18405104
+          },
+          {
+            "title": "FacebookAI/xlm-roberta-base",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "fill-mask",
+            "downloads": 17974558
+          },
+          {
+            "title": "facebook/opt-125m",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-generation",
+            "downloads": 16989656
+          },
+          {
+            "title": "nomic-ai/nomic-embed-text-v1.5",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "sentence-similarity",
+            "downloads": 16282396
+          },
+          {
+            "title": "Qwen/Qwen3-8B",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-generation",
+            "downloads": 16046227
+          },
+          {
+            "title": "trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-generation",
+            "downloads": 15635371
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-15T12:47:53.712Z",
+        "fingerprint": "57c1a25810f844f46a3f4ea757ae87cd20ef77523df96e7bb2fde2565c441069",
+        "items": [
+          {
+            "title": "sentence-transformers/all-MiniLM-L6-v2",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "sentence-similarity",
+            "downloads": 259675300
+          },
+          {
+            "title": "google-bert/bert-base-uncased",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "fill-mask",
+            "downloads": 117026353
+          },
+          {
+            "title": "cross-encoder/ms-marco-MiniLM-L6-v2",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-ranking",
+            "downloads": 89855040
+          },
+          {
+            "title": "BAAI/bge-small-en-v1.5",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "feature-extraction",
+            "downloads": 74277704
+          },
+          {
+            "title": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "sentence-similarity",
+            "downloads": 57110276
+          },
+          {
+            "title": "google/electra-base-discriminator",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "",
+            "downloads": 56262567
+          },
+          {
+            "title": "amazon/chronos-2",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "time-series-forecasting",
+            "downloads": 37802040
+          },
+          {
+            "title": "lpiccinelli/unidepth-v2-vitl14",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "",
+            "downloads": 36727865
+          },
+          {
+            "title": "BAAI/bge-m3",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "sentence-similarity",
+            "downloads": 35594133
+          },
+          {
+            "title": "Qwen/Qwen3-0.6B",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-generation",
+            "downloads": 30110264
+          },
+          {
+            "title": "sentence-transformers/all-mpnet-base-v2",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "sentence-similarity",
+            "downloads": 25177332
+          },
+          {
+            "title": "google-t5/t5-small",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "translation",
+            "downloads": 23141413
+          },
+          {
+            "title": "openai/clip-vit-base-patch32",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "zero-shot-image-classification",
+            "downloads": 21108465
+          },
+          {
+            "title": "BAAI/bge-reranker-v2-m3",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-classification",
+            "downloads": 18939197
+          },
+          {
+            "title": "timm/mobilenetv3_small_100.lamb_in1k",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "image-classification",
+            "downloads": 18449021
+          },
+          {
+            "title": "FacebookAI/xlm-roberta-base",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "fill-mask",
+            "downloads": 18110036
+          },
+          {
+            "title": "facebook/opt-125m",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-generation",
+            "downloads": 17322276
+          },
+          {
+            "title": "Qwen/Qwen3-8B",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-generation",
+            "downloads": 16415367
+          },
+          {
+            "title": "nomic-ai/nomic-embed-text-v1.5",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "sentence-similarity",
+            "downloads": 16166306
+          },
+          {
+            "title": "trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
+            "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20",
+            "publishedAt": null,
+            "summary": "text-generation",
+            "downloads": 16153404
+          }
+        ]
+      }
+    },
+    "adoption-github-llm-stars::http_json::https://api.github.com/search/repositories?q=topic%3Allm&sort=stars&order=desc&per_page=20": {
+      "current": {
+        "capturedAt": "2026-08-17T01:56:23.462Z",
+        "fingerprint": "0f3d4f1a0685aff96612535c07e70a0822738d058cbc3b71669252e52e015eeb",
+        "items": [
+          {
+            "title": "affaan-m/ECC",
+            "url": "https://github.com/affaan-m/ECC",
+            "publishedAt": "2026-08-17T01:50:25Z",
+            "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "downloads": 240502
+          },
+          {
+            "title": "NousResearch/hermes-agent",
+            "url": "https://github.com/NousResearch/hermes-agent",
+            "publishedAt": "2026-08-17T01:56:04Z",
+            "summary": "The agent that grows with you",
+            "downloads": 231549
+          },
+          {
+            "title": "Significant-Gravitas/AutoGPT",
+            "url": "https://github.com/Significant-Gravitas/AutoGPT",
+            "publishedAt": "2026-08-17T01:39:32Z",
+            "summary": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+            "downloads": 186646
+          },
+          {
+            "title": "ollama/ollama",
+            "url": "https://github.com/ollama/ollama",
+            "publishedAt": "2026-08-17T01:49:19Z",
+            "summary": "Get up and running with Kimi-K2.6, GLM-5.2, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+            "downloads": 178723
+          },
+          {
+            "title": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl",
+            "publishedAt": "2026-08-17T01:52:22Z",
+            "summary": "The context API to search, scrape, and interact with the web at scale. 🔥",
+            "downloads": 168220
+          },
+          {
+            "title": "f/prompts.chat",
+            "url": "https://github.com/f/prompts.chat",
+            "publishedAt": "2026-08-17T01:51:23Z",
+            "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+            "downloads": 167286
+          },
+          {
+            "title": "huggingface/transformers",
+            "url": "https://github.com/huggingface/transformers",
+            "publishedAt": "2026-08-17T01:46:44Z",
+            "summary": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+            "downloads": 164166
+          },
+          {
+            "title": "langgenius/dify",
+            "url": "https://github.com/langgenius/dify",
+            "publishedAt": "2026-08-17T01:50:05Z",
+            "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+            "downloads": 152646
+          },
+          {
+            "title": "open-webui/open-webui",
+            "url": "https://github.com/open-webui/open-webui",
+            "publishedAt": "2026-08-17T01:44:16Z",
+            "summary": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+            "downloads": 148965
+          },
+          {
+            "title": "langchain-ai/langchain",
+            "url": "https://github.com/langchain-ai/langchain",
+            "publishedAt": "2026-08-17T01:43:23Z",
+            "summary": "The agent engineering platform.",
+            "downloads": 144353
+          },
+          {
+            "title": "browser-use/browser-use",
+            "url": "https://github.com/browser-use/browser-use",
+            "publishedAt": "2026-08-17T01:42:45Z",
+            "summary": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.",
+            "downloads": 109441
+          },
+          {
+            "title": "Graphify-Labs/graphify",
+            "url": "https://github.com/Graphify-Labs/graphify",
+            "publishedAt": "2026-08-17T01:55:57Z",
+            "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+            "downloads": 107136
+          },
+          {
+            "title": "harry0703/MoneyPrinterTurbo",
+            "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+            "publishedAt": "2026-08-17T01:56:16Z",
+            "summary": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+            "downloads": 104728
+          },
+          {
+            "title": "DietrichGebert/ponytail",
+            "url": "https://github.com/DietrichGebert/ponytail",
+            "publishedAt": "2026-08-17T01:53:43Z",
+            "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "downloads": 104118
+          },
+          {
+            "title": "rasbt/LLMs-from-scratch",
+            "url": "https://github.com/rasbt/LLMs-from-scratch",
+            "publishedAt": "2026-08-17T01:44:11Z",
+            "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+            "downloads": 102798
+          },
+          {
+            "title": "JuliusBrussee/caveman",
+            "url": "https://github.com/JuliusBrussee/caveman",
+            "publishedAt": "2026-08-17T01:54:31Z",
+            "summary": "🪨 why use many token when few token do trick — Claude Code skill that cuts 65% of tokens by talking like caveman",
+            "downloads": 98549
+          },
+          {
+            "title": "TauricResearch/TradingAgents",
+            "url": "https://github.com/TauricResearch/TradingAgents",
+            "publishedAt": "2026-08-17T01:47:51Z",
+            "summary": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+            "downloads": 98511
+          },
+          {
+            "title": "vllm-project/vllm",
+            "url": "https://github.com/vllm-project/vllm",
+            "publishedAt": "2026-08-17T01:52:10Z",
+            "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+            "downloads": 89206
+          },
+          {
+            "title": "OpenHands/OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "publishedAt": "2026-08-17T01:54:57Z",
+            "summary": "🙌 OpenHands: AI-Driven Development",
+            "downloads": 84237
+          },
+          {
+            "title": "mlabonne/llm-course",
+            "url": "https://github.com/mlabonne/llm-course",
+            "publishedAt": "2026-08-17T01:43:53Z",
+            "summary": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
+            "downloads": 81724
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-14T17:02:49.876Z",
+        "fingerprint": "bba5b76faeac5874371780ca74c0be9530438297923c7a3cb61ec1424cf5d243",
+        "items": [
+          {
+            "title": "affaan-m/ECC",
+            "url": "https://github.com/affaan-m/ECC",
+            "publishedAt": "2026-08-14T16:56:32Z",
+            "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+            "downloads": 240119
+          },
+          {
+            "title": "NousResearch/hermes-agent",
+            "url": "https://github.com/NousResearch/hermes-agent",
+            "publishedAt": "2026-08-14T16:59:00Z",
+            "summary": "The agent that grows with you",
+            "downloads": 230536
+          },
+          {
+            "title": "Significant-Gravitas/AutoGPT",
+            "url": "https://github.com/Significant-Gravitas/AutoGPT",
+            "publishedAt": "2026-08-14T16:43:22Z",
+            "summary": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+            "downloads": 186619
+          },
+          {
+            "title": "ollama/ollama",
+            "url": "https://github.com/ollama/ollama",
+            "publishedAt": "2026-08-14T16:57:26Z",
+            "summary": "Get up and running with Kimi-K2.6, GLM-5.2, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+            "downloads": 178546
+          },
+          {
+            "title": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl",
+            "publishedAt": "2026-08-14T17:02:10Z",
+            "summary": "The context API to search, scrape, and interact with the web at scale. 🔥",
+            "downloads": 167333
+          },
+          {
+            "title": "f/prompts.chat",
+            "url": "https://github.com/f/prompts.chat",
+            "publishedAt": "2026-08-14T16:29:42Z",
+            "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+            "downloads": 167119
+          },
+          {
+            "title": "huggingface/transformers",
+            "url": "https://github.com/huggingface/transformers",
+            "publishedAt": "2026-08-14T16:56:30Z",
+            "summary": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+            "downloads": 164105
+          },
+          {
+            "title": "langgenius/dify",
+            "url": "https://github.com/langgenius/dify",
+            "publishedAt": "2026-08-14T16:54:05Z",
+            "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+            "downloads": 152445
+          },
+          {
+            "title": "open-webui/open-webui",
+            "url": "https://github.com/open-webui/open-webui",
+            "publishedAt": "2026-08-14T16:50:51Z",
+            "summary": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+            "downloads": 148778
+          },
+          {
+            "title": "langchain-ai/langchain",
+            "url": "https://github.com/langchain-ai/langchain",
+            "publishedAt": "2026-08-14T16:47:32Z",
+            "summary": "The agent engineering platform.",
+            "downloads": 144260
+          },
+          {
+            "title": "browser-use/browser-use",
+            "url": "https://github.com/browser-use/browser-use",
+            "publishedAt": "2026-08-14T17:00:26Z",
+            "summary": "🌐 Make websites accessible for AI agents. Automate tasks online with ease.",
+            "downloads": 109216
+          },
+          {
+            "title": "Graphify-Labs/graphify",
+            "url": "https://github.com/Graphify-Labs/graphify",
+            "publishedAt": "2026-08-14T17:01:05Z",
+            "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+            "downloads": 106287
+          },
+          {
+            "title": "harry0703/MoneyPrinterTurbo",
+            "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+            "publishedAt": "2026-08-14T17:02:06Z",
+            "summary": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+            "downloads": 103476
+          },
+          {
+            "title": "DietrichGebert/ponytail",
+            "url": "https://github.com/DietrichGebert/ponytail",
+            "publishedAt": "2026-08-14T17:01:11Z",
+            "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+            "downloads": 102661
+          },
+          {
+            "title": "rasbt/LLMs-from-scratch",
+            "url": "https://github.com/rasbt/LLMs-from-scratch",
+            "publishedAt": "2026-08-14T16:51:55Z",
+            "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+            "downloads": 102658
+          },
+          {
+            "title": "JuliusBrussee/caveman",
+            "url": "https://github.com/JuliusBrussee/caveman",
+            "publishedAt": "2026-08-14T16:59:08Z",
+            "summary": "🪨 why use many token when few token do trick — Claude Code skill that cuts 65% of tokens by talking like caveman",
+            "downloads": 98190
+          },
+          {
+            "title": "TauricResearch/TradingAgents",
+            "url": "https://github.com/TauricResearch/TradingAgents",
+            "publishedAt": "2026-08-14T16:47:53Z",
+            "summary": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+            "downloads": 98130
+          },
+          {
+            "title": "vllm-project/vllm",
+            "url": "https://github.com/vllm-project/vllm",
+            "publishedAt": "2026-08-14T16:28:11Z",
+            "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+            "downloads": 89049
+          },
+          {
+            "title": "OpenHands/OpenHands",
+            "url": "https://github.com/OpenHands/OpenHands",
+            "publishedAt": "2026-08-14T16:19:21Z",
+            "summary": "🙌 OpenHands: AI-Driven Development",
+            "downloads": 84027
+          },
+          {
+            "title": "mlabonne/llm-course",
+            "url": "https://github.com/mlabonne/llm-course",
+            "publishedAt": "2026-08-14T16:37:59Z",
+            "summary": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
+            "downloads": 81671
+          }
+        ]
+      }
+    },
+    "discovery-anthropic-careers::web_page::https://jobs.ashbyhq.com/Anthropic": {
+      "current": {
+        "capturedAt": "2026-08-13T17:12:56.101Z",
+        "fingerprint": "3d744da804d9e913f91294a9d3673dbd0cc4a801961e8e3dc06fd41f9dcd1925",
+        "items": [
+          {
+            "title": "Jobs",
+            "url": "https://jobs.ashbyhq.com/Anthropic",
+            "publishedAt": null,
+            "summary": "",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-13T00:14:26.808Z",
+        "fingerprint": "3d744da804d9e913f91294a9d3673dbd0cc4a801961e8e3dc06fd41f9dcd1925",
+        "items": [
+          {
+            "title": "Jobs",
+            "url": "https://jobs.ashbyhq.com/Anthropic",
+            "publishedAt": null,
+            "summary": "",
+            "downloads": null
+          }
+        ]
+      }
+    },
+    "adoption-npm-langchain-core::http_json::https://api.npmjs.org/downloads/point/last-month/%40langchain%2Fcore": {
+      "current": {
+        "capturedAt": "2026-08-13T22:46:17.718Z",
+        "fingerprint": "dbbddf514d74f88710dd12f25e2be0437e899cd70a1f3d9d7e953d518ad21778",
+        "items": [
+          {
+            "title": "@langchain/core monthly npm downloads",
+            "url": "https://api.npmjs.org/downloads/point/last-month/%40langchain%2Fcore",
+            "publishedAt": "2026-08-09",
+            "summary": "",
+            "downloads": 21327437
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-13T17:12:56.733Z",
+        "fingerprint": "dbbddf514d74f88710dd12f25e2be0437e899cd70a1f3d9d7e953d518ad21778",
+        "items": [
+          {
+            "title": "@langchain/core monthly npm downloads",
+            "url": "https://api.npmjs.org/downloads/point/last-month/%40langchain%2Fcore",
+            "publishedAt": "2026-08-09",
+            "summary": "",
+            "downloads": 21327437
+          }
+        ]
+      }
+    },
+    "primary-openai::web_page::https://platform.openai.com/docs/changelog": {
+      "current": {
+        "capturedAt": "2026-08-17T13:27:48.557Z",
+        "fingerprint": "773402437365645c14c658aad3432829c39a6060edfd1c66091dc6bdb4683659",
+        "items": [
+          {
+            "title": "Changelog | OpenAI API",
+            "url": "https://platform.openai.com/docs/changelog",
+            "publishedAt": null,
+            "summary": "See all of the latest features and updates to the OpenAI API.",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-17T01:53:36.072Z",
+        "fingerprint": "773402437365645c14c658aad3432829c39a6060edfd1c66091dc6bdb4683659",
+        "items": [
+          {
+            "title": "Changelog | OpenAI API",
+            "url": "https://platform.openai.com/docs/changelog",
+            "publishedAt": null,
+            "summary": "See all of the latest features and updates to the OpenAI API.",
+            "downloads": null
+          }
+        ]
+      }
+    },
+    "primary-anthropic::web_page::https://status.anthropic.com/": {
+      "current": {
+        "capturedAt": "2026-08-17T01:59:15.000Z",
+        "fingerprint": "74678162e8d24e8bc027b24857a498eadc69fe75ad980704a77a3836eefae916",
+        "items": [
+          {
+            "title": "Claude Status",
+            "url": "https://status.anthropic.com/",
+            "publishedAt": null,
+            "summary": "Welcome to Claude&#39;s home for real-time and historical data on system performance.",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-14T17:02:30.744Z",
+        "fingerprint": "74678162e8d24e8bc027b24857a498eadc69fe75ad980704a77a3836eefae916",
+        "items": [
+          {
+            "title": "Claude Status",
+            "url": "https://status.anthropic.com/",
+            "publishedAt": null,
+            "summary": "Welcome to Claude&#39;s home for real-time and historical data on system performance.",
+            "downloads": null
+          }
+        ]
+      }
+    },
+    "primary-xai-grok::web_page::https://docs.x.ai/": {
+      "current": {
+        "capturedAt": "2026-08-17T01:59:28.972Z",
+        "fingerprint": "e54887496ad1d62530c744c404d4f5096f6719197273080c292e24429af1ffa1",
+        "items": [
+          {
+            "title": "Overview | SpaceXAI Docs",
+            "url": "https://docs.x.ai/",
+            "publishedAt": null,
+            "summary": "Learn how to use our products and services",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-14T17:02:48.486Z",
+        "fingerprint": "e54887496ad1d62530c744c404d4f5096f6719197273080c292e24429af1ffa1",
+        "items": [
+          {
+            "title": "Overview | SpaceXAI Docs",
+            "url": "https://docs.x.ai/",
+            "publishedAt": null,
+            "summary": "Learn how to use our products and services",
+            "downloads": null
+          }
+        ]
+      }
+    },
+    "primary-deepseek::web_page::https://api-docs.deepseek.com/zh-cn/": {
+      "current": {
+        "capturedAt": "2026-08-16T16:16:29.904Z",
+        "fingerprint": "1d26aedded43290cba8490a5dec4f88b585c99dfda39f2b476b60d51a858c951",
+        "items": [
+          {
+            "title": "首次调用 API | DeepSeek API Docs",
+            "url": "https://api-docs.deepseek.com/zh-cn/",
+            "publishedAt": null,
+            "summary": "DeepSeek API 使用与 OpenAI/Anthropic 兼容的 API 格式，通过修改配置，您可以使用 OpenAI/Anthropic SDK 来访问 DeepSeek API，或使用与 OpenAI/Anthropic API 兼容的软件。",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-14T14:50:21.749Z",
+        "fingerprint": "1d26aedded43290cba8490a5dec4f88b585c99dfda39f2b476b60d51a858c951",
+        "items": [
+          {
+            "title": "首次调用 API | DeepSeek API Docs",
+            "url": "https://api-docs.deepseek.com/zh-cn/",
+            "publishedAt": null,
+            "summary": "DeepSeek API 使用与 OpenAI/Anthropic 兼容的 API 格式，通过修改配置，您可以使用 OpenAI/Anthropic SDK 来访问 DeepSeek API，或使用与 OpenAI/Anthropic API 兼容的软件。",
+            "downloads": null
+          }
+        ]
+      }
+    },
+    "primary-kimi::web_page::https://platform.kimi.com/docs/overview": {
+      "current": {
+        "capturedAt": "2026-08-17T01:58:52.449Z",
+        "fingerprint": "1cb19148f138aa3465e72f2f2679d000fdae947d961d0a7f568498c0099263f4",
+        "items": [
+          {
+            "title": "快速开始 - Kimi API 开放平台",
+            "url": "https://platform.kimi.com/docs/overview",
+            "publishedAt": null,
+            "summary": "从创建 API Key 到完成第一次 Kimi API 调用。",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-13T23:46:56.000Z",
+        "fingerprint": "1cb19148f138aa3465e72f2f2679d000fdae947d961d0a7f568498c0099263f4",
+        "items": [
+          {
+            "title": "快速开始 - Kimi API 开放平台",
+            "url": "https://platform.kimi.com/docs/overview",
+            "publishedAt": null,
+            "summary": "从创建 API Key 到完成第一次 Kimi API 调用。",
+            "downloads": null
+          }
+        ]
+      }
+    },
+    "primary-minimax::web_page::https://platform.minimaxi.com/": {
+      "current": {
+        "capturedAt": "2026-08-17T01:58:56.877Z",
+        "fingerprint": "e968fd3d10ade748cb737c6475a9fe78b667392e21dac28e821644d9dce320d8",
+        "items": [
+          {
+            "title": "概览 - MiniMax 开放平台文档中心",
+            "url": "https://platform.minimaxi.com/",
+            "publishedAt": null,
+            "summary": "MiniMax 模型体系涵盖语言、视频、语音、图像与音乐五大方向，助力开发者高效构建智能应用。",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-13T23:47:03.290Z",
+        "fingerprint": "e968fd3d10ade748cb737c6475a9fe78b667392e21dac28e821644d9dce320d8",
+        "items": [
+          {
+            "title": "概览 - MiniMax 开放平台文档中心",
+            "url": "https://platform.minimaxi.com/",
+            "publishedAt": null,
+            "summary": "MiniMax 模型体系涵盖语言、视频、语音、图像与音乐五大方向，助力开发者高效构建智能应用。",
+            "downloads": null
+          }
+        ]
+      }
+    },
+    "primary-xiaomi-robotics::web_page::https://robotics.xiaomi.com/xiaomi-robotics-1.html": {
+      "current": {
+        "capturedAt": "2026-08-16T16:16:30.922Z",
+        "fingerprint": "4f0158e2ea196e779783159f4a6685b86f579d13785bd40a2ca96e0e95f0f9fc",
+        "items": [
+          {
+            "title": "Robotics @ XIAOMI",
+            "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+            "publishedAt": null,
+            "summary": "",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-14T14:49:40.930Z",
+        "fingerprint": "4f0158e2ea196e779783159f4a6685b86f579d13785bd40a2ca96e0e95f0f9fc",
+        "items": [
+          {
+            "title": "Robotics @ XIAOMI",
+            "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+            "publishedAt": null,
+            "summary": "",
+            "downloads": null
+          }
+        ]
+      }
+    },
+    "primary-cohere::web_page::https://docs.cohere.com/": {
+      "current": {
+        "capturedAt": "2026-08-13T17:01:24.007Z",
+        "fingerprint": "2b2c21d28d068b386b4002ba2aa1c70d54fb42e7040cddc58ffc68bb7701b547",
+        "items": [
+          {
+            "title": "Cohere Documentation | Cohere",
+            "url": "https://docs.cohere.com/",
+            "publishedAt": null,
+            "summary": "Cohere&#x27;s API documentation helps developers easily integrate natural language processing and generation into their products.",
+            "downloads": null
+          }
+        ]
+      },
+      "previous": {
+        "capturedAt": "2026-08-13T00:14:07.370Z",
+        "fingerprint": "2b2c21d28d068b386b4002ba2aa1c70d54fb42e7040cddc58ffc68bb7701b547",
+        "items": [
+          {
+            "title": "Cohere Documentation | Cohere",
+            "url": "https://docs.cohere.com/",
+            "publishedAt": null,
+            "summary": "Cohere&#x27;s API documentation helps developers easily integrate natural language processing and generation into their products.",
+            "downloads": null
+          }
+        ]
+      }
+    }
+  },
+  "updatedAt": "2026-08-17T13:29:28.906Z"
+}

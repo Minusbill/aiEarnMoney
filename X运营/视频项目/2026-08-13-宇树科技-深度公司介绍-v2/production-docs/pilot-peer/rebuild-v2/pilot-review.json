@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "status": "passed_representative_only",
+  "candidate": {
+    "file": "final/pilot-peer/rebuild-v2/unitree-peer-comparison-v2-candidate.mp4",
+    "sha256": "d7a71c497a8e029b6dc342640a1c280bba041a492ac482f166ac2119077ae4c3",
+    "qaFile": "final/pilot-peer/rebuild-v2/qa.json",
+    "qaSha256": "c9860752054e529e88bc2e617a420d7c6da370df87ef03505642c8d371e1f6ab",
+    "motionReviewFile": "final/pilot-peer/rebuild-v2/motion-review/motion-review.json",
+    "motionReviewSha256": "cf06ac8b3171606c1c2165e3e99d393be931bd98cda880a5db3b4b531e9e3f79"
+  },
+  "reviewPlan": {
+    "frames": [0, 149, 150, 266, 267, 395, 396, 575, 576, 880, 1285, 1286, 1457],
+    "humanChecks": [
+      "Walker S、CRA、绝影 X30、KUAVO 5 / 5-W 与口播对象逐一对应。",
+      "不同公司的产品切换没有空白、白闪、叠读或型号混淆。",
+      "经营图按旁白分步建立，产品范围、收入和扣非净利率均无遮挡。",
+      "图表与字幕在 1080p 及 480px 小窗可读，并常驻经营样本而非技术排名边界。",
+      "音轨和字幕都映射正式 B 旁白的 200.232–248.803 秒。"
+    ]
+  },
+  "machinePreflight": {
+    "durationSec": 48.6,
+    "audioOffsetMs": 0,
+    "transientPulseCount": 0,
+    "sustainedChangeCount": 5,
+    "notes": "五段持续变化均已在候选的动态产品建立或图表分步建立中声明；不代替人工观感。"
+  },
+  "humanReview": {
+    "reviewer": "用户",
+    "reviewedAt": "2026-08-14T22:10:00+08:00",
+    "decision": "pass",
+    "scope": "仅签收本候选的国内同行代表段；海外章节和完整母版仍须单独审阅。",
+    "frameDecision": {
+      "productObjectMatch": "pass",
+      "transitionsSingleReadableState": "pass",
+      "chartCaptionLayout": "pass",
+      "comparisonBoundary": "pass",
+      "audioCaptionTiming": "pass"
+    },
+    "note": "用户确认代表段通过。机器检查仍只作为匹配 SHA 的辅助证据。"
+  },
+  "decision": "pass"
+}

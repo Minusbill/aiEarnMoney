@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "caption-source-proof@1",
+  "status": "candidate_pending_human_review",
+  "authoritativeText": "production-docs/narration.txt",
+  "authoritativeTextSha256": "4bbe3e19f3ebe940bf582ca60aacbb3287c90a4d78dbd467ca4f68113d05254c",
+  "timingSource": "production-docs/captions-rebuild-v3-b-20260814-provisional.json",
+  "timingSourceSha256": "07fb249b93573bad32c1d10cbe20457b4b7cb0997e8e2d5751f47528eb1080f1",
+  "displayRule": "正文逐字取自审核稿；画面层仅移除每条字幕的句末标点，不改词、不做繁简转换、不使用 ASR 正文。",
+  "segments": [
+    { "id": "caption-01", "startSec": 0, "endSec": 1.445, "text": "先别急着看报表。", "sourceTextStart": 198, "sourceTextEnd": 206 },
+    { "id": "caption-02", "startSec": 1.445, "endSec": 3.605, "text": "先看三种真实产品形态。", "sourceTextStart": 208, "sourceTextEnd": 219 },
+    { "id": "caption-03", "startSec": 3.605, "endSec": 5.377, "text": "G1 是人形机器人。", "sourceTextStart": 221, "sourceTextEnd": 231 },
+    { "id": "caption-04", "startSec": 5.377, "endSec": 8.386, "text": "官网把它放在通用人形产品线上。", "sourceTextStart": 233, "sourceTextEnd": 248 },
+    { "id": "caption-05", "startSec": 8.386, "endSec": 10.379, "text": "Go2 是四足机器人。", "sourceTextStart": 250, "sourceTextEnd": 261 },
+    { "id": "caption-06", "startSec": 10.379, "endSec": 13.856, "text": "官网首屏列出了价格和 App 下载入口。", "sourceTextStart": 263, "sourceTextEnd": 283 },
+    { "id": "caption-07", "startSec": 13.856, "endSec": 15.208, "text": "B2 也是四足。", "sourceTextStart": 285, "sourceTextEnd": 293 },
+    { "id": "caption-08", "startSec": 15.208, "endSec": 18.153, "text": "官网把 B2 放在行业应用这一侧。", "sourceTextStart": 295, "sourceTextEnd": 312 },
+    { "id": "caption-09", "startSec": 18.153, "endSec": 22.5, "text": "同样是四条腿，Go2 和 B2 的产品位置并不一样。", "sourceTextStart": 314, "sourceTextEnd": 340 },
+    { "id": "caption-10", "startSec": 22.5, "endSec": 23.421, "text": "这很重要。", "sourceTextStart": 342, "sourceTextEnd": 347 }
+  ]
+}

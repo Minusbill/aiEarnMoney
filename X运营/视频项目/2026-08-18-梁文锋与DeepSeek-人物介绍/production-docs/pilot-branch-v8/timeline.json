@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.3",
+  "purpose": "验证最新 v7 单请求旁白下，量化主线持续运行、独立公司成立与研究优先三层关系的可读性；v8 重新裁取准确的段落起止，并按 token 时间逐句校正字幕。它不构成正式声音选择、正式全片时间线或发布签收。",
+  "status": "candidate_pending_review",
+  "renderer": "hyperframes:motion/pilot-branch-v8-hyperframes",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationSec": 18.14,
+  "timingAuthority": "audio/pilot/liangwenfeng-branch-v8-xiaohe2.mp3（从最新单请求试听精确裁切）",
+  "audio": {
+    "file": "audio/pilot/liangwenfeng-branch-v8-xiaohe2.mp3",
+    "fileSha256": "12eb6a593d03184da774231aeed0660bb92b0cb7054be5709f71d9b51174a691",
+    "sourceAudio": "audio/auditions/xiaohe2-current-script-v7-single-request.mp3",
+    "sourceRangeSec": [79.455, 97.595],
+    "durationSec": 18.14,
+    "voice": "xiaohe2",
+    "performanceBoundary": "候选沿用最新稿的单请求表演配置；不得把本段当作正式声音选择。"
+  },
+  "captionContract": {
+    "authoritativeText": "production-docs/pilot-branch-v8/narration.txt",
+    "captionsFile": "production-docs/pilot-branch-v8/captions.json",
+    "timingEvidence": "production-docs/pilot-branch-v8/alignment/whisper-large-v3-token-timing.json",
+    "alignmentPolicy": "token 时间仅定位口播；显示文字保持审核旁白。字幕在口播开口后约 0.12 秒进入，句末保留短暂阅读余量。",
+    "displayRule": "白字深色安全带；不覆盖左上真实资料、路线关系、访谈短引或 DeepSeek 标识。"
+  },
+  "beats": [
+    {
+      "id": "branch-v8-beat-01-running-route",
+      "startSec": 0,
+      "endSec": 3.8,
+      "narration": "2023 年，量化业务仍在运行，梁文锋决定再往前走一步。",
+      "visualTask": "幻方官网资料锚定既有量化路线，主线抵达 2023 节点但不断开。",
+      "mainSubject": "幻方官网历史页与持续运行的量化路线"
+    },
+    {
+      "id": "branch-v8-beat-02-independent-company",
+      "startSec": 3.8,
+      "endSec": 15.2,
+      "narration": "他在采访里说，团队独立建立了一家新公司，名字叫深度求索，幻方是出资方之一。新公司没有先追一款容易变现的应用。",
+      "visualTask": "量化主线继续向右；工程师和算力两个资源标签沿蓝色支线抵达独立公司，主体关系稳定可读。",
+      "mainSubject": "2023 年访谈中的独立公司与出资关系"
+    },
+    {
+      "id": "branch-v8-beat-03-research-priority",
+      "startSec": 15.2,
+      "endSec": 18.14,
+      "narration": "目标很直接：“做研究，做探索。”",
+      "visualTask": "访谈短引在 DeepSeek 研究支线终点落稳，路线与标识保留至少一秒静止。",
+      "mainSubject": "梁文锋 2023 年访谈中的研究优先短引"
+    }
+  ]
+}

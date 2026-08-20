@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "status": "draft_representative_segment_pending_horizontal_final_review",
+  "purpose": "验证竖版不是横版中心裁切：完整呈现真实产品动作、官网页局部证据与底部单行字幕。它不替代横版 v19 的全片终审，也不能上传或发布。",
+  "delivery": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "fps": 30,
+    "durationSec": 20.5
+  },
+  "timingAuthority": {
+    "audioFile": "audio/auditions/v10-b-product-order.mp3",
+    "audioSha256": "fb5a454996c365f0ce4d70513f7cd2d8bfc3d82f6be27ca202b5289e063122ef",
+    "sourceRangeSec": {
+      "start": 25.722,
+      "end": 45.622
+    },
+    "preludeSec": 0.6,
+    "captionSource": "production-docs/candidates/v10-b-product-order/captions.json",
+    "captionRule": "显示文字逐字使用审核稿映射；只去除末尾标点，不改写、不断行。"
+  },
+  "beats": [
+    {
+      "id": "portrait-cover-prelude",
+      "startSec": 0,
+      "endSec": 0.6,
+      "caption": "",
+      "visual": "assets/cover-wechat-channels-1080x1920.png",
+      "role": "纯纯与真实 G1/Go2 的竖版首帧，静音建立频道和本片对象。"
+    },
+    {
+      "id": "portrait-product-triad",
+      "startSec": 0.6,
+      "endSec": 20.5,
+      "caption": "先看三种产品",
+      "visual": "G1、Go2、B2 的官方连续动作与 Go2 官网页局部，均在竖屏媒体窗内完整展示，不拉伸、不中心裁横版母片。",
+      "role": "产品对象建立与官网页事实回证。"
+    }
+  ]
+}

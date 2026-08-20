@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2087279281915506973",
+  "body_text": "@bot 刚上线的 Grok Bot，是 xAI 的早期测试版 Agent 产品。\n\n它给每个 Bot 配一台独立的电脑。官方称，Bot 能在用户已登录的应用和网站里执行流程、定时运行；一次示范的操作还能保存成 routine，之后由 Bot 重复执行。\n\n听起来像雇了一个数字同事。但这类产品真正的门槛在权限：哪些账号能交给它、关键动作如何复核、出错后怎么停。",
+  "verifiedAt": "2026-08-11T20:46:22.161Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

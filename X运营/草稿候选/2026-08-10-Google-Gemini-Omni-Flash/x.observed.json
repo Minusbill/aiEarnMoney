@@ -1,0 +1,15 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "视频生成的竞争，开始从“做出一段片”转向“能不能反复改一段片”。\n\nGoogle 这次展示 Gemini Omni Flash：用文字、图片、视频或音频作参考，创作或修改视频。演示里，同一位人物和场景可以切换机位、替换环境、改变风格。\n\nOmni 已可在 Gemini、Flow、AI Studio、Gemini API 和 Gemini Enterprise Agent Platform 体验。对做分镜、产品演示或素材改稿的人来说，保留已有镜头再继续编辑，可能比从头生成更有用。",
+  "image_count": 0,
+  "quoted_media_count": 1,
+  "quoted_post_url": "https://x.com/Google/status/2086814383582118356",
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

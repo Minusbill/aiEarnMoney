@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T13:10:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Lucid-Cosmos-EV延期/post.md",
+    "sha256": "13844aa727e23431ccc701d175ca963af1ebf7f99109a7e227c2be2240808bc9"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Lucid Cosmos EV 延期至 2027 年下半年",
+    "summary": "TechCrunch 报道 Cosmos 延期，SEC 10-Q 确认 Midsize 平台生产计划与降产量边界。",
+    "body_heading": "X正文",
+    "body_sha256": "e9dacbc5b29882f23cb20a44e429d3d8ff36c6cc17ddc2ce954c939d286e2098",
+    "body_start_sentinel": "Lucid 把更便宜的电动车 Cosmos 推迟到 2027 年下半年。",
+    "body_end_sentinel": "SEC 10-Q：https://www.sec.gov/Archives/edgar/data/1811210/000162828026052606/lcid-20260630.htm",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/TechCrunch/status/2085063060360671679",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T05:12:54.392Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

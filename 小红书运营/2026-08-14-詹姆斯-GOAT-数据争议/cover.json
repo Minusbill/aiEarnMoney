@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.3",
+  "channel": "article",
+  "topicClass": "serious_fact",
+  "headline": "6冠对4冠，詹姆斯还配谈GOAT吗？",
+  "subtitle": "冠军、巅峰、全能和生涯长度放进同一张表，才能开始回答 GOAT。",
+  "layout": {
+    "kind": "evidence",
+    "headlineLines": [
+      "6冠对4冠，",
+      "詹姆斯还配谈GOAT吗？"
+    ],
+    "eyebrow": "NBA 第一人之争",
+    "factLabel": "已授权人物比赛照"
+  },
+  "visualMetaphor": "同一条中线切开两张可用人物比赛照，用红青数字让冠军密度与累计产出直接对照。",
+  "verifiedClaims": [
+    {
+      "claim": "乔丹生涯获得 6 次 NBA 总冠军和 6 次总决赛 MVP。",
+      "source": "https://www.nba.com/news/history-nba-legend-michael-jordan",
+      "sourceType": "official"
+    },
+    {
+      "claim": "詹姆斯是 NBA 常规赛历史得分王，且拥有 4 次 NBA 总冠军。",
+      "source": "https://www.nba.com/news/40-defining-moments-lebron-james-career",
+      "sourceType": "official"
+    }
+  ],
+  "characterMode": "none",
+  "officialAssets": [
+    {
+      "file": "assets/michael-jordan-vs-bullets-public-domain.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_vs_Bullets_(16_Mar_1988).jpg",
+      "role": "公共领域的迈克尔·乔丹比赛照片，原作者 Gene Sweeney Jr.，已裁切排版",
+      "fit": "contain",
+      "evidenceRole": "factual_subject",
+      "subjectId": "michael-jordan-vs-bullets-1988-public-domain",
+      "subject": "迈克尔·乔丹",
+      "sourceAuthenticity": "licensed_original",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "8abb70bb7bd4bfd8a62ad57ff8d103ecc1fedbe6cbf9d7577a568def08f51877"
+    },
+    {
+      "file": "assets/lebron-at-gsw-steve-jurvetson-ccby2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:LeBron_James_at_GSW.jpg",
+      "role": "Steve Jurvetson 的勒布朗·詹姆斯比赛照片，CC BY 2.0，已裁切排版",
+      "fit": "cover",
+      "evidenceRole": "factual_subject",
+      "subjectId": "lebron-james-at-gsw-steve-jurvetson-ccby2",
+      "subject": "勒布朗·詹姆斯",
+      "sourceAuthenticity": "licensed_original",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "3e902f0c6782ffb08f8e70c5fabc39c75d8a3fcafd4ed44713dd2b6e2a98dbe8"
+    }
+  ],
+  "evidenceBoundary": "人物照片按公共领域或 CC BY 2.0 条件署名使用，只用于识别讨论对象。封面只陈述 6 冠、4 冠和历史得分王等来源可支持的事实；GOAT 没有 NBA 官方唯一判定，提问式标题不预设结论。",
+  "output": {
+    "file": "assets/cover-article-2400x960.png",
+    "width": 2400,
+    "height": 960
+  },
+  "qa": {
+    "sha256": "d30103001fa76bc7ed82ecdbc4e443ade7bb08bf62eac8849ca3dadb3990982d",
+    "status": "pending_human_review"
+  }
+}

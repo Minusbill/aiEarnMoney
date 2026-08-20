@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T20:19:06+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-Moonshot-G轮融资/post.md",
+    "sha256": "cc02d399d76e1095b4de65867c145d1157dccf9ba0f84426ac3dbc7afe5423ad"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Moonshot AI / Pre-IPO 融资（草稿）",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "3683d672be63a6dd0548e45d86f858c945d5077902e078defbfae9674a232044",
+    "body_start_sentinel": "据 TechNode 8 月 5 日 X 帖，月之暗面据报开启 Pre IPO 融资，估值为 500 亿美元；该帖同时提到 Kimi K3 带动需求增长。",
+    "body_end_sentinel": "来源：https://x.com/technodechina/status/2084892451320307964",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "body_start_present",
+        "detail": "body does not start with body_start_sentinel"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.535Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

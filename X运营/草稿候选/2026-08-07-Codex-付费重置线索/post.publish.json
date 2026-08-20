@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-07T07:39:27+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-Codex-付费重置线索/post.md",
+    "sha256": "211f4f821443cfea554d78737dfbc4dd77fe6986ebfe1a0a32f149a556996475"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Codex 付费重置线索",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "051714b2fecaac586deac0f720086f8953bd76c18b408ced544a03e5675be3f0",
+    "body_start_sentinel": "Ananth 称，他在 OpenAI 的公开结账配置和 ChatGPT 网页资源中发现了 Codex 的付费重置线索：额度用完后或可直接购买重置。目前尚未上线。",
+    "body_end_sentinel": "Ananth 称，他在 OpenAI 的公开结账配置和 ChatGPT 网页资源中发现了 Codex 的付费重置线索：额度用完后或可直接购买重置。目前尚未上线。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quotedPostUrl": "https://x.com/Ananth7e/status/2085365679872765959",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T23:41:32.622Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

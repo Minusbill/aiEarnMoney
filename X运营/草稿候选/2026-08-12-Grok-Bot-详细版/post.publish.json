@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T03:21:12.597Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Grok-Bot-详细版/post.md",
+    "sha256": "52cad75fea12cb61b1bcbe5715d37a337ff9e39d78164179484ab4daf38d76ae"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Grok Bot 详细版",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "5bacb2f74566b88e9ce82823d4a4ba358792f3906feeccbeaea1495db4ed416a",
+    "body_start_sentinel": "@bot 的 Grok Bot 刚开放 Early beta。它不是只在聊天框里回答问题，而是给每个 Bot 配一台独立电脑。\n\n官方展示的执行链路是：先让 Bot 在用户已登录的网站和应用里完成任务；一次示范可以保存成 routine，之后按固定流程重复；任务还能定时运行，多个 Bot 也可以并行协作。\n\n这让 Agent 从“给建议”走到“替你操作”。例如，研究资料、后台录入、跨网站的重复流程，都可能交给它跑。\n\n但现在先别把它当成数字员工。Early beta 仍有三个问号：支持哪些服务，权限能细到什么程度，关键动作有没有逐步确认和可回滚机制。官网展示的是产品设计与演示，不是所有任务的成功率承诺。\n\n真正要观察的，不是它会不会点按钮，而是它能不能在出错前停下来。",
+    "body_end_sentinel": "@bot 的 Grok Bot 刚开放 Early beta。它不是只在聊天框里回答问题，而是给每个 Bot 配一台独立电脑。\n\n官方展示的执行链路是：先让 Bot 在用户已登录的网站和应用里完成任务；一次示范可以保存成 routine，之后按固定流程重复；任务还能定时运行，多个 Bot 也可以并行协作。\n\n这让 Agent 从“给建议”走到“替你操作”。例如，研究资料、后台录入、跨网站的重复流程，都可能交给它跑。\n\n但现在先别把它当成数字员工。Early beta 仍有三个问号：支持哪些服务，权限能细到什么程度，关键动作有没有逐步确认和可回滚机制。官网展示的是产品设计与演示，不是所有任务的成功率承诺。\n\n真正要观察的，不是它会不会点按钮，而是它能不能在出错前停下来。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "style_check",
+        "detail": "✗ X运营/草稿候选/2026-08-12-Grok-Bot-详细版/post.md (正文 313 字) 套句 2 处（上限 0） 例：不是只在聊天框里回答问题，而是 / 不是它会不会点按钮，而是 → 运营方法论-v1.md:38 已禁用 1 篇，1 篇需改写。 Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/运营系统/文风检查.mjs /Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Grok-Bot-详细版/p"
+      },
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2087377589077757999 2026-08-12-Grok-Bot-详细版 SIMILAR 1 https://x.com/memegoai/status/2087377589077757999 2026-08-12-Grok-Bot-详细版 SIMILAR 0.1155 https://x.com/memegoai/status/2087279281915506973 2026-08-12-Grok-Bot-早期测试 SIMILAR 0.0"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-12T03:22:46.663Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

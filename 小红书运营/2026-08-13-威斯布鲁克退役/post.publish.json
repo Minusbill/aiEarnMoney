@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "纯纯AI",
+  "mode": "publish",
+  "state": "local_preflight_complete",
+  "title": "威斯布鲁克退役后，三双为什么还会被争论？",
+  "body_file": "post.md",
+  "images": [
+    {"path": "images/00-cover.png", "origin": "original_layout_with_official_fact_asset", "label": "NBA official Russell Westbrook MVP portrait with 纯纯AI deterministic Chinese layout"},
+    {"path": "images/01-denver-2017.png", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/02-four-triple-double-seasons.png", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/03-record-and-debate.png", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/04-okc-official-tribute.jpg", "origin": "official", "label": "Oklahoma City Thunder official tribute image, preserved unmodified"}
+  ],
+  "sources": [
+    "https://x.com/russwest44/status/2087607645540585686",
+    "https://www.nba.com/news/russell-westbrook-retires-nba-after-18-seasons",
+    "https://www.nba.com/news/russell-westbrook-retires-all-time-great",
+    "https://www.nba.com/thunder/news/westbrook-allnba-170518",
+    "https://www.nba.com/thunder/feature-westbrook100-180313",
+    "https://x.com/NBA/status/2087658022768406726",
+    "https://x.com/okcthunder/status/2087705901079691469",
+    "https://www.basketball-reference.com/players/w/westbru01.html"
+  ],
+  "claim_boundary": "退役、场次、三双、赛季数据和三双场次战绩均按已列来源陈述。四次场均三双和 209 次三双支持“打成日常”的编辑概括；153 胜 56 负只说明相关性，不能证明三双导致胜利。",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_in_body": false,
+  "editor_check": null,
+  "published_at_observed": null,
+  "public_url": null,
+  "publication_note": null,
+  "unpublished_reason": null
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "Bill-纯纯的爸爸",
+  "mode": "draft",
+  "state": "waiting_for_publish_window_and_account_confirmation",
+  "title": "真空也会把光\"分开\"？先别急着说证实了",
+  "body_file": "post.md",
+  "images": [
+    {"path": "images/01-cover.png", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/02-measurement.png", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/03-boundary.png", "origin": "original", "label": "纯纯AI｜原创制图"}
+  ],
+  "sources": [
+    "https://science.nasa.gov/missions/ixpe/nasas-ixpe-may-have-proven-90-year-old-theory/",
+    "https://www.nature.com/articles/s41586-026-10859-z"
+  ],
+  "claim_boundary": "The research team's simulations support vacuum birefringence as an explanation for the signal. NASA says further IXPE observations are needed to confirm it; the note must not claim direct visual proof or everyday applicability.",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_in_body": false,
+  "editor_check": {
+    "checked_at": "2026-08-06T15:20:39+08:00",
+    "result": "blocked",
+    "reason": "The creator portal showed an authenticated session for 纯纯AI, but this draft names Bill-纯纯的爸爸. The account relationship and authorization to publish this draft to the current account remain unverified; no uploads, editor fields, or publish action were attempted."
+  },
+  "unpublished_reason": "At 2026-08-06T15:20:39+08:00, the default three-hour interval after the 12:20 Google note had elapsed, but the creator portal's authenticated session showed 纯纯AI while this draft names Bill-纯纯的爸爸. The account relationship and authorization are unverified. Reconfirm the target account, title, body, image order, and publish availability before any upload or publish action."
+}

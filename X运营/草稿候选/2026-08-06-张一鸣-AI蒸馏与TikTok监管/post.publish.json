@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T06:41:03+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-张一鸣-AI蒸馏与TikTok监管/post.md",
+    "sha256": "1378c438ae25d216dc7e3f186bcb9b43fae6738de46deae7226124c7e40ecba4"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "张一鸣谈 AI 蒸馏与 TikTok 监管",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "4da64b9fec67106780a843a5445f07d83aaf946e6403f755d418a5c7c832002c",
+    "body_start_sentinel": "据《The Information》，字节创始人张一鸣告诉员工：即使短期落后，字节也不会用 AI 蒸馏追赶对手，部分原因是避免 TikTok 再触发华盛顿审查。",
+    "body_end_sentinel": "原帖：https://x.com/theinformation/status/2085015563919589673",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json exists but body_text is missing"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:57.014Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T16:34:26.202Z",
+  "handle": "Xiaomi",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 20,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2059998125440352605",
+          "url": "https://x.com/Xiaomi/status/2059998125440352605",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Two flagships. Two sizes. Both equipped with Leica 5x Telephoto. \n\nThe Xiaomi 17T Series arrives with Leica 5x Telephoto on both models, so no matter which size you choose, every shot, every scenario, every distance is covered. https://t.co/Xt6nINikmf",
+          "createdAt": "2026-05-28T14:00:00.000Z",
+          "ageDays": 67,
+          "metrics": {
+            "replies": 118,
+            "retweets": 193,
+            "likes": 679,
+            "views": 1596316
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HJZdcdPW4AEp-bU.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084247915758076384",
+          "url": "https://x.com/Xiaomi/status/2084247915758076384",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Freedom, wherever the journey takes you.\n\nXiaomi SkyNomad N90 Max is an intelligent, reconfigurable, large-space SUV, created for life’s endless possibilities.\n\nOne SUV. A world that moves with you. https://t.co/ChErpUeQpu",
+          "createdAt": "2026-08-03T12:00:01.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 3,
+            "retweets": 8,
+            "likes": 84,
+            "views": 24323
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084242488689381376/vid/avc1/1920x1080/TYV9wmlhZsUPMv5A.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083938372800983331",
+          "url": "https://x.com/Xiaomi/status/2083938372800983331",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Name your favorites. 👀\nSmart Living For Everyone. https://t.co/VYSTTFWUz4",
+          "createdAt": "2026-08-02T15:30:00.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 26,
+            "retweets": 31,
+            "likes": 256,
+            "views": 132363
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083910104064380928/vid/avc1/1080x1920/Z168Odud571BHKRm.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083523679074554260",
+          "url": "https://x.com/Xiaomi/status/2083523679074554260",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Your tablet just got even better.  \n\nEnjoy YouTube Premium and Spotify Premium offers with eligible Xiaomi Pad and REDMI Pad devices — at no extra cost. T&amp;Cs apply. https://t.co/lYrrR4nitf",
+          "createdAt": "2026-08-01T12:02:09.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 12,
+            "retweets": 21,
+            "likes": 226,
+            "views": 65843
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOopkm9aIAAzMSk.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOoplXWbgAA2ZRH.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOopl65bUAAcnOS.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083523770833391828",
+          "url": "https://x.com/Xiaomi/status/2083523770833391828",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Ready to redeem your offers? \n\nYouTube: Open the YouTube app and go to Profile icon &gt; Get YouTube Premium. \nSpotify: Open the Mi Store App and go to Account &gt; Exclusive Benefits. Limited eligibility. T&amp;Cs apply.",
+          "createdAt": "2026-08-01T12:02:31.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 3,
+            "likes": 11,
+            "views": 4727
+          },
+          "media": []
+        },
+        {
+          "id": "2083115456106500152",
+          "url": "https://x.com/Xiaomi/status/2083115456106500152",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Three new colors for Xiaomi SkyNomad N90 Max.\n\nMountain Green, the misty blue-green of distant mountains, calm and understated.\n\nValley Blue, the clear blue of a stream deep in a hidden valley, alive with quiet depth.\n\nVolcanic Gray, drawn from volcanic rock, a refined gray that shifts with the light.\n\nMountain, Valley, or Volcano? Take your pick.",
+          "createdAt": "2026-07-31T09:00:01.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 24,
+            "retweets": 32,
+            "likes": 390,
+            "views": 676382
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOilYU5bkAAK0t2.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOilYUragAA4rWl.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOilYVAagAACwV0.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083100351012778316",
+          "url": "https://x.com/Xiaomi/status/2083100351012778316",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "What kind of car is Xiaomi SkyNomad?\n\nLife isn't a single choice, and neither are the journeys it takes you on.\nIt's the family car on a busy morning. A place to gather when the table rises. A quiet space to yourself when the day asks for one.\n\nLow-key by design, calm by nature.\nXiaomi SkyNomad carries more than people and their things. It carries the calm and ease you've been hoping for.\n\nOne SUV. A world that moves with you.\nThat's SkyNomad.",
+          "createdAt": "2026-07-31T08:00:00.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 6,
+            "retweets": 28,
+            "likes": 282,
+            "views": 714958
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOik_7saEAAE3zi.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOik_7wbEAAZPNg.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOik_70asAA3yrG.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082783520934830428",
+          "url": "https://x.com/Xiaomi/status/2082783520934830428",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "WE ARE LIVE NOW! Xiaomi SkyNomad\nJoin Lei Jun to discover how SkyNomad N90 and N70 are redefining intelligent SUV space. Starting now! https://t.co/FVVMPF3rcL",
+          "createdAt": "2026-07-30T11:01:02.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 13,
+            "retweets": 29,
+            "likes": 204,
+            "views": 1669054
+          },
+          "media": []
+        },
+        {
+          "id": "2082727895710257400",
+          "url": "https://x.com/Xiaomi/status/2082727895710257400",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Can one SUV make room for so many of life's possibilities?\n\nXiaomi SkyNomad can.\n\nWhole family outings. Weekend camping getaways. A quiet rest, a shared coffee, whatever the moment calls for. A space that adapts, one moment to the next.\n\nJoin us tonight at 19:00 (GMT+8) for the Xiaomi SkyNomad Technology Launch Event.",
+          "createdAt": "2026-07-30T07:20:00.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 12,
+            "retweets": 25,
+            "likes": 303,
+            "views": 698413
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOdS2wzacAAhhZp.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOdS2wyasAAsv4E.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOdS2w7asAArh6d.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082722864009240922",
+          "url": "https://x.com/Xiaomi/status/2082722864009240922",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Xiaomi SkyNomad marks the second chapter of Xiaomi EV, three years in the making.\n\nJoin us tonight at 19:00 (GMT+8) to witness new technological breakthroughs and discover a new answer to SUV space.\n\nWatch the official livestream of the Xiaomi SkyNomad Technology Launch Event. https://t.co/mhjfHLfsyi",
+          "createdAt": "2026-07-30T07:00:00.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 9,
+            "retweets": 25,
+            "likes": 299,
+            "views": 357324
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOdQegEbgAAVAVk.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082443522167452091",
+          "url": "https://x.com/Xiaomi/status/2082443522167452091",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Xiaomi SkyNomad N90 Max is designed with every detail in mind.\n\nRear doors open to nearly 90° for easier entry and exit, while an ultra-low tailgate sill and extra-large opening make loading luggage effortless.\n\nDiscover more at Xiaomi SkyNomad Technology Launch Event on July 30 at 7PM (GMT+8).",
+          "createdAt": "2026-07-29T12:30:00.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 15,
+            "retweets": 31,
+            "likes": 371,
+            "views": 218659
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOZImoEbcAA3ZAj.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOZImEbaAAA0h7Q.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082428423524515874",
+          "url": "https://x.com/Xiaomi/status/2082428423524515874",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Xiaomi SkyNomad N90 Max makes space for every kind of journey.\n\nIt comfortably seats 7 while fitting 7 × 20-inch suitcases. With the second and third rows pushed fully forward, it can also carry 2 road bikes with 700C wheels, with no disassembly or seat folding needed.\n\nWhat matters most to you in a large-space SUV?",
+          "createdAt": "2026-07-29T11:30:00.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 19,
+            "retweets": 24,
+            "likes": 436,
+            "views": 221591
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOZC9o3bMAAz4W_.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOZC9ota0AASuVp.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082088692051484747",
+          "url": "https://x.com/Xiaomi/status/2082088692051484747",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Versatile space starts with safety built into every detail.\n\nXiaomi SkyNomad N90 Max features ultra-long sliding rails made from 7-series high-strength aluminum alloy, delivering a maximum locking strength of 54,000N and a maximum separation strength of 57,000N.\n\nEven after 15,000 test cycles, the rails show no signs of loosening.",
+          "createdAt": "2026-07-28T13:00:02.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 6,
+            "retweets": 27,
+            "likes": 208,
+            "views": 467150
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOT8EfuawAAbQjJ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082073595606348116",
+          "url": "https://x.com/Xiaomi/status/2082073595606348116",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Safety is the premise, the foundation, and the priority above all.\nXiaomi SkyNomad N90 Max features an Armor-Cage Body Structure, with 2200MPa Xiaomi Ultra-high strength steel applied across 16 critical areas. Its roof can withstand a crush load of nearly 14 tonnes, providing comprehensive protection for every occupant.\nAn extra-large integrated hot-formed door ring extends across the first, second and third rows, covering the A, B, C and D pillars. Compared with a traditional welded structure, it increases side pole-impact body load capacity by 19%.\n\nJoin us for the official livestream on July 30 at 7pm (GMT+8) to discover more.",
+          "createdAt": "2026-07-28T12:00:02.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 15,
+            "retweets": 33,
+            "likes": 395,
+            "views": 491173
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOT7LZLacAAgi7T.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOT7LqLa4AAuJh_.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOT7MdoaUAAPvuF.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2081982988334637295",
+          "url": "https://x.com/Xiaomi/status/2081982988334637295",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Join the Xiaomi SkyNomad Technology Launch now.\n\nTune in on July 30th at 19:00 (GMT+8) for Lei Jun to reveal #XiaomiSkyNomad N90 and N70, the two all-new intelligent SUVs. https://t.co/wn4fta7Fqv",
+          "createdAt": "2026-07-28T06:00:00.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 2,
+            "retweets": 20,
+            "likes": 136,
+            "views": 31320
+          },
+          "media": []
+        },
+        {
+          "id": "2081726296670019620",
+          "url": "https://x.com/Xiaomi/status/2081726296670019620",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "What makes SUV space different, starting now? A full-length flat floor, uniform space layout, and extra-long sliding rails.\nTap to watch and explore the cabin of Xiaomi Sky Nomad from a whole new perspective. https://t.co/V9VUjZX7FJ",
+          "createdAt": "2026-07-27T13:00:00.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 10,
+            "retweets": 22,
+            "likes": 188,
+            "views": 57664
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2081718935444164609/vid/avc1/1600x2000/Dgt8B5_AqTt2QClL.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2081711208374149419",
+          "url": "https://x.com/Xiaomi/status/2081711208374149419",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Introducing Mountain Green, a new shade for the Xiaomi SkyNomad Series.\nInspired by beauty beyond the horizon, Mountain Green brings the serenity of distant peaks to life.\nWatch it shift as the light moves across it. Blue-green pearlescent pigments and golden metallic flakes reveal new depth and texture from every angle, calm on the surface, layered underneath.\nDiscover more on July 30th, 19:00 (GMT+8).",
+          "createdAt": "2026-07-27T12:00:03.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 20,
+            "retweets": 50,
+            "likes": 533,
+            "views": 98514
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOOdITaacAAUwAt.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOOfHTNbgAAtepw.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOOfIB3bQAAjHO-.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOOfIpDbEAA0Z9I.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2081696101740994816",
+          "url": "https://x.com/Xiaomi/status/2081696101740994816",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Meet Xiaomi SkyNomad N90 Max, a spacious 7-seat SUV.\nFeaturing a 2+2+3 seating layout, it is designed to make room for every way of life, bringing greater ease and freedom to every journey.\nJoin us for the official livestream on July 30 at 7pm (GMT+8) to discover more. https://t.co/N2HpXeGO9R",
+          "createdAt": "2026-07-27T11:00:01.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 23,
+            "retweets": 59,
+            "likes": 515,
+            "views": 229633
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOOc-JybgAAVlxX.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2081688548307329476",
+          "url": "https://x.com/Xiaomi/status/2081688548307329476",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "The countdown is on. Xiaomi SkyNomad, Xiaomi EV's second product series, debuts July 30th, 19:00 (GMT+8).\nGet ready to meet the Xiaomi Kunlun Technical Architecture: Kunlun Platform, Kunlun HyperRange, and Kunlun Total Safety.\nMeet the two SUVs: SkyNomad N90 Max, a spacious 7-seat SUV, and N70 Max, a 5-seat AWD extended-range SUV.\n\nSUV Space. Redefined. Don't miss it. Tune in live.",
+          "createdAt": "2026-07-27T10:30:00.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 7,
+            "retweets": 20,
+            "likes": 262,
+            "views": 577103
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOOjAAkbMAEu83n.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2081045358080311670",
+          "url": "https://x.com/Xiaomi/status/2081045358080311670",
+          "handle": "Xiaomi",
+          "authorName": "Xiaomi",
+          "verified": true,
+          "text": "Even your Xiaomi 17T Pro deserves a little beach break. https://t.co/klrlwc1CIu",
+          "createdAt": "2026-07-25T15:54:11.000Z",
+          "ageDays": 9,
+          "metrics": {
+            "replies": 7,
+            "retweets": 12,
+            "likes": 170,
+            "views": 55249
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2081045143545839616/vid/avc1/1080x1920/kxQJqx37diceTpLf.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

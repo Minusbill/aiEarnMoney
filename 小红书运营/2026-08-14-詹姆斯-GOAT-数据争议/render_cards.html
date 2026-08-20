@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>詹姆斯 GOAT 数据卡</title>
+  <style>
+    :root {
+      --ink: #1c2224;
+      --paper: #f7f4ed;
+      --panel: #fffdf8;
+      --coral: #d74937;
+      --gold: #e1aa2c;
+      --teal: #207a70;
+      --sky: #4d91b7;
+      --muted: #66706e;
+      --line: #cfc9bd;
+    }
+    * { box-sizing: border-box; }
+    html, body { width: 1080px; height: 1440px; margin: 0; overflow: hidden; }
+    body { background: var(--paper); color: var(--ink); font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; letter-spacing: 0; }
+    .card { position: relative; width: 1080px; height: 1440px; overflow: hidden; background: var(--paper); }
+    .card[hidden] { display: none; }
+    .grain { position: absolute; inset: 0; opacity: .14; background-image: repeating-linear-gradient(0deg, transparent 0 31px, rgba(28,34,36,.1) 32px 33px), repeating-linear-gradient(90deg, transparent 0 47px, rgba(28,34,36,.05) 48px 49px); pointer-events: none; }
+    .top { position: relative; z-index: 2; display: flex; justify-content: space-between; align-items: center; padding: 60px 70px 0; font-size: 22px; font-weight: 760; color: var(--muted); }
+    .brand { color: var(--ink); font-size: 29px; }
+    .brand::before { content: ""; display: inline-block; width: 13px; height: 13px; margin-right: 10px; border-radius: 50%; background: var(--coral); box-shadow: 19px 0 0 var(--gold), 38px 0 0 var(--teal); }
+    .kicker { display: inline-flex; align-items: center; gap: 10px; border: 2px solid var(--ink); padding: 10px 16px; background: var(--panel); font: 800 19px/1 Arial, sans-serif; }
+    .kicker i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--coral); }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: 82px; line-height: 1.1; font-weight: 850; }
+    h2 { font-size: 59px; line-height: 1.16; font-weight: 840; }
+    h3 { font-size: 29px; line-height: 1.23; font-weight: 800; }
+    .lead { color: var(--muted); font-size: 30px; line-height: 1.48; font-weight: 610; }
+    .source { color: var(--muted); font-size: 18px; line-height: 1.35; }
+    .original { position: absolute; z-index: 2; left: 70px; bottom: 47px; font-size: 18px; color: var(--muted); font-weight: 680; }
+    .page { position: absolute; z-index: 2; right: 70px; bottom: 47px; font-size: 18px; color: var(--muted); font-weight: 760; }
+    .cover .copy { position: relative; z-index: 2; padding: 97px 70px 0; }
+    .cover h1 { margin-top: 38px; max-width: 920px; font-size: 106px; }
+    .cover h1 em { color: var(--coral); font-style: normal; }
+    .cover .lead { margin-top: 28px; max-width: 760px; }
+    .score-orbit { position: absolute; z-index: 1; left: 65px; right: 65px; top: 715px; height: 440px; border: 3px solid var(--ink); background: var(--panel); box-shadow: 18px 18px 0 var(--coral); }
+    .score-orbit::before { content: ""; position: absolute; width: 810px; height: 810px; border: 11px solid var(--gold); border-radius: 50%; left: 92px; top: -434px; opacity: .85; }
+    .score-orbit::after { content: ""; position: absolute; width: 500px; height: 500px; border: 9px solid var(--teal); border-radius: 50%; right: -215px; bottom: -285px; }
+    .score-row { position: absolute; z-index: 2; left: 55px; right: 55px; top: 118px; display: grid; grid-template-columns: 1fr 150px 1fr; gap: 20px; align-items: center; text-align: center; }
+    .score-row b { display: block; font-size: 116px; line-height: .88; font-family: Arial, sans-serif; }
+    .score-row span { display: block; margin-top: 17px; font-size: 27px; font-weight: 780; }
+    .score-row .jordan b { color: var(--coral); }
+    .score-row .lebron b { color: var(--teal); }
+    .vs { width: 108px; height: 108px; display: grid; place-items: center; border: 3px solid var(--ink); border-radius: 50%; background: var(--gold); font-size: 31px; font-weight: 900; }
+    .orbit-note { position: absolute; z-index: 2; left: 54px; right: 54px; bottom: 38px; padding-top: 25px; border-top: 2px solid var(--line); text-align: center; font-size: 25px; line-height: 1.35; font-weight: 720; }
+    .intro .copy, .case .copy, .board .copy, .why .copy, .weights .copy, .comments .copy { position: relative; z-index: 2; padding: 88px 70px 0; }
+    .intro h2, .case h2, .board h2, .why h2, .weights h2, .comments h2 { margin-top: 32px; }
+    .criteria { position: relative; z-index: 2; margin: 54px 70px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .criterion { min-height: 276px; padding: 28px; border: 3px solid var(--ink); background: var(--panel); }
+    .criterion .number { display: block; margin-bottom: 18px; color: var(--coral); font: 800 46px/1 Arial, sans-serif; }
+    .criterion:nth-child(2) .number { color: var(--gold); }
+    .criterion:nth-child(3) .number { color: var(--teal); }
+    .criterion:nth-child(4) .number { color: var(--sky); }
+    .criterion p { margin-top: 14px; color: var(--muted); font-size: 23px; line-height: 1.42; font-weight: 590; }
+    .rule { position: relative; z-index: 2; margin: 34px 70px 0; padding: 27px 29px; border-left: 9px solid var(--gold); background: #eee7d6; font-size: 27px; line-height: 1.42; font-weight: 740; }
+    .case .copy { padding-top: 74px; }
+    .case .lead { margin-top: 20px; max-width: 850px; }
+    .case .stat-grid { position: relative; z-index: 2; margin: 40px 70px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .stat { min-height: 200px; padding: 26px 27px; border: 3px solid var(--ink); background: var(--panel); }
+    .stat b { display: block; color: var(--coral); font: 850 68px/.95 Arial, sans-serif; }
+    .lebron .stat b { color: var(--teal); }
+    .stat span { display: block; margin-top: 13px; font-size: 24px; line-height: 1.25; font-weight: 770; }
+    .stat small { display: block; margin-top: 12px; color: var(--muted); font-size: 18px; line-height: 1.3; }
+    .case .bar { position: relative; z-index: 2; margin: 24px 70px 0; padding: 25px 29px; border: 3px solid var(--ink); background: var(--ink); color: white; font-size: 25px; line-height: 1.42; font-weight: 690; }
+    .case .bar strong { color: var(--gold); }
+    .board .copy { padding-top: 75px; }
+    .board .lead { margin-top: 20px; }
+    .scoreboard { position: relative; z-index: 2; margin: 34px 70px 0; border: 3px solid var(--ink); background: var(--panel); }
+    .scoreboard header, .scoreboard .line { display: grid; grid-template-columns: 1.1fr 1fr 1.1fr; align-items: center; }
+    .scoreboard header { min-height: 84px; background: var(--ink); color: white; font-size: 24px; font-weight: 820; text-align: center; }
+    .scoreboard .line { min-height: 84px; border-top: 2px solid var(--line); text-align: center; }
+    .scoreboard .line span { font: 800 31px/1 Arial, sans-serif; }
+    .scoreboard .line strong { font-size: 22px; line-height: 1.2; font-weight: 780; }
+    .scoreboard .line .left { color: var(--coral); }
+    .scoreboard .line .right { color: var(--teal); }
+    .why .copy, .weights .copy { padding-top: 92px; }
+    .why .lead, .weights .lead { margin-top: 24px; }
+    .equations { position: relative; z-index: 2; margin: 55px 70px 0; display: grid; gap: 20px; }
+    .equation { padding: 29px 31px; border: 3px solid var(--ink); background: var(--panel); }
+    .equation b { display: block; color: var(--coral); font-size: 31px; line-height: 1.2; }
+    .equation:nth-child(2) b { color: var(--teal); }
+    .equation:nth-child(3) b { color: var(--sky); }
+    .equation p { margin-top: 12px; color: var(--muted); font-size: 24px; line-height: 1.38; font-weight: 590; }
+    .bottom-line { position: relative; z-index: 2; margin: 34px 70px 0; padding: 26px 30px; background: var(--gold); border: 3px solid var(--ink); font-size: 28px; line-height: 1.4; font-weight: 820; }
+    .weight-grid { position: relative; z-index: 2; margin: 49px 70px 0; display: grid; gap: 18px; }
+    .weight { display: grid; grid-template-columns: 100px minmax(0, 1fr) 170px; grid-template-rows: auto auto; column-gap: 20px; row-gap: 8px; align-items: center; min-height: 170px; padding: 24px 28px; border: 3px solid var(--ink); background: var(--panel); }
+    .weight b { grid-row: 1 / 3; display: grid; place-items: center; width: 84px; height: 84px; border-radius: 50%; background: var(--coral); color: white; font: 850 31px/1 Arial, sans-serif; }
+    .weight:nth-child(2) b { background: var(--teal); }
+    .weight span { grid-column: 2; grid-row: 1; font-size: 28px; line-height: 1.28; font-weight: 800; }
+    .weight small { grid-column: 2; grid-row: 2; color: var(--muted); font-size: 21px; line-height: 1.32; font-weight: 610; }
+    .winner { grid-column: 3; grid-row: 1 / 3; text-align: center; padding: 14px; border: 2px solid var(--ink); font-size: 24px; font-weight: 860; }
+    .winner.j { background: #f6cbc3; color: var(--coral); }
+    .winner.l { background: #cbe9df; color: var(--teal); }
+    .comments .copy { padding-top: 104px; }
+    .comments h2 { font-size: 67px; }
+    .ballot { position: relative; z-index: 2; margin: 65px 70px 0; padding: 32px; border: 3px solid var(--ink); background: var(--panel); }
+    .ballot p { color: var(--muted); font-size: 25px; font-weight: 660; }
+    .choice { display: flex; align-items: center; gap: 21px; min-height: 115px; border-bottom: 2px solid var(--line); font-size: 31px; font-weight: 810; }
+    .choice:last-child { border-bottom: 0; }
+    .dot { display: inline-block; flex: 0 0 auto; width: 37px; height: 37px; border: 3px solid var(--ink); border-radius: 50%; background: var(--paper); }
+    .choice:nth-child(3) .dot { background: var(--coral); }
+    .choice:nth-child(4) .dot { background: var(--gold); }
+    .choice:nth-child(5) .dot { background: var(--teal); }
+    .choice:nth-child(6) .dot { background: var(--sky); }
+    .comments .ask { position: relative; z-index: 2; margin: 38px 70px 0; padding: 30px 32px; background: var(--ink); color: white; font-size: 28px; line-height: 1.42; font-weight: 740; }
+    .comments .ask strong { color: var(--gold); }
+
+    /* Licensed factual player images carry identity; all Chinese copy is deterministic. */
+    .cover { background: #07080a; color: #fff; }
+    .cover .grain { opacity: .18; }
+    .duel-visual { position: absolute; z-index: 1; inset: 0; overflow: hidden; background: #07080a; }
+    .duel-visual.nano-concept img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center; filter: contrast(1.05) saturate(1.04); }
+    .duel-panel { position: absolute; top: 0; bottom: 0; width: 71%; overflow: hidden; }
+    .duel-panel img { width: 100%; height: 100%; display: block; object-fit: cover; filter: saturate(1.12) contrast(1.16); }
+    .duel-panel.jordan-panel { left: -11%; clip-path: polygon(0 0, 88% 0, 68% 100%, 0 100%); }
+    .duel-panel.jordan-panel img { object-position: 78% center; }
+    .duel-panel.lebron-panel { right: -12%; clip-path: polygon(32% 0, 100% 0, 100% 100%, 12% 100%); }
+    .duel-panel.lebron-panel img { object-position: 43% center; }
+    .duel-divider { position: absolute; z-index: 2; left: 50%; top: -60px; bottom: -60px; width: 15px; background: #f34c36; transform: rotate(11deg); box-shadow: 0 0 0 7px rgba(7,8,10,.8); }
+    .cover .top { color: rgba(255,255,255,.82); }
+    .cover .brand { color: white; }
+    .cover .brand::before, .photo-case .brand::before, .board .brand::before { margin-right: 42px; }
+    .cover .copy { padding-top: 22px; }
+    .cover .kicker { display: flex; width: max-content; margin-bottom: 14px; color: white; border-color: white; background: #111319; }
+    .cover .kicker i { background: var(--gold); }
+    .cover h1 { display: flex; align-items: baseline; gap: 22px; margin-top: 0; padding: 14px 22px 17px; max-width: none; border: 2px solid rgba(255,255,255,.78); background: rgba(7,8,10,.96); font: 900 96px/.9 Arial, sans-serif; letter-spacing: 0; }
+    .cover h1 .j-ring { color: #ff5a44; text-shadow: 5px 5px 0 #121316; }
+    .cover h1 .vs-ring { color: white; font-size: 40px; }
+    .cover h1 .l-ring { color: #f0bf2b; text-shadow: 5px 5px 0 #121316; }
+    .cover .hook { position: absolute; z-index: 3; top: 995px; left: 70px; right: 70px; margin: 0; color: white; font-size: 63px; line-height: 1.08; font-weight: 880; text-align: center; text-shadow: 4px 4px 0 #07080a, -2px -2px 0 #07080a; }
+    .cover .question-mark { color: #f0bf2b; }
+    .cover .duel-facts { position: absolute; z-index: 3; left: 70px; right: 70px; bottom: 93px; display: grid; grid-template-columns: 1fr 1fr; border: 3px solid rgba(255,255,255,.9); background: rgba(6,7,9,.92); }
+    .cover .duel-facts div { min-height: 124px; padding: 20px 25px; }
+    .cover .duel-facts div + div { border-left: 3px solid rgba(255,255,255,.7); }
+    .cover .duel-facts b { display: block; color: #ff5a44; font: 850 44px/1 Arial, sans-serif; }
+    .cover .duel-facts div:last-child b { color: #f0bf2b; }
+    .cover .duel-facts span { display: block; margin-top: 9px; color: rgba(255,255,255,.84); font-size: 20px; line-height: 1.25; font-weight: 720; }
+    .cover .source-pill { position: absolute; z-index: 3; left: 70px; bottom: 254px; padding: 9px 13px; background: rgba(6,7,9,.9); color: rgba(255,255,255,.82); border: 1px solid rgba(255,255,255,.75); font-size: 17px; font-weight: 700; }
+    .cover .original, .cover .page { padding: 4px 7px; background: rgba(7,8,10,.82); color: rgba(255,255,255,.9); }
+
+    .photo-case { background: #0b0d11; color: #fff; }
+    .photo-case .grain { opacity: .1; }
+    .photo-case .top { color: rgba(255,255,255,.65); }
+    .photo-case .brand { color: #fff; }
+    .photo-case .copy { padding-top: 70px; }
+    .photo-case .kicker { color: white; border-color: rgba(255,255,255,.9); background: #11151d; }
+    .photo-case h2 { color: white; font-size: 66px; line-height: 1.03; }
+    .photo-case .lead { margin-top: 17px; color: rgba(255,255,255,.72); font-size: 25px; line-height: 1.36; }
+    .photo-case .case-photo { position: relative; z-index: 2; height: 330px; margin: 30px 70px 0; overflow: hidden; border: 3px solid rgba(255,255,255,.92); background: #17191f; }
+    .photo-case .case-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .photo-case .case-photo figcaption { position: absolute; top: 0; left: 0; padding: 10px 13px; background: #0b0d11; color: white; font-size: 17px; font-weight: 750; }
+    .photo-case.jordan .case-photo img { object-position: 58% 42%; }
+    .photo-case.lebron .case-photo img { object-position: center 11%; }
+    .photo-case .hero-stat { position: relative; z-index: 2; display: flex; align-items: center; gap: 23px; margin: 22px 70px 0; padding: 21px 25px; border-left: 10px solid #ff5a44; background: #171b23; }
+    .photo-case.lebron .hero-stat { border-left-color: #2ad7ff; }
+    .photo-case .hero-stat b { color: #ff5a44; font: 900 73px/.86 Arial, sans-serif; }
+    .photo-case.lebron .hero-stat b { color: #2ad7ff; font-size: 60px; }
+    .photo-case .hero-stat span { color: white; font-size: 28px; line-height: 1.2; font-weight: 820; }
+    .photo-case .contrast-grid { position: relative; z-index: 2; margin: 20px 70px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .photo-case .contrast-grid article { min-height: 119px; padding: 18px 20px; border: 2px solid rgba(255,255,255,.8); background: #10141b; }
+    .photo-case .contrast-grid b { display: block; color: #ff5a44; font: 850 39px/.94 Arial, sans-serif; }
+    .photo-case.lebron .contrast-grid b { color: #2ad7ff; }
+    .photo-case .contrast-grid span { display: block; margin-top: 8px; color: rgba(255,255,255,.74); font-size: 20px; line-height: 1.22; font-weight: 690; }
+    .photo-case .original, .photo-case .page { color: rgba(255,255,255,.66); }
+
+    .board { background: #0b0d11; color: #fff; }
+    .board .grain { opacity: .1; }
+    .board .top { color: rgba(255,255,255,.66); }
+    .board .brand { color: white; }
+    .board .copy { padding-top: 75px; }
+    .board .kicker { color: white; border-color: rgba(255,255,255,.88); background: #121721; }
+    .board h2 { color: white; }
+    .board .lead { color: rgba(255,255,255,.72); }
+    .board .score-summary { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; gap: 19px; min-height: 67px; margin: 23px 70px 0; padding: 12px 18px; border: 2px solid rgba(255,255,255,.84); background: #171c26; font-size: 22px; line-height: 1.2; font-weight: 800; }
+    .board .score-summary b { color: #ff5a44; font: 850 34px/1 Arial, sans-serif; }
+    .board .score-summary b:last-child { color: #2ad7ff; }
+    .board .score-summary span { color: rgba(255,255,255,.72); font-size: 18px; font-weight: 680; }
+    .board .scoreboard { margin-top: 18px; border-color: rgba(255,255,255,.9); background: #11151d; }
+    .board .scoreboard header { background: #f3f0e8; color: #101217; }
+    .board .scoreboard header { min-height: 78px; }
+    .board .scoreboard .line { min-height: 74px; }
+    .board .scoreboard .line { border-top-color: rgba(255,255,255,.22); }
+    .board .scoreboard .line strong { color: rgba(255,255,255,.87); }
+    .board .scoreboard .line .left { color: #ff5a44; }
+    .board .scoreboard .line .right { color: #2ad7ff; }
+    .board .scoreboard .line.left-win { box-shadow: inset 8px 0 0 #ff5a44; }
+    .board .scoreboard .line.right-win { box-shadow: inset -8px 0 0 #2ad7ff; }
+    .board .scoreboard .line .left, .board .scoreboard .line .right { display: flex; align-items: center; justify-content: center; gap: 10px; }
+    .board .scoreboard .line em { display: inline-grid; place-items: center; min-width: 27px; padding: 6px 7px; border: 1px solid currentColor; font: 850 14px/1 Arial, sans-serif; font-style: normal; }
+    .board .scoreboard .line em.win { color: #101217; border-color: currentColor; }
+    .board .scoreboard .line .left em.win { background: #ff5a44; }
+    .board .scoreboard .line .right em.win { background: #2ad7ff; }
+    .board .scoreboard .line em.loss { color: rgba(255,255,255,.70); border-color: rgba(255,255,255,.48); background: transparent; }
+    .board .original, .board .page { color: rgba(255,255,255,.66); }
+
+    /* V3: an editorial nine-round scorecard, not a spreadsheet. */
+    .board { background: #080a0f; }
+    .board .arena-backdrop { position: absolute; inset: 0; overflow: hidden; }
+    .board .arena-art { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover; object-position: center; }
+    .board .arena-photo { position: absolute; z-index: 1; top: 83px; width: 48%; height: 466px; overflow: hidden; opacity: .94; }
+    .board .arena-photo img { width: 100%; height: 100%; display: block; object-fit: cover; filter: grayscale(.2) saturate(.82) contrast(1.38) brightness(.93); }
+    .board .arena-photo.jordan { left: 1%; clip-path: polygon(0 8%, 91% 0, 100% 88%, 65% 100%, 0 88%); }
+    .board .arena-photo.jordan img { object-position: 80% 44%; }
+    .board .arena-photo.lebron { right: 1%; clip-path: polygon(10% 0, 100% 8%, 100% 88%, 33% 100%, 0 88%); }
+    .board .arena-photo.lebron img { object-position: 50% 15%; }
+    .board .arena-split { display: none; }
+    .board .top, .board .copy, .board .arena-score, .board .rounds, .board .original, .board .page { z-index: 2; }
+    .board .top { padding-top: 53px; }
+    .board .copy { padding-top: 42px; text-align: center; }
+    .board .kicker { padding: 9px 14px; background: rgba(8,10,15,.94); }
+    .board h2 { margin-top: 18px; font-size: 64px; line-height: 1.05; text-shadow: 4px 4px 0 rgba(8,10,15,.7); }
+    .board .lead { margin: 15px auto 0; max-width: 760px; color: rgba(255,255,255,.81); font-size: 24px; line-height: 1.35; font-weight: 730; text-shadow: 2px 2px 0 rgba(8,10,15,.8); }
+    .board .arena-score { position: relative; display: grid; grid-template-columns: 1fr 105px 1fr; align-items: center; max-width: 740px; height: 130px; margin: 27px auto 0; border: 2px solid rgba(255,255,255,.88); background: rgba(8,10,15,.94); }
+    .board .arena-score .side { display: flex; align-items: center; justify-content: center; gap: 12px; min-width: 0; }
+    .board .arena-score .side b { font: 900 76px/.82 Arial, sans-serif; }
+    .board .arena-score .side span { font-size: 24px; font-weight: 860; white-space: nowrap; }
+    .board .arena-score .side.j b, .board .arena-score .side.j span { color: #ff5a44; }
+    .board .arena-score .side.l b, .board .arena-score .side.l span { color: #2ad7ff; }
+    .board .arena-score > strong { display: grid; place-items: center; color: #f1b336; font: 900 54px/.8 Arial, sans-serif; }
+    .board .rounds { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; margin: 27px 54px 0; }
+    .board .round { min-height: 220px; padding: 18px 15px 16px; border: 2px solid rgba(255,255,255,.66); background: rgba(18,22,31,.98); overflow: hidden; }
+    .board .round.jordan-win { border-top: 8px solid #ff5a44; }
+    .board .round.lebron-win { border-top: 8px solid #2ad7ff; }
+    .board .round-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; color: rgba(255,255,255,.9); }
+    .board .round-head span { color: rgba(255,255,255,.48); font: 800 14px/1 Arial, sans-serif; }
+    .board .round-head strong { font-size: 21px; line-height: 1.1; font-weight: 840; white-space: nowrap; }
+    .board .round-values { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 17px; }
+    .board .round-side { min-width: 0; text-align: center; }
+    .board .round-side b { display: block; font: 900 31px/.92 Arial, sans-serif; letter-spacing: 0; white-space: nowrap; }
+    .board .round-side.j b { color: #ff5a44; }
+    .board .round-side.l b { color: #2ad7ff; }
+    .board .round-side small { display: inline-grid; place-items: center; min-width: 31px; margin-top: 9px; padding: 5px 7px; border: 1px solid rgba(255,255,255,.5); color: rgba(255,255,255,.72); font: 850 14px/1 Arial, sans-serif; }
+    .board .jordan-win .round-side.j small { border-color: #ff5a44; background: #ff5a44; color: #101217; }
+    .board .lebron-win .round-side.l small { border-color: #2ad7ff; background: #2ad7ff; color: #101217; }
+    .board .round-side b.compact { font-size: 27px; }
+    .board .round-note { margin-top: 11px; color: rgba(255,255,255,.53); font-size: 14px; line-height: 1.15; font-weight: 710; text-align: center; }
+    .board .original, .board .page { color: rgba(255,255,255,.7); }
+  </style>
+</head>
+<body>
+  <section class="card cover" data-frame="01">
+    <div class="duel-visual nano-concept"><img src="assets/cover-duel-nano-banana-user-supplied.png" alt="迈克尔·乔丹与勒布朗·詹姆斯跨时代假想对位的概念图，不代表真实比赛"></div>
+    <div class="grain"></div>
+    <div class="top"><span class="brand">纯纯AI</span><span>跨时代假想对位｜概念图</span></div>
+    <main class="copy">
+      <span class="kicker"><i></i>先把“戒指”摆上台面</span>
+      <h1><span class="j-ring">6 冠</span><span class="vs-ring">VS</span><span class="l-ring">4 冠</span></h1>
+      <p class="hook">詹姆斯还配谈 GOAT 吗<span class="question-mark">？</span></p>
+    </main>
+    <section class="duel-facts"><div><b>乔丹：6 / 6</b><span>总冠军 / FMVP</span></div><div><b>詹姆斯：43,440</b><span>常规赛累计得分</span></div></section>
+    <span class="original">纯纯AI｜原创排版</span><span class="page">01 / 08</span>
+  </section>
+
+  <section class="card intro" data-frame="02">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>先定规则</span></div>
+    <main class="copy"><span class="kicker"><i></i>GOAT 不是一个官方奖项</span><h2>你在问的，<br>到底是哪一种“伟大”？</h2></main>
+    <section class="criteria">
+      <article class="criterion"><span class="number">01</span><h3>巅峰统治</h3><p>最高那几年，能否在攻防和比赛控制力上压住一个时代？</p></article>
+      <article class="criterion"><span class="number">02</span><h3>冠军与总决赛</h3><p>终极舞台拿到多少结果，以及本人承担了多少份额？</p></article>
+      <article class="criterion"><span class="number">03</span><h3>持续性与累积</h3><p>能把顶级表现维持多久，总产出堆到什么高度？</p></article>
+      <article class="criterion"><span class="number">04</span><h3>全能性</h3><p>得分之外，篮板、组织和不同位置的适配能力有多强？</p></article>
+    </section>
+    <p class="rule">冠军是球队结果，总得分受生涯长度影响。每一项都重要，但没有一项天然拥有 100% 权重。</p>
+    <span class="original">纯纯AI｜原创制图</span><span class="page">02 / 08</span>
+  </section>
+
+  <section class="card case jordan photo-case" data-frame="03">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>乔丹派的最强证据</span></div>
+    <main class="copy"><span class="kicker"><i></i>PEAK + FINALS</span><h2>乔丹派，<br>最硬的一张牌。</h2><p class="lead">把冠军和总决赛表现摆在最前，先看这组密度。</p></main>
+    <figure class="case-photo"><img src="assets/michael-jordan-vs-bullets-public-domain.jpg" alt="公共领域的迈克尔·乔丹比赛照片"><figcaption>公共领域比赛照｜Gene Sweeney Jr.</figcaption></figure>
+    <section class="hero-stat"><b>6 / 6</b><span>总冠军 / 总决赛 MVP</span></section>
+    <section class="contrast-grid"><article><b>5</b><span>常规赛 MVP</span></article><article><b>10</b><span>得分王，历史最多</span></article><article><b>30.1</b><span>常规赛生涯场均得分</span></article><article><b>11</b><span>All-NBA 入选次数</span></article></section>
+    <span class="original">图片：Gene Sweeney Jr.（PD）｜数据：NBA / BRef</span><span class="page">03 / 08</span>
+  </section>
+
+  <section class="card case lebron photo-case" data-frame="04">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>詹姆斯派的最强证据</span></div>
+    <main class="copy"><span class="kicker"><i></i>LONGEVITY + ALL-AROUND</span><h2>詹姆斯派，<br>最硬的一张牌。</h2><p class="lead">把生涯长度和全能产出摆在最前，数字会向另一边倾斜。</p></main>
+    <figure class="case-photo"><img src="assets/lebron-at-gsw-steve-jurvetson-ccby2.jpg" alt="Steve Jurvetson 授权的勒布朗·詹姆斯比赛照片"><figcaption>CC BY 2.0｜Steve Jurvetson（已裁切）</figcaption></figure>
+    <section class="hero-stat"><b>43,440 分</b><span>常规赛历史得分王</span></section>
+    <section class="contrast-grid"><article><b>1,622</b><span>常规赛出场</span></article><article><b>12,095</b><span>常规赛累计篮板</span></article><article><b>12,016</b><span>常规赛累计助攻</span></article><article><b>21</b><span>All-NBA 入选次数</span></article></section>
+    <span class="original">图片：Steve Jurvetson（CC BY 2.0）｜数据：NBA / BRef</span><span class="page">04 / 08</span>
+  </section>
+
+  <section class="card board" data-frame="05">
+    <div class="arena-backdrop"><img class="arena-art" src="assets/arena-concept-image2.png" alt="Image2 生成的红青篮球擂台概念底图，不呈现球员或比赛事实"><figure class="arena-photo jordan"><img src="assets/michael-jordan-vs-bullets-public-domain.jpg" alt="公共领域的迈克尔·乔丹比赛照片"></figure><figure class="arena-photo lebron"><img src="assets/lebron-at-gsw-steve-jurvetson-ccby2.jpg" alt="Steve Jurvetson 授权的勒布朗·詹姆斯比赛照片"></figure></div>
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>九回合数据擂台</span></div>
+    <main class="copy"><span class="kicker"><i></i>每一回合都有胜负，但不做 GOAT 总分</span><h2>乔丹 VS 詹姆斯<br>九回合，谁拿下？</h2><p class="lead">冠军和巅峰偏乔丹，累计与全能偏詹姆斯。</p></main>
+    <section class="arena-score" aria-label="本图九项数值中乔丹领先五项，詹姆斯领先四项"><span class="side j"><b>5</b><span>乔丹胜</span></span><strong>:</strong><span class="side l"><span>詹姆斯胜</span><b>4</b></span></section>
+    <section class="rounds" aria-label="九项生涯数据对照">
+      <article class="round jordan-win"><div class="round-head"><span>ROUND 01</span><strong>总冠军</strong></div><div class="round-values"><div class="round-side j"><b>6</b><small>胜</small></div><div class="round-side l"><b>4</b><small>负</small></div></div><p class="round-note">乔丹拿下本回合</p></article>
+      <article class="round jordan-win"><div class="round-head"><span>ROUND 02</span><strong>FMVP</strong></div><div class="round-values"><div class="round-side j"><b>6</b><small>胜</small></div><div class="round-side l"><b>4</b><small>负</small></div></div><p class="round-note">乔丹拿下本回合</p></article>
+      <article class="round jordan-win"><div class="round-head"><span>ROUND 03</span><strong>常规赛 MVP</strong></div><div class="round-values"><div class="round-side j"><b>5</b><small>胜</small></div><div class="round-side l"><b>4</b><small>负</small></div></div><p class="round-note">乔丹拿下本回合</p></article>
+      <article class="round jordan-win"><div class="round-head"><span>ROUND 04</span><strong>得分王</strong></div><div class="round-values"><div class="round-side j"><b>10</b><small>胜</small></div><div class="round-side l"><b>1</b><small>负</small></div></div><p class="round-note">乔丹拿下本回合</p></article>
+      <article class="round lebron-win"><div class="round-head"><span>ROUND 05</span><strong>All-NBA</strong></div><div class="round-values"><div class="round-side j"><b>11</b><small>负</small></div><div class="round-side l"><b>21</b><small>胜</small></div></div><p class="round-note">詹姆斯拿下本回合</p></article>
+      <article class="round lebron-win"><div class="round-head"><span>ROUND 06</span><strong>常规赛出场</strong></div><div class="round-values"><div class="round-side j"><b class="compact">1,072</b><small>负</small></div><div class="round-side l"><b class="compact">1,622</b><small>胜</small></div></div><p class="round-note">詹姆斯拿下本回合</p></article>
+      <article class="round lebron-win"><div class="round-head"><span>ROUND 07</span><strong>常规赛得分</strong></div><div class="round-values"><div class="round-side j"><b class="compact">32,292</b><small>负</small></div><div class="round-side l"><b class="compact">43,440</b><small>胜</small></div></div><p class="round-note">詹姆斯拿下本回合</p></article>
+      <article class="round jordan-win"><div class="round-head"><span>ROUND 08</span><strong>场均得分</strong></div><div class="round-values"><div class="round-side j"><b>30.1</b><small>胜</small></div><div class="round-side l"><b>26.8</b><small>负</small></div></div><p class="round-note">乔丹拿下本回合</p></article>
+      <article class="round lebron-win"><div class="round-head"><span>ROUND 09</span><strong>场均助攻</strong></div><div class="round-values"><div class="round-side j"><b>5.3</b><small>负</small></div><div class="round-side l"><b>7.4</b><small>胜</small></div></div><p class="round-note">詹姆斯拿下本回合</p></article>
+    </section>
+    <span class="original">人像：MJ PD｜LBJ CC BY 2.0｜底图：Image2｜数据：NBA / BRef</span><span class="page">05 / 08</span>
+  </section>
+
+  <section class="card why" data-frame="06">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>6＞4 为什么还不够</span></div>
+    <main class="copy"><span class="kicker"><i></i>一条数据不能同时回答四个问题</span><h2>所有人都在说数字，<br>但数字回答的不是同一件事。</h2><p class="lead">这不是给谁开脱，而是防止一句口号替代完整比较。</p></main>
+    <section class="equations">
+      <article class="equation"><b>冠军 ≠ 单人能力的完整分数</b><p>它是最重要的结果之一，但还包含队友、对手、伤病、阵容和赛制。它能加分，不能单独结案。</p></article>
+      <article class="equation"><b>总得分 ≠ 巅峰高度的完整分数</b><p>累计需要很长的顶级生涯。它证明持续性，也不能抹去谁在最高点更强的问题。</p></article>
+      <article class="equation"><b>MVP ≠ 跨时代统一尺子</b><p>它来自每年的投票环境。荣誉很硬，但不等于把不同年代自动换算成同一套答案。</p></article>
+    </section>
+    <p class="bottom-line">真正有信息量的争论，不是重复 6 和 4，而是把你的权重公开出来。</p>
+    <span class="original">纯纯AI｜原创制图</span><span class="page">06 / 08</span>
+  </section>
+
+  <section class="card weights" data-frame="07">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>先报权重，再报答案</span></div>
+    <main class="copy"><span class="kicker"><i></i>两种答案可以同时成立</span><h2>你看重什么，<br>就会把谁推到第一。</h2><p class="lead">下面不是官方排名，只是把常见的两套判断逻辑摊开。</p></main>
+    <section class="weight-grid">
+      <article class="weight"><b>01</b><span>巅峰统治 + 冠军 + FMVP</span><small>最在乎最高峰的压制力与终极舞台</small><strong class="winner j">偏乔丹</strong></article>
+      <article class="weight"><b>02</b><span>长期顶级 + 全能 + 总产出</span><small>最在乎跨时代、跨位置的持续价值</small><strong class="winner l">偏詹姆斯</strong></article>
+    </section>
+    <p class="bottom-line">最不诚实的说法，是先选好答案，再临时换一套标准来证明自己。</p>
+    <span class="original">纯纯AI｜原创制图</span><span class="page">07 / 08</span>
+  </section>
+
+  <section class="card comments" data-frame="08">
+    <div class="grain"></div><div class="top"><span class="brand">纯纯AI</span><span>评论区投票</span></div>
+    <main class="copy"><span class="kicker"><i></i>不许四项都说第一</span><h2>你选哪一项，<br>当 GOAT 的首要标准？</h2></main>
+    <section class="ballot">
+      <p>只能投一票。先给标准，再给球员名。</p>
+      <div class="choice"><i class="dot"></i><span>巅峰统治力</span></div>
+      <div class="choice"><i class="dot"></i><span>冠军与总决赛兑现</span></div>
+      <div class="choice"><i class="dot"></i><span>全能性与比赛控制</span></div>
+      <div class="choice"><i class="dot"></i><span>生涯长度与总产出</span></div>
+    </section>
+    <p class="ask"><strong>留言模板：</strong>“我把 ___ 放第一，所以我选 ___。”<br>别只打一个名字，讲清你的权重才有得聊。</p>
+    <span class="original">纯纯AI｜原创制图</span><span class="page">08 / 08</span>
+  </section>
+
+  <script>
+    const frame = new URLSearchParams(location.search).get('frame') || '01';
+    document.querySelectorAll('.card').forEach((card) => { card.hidden = card.dataset.frame !== frame; });
+  </script>
+</body>
+</html>

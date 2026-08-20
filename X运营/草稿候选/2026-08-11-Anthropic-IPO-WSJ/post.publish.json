@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T10:50:10+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Anthropic-IPO-WSJ/post.md",
+    "sha256": "5a94c3ffe68a7b5cc259bba6d6d71d9349d5e25219899be1a06425aae8753b09"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Anthropic IPO：WSJ 给出 9 月下旬至 10 月初窗口",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "68a68fa30c7ade03b455761507e2a9b5b9ccd963630198d5900755849cfc2fc1",
+    "body_start_sentinel": "据《华尔街日报》，Anthropic 正与潜在投资者会面，目标是在 9 月下旬或 10 月初启动 IPO。",
+    "body_end_sentinel": "这个时间窗口来自媒体报道，尚不是公司确认的上市日期。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/WSJmarkets/status/2086999001371496726",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-11T02:51:54.333Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

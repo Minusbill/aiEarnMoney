@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot-branch/timeline.json",
+  "methodBoundary": "代表段只验证 2023 年主体关系、资源分岔和研究优先的可见因果；不构成全片时间线、正式声音或发布签收。",
+  "shots": [
+    {
+      "id": "branch-shot-01-existing-quant-route",
+      "timelineBeatId": "branch-beat-01-existing-route",
+      "renderer": "hyperframes:motion/pilot-branch-hyperframes",
+      "narrativeAction": "让幻方官网的 2019 年节点锚定既有量化路线，并把观众带到 2023 的选择点。",
+      "mainMotion": "single-route-draws-to-2023-node",
+      "factualSubjects": [
+        { "id": "high-flyer-history-2019", "label": "幻方官网 2019 年历史页", "assetFile": "ui-capture/high-flyer-history-2019/crop-16x9.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "ui-capture/high-flyer-history-2019/crop-16x9.png",
+          "kind": "official_public_page_crop",
+          "evidenceRole": "factual_subject",
+          "subjectId": "high-flyer-history-2019",
+          "subject": "幻方官网 2019 年历史页中的“百亿量化”与幻方 AI 节点",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "654a41da61a6184127a24e991e864c1df71ce6b34a802cc12ae1962fc9a2f793",
+          "source": "https://www.high-flyer.cn/history/",
+          "rightsBoundary": "公开网页采集，只建立 2019 年官方页面状态；画面中的室内与城市景观不称作梁文锋办公室或 DeepSeek 场景。"
+        }
+      ],
+      "startState": "幻方官网资料窗口尚未建立，蓝色主线只有起点。",
+      "endState": "2019 官网节点完整可读，量化主线抵达 2023 年钉并保留 0.5 秒。",
+      "camera": { "kind": "virtual-dolly", "vector": "随主线从左向右，略推近 2019 年资料窗口；建立后不继续推向页面文字。" },
+      "sharedObjectIds": ["quant-route", "year-2023-node"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "year-2023-node", "reason": "同一 2023 年钉从量化路线的终点变成分岔起点，官网窗口在新公司关系建立前退为不可读。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [108, 120] },
+      "audioAnchor": { "kind": "pilot_narration", "cue": "0.00–4.181：在“再往前走一步”结束时，2023 节点已经完整建立。" }
+    },
+    {
+      "id": "branch-shot-02-independent-company",
+      "timelineBeatId": "branch-beat-02-independent-company",
+      "renderer": "hyperframes:motion/pilot-branch-hyperframes",
+      "narrativeAction": "让主线持续运行，同时只把访谈中明确的工程师和算力分到独立公司节点，避免暗示幻方停业或整体并入。",
+      "mainMotion": "two-labeled-resources-branch-from-2023-node",
+      "factualSubjects": [
+        { "id": "liang-2023-interview", "label": "梁文锋 2023 年访谈文字", "assetFile": "production-docs/pilot-branch/2023-interview-source.json" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "production-docs/pilot-branch/2023-interview-source.json",
+          "kind": "primary_interview_text_record",
+          "evidenceRole": "factual_subject",
+          "subjectId": "liang-2023-interview",
+          "subject": "梁文锋 2023 年对深度求索主体关系与早期资源支持的表述",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "ef8c8a6d014235bb3ffecece05898ceb23b3a50e9ab653faf82f6755586b45ad",
+          "source": "http://czifi.org/newsinfo/8048360.html",
+          "rightsBoundary": "片中只自有排版必要短引，不展示转载网页、采访视频或同期声；不外推为全部资金、人员或算力转移。"
+        }
+      ],
+      "startState": "2019 网页已收为不可读背景，2023 钉停在持续运行的量化主线上。",
+      "endState": "“工程师”“算力”两个标签抵达“深度求索 / 独立新公司”节点，量化主线仍完整向右。",
+      "camera": { "kind": "virtual-pan", "vector": "沿分岔轻微向右上跟随资源标签；主线和来源短引建立后停止。" },
+      "sharedObjectIds": ["quant-route", "year-2023-node", "deepseek-research-branch"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "deepseek-research-branch", "reason": "同一分支在资源抵达后扩展为研究优先短引；主线保持但不再增加可读信息。" },
+      "hold": { "minSec": 0.55, "reviewFrames": [312, 330] },
+      "audioAnchor": { "kind": "pilot_narration", "cue": "4.181–11.376：在“工程师和算力”落下后，两个标签和主体关系完整可读。" }
+    },
+    {
+      "id": "branch-shot-03-research-priority",
+      "timelineBeatId": "branch-beat-03-research-priority",
+      "renderer": "hyperframes:motion/pilot-branch-hyperframes",
+      "narrativeAction": "用访谈短引把新路线的选择落到研究优先，并以官方蓝鲸作为 DeepSeek 的事实识别，不让标识取代主体关系。",
+      "mainMotion": "quote-resolves-into-research-branch-hold",
+      "factualSubjects": [
+        { "id": "liang-2023-interview", "label": "梁文锋 2023 年访谈文字", "assetFile": "production-docs/pilot-branch/2023-interview-source.json" },
+        { "id": "deepseek-official-blue-whale", "label": "DeepSeek 官网蓝色鲸鱼标识", "assetFile": "assets/deepseek-official-blue-whale-crop.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "production-docs/pilot-branch/2023-interview-source.json",
+          "kind": "primary_interview_text_record",
+          "evidenceRole": "factual_subject",
+          "subjectId": "liang-2023-interview",
+          "subject": "梁文锋 2023 年对研究优先目标的表述",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "ef8c8a6d014235bb3ffecece05898ceb23b3a50e9ab653faf82f6755586b45ad",
+          "source": "http://czifi.org/newsinfo/8048360.html",
+          "rightsBoundary": "短引只表示本人访谈中的目标，不把它当作模型能力、商业结果或公司背书。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "source": "https://www.deepseek.com/",
+          "rightsBoundary": "只作公司事实识别，不重绘、不生成，也不表示官方推荐或背书。"
+        }
+      ],
+      "startState": "分支和主体关系已建立，研究优先短引尚未可读。",
+      "endState": "“做研究，做探索”稳定可读，主线和分支同时可辨认，DeepSeek 标识停在分支末端至少 0.72 秒。",
+      "camera": { "kind": "virtual-pullback", "vector": "从短引轻微后拉，露出两条路线的稳定关系；终态不继续移动。" },
+      "sharedObjectIds": ["quant-route", "deepseek-research-branch", "research-priority-quote"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段在人物选择的稳定终态结束；全片下一拍才进入团队组织方式。" },
+      "hold": { "minSec": 0.72, "reviewFrames": [504, 522] },
+      "audioAnchor": { "kind": "pilot_narration", "cue": "11.376–17.592：引语末尾后保留双路线和研究优先的终态。" }
+    }
+  ]
+}

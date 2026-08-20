@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>张雪：把热爱造进世界赛场</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body {
+      --ink: #151815;
+      --paper: #f4f0e8;
+      --lime: #cae542;
+      --pink: #eea4af;
+      --muted: #cfd3c8;
+      position: relative;
+      color: var(--paper);
+      background: #151815;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      letter-spacing: 0;
+    }
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(105deg, #111411 0%, #1b201b 43%, #151815 43%, #171b17 100%);
+    }
+    body::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: .32;
+      background-image:
+        linear-gradient(rgba(244, 240, 232, .045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(244, 240, 232, .045) 1px, transparent 1px);
+      background-size: min(4.3vw, 74px) min(4.3vw, 74px);
+      pointer-events: none;
+    }
+    .brand {
+      position: absolute;
+      z-index: 7;
+      top: 4.5%;
+      left: 5%;
+      display: flex;
+      align-items: center;
+      gap: min(.78vw, 14px);
+      font-size: min(1.42vw, 2.46vh);
+      font-weight: 790;
+    }
+    .brand-dots { display: flex; gap: min(.32vw, 6px); }
+    .brand-dots i { display: block; width: min(.62vw, 11px); height: min(.62vw, 11px); border-radius: 50%; }
+    .brand-dots i:nth-child(1) { background: #f2a3b0; }
+    .brand-dots i:nth-child(2) { background: #e6bd57; }
+    .brand-dots i:nth-child(3) { background: #9fbd78; }
+    .series {
+      position: absolute;
+      z-index: 7;
+      top: 4.1%;
+      right: 4.2%;
+      padding: min(.58vw, 11px) min(.92vw, 18px);
+      border: 1px solid rgba(244, 240, 232, .52);
+      background: rgba(21, 24, 21, .7);
+      font-size: min(1.03vw, 1.84vh);
+      font-weight: 760;
+    }
+    .copy {
+      position: absolute;
+      z-index: 5;
+      top: 14.5%;
+      left: 5%;
+      width: 54%;
+    }
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: min(.72vw, 13px);
+      color: var(--muted);
+      font-size: min(1.22vw, 2.15vh);
+      font-weight: 730;
+    }
+    .eyebrow::before { content: ""; width: min(2.7vw, 49px); height: min(.42vw, 8px); background: var(--lime); }
+    h1 {
+      margin: min(.92vw, 17px) 0 0;
+      font-size: min(4.27vw, 7.52vh);
+      line-height: 1.02;
+      font-weight: 870;
+      text-shadow: 0 2px 16px rgba(0, 0, 0, .35);
+    }
+    h1 span { display: block; white-space: nowrap; }
+    h1 span:last-child { display: inline-block; border-bottom: min(.62vw, 12px) solid var(--lime); line-height: .94; }
+    .subtitle {
+      max-width: 92%;
+      margin-top: min(1.15vw, 22px);
+      color: #e6e8e1;
+      font-size: min(1.44vw, 2.48vh);
+      line-height: 1.36;
+      font-weight: 640;
+    }
+    .fact-card {
+      position: absolute;
+      z-index: 4;
+      margin: 0;
+      overflow: hidden;
+      border: min(.15vw, 3px) solid rgba(244, 240, 232, .78);
+      background: #0c0e0b;
+      box-shadow: 0 min(.5vw, 10px) min(1.35vw, 26px) rgba(0, 0, 0, .43);
+    }
+    .fact-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .fact-card.person { left: 5%; top: 54%; width: 27%; height: 34%; }
+    .fact-card.person img { object-position: center 18%; }
+    .fact-card.race { left: 39%; top: 51%; width: 35%; height: 37%; }
+    .fact-card.race img { object-position: center center; }
+    .fact-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0, 0, 0, .74) 0%, transparent 52%); }
+    .fact-card figcaption {
+      position: absolute;
+      z-index: 1;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 10px;
+      padding: min(.58vw, 11px) min(.72vw, 14px);
+      font-size: min(.92vw, 1.67vh);
+      line-height: 1.18;
+      font-weight: 720;
+    }
+    .fact-card figcaption strong { color: var(--lime); font-size: 1.25em; }
+    .route {
+      position: absolute;
+      z-index: 3;
+      left: 30%;
+      top: 70%;
+      width: 13%;
+      height: min(.43vw, 8px);
+      background: var(--lime);
+      box-shadow: 0 0 0 min(.13vw, 3px) var(--ink), 0 0 min(1.1vw, 22px) rgba(202, 229, 66, .45);
+      transform: rotate(-14deg);
+      transform-origin: left center;
+    }
+    .route::after {
+      content: "";
+      position: absolute;
+      right: max(-.85vw, -15px);
+      top: 50%;
+      transform: translateY(-50%);
+      border-top: min(.55vw, 10px) solid transparent;
+      border-bottom: min(.55vw, 10px) solid transparent;
+      border-left: min(.84vw, 15px) solid var(--lime);
+    }
+    .route span {
+      position: absolute;
+      left: 50%;
+      bottom: min(.92vw, 18px);
+      transform: translateX(-50%);
+      padding: min(.2vw, 4px) min(.4vw, 8px);
+      background: var(--ink);
+      color: var(--paper);
+      font-size: min(.78vw, 1.45vh);
+      font-weight: 820;
+      white-space: nowrap;
+    }
+    .lamp-beam {
+      position: absolute;
+      z-index: 5;
+      left: 66%;
+      top: 56.5%;
+      width: 16%;
+      height: 10%;
+      opacity: .48;
+      background: linear-gradient(90deg, rgba(255, 243, 178, .08), rgba(255, 235, 139, .95));
+      clip-path: polygon(0 8%, 100% 37%, 100% 64%, 0 94%);
+      pointer-events: none;
+    }
+    .lamp-character {
+      position: absolute;
+      z-index: 6;
+      right: 2.4%;
+      top: 39%;
+      width: 22%;
+      height: 56%;
+      overflow: hidden;
+      filter: drop-shadow(0 min(1vw, 19px) min(1.1vw, 22px) rgba(0, 0, 0, .46));
+    }
+    .lamp-character img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+    .source {
+      position: absolute;
+      z-index: 7;
+      left: 5%;
+      bottom: 4%;
+      padding: min(.4vw, 8px) min(.55vw, 11px);
+      border-left: min(.3vw, 6px) solid var(--lime);
+      background: rgba(12, 14, 11, .75);
+      color: #eef0e9;
+      font-size: min(.74vw, 1.38vh);
+      line-height: 1.35;
+      font-weight: 640;
+    }
+
+    body[data-shape="classic"] .brand { top: 4%; left: 6%; font-size: min(1.7vw, 2.35vh); }
+    body[data-shape="classic"] .series { top: 3.7%; right: 4%; font-size: min(1.25vw, 1.75vh); }
+    body[data-shape="classic"] .copy { top: 11%; left: 6%; width: 61%; }
+    body[data-shape="classic"] .eyebrow { font-size: min(1.48vw, 2.02vh); }
+    body[data-shape="classic"] h1 { font-size: min(5.1vw, 6.98vh); }
+    body[data-shape="classic"] .subtitle { margin-top: 1.3%; font-size: min(1.82vw, 2.45vh); }
+    body[data-shape="classic"] .fact-card.person { left: 6%; top: 56%; width: 24%; height: 31%; }
+    body[data-shape="classic"] .fact-card.race { left: 34%; top: 53%; width: 32%; height: 34%; }
+    body[data-shape="classic"] .fact-card figcaption { font-size: min(1.08vw, 1.48vh); }
+    body[data-shape="classic"] .route { left: 28%; top: 71%; width: 9%; }
+    body[data-shape="classic"] .lamp-beam { left: 63%; top: 57%; width: 17%; height: 10%; }
+    body[data-shape="classic"] .lamp-character { right: 1.5%; top: 40%; width: 24%; height: 54%; }
+    body[data-shape="classic"] .source { left: 6%; bottom: 4%; font-size: min(.9vw, 1.26vh); }
+
+    body[data-shape="portrait"] .brand,
+    body[data-shape="tall"] .brand { top: 3.4%; left: 7%; font-size: min(2.5vw, 1.9vh); }
+    body[data-shape="portrait"] .brand-dots i,
+    body[data-shape="tall"] .brand-dots i { width: min(1.03vw, 10px); height: min(1.03vw, 10px); }
+    body[data-shape="portrait"] .series,
+    body[data-shape="tall"] .series { top: 2.9%; right: 5%; font-size: min(1.86vw, 1.42vh); }
+    body[data-shape="portrait"] .copy,
+    body[data-shape="tall"] .copy { top: 8.1%; left: 7%; width: 86%; }
+    body[data-shape="portrait"] .eyebrow,
+    body[data-shape="tall"] .eyebrow { font-size: min(2.7vw, 2.02vh); }
+    body[data-shape="portrait"] .eyebrow::before,
+    body[data-shape="tall"] .eyebrow::before { width: min(6.4vw, 62px); height: min(.98vw, 9px); }
+    body[data-shape="portrait"] h1,
+    body[data-shape="tall"] h1 { margin-top: 1.45%; font-size: min(7vw, 5.2vh); line-height: 1.01; }
+    body[data-shape="portrait"] h1 span:last-child,
+    body[data-shape="tall"] h1 span:last-child { border-bottom-width: min(1.45vw, 14px); }
+    body[data-shape="portrait"] .subtitle,
+    body[data-shape="tall"] .subtitle { margin-top: 2.05%; max-width: 91%; font-size: min(2.9vw, 2.18vh); }
+    body[data-shape="portrait"] .fact-card.person,
+    body[data-shape="tall"] .fact-card.person { left: 7%; top: 42%; width: 29%; height: 20%; }
+    body[data-shape="portrait"] .fact-card.race,
+    body[data-shape="tall"] .fact-card.race { left: 7%; top: 66%; width: 45%; height: 22%; }
+    body[data-shape="portrait"] .fact-card figcaption,
+    body[data-shape="tall"] .fact-card figcaption { padding: min(1.1vw, 11px) min(1.3vw, 13px); font-size: min(1.78vw, 1.35vh); }
+    body[data-shape="portrait"] .route,
+    body[data-shape="tall"] .route { left: 23%; top: 63%; width: min(1vw, 10px); height: 7%; transform: none; }
+    body[data-shape="portrait"] .route::after,
+    body[data-shape="tall"] .route::after {
+      right: auto;
+      left: 50%;
+      top: auto;
+      bottom: min(-1.55vw, -15px);
+      transform: translateX(-50%);
+      border-left: min(1.15vw, 11px) solid transparent;
+      border-right: min(1.15vw, 11px) solid transparent;
+      border-top: min(1.7vw, 16px) solid var(--lime);
+      border-bottom: 0;
+    }
+    body[data-shape="portrait"] .route span,
+    body[data-shape="tall"] .route span { left: 50%; top: min(-3vw, -29px); bottom: auto; font-size: min(1.72vw, 1.3vh); }
+    body[data-shape="portrait"] .lamp-beam,
+    body[data-shape="tall"] .lamp-beam { left: 49%; top: 62%; width: 19%; height: 9%; }
+    body[data-shape="portrait"] .lamp-character,
+    body[data-shape="tall"] .lamp-character { right: 2%; top: 43%; width: 36%; height: 51%; }
+    body[data-shape="portrait"] .source,
+    body[data-shape="tall"] .source { left: 7%; bottom: 3.1%; max-width: 48%; font-size: min(1.48vw, 1.12vh); }
+    body[data-shape="tall"] .copy { top: 7.4%; }
+    body[data-shape="tall"] h1 { font-size: min(7.1vw, 4.55vh); }
+    body[data-shape="tall"] .subtitle { font-size: min(2.82vw, 1.86vh); }
+    body[data-shape="tall"] .fact-card.person { top: 40%; }
+    body[data-shape="tall"] .fact-card.race { top: 64%; }
+    body[data-shape="tall"] .route { top: 60%; }
+    body[data-shape="tall"] .lamp-beam { top: 59%; }
+    body[data-shape="tall"] .lamp-character { top: 42%; height: 53%; }
+    body[data-shape="tall"] .source { bottom: 3%; }
+  </style>
+</head>
+<body>
+  <div class="brand"><span class="brand-dots"><i></i><i></i><i></i></span><span>纯纯AI</span></div>
+  <div class="series">人物故事</div>
+
+  <main class="copy">
+    <div class="eyebrow">张雪与张雪机车</div>
+    <h1 id="headline"></h1>
+    <div class="subtitle">从争取一次车队机会，到创立 ZXMOTO 的二十年</div>
+  </main>
+
+  <figure class="fact-card person">
+    <img src="../assets/zhangxue-2006-portrait-30.5s.png" alt="2006 年接受采访的张雪">
+    <figcaption><strong>2006</strong><span>采访记录</span></figcaption>
+  </figure>
+  <figure class="fact-card race">
+    <img src="../assets/worldsbk-race2-zxmoto-crop.png" alt="Valentin Debise 驾驶 ZXMOTO 820RR 冲线">
+    <figcaption><strong>2026</strong><span>WorldSSP · 820RR</span></figcaption>
+  </figure>
+  <div class="route" aria-hidden="true"><span>20 年</span></div>
+  <div class="lamp-beam" aria-hidden="true"></div>
+  <div class="lamp-character"><img src="../assets/chunchun-inspection-lamp-concept-v2.png" alt="纯纯以电筒指向赛事事实窗口"></div>
+  <div class="source">人物：2006 年采访记录　赛事：worldsbk.com 官方图</div>
+
+  <script>
+    const shape = new URLSearchParams(window.location.search).get("shape") || "landscape";
+    document.body.dataset.shape = shape;
+    const lines = shape === "landscape"
+      ? ["张雪：", "把热爱造进世界赛场"]
+      : ["张雪：", "把热爱造进", "世界赛场"];
+    document.getElementById("headline").innerHTML = lines.map((line) => `<span>${line}</span>`).join("");
+  </script>
+</body>
+</html>

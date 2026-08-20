@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T22:08:18.805Z",
+  "handle": "NVIDIAAI",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 10,
+      "returned": 21,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2062521325076299981",
+          "url": "https://x.com/NVIDIAAI/status/2062521325076299981",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "Today we're shipping Nemotron 3 Ultra.\n\nA 550B MoE frontier-intelligence open model built for long-running agents.\n\nIt delivers 5x faster inference and lowers the cost of complex agentic tasks by up to 30% versus other open frontier models. https://t.co/FEXqvfzQFO",
+          "createdAt": "2026-06-04T13:06:18.000Z",
+          "ageDays": 60,
+          "metrics": {
+            "replies": 235,
+            "retweets": 481,
+            "likes": 3636,
+            "views": 1321719
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2062521048722018305/vid/avc1/1280x720/LmRK48h09CffEoHn.mp4?tag=14"
+            }
+          ]
+        },
+        {
+          "id": "2084374298530107465",
+          "url": "https://x.com/NVIDIAAI/status/2084374298530107465",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "A long-context model's serving speed is largely decided before training starts.\n\nAttention used to be a small part of a model's inference cost, but its share grows sharply as context windows expand. Once attention is the majority of the work, faster kernels stop being enough, and the shape of the attention mechanism itself sets the ceiling.\n\nWe're continuing our series on AI Model Co-Design with a post on the four architecture choices that set that ceiling: group size, head dimension, KV-cache size, and parallelism strategy. It also covers how the right choices improve both system throughput and per-user responsiveness. You can read the full piece here: https://t.co/RxgXDQhPpE",
+          "createdAt": "2026-08-03T20:22:13.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 8,
+            "retweets": 9,
+            "likes": 100,
+            "views": 6221
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO0vYNPWIAARkbx.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084329223486103673",
+          "url": "https://x.com/NVIDIAAI/status/2084329223486103673",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @nikogrupen: Legal Agent Bench is now available in @NVIDIAAI's NeMo Gym!\n\nNeMo Gym is NVIDIA’s open library for evaluating and improving…",
+          "createdAt": "2026-08-03T17:23:06.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 6,
+            "likes": 0,
+            "views": 1677
+          },
+          "media": []
+        },
+        {
+          "id": "2084310189239579130",
+          "url": "https://x.com/NVIDIAAI/status/2084310189239579130",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "Hermes Agent 🤝 NeMo Relay",
+          "createdAt": "2026-08-03T16:07:28.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 14,
+            "retweets": 14,
+            "likes": 135,
+            "views": 15222
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084065915004747888",
+            "url": "https://x.com/Teknium/status/2084065915004747888",
+            "handle": "Teknium",
+            "authorName": "Teknium 🪽",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1642401912648777728/2KFikPsE_normal.jpg",
+            "verified": true,
+            "text": "Hermes Agent is now dramatically more efficient, especially for smaller/weaker/local models!\n\nWith the help of @nvidia's Nemo Relay and several other strategies Hermes was able to identify a ton of optimizations beyond just saving tool execution time or memory - but also turns needed to complete tasks, schema improvements to reduce context load, and token efficiency gains by tracing through wasted turns and tool errors across all 250,000 conversations I've had with my Hermes.\n\nAll of the below are now in Hermes Agent, update to start saving now or wait until tomorrow for the full version update release.",
+            "createdAt": "2026-08-02T23:56:48.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 120,
+              "retweets": 188,
+              "likes": 2163,
+              "views": 203985
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOwWXl_agAA14-u.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084231770069680227",
+          "url": "https://x.com/NVIDIAAI/status/2084231770069680227",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @twominutepapers: Incredible AI parkour simulation from @NVIDIAAI. It learned to be a pro from looking at just 30 seconds of footage! ▶️…",
+          "createdAt": "2026-08-03T10:55:51.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 26,
+            "likes": 0,
+            "views": 1904
+          },
+          "media": []
+        },
+        {
+          "id": "2083776388994093164",
+          "url": "https://x.com/NVIDIAAI/status/2083776388994093164",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @alecqfong: Current local ai stack \n\n2x DGX Sparks - DeepSeek v4 flash (90 tok/sec) - implementation &amp; sub agents\n\n2x DGX Stations - GLM…",
+          "createdAt": "2026-08-02T04:46:20.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 0,
+            "retweets": 87,
+            "likes": 0,
+            "views": 2184
+          },
+          "media": []
+        },
+        {
+          "id": "2083658502946292126",
+          "url": "https://x.com/NVIDIAAI/status/2083658502946292126",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @bleysg: ⚡ If you have or want a DGX Spark, this post might be the most important one you come across this month. \n\nServe the BEST model…",
+          "createdAt": "2026-08-01T20:57:54.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 97,
+            "likes": 0,
+            "views": 2024
+          },
+          "media": []
+        },
+        {
+          "id": "2083658042047172791",
+          "url": "https://x.com/NVIDIAAI/status/2083658042047172791",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @0xSero: Here’s what you need for deepseek-v4-flash\n\nThe size of a tiny box, silent, cool, doesn’t guzzle power. 1 million context with…",
+          "createdAt": "2026-08-01T20:56:04.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 61,
+            "likes": 0,
+            "views": 1887
+          },
+          "media": []
+        },
+        {
+          "id": "2083654810650431778",
+          "url": "https://x.com/NVIDIAAI/status/2083654810650431778",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @ciprianveg: Preparing 16xGB10 cluster for Kimi K3, Deepseek V4 Pro, and future GLM 5.5 and Minimax M4.. https://t.co/z0G9T3G4rX",
+          "createdAt": "2026-08-01T20:43:13.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 43,
+            "likes": 0,
+            "views": 2065
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOpSW7iWYAAC_HH.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083375013936476405",
+          "url": "https://x.com/NVIDIAAI/status/2083375013936476405",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @sgl_project: 🚀 SGLang now officially supports @thinkymachines Inkling-Small running on 2× @NVIDIAAI DGX Spark systems connected via Con…",
+          "createdAt": "2026-08-01T02:11:25.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 13,
+            "likes": 0,
+            "views": 2154
+          },
+          "media": []
+        },
+        {
+          "id": "2083258269875798275",
+          "url": "https://x.com/NVIDIAAI/status/2083258269875798275",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "Humans count the boxes in this image, hidden ones included, with 82.1% accuracy. The best off-the-shelf multimodal model manages 17.7%.\n\nSpatial-IQ is a diagnostic benchmark from NVIDIA Research that breaks 3D object counting into nine perceptual and cognitive sub-tasks, from counting columns to inferring the blocks that must be underneath to hold the structure up, and scores each one separately. Training on those sub-tasks lifted Qwen2.5-VL-32B object-counting accuracy from 2.9% to 62.6%.\n\nFor researchers developing multimodal reasoning systems, this creates a practical loop: identify where spatial reasoning fails, target the missing capability, and verify that improvement reflects composition, not just a better final score.",
+          "createdAt": "2026-07-31T18:27:31.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 26,
+            "retweets": 17,
+            "likes": 136,
+            "views": 13512
+          },
+          "media": [
+            {
+              "type": "animated_gif",
+              "url": "https://video.twimg.com/tweet_video/HOk4WwWXIAAuWPG.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083258626291171452",
+          "url": "https://x.com/NVIDIAAI/status/2083258626291171452",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "You can find the paper, dataset and code here: https://t.co/MC8cfyNnvx https://t.co/ruZsa7Blx6",
+          "createdAt": "2026-07-31T18:28:56.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 1,
+            "retweets": 1,
+            "likes": 12,
+            "views": 3911
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOk4rHGb0AAw13K.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083210668761653435",
+          "url": "https://x.com/NVIDIAAI/status/2083210668761653435",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @ClementDelangue: We got attacked by secret unreleased proprietary models and defended ourselves with an open model, more precisely the…",
+          "createdAt": "2026-07-31T15:18:22.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 568,
+            "likes": 0,
+            "views": 2022
+          },
+          "media": []
+        },
+        {
+          "id": "2083191024264819044",
+          "url": "https://x.com/NVIDIAAI/status/2083191024264819044",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "Code with Me: Run Your Polars Code on the GPU https://t.co/gY0yQQS3ww",
+          "createdAt": "2026-07-31T14:00:18.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 7,
+            "retweets": 12,
+            "likes": 72,
+            "views": 11286
+          },
+          "media": []
+        },
+        {
+          "id": "2082887941626732664",
+          "url": "https://x.com/NVIDIAAI/status/2082887941626732664",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "Another open-weight release from @thinkymachines 👀 Inkling-Small is here.\n\nWith native reasoning over audio and images and variable thinking effort, it's a great choice for fine-tuning, with NVIDIA NeMo on NVIDIA DGX Station.\n\nNVFP4 checkpoint here: https://t.co/oJDeCVGy5p",
+          "createdAt": "2026-07-30T17:55:58.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 23,
+            "retweets": 77,
+            "likes": 719,
+            "views": 64095
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2082885869426631032",
+            "url": "https://x.com/thinkymachines/status/2082885869426631032",
+            "handle": "thinkymachines",
+            "authorName": "Thinking Machines",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2075275500420001792/Q9J4M1DL_normal.jpg",
+            "verified": true,
+            "text": "Today, we are releasing Inkling-Small.\n\nInkling-Small achieves comparable performance to Inkling at a quarter of its size. It features 276B total parameters, 12B active. We are making the full weights available.\n\nhttps://t.co/BtYNcpkDRA\n\nFine-tune it on Tinker today, or chat with it in text, image, and audio on Tinker Playground.",
+            "createdAt": "2026-07-30T17:47:44.000Z",
+            "ageDays": 4,
+            "metrics": {
+              "replies": 150,
+              "retweets": 440,
+              "likes": 3237,
+              "views": 1433269
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2082913704497279301",
+          "url": "https://x.com/NVIDIAAI/status/2082913704497279301",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "btw you can also run this on 2x DGX Sparks\n\nHave fun!",
+          "createdAt": "2026-07-30T19:38:20.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 5,
+            "retweets": 2,
+            "likes": 19,
+            "views": 4019
+          },
+          "media": []
+        },
+        {
+          "id": "2082912419677090286",
+          "url": "https://x.com/NVIDIAAI/status/2082912419677090286",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @nvidia: Give a big welcome to the newest members of the Open Secure AI Alliance. 💚 \n\nhttps://t.co/tFQYKAqDc3 https://t.co/J2ak7vTYno",
+          "createdAt": "2026-07-30T19:33:14.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 0,
+            "retweets": 26,
+            "likes": 0,
+            "views": 1235
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOf8tPAb0AABlcz.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082895575914348582",
+          "url": "https://x.com/NVIDIAAI/status/2082895575914348582",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @vllm_project: 🎉 Congrats to @thinkymachines on Inkling-Small-- live with Day 0 vLLM support!\n\n276B total parameters with 12B active, na…",
+          "createdAt": "2026-07-30T18:26:18.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 0,
+            "retweets": 18,
+            "likes": 0,
+            "views": 1898
+          },
+          "media": []
+        },
+        {
+          "id": "2082895535049146641",
+          "url": "https://x.com/NVIDIAAI/status/2082895535049146641",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @lmsysorg: Inkling-small is out today! With SGLang, you can get 648 tok/s decode with DSpark (simulated acc len=4) and 288 tok/s w/o DSp…",
+          "createdAt": "2026-07-30T18:26:08.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 0,
+            "retweets": 26,
+            "likes": 0,
+            "views": 1868
+          },
+          "media": []
+        },
+        {
+          "id": "2082571063847002186",
+          "url": "https://x.com/NVIDIAAI/status/2082571063847002186",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @nvidianewsroom: NVIDIA is proud to be part of the U.S. manufacturing progress made over the past 18 months alongside Secretary @howardl…",
+          "createdAt": "2026-07-29T20:56:48.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 85,
+            "likes": 0,
+            "views": 1769
+          },
+          "media": []
+        },
+        {
+          "id": "2082564070780313636",
+          "url": "https://x.com/NVIDIAAI/status/2082564070780313636",
+          "handle": "NVIDIAAI",
+          "authorName": "NVIDIA AI",
+          "verified": true,
+          "text": "RT @ArashVahdat: ⚡ Video diffusion is slow. PDD changes that.\n\n🚀 Introducing Parallel Decoding Distillation, our latest work on acceleratin…",
+          "createdAt": "2026-07-29T20:29:01.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 42,
+            "likes": 0,
+            "views": 1948
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

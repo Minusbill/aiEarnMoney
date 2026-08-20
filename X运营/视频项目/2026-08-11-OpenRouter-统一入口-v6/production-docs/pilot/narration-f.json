@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration.txt",
+  "audioFile": "audio/pilot-f.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "speedRatio": -12,
+  "audioSampleRate": 48000,
+  "performance": {
+    "sectionId": "openrouter-pilot-f-v1",
+    "contextTexts": [
+      "请以一位自然、专业的成年女性科技讲解者的语气说话，像在向朋友解释。保持平稳、从容和轻微好奇；问句自然上扬，转折轻微强调；每个句群之间留出自然停顿。不要播音腔、不要拖字、不要过快。"
+    ]
+  },
+  "audition": {
+    "id": "f-selected-for-pilot",
+    "label": "F",
+    "purpose": "user-approved-candidate-rerender"
+  },
+  "measured": {
+    "durationSec": 15.744,
+    "sha256": "5f072c5347cbfb452981f5344fe55e66a0b32824fbbc9213e525324b63f7782b",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-11T20:40:25.756Z",
+  "ttsChars": 79
+}

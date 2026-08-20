@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.2",
+  "channel": "video",
+  "topicClass": "serious_tech_explainer",
+  "headline": "宇树科技，到底是什么公司？",
+  "subtitle": "从四足到人形，带你拆开看这家机器人公司",
+  "layout": {
+    "kind": "product_explainer",
+    "headlineLines": [
+      "宇树科技，",
+      "到底是什么公司？"
+    ],
+    "eyebrow": "机器人公司解释",
+    "factLabel": "宇树官网公开 G1 产品画面"
+  },
+  "visualMetaphor": "纯纯站在右侧，带着四足和人形机器人的概念层；左侧只保留真实产品画面与标题。她是讲解者，不是产品证言人，公开发行文件在视频开场作为独立证据对象出现。",
+  "verifiedClaims": [
+    {
+      "claim": "宇树科技前身于 2016 年 8 月 26 日设立，发行材料于 2026 年 7 月公开披露。",
+      "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+      "sourceType": "primary"
+    },
+    {
+      "claim": "宇树公开展示四足与人形机器人产品。",
+      "source": "https://www.unitree.com/g1",
+      "sourceType": "official"
+    }
+  ],
+  "characterMode": "chunchun",
+  "officialAssets": [
+    {
+      "file": "assets/official-g1-cover.png",
+      "source": "https://www.unitree.com/g1",
+      "role": "官方人形产品事实层",
+      "fit": "cover"
+    }
+  ],
+  "conceptAssets": [
+    {
+      "file": "assets/chunchun-unitree-product-lines-concept-v5.png",
+      "role": "Image2 基于纯纯角色参考生成的无字 chibi 概念层；保留齐刘海、双马尾、粉色背心与三枚彩扣，完整展示右侧纯纯和两类机器人，只表达“带观众拆产品线”，不构成产品功能、使用效果、创始人经历或公司背书。",
+      "model": "Image2",
+      "nativeDimensions": "2048x1152",
+      "characterReference": {
+        "file": "小红书运营/品牌资产/纯纯角色参考.png",
+        "sha256": "4e9fa6456595962957ed98cdab3b294c3243c98c58bb8d9822b40a36173c3b0b"
+      },
+      "sourceArtifact": "https://pre-signed-firefly-prod.s3-accelerate.amazonaws.com/images/8be03a52-c7bf-4896-8344-1ca9f68a3f63"
+    }
+  ],
+  "evidenceBoundary": "右侧纯纯插画是纯纯AI的讲解者视觉，不替代任何事实证据。左侧 G1 画面只证明宇树官网的公开产品呈现；本片开场另展示 2026 年 7 月公开的招股意向书。封面不表示已经上市，也不构成估值、申购或交易建议。",
+  "output": {
+    "file": "assets/cover-video-1920x1080.png",
+    "width": 1920,
+    "height": 1080
+  },
+  "qa": {
+    "sha256": "da6efe32a25811e15b76ed767cac97342edc1b04a14226fc4327ff90b13f873e",
+    "status": "pending_human_review"
+  },
+  "platformVariants": {}
+}

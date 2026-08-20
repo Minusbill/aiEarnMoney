@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0",
+  "tool": "motion-preflight/review-motion-frames.mjs",
+  "generatedAt": "2026-08-14T16:35:45.007Z",
+  "reviewStatus": "pending_human_review",
+  "source": {
+    "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/assets/official-video/b2-stairs-conclusion-safe-hold-v2.mp4",
+    "sha256": "f523a9db234c62f7677e4001b664390b7d8df0bbaa5d1ff3a8677fda3c70dcb3",
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": 50,
+    "durationSec": 6.96
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "second": 0,
+      "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/production-docs/pilot-observation/source-review-b2-conclusion-v2/frame-000000.png"
+    },
+    {
+      "frame": 30,
+      "second": 0.6,
+      "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/production-docs/pilot-observation/source-review-b2-conclusion-v2/frame-000030.png"
+    },
+    {
+      "frame": 80,
+      "second": 1.6,
+      "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/production-docs/pilot-observation/source-review-b2-conclusion-v2/frame-000080.png"
+    },
+    {
+      "frame": 140,
+      "second": 2.8,
+      "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/production-docs/pilot-observation/source-review-b2-conclusion-v2/frame-000140.png"
+    },
+    {
+      "frame": 220,
+      "second": 4.4,
+      "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/production-docs/pilot-observation/source-review-b2-conclusion-v2/frame-000220.png"
+    },
+    {
+      "frame": 300,
+      "second": 6,
+      "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/production-docs/pilot-observation/source-review-b2-conclusion-v2/frame-000300.png"
+    },
+    {
+      "frame": 332,
+      "second": 6.64,
+      "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/production-docs/pilot-observation/source-review-b2-conclusion-v2/frame-000332.png"
+    },
+    {
+      "frame": 346,
+      "second": 6.92,
+      "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/production-docs/pilot-observation/source-review-b2-conclusion-v2/frame-000346.png"
+    }
+  ],
+  "contactSheet": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/production-docs/pilot-observation/source-review-b2-conclusion-v2/contact-sheet.png",
+  "requiredHumanChecks": [
+    "转场中点不得叠加两套可读文字或页面状态",
+    "任何待阅读文本、英文词、来源和关键产品区域不得被裁切",
+    "进入运动前先建立完整可读状态；结尾动作后有稳定停顿",
+    "产品镜头使用真实可公开界面，编辑关系图不得伪装为官方架构"
+  ]
+}

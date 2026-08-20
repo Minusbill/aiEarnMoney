@@ -1,0 +1,9 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "status": "withdrawn_by_user_after_publication",
+  "published_at": "2026-08-10T11:40:00+08:00",
+  "withdrawal_observed_at": "2026-08-10T11:41:56+08:00",
+  "reason": "The user deleted the post because its growth hook relied on Fomo's June 22 disclosure rather than current August 10 signals. The public render also omitted the affiliate-disclosure paragraph, so the post was not retained as a valid publication.",
+  "original_public_url": "https://x.com/memegoai/status/2086658922014974349"
+}

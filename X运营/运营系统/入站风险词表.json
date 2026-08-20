@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "categories": {
+    "legal": ["律师", "起诉", "诉讼", "法院", "仲裁", "违法", "法律意见", "lawsuit", "legal advice"],
+    "medical": ["医疗", "疾病", "诊断", "治疗", "药物", "患者", "临床", "medical", "diagnosis", "treatment"],
+    "politics": ["政治", "选举", "总统", "党派", "政府", "外交", "politics", "election", "president"],
+    "geopolitics": ["战争", "制裁", "地缘", "军方", "国防", "国家安全", "war", "sanction", "geopolitical"],
+    "investment_advice": ["投资建议", "建议买入", "建议卖出", "立即买入", "立即卖出", "股票买入", "股票卖出", "代币买入", "代币卖出", "建仓", "目标价", "收益保证", "investment advice", "buy now", "sell now"],
+    "abuse": ["去死", "垃圾人", "骗子", "人渣", "白痴", "废物", "kill yourself", "idiot", "scam" ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.3",
+  "title": "SuperToken 原创空间动效代表段 v6",
+  "audioFile": "audio/narration.mp3",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "renderer": "remotion:SuperTokenProductFullV1 --frames=1044-1518",
+  "timingStatus": "measured_full_track_excerpt",
+  "timingSource": {
+    "text": "production-docs/narration.txt",
+    "textSha256": "5586c162a878664a8bbafd2078ea07cb04fce9e6d4391d812427f873633e23a6",
+    "audioManifest": "production-docs/narration.json",
+    "audioSha256": "7436dce99787740fd65c1125e281c22eeb83045c04d9197c9cd2217013558a08",
+    "fullTimelineRangeSec": {
+      "start": 34.8,
+      "end": 50.586
+    },
+    "durationSec": 15.786,
+    "alignmentMethod": "直接渲染正式单轨的连续帧区间；旁白、字幕和场景仍以正式 timeline.json 的全片帧号为准，代表段文档只记录这一段的本地相对时间。"
+  },
+  "captionContract": {
+    "language": "zh-CN",
+    "authoritativeText": "production-docs/narration.txt",
+    "authoritativeTextSha256": "5586c162a878664a8bbafd2078ea07cb04fce9e6d4391d812427f873633e23a6",
+    "renderPolicy": "字幕由正式成片层渲染；文字逐字来自审核旁白，句末标点不显示，底部实心深色安全带不与三维对象重叠。"
+  },
+  "beats": [
+    {
+      "id": "pilot-v6-01-task-weight",
+      "startSec": 0,
+      "endSec": 2.803,
+      "caption": "不用每件事，都上最重的工具。",
+      "sourceStatus": "原创三维成本底座上的三种任务体。"
+    },
+    {
+      "id": "pilot-v6-02-task-fit",
+      "startSec": 2.803,
+      "endSec": 6.055,
+      "caption": "选择更贴近任务，成本才更可控。",
+      "sourceStatus": "原创底座调平与定性结论；没有价格或货币。"
+    },
+    {
+      "id": "pilot-v6-03-development",
+      "startSec": 6.055,
+      "endSec": 9.591,
+      "caption": "写代码时，把模型接进常用的开发工具。",
+      "sourceStatus": "左侧原创结构模块逐步落成；不出现 IDE、代码或终端。"
+    },
+    {
+      "id": "pilot-v6-04-creation",
+      "startSec": 9.591,
+      "endSec": 13.075,
+      "caption": "做图和做视频时，再切到对应的创作能力。",
+      "sourceStatus": "右侧原创无字分镜从折叠变为连续镜头；不出现产品或第三方界面。"
+    },
+    {
+      "id": "pilot-v6-05-one-platform",
+      "startSec": 13.075,
+      "endSec": 15.786,
+      "caption": "一套平台，接住不同的工作方式。",
+      "sourceStatus": "两组原创对象收束至编辑令牌与主卡，再交给下一节规模门。"
+    }
+  ],
+  "supersedes": {
+    "directory": "production-docs/pilot-retired-v5",
+    "reason": "v5 使用官网 Hero 和供应商标识，已不符合本片“只用原创编辑动效、不展示官网或第三方界面”的当前边界。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "v9 代表段的确定性编辑资料状态来源合同；不承担事实主体，只说明生成来源与事实边界。",
+  "generator": {
+    "file": "production-docs/build-pilot-v9-assets.mjs",
+    "sha256": "f666e445a689017f93a35adf6cf27bc77069e7b68c3e1841a99f9b6008d3e10d"
+  },
+  "outputs": [
+    {
+      "file": "assets/pilot-v9/history-route.png",
+      "sha256": "09899d5853018758e8c4f608b86be78cb8deddb9507f755eb06133db45f86138",
+      "role": "编辑年份路线，仅显示已核验的 2008、2015、2019、2021 年份标签。"
+    }
+  ],
+  "factBoundary": "路线图不代替幻方、幻方 AI、萤火一号或萤火二号的事实页面；对应事实锚点仍由 asset-manifest.md 中的 HF-H19、HF-H20、HF-H21、HF-H22 承担。"
+}

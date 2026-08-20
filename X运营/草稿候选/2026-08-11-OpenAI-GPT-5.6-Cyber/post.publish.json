@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T02:22:51+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-OpenAI-GPT-5.6-Cyber/post.md",
+    "sha256": "1856c3909cf0d4072ef8bc22833822b23268558443d310560437512dd7be2fc1"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "OpenAI 发布 GPT-5.6-Cyber",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "581f174fe71d198715646df1fd772976ce5fc7ebc91d2fd1461ca06c32454503",
+    "body_start_sentinel": "OpenAI 刚发布 GPT-5.6-Cyber，但普通用户和公开 API 都拿不到。",
+    "body_end_sentinel": "OpenAI 同时把身份验证、监测和授权范围写进准入条件，个人账号还必须使用硬件安全密钥。能力和门槛一起发布，这条比单看跑分更有信息量。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/OpenAI/status/2086864365379010729",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T18:25:26.319Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

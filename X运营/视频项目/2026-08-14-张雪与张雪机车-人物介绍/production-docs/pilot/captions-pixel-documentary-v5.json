@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "pilot-caption-map@1",
+  "scope": "pixel_documentary_v5",
+  "sourceRole": "reviewed_temporary_pilot_narration",
+  "authoritativeText": "production-docs/pilot/narration-pixel-rider-v2.txt",
+  "authoritativeTextSha256": "fddd63e7b1fe82c3ae01533aa12dc875f4166c2bfa3215dfe127228b3c32b70f",
+  "timingAuthority": "production-docs/pilot/timeline-pixel-documentary-v5.json",
+  "timingMethod": "复用 V2 已实测、逐字相同的临时旁白 31.080 秒；视觉时间线固定为 933 帧 / 30fps = 31.100 秒，末尾 0.020 秒保留最终读状态。字幕正文不从 ASR 生成；本文件只映射显示位置。",
+  "segments": [
+    {
+      "beatId": "pixel-documentary-v5-2006",
+      "startSec": 0,
+      "endSec": 4.165,
+      "text": "2006 年，十九岁的张雪想进摩托车队。",
+      "displayLines": ["2006 年，十九岁的张雪", "想进摩托车队"],
+      "displayPosition": {"mode": "source_safe_right", "bottomPx": 154, "centerXPx": 1480},
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "避开源片左侧信息、顶部节目文字及底部同期字幕；只落在右侧黑边的中下区域。"
+    },
+    {
+      "beatId": "pixel-documentary-v5-2009-2013",
+      "startSec": 4.165,
+      "endSec": 10.932,
+      "text": "后来，他进过职业车队，在浙江工厂从事摩托车工作，又到重庆造车。",
+      "displayLines": ["后来，他进过职业车队，", "在浙江工厂从事摩托车工作，又到重庆造车"],
+      "displayPosition": {"mode": "bottom", "bottomPx": 54, "centerXPx": 960},
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "路线、地标和角色全部结束于独立底部字幕安全区上方。"
+    },
+    {
+      "beatId": "pixel-documentary-v5-2017",
+      "startSec": 10.932,
+      "endSec": 14.805,
+      "text": "2017 年，他和合伙人共同创立凯越。",
+      "displayLines": ["2017 年，他和合伙人", "共同创立凯越"],
+      "displayPosition": {"mode": "bottom", "bottomPx": 54, "centerXPx": 960},
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "协作支线、人物标签和蓝图轮廓留在中上部，字幕不压住关系图。"
+    },
+    {
+      "beatId": "pixel-documentary-v5-2023-node",
+      "startSec": 14.805,
+      "endSec": 15.2,
+      "text": "2023 年，凯越三辆赛车",
+      "displayLines": ["2023 年，凯越三辆赛车"],
+      "displayPosition": {"mode": "bottom", "bottomPx": 54, "centerXPx": 960},
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "节点刚落位时，字幕位于道路下方的独立安全区，不压住三条进度轨。"
+    },
+    {
+      "beatId": "pixel-documentary-v5-2023-window",
+      "startSec": 15.2,
+      "endSec": 17.333,
+      "text": "2023 年，凯越三辆赛车",
+      "displayLines": ["2023 年，凯越三辆赛车"],
+      "displayPosition": {"mode": "source_safe_top", "topPx": 44, "centerXPx": 960},
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "KOVE 2023 官方视频窗下方保留源片自带双语字幕；本片字幕停在窗外上方，不覆盖车手、赛车或源字幕。"
+    },
+    {
+      "beatId": "pixel-documentary-v5-2023-return",
+      "startSec": 17.333,
+      "endSec": 18.695,
+      "text": "完成达喀尔。",
+      "displayLines": ["完成达喀尔"],
+      "displayPosition": {"mode": "bottom", "bottomPx": 54, "centerXPx": 960},
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "资料窗收回后，三条已完成的进度轨停在中上部，字幕恢复底部独立安全区。"
+    },
+    {
+      "beatId": "pixel-documentary-v5-2024",
+      "startSec": 18.695,
+      "endSec": 22.848,
+      "text": "2024 年 4 月，他在重庆创立张雪机车。",
+      "displayLines": ["2024 年 4 月，他在重庆", "创立张雪机车"],
+      "displayPosition": {"mode": "bottom", "bottomPx": 54, "centerXPx": 960},
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "来源短牌和新路线都收在字幕上方，不把 2026 回访照片冒充成立当天。"
+    },
+    {
+      "beatId": "pixel-documentary-v5-2026-node",
+      "startSec": 22.848,
+      "endSec": 23.333,
+      "text": "2026 年 3 月，法国车手德比斯驾驶 ZXMOTO 820RR，",
+      "displayLines": ["法国车手德比斯驾驶 ZXMOTO 820RR"],
+      "displayPosition": {"mode": "bottom", "bottomPx": 54, "centerXPx": 960},
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "两枚日期钉处于道路上方，字幕在道路下方的独立安全区。"
+    },
+    {
+      "beatId": "pixel-documentary-v5-2026-window",
+      "startSec": 23.333,
+      "endSec": 28.5,
+      "text": "法国车手德比斯驾驶 ZXMOTO 820RR，",
+      "displayLines": ["法国车手德比斯驾驶 ZXMOTO 820RR"],
+      "displayPosition": {"mode": "source_safe_right_top", "topPx": 78, "centerXPx": 1330},
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "避开赛事源片左侧实时排名、顶部 Race 2 图文和底部源字幕；不增加遮光色块。"
+    },
+    {
+      "beatId": "pixel-documentary-v5-2026-return",
+      "startSec": 28.5,
+      "endSec": 31.1,
+      "text": "在葡萄牙站赢下两场比赛。",
+      "displayLines": ["在葡萄牙站赢下两场比赛"],
+      "displayPosition": {"mode": "bottom", "bottomPx": 54, "centerXPx": 960},
+      "displayStyle": "white_outline",
+      "sourceTextAvoidance": "赛事窗缩回后，字幕落在道路下方，不覆盖最终的 Race 1 / Race 2 双日期钉。"
+    }
+  ]
+}

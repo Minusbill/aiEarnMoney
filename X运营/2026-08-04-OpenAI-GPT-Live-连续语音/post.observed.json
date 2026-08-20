@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "语音 AI 最怕工具调用时突然哑火。\n\nOpenAI 把 GPT-Live 的音频改成持续流动：快速通道负责声音，复杂推理和工具调用异步跑；语音会话启动从 6 次网络往返压到 1 次。\n\n对语音 Agent，这种改造比“声音更像人”更管用。查资料、跑工具时对话还能接着走。官方公布的是架构思路，实际延迟仍看设备和网络。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T00:33:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Cloudflare-OS/post.md",
+    "sha256": "c151d46c397b5d3acf987090e79bef3375f96eefc87bee5eaed9b64c3d337287"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Cloudflare OS 开源",
+    "summary": "Cloudflare 将内部使用的 Agent 工作台 Cloudflare OS 开源，强调组织知识、可生成小应用和 Gatekeepers 权限边界；当前仍是 early access。",
+    "body_heading": "X正文",
+    "body_sha256": "bb453ad605b66dbaaddc4a1d4fe0f8152205714f58a24528227d66813ca00917",
+    "body_start_sentinel": "Cloudflare 把内部用的“AI 操作系统”开源了。",
+    "body_end_sentinel": "GitHub：https://github.com/cloudflare/cloudflare-os",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:57.051Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

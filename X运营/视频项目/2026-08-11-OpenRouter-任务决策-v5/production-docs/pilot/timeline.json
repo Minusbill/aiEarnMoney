@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.0",
+  "title": "OpenRouter 任务决策 v5 - 纯纯封面、邻家女孩女声与烧录字幕代表段",
+  "audioFile": "audio/pilot-narration.mp3",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "transition": {
+    "type": "cut",
+    "durationSec": 0,
+    "reason": "四句之间使用音频自然气口硬切，避免完整页面或文字在半透明转场中重叠。"
+  },
+  "beats": [
+    {
+      "id": "pilot-01-cover",
+      "startSec": 0,
+      "endSec": 3.588,
+      "caption": "",
+      "sourceStatus": "封面合同 production-docs/cover.json；角色插画为概念层，OpenRouter 官方页为事实层",
+      "visual": {
+        "kind": "image",
+        "src": "assets/cover-video-1920x1080.png",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pilot-02-model-choice",
+      "startSec": 3.588,
+      "endSec": 6.542,
+      "caption": "你要处理的，不只是选哪个模型。",
+      "captionTheme": "light",
+      "captionBottom": 72,
+      "sourceStatus": "OpenRouter Models 公开截图，2026-08-11；只证明采集时的页面状态",
+      "visual": {
+        "kind": "image",
+        "src": "assets/openrouter-models-2026-08-11.png",
+        "fit": "cover",
+        "motion": {
+          "type": "camera",
+          "scaleStart": 1,
+          "scaleEnd": 1.012,
+          "anchorX": 0.5,
+          "anchorY": 0.45
+        }
+      }
+    },
+    {
+      "id": "pilot-03-relationships",
+      "startSec": 6.542,
+      "endSec": 11.33,
+      "caption": "接口、账单，还有故障时的备用路线，都变多了。",
+      "captionTheme": "light",
+      "captionBottom": 156,
+      "sourceStatus": "本项目编辑分析图；不代表 OpenRouter 官方系统架构",
+      "visual": {
+        "kind": "image",
+        "src": "assets/route-map-02.png",
+        "fit": "cover",
+        "motion": {
+          "type": "camera",
+          "scaleStart": 1,
+          "scaleEnd": 1.01,
+          "anchorX": 0.52,
+          "anchorY": 0.58
+        }
+      }
+    },
+    {
+      "id": "pilot-04-unified-entry",
+      "startSec": 11.33,
+      "endSec": 15.5,
+      "caption": "OpenRouter 把这些关系，先收在一个入口里。",
+      "captionTheme": "light",
+      "captionBottom": 156,
+      "sourceStatus": "OpenRouter 官网公开定位 + 本项目编辑关系图；不外推实际路由效果",
+      "visual": {
+        "kind": "image",
+        "src": "assets/route-map-03.png",
+        "fit": "cover",
+        "motion": {
+          "type": "camera",
+          "scaleStart": 1,
+          "scaleEnd": 1.012,
+          "anchorX": 0.55,
+          "anchorY": 0.58
+        }
+      }
+    }
+  ]
+}

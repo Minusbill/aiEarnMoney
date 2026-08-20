@@ -1,0 +1,22 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "public_url": "https://x.com/memegoai/status/2084894098838978894",
+  "published_at": "2026-08-05T06:47:43.000Z",
+  "body_text_match": true,
+  "image_count": 0,
+  "source_url": "https://huggingface.co/inclusionAI/Ling-3.0-flash",
+  "publish_gate": "PASS",
+  "visible_metrics": {
+    "views": 10,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "bookmarks": null,
+    "captured_at": "2026-08-05T06:48:04.000Z",
+    "provider": "apidance-twitter-posts"
+  },
+  "verified_at": "2026-08-05T06:48:04.000Z"
+}

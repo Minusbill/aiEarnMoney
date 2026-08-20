@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "这条值得注意，但别只看 82.7。\n\nDeepSeek 官方更新页确认了这个 Terminal-Bench 2.1 分数，同时注明测试使用尚未发布的 DeepSeek Harness minimal、max effort、top_p 0.95 和 temperature 1.0。\n\n所以它更接近“模型 + Harness + 设置”的系统成绩，不能直接当成裸模型的通用胜负。\n\n当前边界也很清楚：V4-Flash API 已进入公测，APP/WEB 与 V4-Pro 没变。\n\n官方更新：https://api-docs.deepseek.com/updates/\n\n看分数，也要把测试系统一起看。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

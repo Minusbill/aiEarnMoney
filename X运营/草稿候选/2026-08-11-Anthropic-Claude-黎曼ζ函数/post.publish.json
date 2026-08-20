@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T01:59:13+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Anthropic-Claude-黎曼ζ函数/post.md",
+    "sha256": "6e6e40504dd41768cb2d5571f5aff6875a970ba1c431472e3bddb59c0720fe95"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Claude 没证明黎曼猜想，却推进了一个相关下界",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "b8f3358edd832acf1d710b196b8410a7e8ad08698fd99e63e4e2e44a5ac446e7",
+    "body_start_sentinel": "Claude 去挑战黎曼猜想，没解出来，却把一个相关问题的已知下界从 41.6% 推到了 67.2%。",
+    "body_end_sentinel": "黎曼猜想依然没有被证明。一次看似失败的任务，最后留下了一份可以交给数学家继续检查的新结果。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/AnthropicAI/status/2086867246073401655",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T18:05:08.461Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

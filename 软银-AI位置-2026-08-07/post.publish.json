@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-07T10:03:41+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/软银-AI位置-2026-08-07/X文章.md",
+    "sha256": "73c8e2aefa5fdee585d08c0070a77f2e66103e48e0e6255435cc3f05b5c764e4"
+  },
+  "content": {
+    "kind": "report",
+    "title": "看懂软银：它在 AI 里押的不是一家公司，而是三层位置",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "528cebb1352b6868cd33192b23cccf25a79d11d13a43600aeb28408f09b69486",
+    "body_start_sentinel": "把软银只记成 WeWork，容易错过它今天在 AI 产业链里的位置。",
+    "body_end_sentinel": "本文为公司研究与信息解读，不构成投资建议。",
+    "sections": [
+      "1. Arm：软银手里最容易被低估的 AI 入口",
+      "2. OpenAI：增值很大，但别把账面价值当作现金",
+      "3. 为什么“财报不好”不能直接推到“AI 押注失败”",
+      "4. 软银真正的位置：三种能力放在一起",
+      "来源"
+    ],
+    "expected_image_count": 2,
+    "images": [
+      {
+        "index": 1,
+        "alt": "软银在 AI 浪潮中的三层位置",
+        "source": "images/01-softbank-ai-position.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/软银-AI位置-2026-08-07/images/01-softbank-ai-position.png",
+        "exists": true,
+        "sha256": "8050285bd486a4b11dc788ebe57c1ac45cebcc1ae67ea31c15de16649da1aaa6"
+      },
+      {
+        "index": 2,
+        "alt": "软银 FY2026 Q1：三组数看懂“财报不好”",
+        "source": "images/02-softbank-q1-tension.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/软银-AI位置-2026-08-07/images/02-softbank-q1-tension.png",
+        "exists": true,
+        "sha256": "24ad6c5aab7400fa92170db646c52a87272db2295b7d5ea12de850dab4d5a3c8"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

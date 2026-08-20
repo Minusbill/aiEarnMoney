@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T09:56:10+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Motif-3-开放权重/post.md",
+    "sha256": "bd3512684fe6bf04f57e0d1a90995441184bdaee9a8b77d1a003bf02c380a20b"
+  },
+  "content": {
+    "kind": "quote-post",
+    "title": "Motif 3：314B 总参数，NVFP4 版用两张 B200 部署",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "5235baf465f1daebbba49962f37914f4d71283322c92e25785e492fe25f99b42",
+    "body_start_sentinel": "Motif 刚放出一个 314B 总参数的 MoE 模型，但每个 token 只激活约 13.2B 参数。",
+    "body_end_sentinel": "https://huggingface.co/Motif-Technologies/Motif-3-NVFP4",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/motif_tech/status/2086985187779649977",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-11T01:57:39.787Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

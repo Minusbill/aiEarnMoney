@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration.txt",
+  "audioFile": "audio/pilot/narration.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "performance": {
+    "delivery": "自然、成熟、亲近的成年女性科技讲解者。像一位有准备但不背稿的编辑，把复杂操作讲给坐在旁边的客户听。解释句放松展开，短结论清楚落下；不用播音腔、朗诵腔、带货腔和填充口头禅。",
+    "emphasisPhrases": [
+      "SuperToken",
+      "CC-Switch",
+      "Infinite Canvas",
+      "真实请求结果",
+      "后台记录"
+    ],
+    "pausePolicy": "问句后留 0.35–0.50 秒；产品、入口和事实边界切换处留短气口；结尾留 0.55–0.80 秒。不加速赶时间，不拉长尾音。",
+    "contextTexts": [
+      "自然、成熟、亲近的成年女性科技讲解者。像一位有准备但不背稿的编辑，把复杂操作讲给坐在旁边的客户听。解释句放松展开，短结论清楚落下；不用播音腔、朗诵腔、带货腔和填充口头禅。",
+      "需要自然强调的词语：SuperToken、CC-Switch、Infinite Canvas、真实请求结果、后台记录。",
+      "停顿策略：问句后留 0.35–0.50 秒；产品、入口和事实边界切换处留短气口；结尾留 0.55–0.80 秒。不加速赶时间，不拉长尾音。"
+    ],
+    "sectionId": "supertoken-official-tutorial-pilot-20260818"
+  },
+  "measured": {
+    "durationSec": 18.816,
+    "sha256": "c546617cec6abd5109b066097df9ad939a51cb04b57837dd90e60f7f1df2ad30",
+    "codec": "mp3"
+  },
+  "beats": [],
+  "sourceTextSha256": "7285a45cad00024280722afcf6ab39e8399ba5e9985be7c83205939ed29f98cc",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "2c73e492f9523a14666cc1dee29715cf7ccf3763ef1f7c83912a0bdc4f6a4579",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "4a137f918d5a2d4622fdba586d1bec7fa5d39b0f44af7edb6aaf1cb7f1364d62"
+  },
+  "status": "generated_unreviewed",
+  "generatedAt": "2026-08-17T18:45:39.117Z",
+  "ttsChars": 148,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "7285a45cad00024280722afcf6ab39e8399ba5e9985be7c83205939ed29f98cc",
+    "reconstructedTextSha256": "7285a45cad00024280722afcf6ab39e8399ba5e9985be7c83205939ed29f98cc",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 148,
+      "sourceSegmentSha256": "7285a45cad00024280722afcf6ab39e8399ba5e9985be7c83205939ed29f98cc",
+      "requestChars": 148,
+      "requestText": "这是 SuperToken 官方教程的第一条边界。\nCC-Switch 只负责大模型客户端配置，\n把 SuperToken 切给 Codex、Claude Code 或 Gemini CLI。\n图片和视频走 Infinite Canvas。\n文档说明入口，真实成功还要看当天账号、模型和后台记录。",
+      "requestTextSha256": "7285a45cad00024280722afcf6ab39e8399ba5e9985be7c83205939ed29f98cc",
+      "ttsChars": 148,
+      "sectionId": "supertoken-official-tutorial-pilot-20260818"
+    }
+  ]
+}

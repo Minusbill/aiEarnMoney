@@ -1,0 +1,1021 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "caption-source-proof@1",
+  "generatedBy": "build-captions-from-asr.mjs",
+  "timingMethod": "ASR timing_only: ASR 文本只按字符密度分配句群时间，所有显示文字逐字来自审核旁白。",
+  "authoritativeText": "production-docs/narration.txt",
+  "authoritativeTextSha256": "c58964de14aff24e76b8ab5a415a164172a3c6bf97c36915fb22dcbe5688561d",
+  "asrTimingFile": "production-docs/alignment/rebuild-v3-b-whisper-small.json",
+  "asrTimingSha256": "9431bcde83cc3c557149efc5130cb7bd4ef6c1502f31f37420c00edf23fa87ee",
+  "maxChars": 26,
+  "segments": [
+    {
+      "startSec": 0,
+      "endSec": 4.138,
+      "text": "春晚舞台上，机器人一动起来，镜头很难移开。",
+      "sourceTextStart": 0,
+      "sourceTextEnd": 21
+    },
+    {
+      "startSec": 4.138,
+      "endSec": 7.888,
+      "text": "可镜头停下来以后，宇树到底是一家什么公司？",
+      "sourceTextStart": 23,
+      "sourceTextEnd": 44
+    },
+    {
+      "startSec": 7.888,
+      "endSec": 9.235,
+      "text": "表演是入口。",
+      "sourceTextStart": 46,
+      "sourceTextEnd": 52
+    },
+    {
+      "startSec": 9.235,
+      "endSec": 11.634,
+      "text": "它卖的是一组机器人和组件。",
+      "sourceTextStart": 54,
+      "sourceTextEnd": 67
+    },
+    {
+      "startSec": 11.634,
+      "endSec": 14.378,
+      "text": "正式招股书显示，2025 年，",
+      "sourceTextStart": 69,
+      "sourceTextEnd": 84
+    },
+    {
+      "startSec": 14.378,
+      "endSec": 16.743,
+      "text": "宇树营收 16.99 亿元。",
+      "sourceTextStart": 84,
+      "sourceTextEnd": 98
+    },
+    {
+      "startSec": 16.743,
+      "endSec": 21.369,
+      "text": "人形、四足和机器人组件，都已经在收入里出现。",
+      "sourceTextStart": 100,
+      "sourceTextEnd": 122
+    },
+    {
+      "startSec": 21.369,
+      "endSec": 24.354,
+      "text": "所以，今天不猜它会不会成为下一个谁。",
+      "sourceTextStart": 124,
+      "sourceTextEnd": 142
+    },
+    {
+      "startSec": 24.354,
+      "endSec": 26.048,
+      "text": "我们只看三个问题。",
+      "sourceTextStart": 144,
+      "sourceTextEnd": 153
+    },
+    {
+      "startSec": 26.048,
+      "endSec": 27.384,
+      "text": "它现在卖什么？",
+      "sourceTextStart": 155,
+      "sourceTextEnd": 162
+    },
+    {
+      "startSec": 27.384,
+      "endSec": 29.089,
+      "text": "这门生意跑得怎样？",
+      "sourceTextStart": 164,
+      "sourceTextEnd": 173
+    },
+    {
+      "startSec": 29.089,
+      "endSec": 32.115,
+      "text": "走向公开市场后，又还要证明什么？",
+      "sourceTextStart": 175,
+      "sourceTextEnd": 191
+    },
+    {
+      "startSec": 32.115,
+      "endSec": 33.714,
+      "text": "先别急着看报表。",
+      "sourceTextStart": 198,
+      "sourceTextEnd": 206
+    },
+    {
+      "startSec": 33.714,
+      "endSec": 35.938,
+      "text": "先看三种真实产品形态。",
+      "sourceTextStart": 208,
+      "sourceTextEnd": 219
+    },
+    {
+      "startSec": 35.938,
+      "endSec": 37.81,
+      "text": "G1 是人形机器人。",
+      "sourceTextStart": 221,
+      "sourceTextEnd": 231
+    },
+    {
+      "startSec": 37.81,
+      "endSec": 40.95,
+      "text": "官网把它放在通用人形产品线上。",
+      "sourceTextStart": 233,
+      "sourceTextEnd": 248
+    },
+    {
+      "startSec": 40.95,
+      "endSec": 43.036,
+      "text": "Go2 是四足机器人。",
+      "sourceTextStart": 250,
+      "sourceTextEnd": 261
+    },
+    {
+      "startSec": 43.036,
+      "endSec": 46.579,
+      "text": "它的公开页面更靠近消费和科研场景。",
+      "sourceTextStart": 263,
+      "sourceTextEnd": 280
+    },
+    {
+      "startSec": 46.579,
+      "endSec": 48.019,
+      "text": "B2 也是四足。",
+      "sourceTextStart": 282,
+      "sourceTextEnd": 290
+    },
+    {
+      "startSec": 48.019,
+      "endSec": 50.273,
+      "text": "它面向的是行业级任务。",
+      "sourceTextStart": 292,
+      "sourceTextEnd": 303
+    },
+    {
+      "startSec": 50.273,
+      "endSec": 54.876,
+      "text": "同样是四条腿，Go2 和 B2 的产品位置并不一样。",
+      "sourceTextStart": 305,
+      "sourceTextEnd": 331
+    },
+    {
+      "startSec": 54.876,
+      "endSec": 55.861,
+      "text": "这很重要。",
+      "sourceTextStart": 333,
+      "sourceTextEnd": 338
+    },
+    {
+      "startSec": 55.861,
+      "endSec": 58.78,
+      "text": "它同时卖人形、四足和组件。",
+      "sourceTextStart": 340,
+      "sourceTextEnd": 353
+    },
+    {
+      "startSec": 58.78,
+      "endSec": 61.187,
+      "text": "官网演示能建立产品形象。",
+      "sourceTextStart": 360,
+      "sourceTextEnd": 372
+    },
+    {
+      "startSec": 61.187,
+      "endSec": 63.552,
+      "text": "客户验收要用另一类证据。",
+      "sourceTextStart": 374,
+      "sourceTextEnd": 386
+    },
+    {
+      "startSec": 63.552,
+      "endSec": 66.16,
+      "text": "看产品时，要把这两件事分开。",
+      "sourceTextStart": 388,
+      "sourceTextEnd": 402
+    },
+    {
+      "startSec": 66.16,
+      "endSec": 69.669,
+      "text": "把三类产品放进 2025 年的收入结构里，",
+      "sourceTextStart": 409,
+      "sourceTextEnd": 430
+    },
+    {
+      "startSec": 69.669,
+      "endSec": 70.963,
+      "text": "轮廓就出来了。",
+      "sourceTextStart": 430,
+      "sourceTextEnd": 437
+    },
+    {
+      "startSec": 70.963,
+      "endSec": 74.755,
+      "text": "人形机器人带来 8.68 亿元主营收入。",
+      "sourceTextStart": 439,
+      "sourceTextEnd": 459
+    },
+    {
+      "startSec": 74.755,
+      "endSec": 76.902,
+      "text": "占比是 51.78%。",
+      "sourceTextStart": 461,
+      "sourceTextEnd": 472
+    },
+    {
+      "startSec": 76.902,
+      "endSec": 79.939,
+      "text": "四足机器人带来 6.98 亿元。",
+      "sourceTextStart": 474,
+      "sourceTextEnd": 490
+    },
+    {
+      "startSec": 79.939,
+      "endSec": 82.115,
+      "text": "占比是 41.62%。",
+      "sourceTextStart": 492,
+      "sourceTextEnd": 503
+    },
+    {
+      "startSec": 82.115,
+      "endSec": 85.238,
+      "text": "组件业务还有 1.04 亿元左右。",
+      "sourceTextStart": 505,
+      "sourceTextEnd": 522
+    },
+    {
+      "startSec": 85.238,
+      "endSec": 89.353,
+      "text": "人形和四足两条整机线，都已经能贡献收入。",
+      "sourceTextStart": 529,
+      "sourceTextEnd": 549
+    },
+    {
+      "startSec": 89.353,
+      "endSec": 92.494,
+      "text": "组件则把整机和供应链连接起来。",
+      "sourceTextStart": 551,
+      "sourceTextEnd": 566
+    },
+    {
+      "startSec": 92.494,
+      "endSec": 95.003,
+      "text": "它既可能装进自己的机器人。",
+      "sourceTextStart": 568,
+      "sourceTextEnd": 581
+    },
+    {
+      "startSec": 95.003,
+      "endSec": 96.696,
+      "text": "也可能被单独销售。",
+      "sourceTextStart": 583,
+      "sourceTextEnd": 592
+    },
+    {
+      "startSec": 96.696,
+      "endSec": 99.224,
+      "text": "公开文件能确认收入结构。",
+      "sourceTextStart": 594,
+      "sourceTextEnd": 606
+    },
+    {
+      "startSec": 99.224,
+      "endSec": 102.727,
+      "text": "客户、复购和毛利，要分别找证据。",
+      "sourceTextStart": 608,
+      "sourceTextEnd": 624
+    },
+    {
+      "startSec": 102.727,
+      "endSec": 104.715,
+      "text": "产品结构只是起点。",
+      "sourceTextStart": 626,
+      "sourceTextEnd": 635
+    },
+    {
+      "startSec": 104.715,
+      "endSec": 106.267,
+      "text": "接着看量和价。",
+      "sourceTextStart": 642,
+      "sourceTextEnd": 649
+    },
+    {
+      "startSec": 106.267,
+      "endSec": 110.971,
+      "text": "四足机器人在 2025 年卖出 23,037 台。",
+      "sourceTextStart": 651,
+      "sourceTextEnd": 676
+    },
+    {
+      "startSec": 110.971,
+      "endSec": 114.562,
+      "text": "三年前，这个数字是 3,121 台。",
+      "sourceTextStart": 678,
+      "sourceTextEnd": 696
+    },
+    {
+      "startSec": 114.562,
+      "endSec": 118.407,
+      "text": "同一口径下，四足产品组合的平均售价，",
+      "sourceTextStart": 698,
+      "sourceTextEnd": 716
+    },
+    {
+      "startSec": 118.407,
+      "endSec": 121.799,
+      "text": "从 3.83 万元降到 3.03 万元。",
+      "sourceTextStart": 716,
+      "sourceTextEnd": 736
+    },
+    {
+      "startSec": 121.799,
+      "endSec": 123.052,
+      "text": "销量在放大。",
+      "sourceTextStart": 743,
+      "sourceTextEnd": 749
+    },
+    {
+      "startSec": 123.052,
+      "endSec": 125.748,
+      "text": "产品组合的平均价格在下移。",
+      "sourceTextStart": 751,
+      "sourceTextEnd": 764
+    },
+    {
+      "startSec": 125.748,
+      "endSec": 129.018,
+      "text": "产品组合平均价，只反映产品组合。",
+      "sourceTextStart": 766,
+      "sourceTextEnd": 782
+    },
+    {
+      "startSec": 129.018,
+      "endSec": 132.075,
+      "text": "每个型号的实际售价，另有不同。",
+      "sourceTextStart": 784,
+      "sourceTextEnd": 799
+    },
+    {
+      "startSec": 132.075,
+      "endSec": 134.757,
+      "text": "卖出去的型号结构已经变化。",
+      "sourceTextStart": 801,
+      "sourceTextEnd": 814
+    },
+    {
+      "startSec": 134.757,
+      "endSec": 136.409,
+      "text": "人形的变化更陡。",
+      "sourceTextStart": 816,
+      "sourceTextEnd": 824
+    },
+    {
+      "startSec": 136.409,
+      "endSec": 140.831,
+      "text": "2025 年，人形机器人销量是 5,215 台。",
+      "sourceTextStart": 826,
+      "sourceTextEnd": 850
+    },
+    {
+      "startSec": 140.831,
+      "endSec": 143.15,
+      "text": "出货量是 5,511 台。",
+      "sourceTextStart": 852,
+      "sourceTextEnd": 865
+    },
+    {
+      "startSec": 143.15,
+      "endSec": 145.469,
+      "text": "这两个数字不能混着说。",
+      "sourceTextStart": 867,
+      "sourceTextEnd": 878
+    },
+    {
+      "startSec": 145.469,
+      "endSec": 149.203,
+      "text": "出货量和当年确认收入，统计口径不同。",
+      "sourceTextStart": 880,
+      "sourceTextEnd": 898
+    },
+    {
+      "startSec": 149.203,
+      "endSec": 153.968,
+      "text": "人形产品组合的平均售价，是 16.64 万元一台。",
+      "sourceTextStart": 900,
+      "sourceTextEnd": 925
+    },
+    {
+      "startSec": 153.968,
+      "endSec": 155.625,
+      "text": "一边是更多台数。",
+      "sourceTextStart": 932,
+      "sourceTextEnd": 940
+    },
+    {
+      "startSec": 155.625,
+      "endSec": 158.111,
+      "text": "另一边是更低的组合均价。",
+      "sourceTextStart": 942,
+      "sourceTextEnd": 954
+    },
+    {
+      "startSec": 158.111,
+      "endSec": 162.254,
+      "text": "宇树的增长，至少不是只靠卖少量高价样机。",
+      "sourceTextStart": 956,
+      "sourceTextEnd": 976
+    },
+    {
+      "startSec": 162.254,
+      "endSec": 165.401,
+      "text": "量、价和产品组合，需要同时看。",
+      "sourceTextStart": 978,
+      "sourceTextEnd": 993
+    },
+    {
+      "startSec": 165.401,
+      "endSec": 169.163,
+      "text": "这条产品路线，也有一条很具体的起点。",
+      "sourceTextStart": 1000,
+      "sourceTextEnd": 1018
+    },
+    {
+      "startSec": 169.163,
+      "endSec": 173.811,
+      "text": "王兴兴本科毕业于浙江理工大学机械电子工程专业。",
+      "sourceTextStart": 1020,
+      "sourceTextEnd": 1043
+    },
+    {
+      "startSec": 173.811,
+      "endSec": 177.215,
+      "text": "后来，他在上海大学读机械工程硕士。",
+      "sourceTextStart": 1045,
+      "sourceTextEnd": 1062
+    },
+    {
+      "startSec": 177.215,
+      "endSec": 181.37,
+      "text": "读研期间，他做过一台四足机器人，叫 XDog。",
+      "sourceTextStart": 1064,
+      "sourceTextEnd": 1087
+    },
+    {
+      "startSec": 181.37,
+      "endSec": 185.114,
+      "text": "2016 年 8 月，宇树的前身在杭州设立。",
+      "sourceTextStart": 1089,
+      "sourceTextEnd": 1111
+    },
+    {
+      "startSec": 185.114,
+      "endSec": 189.843,
+      "text": "这段经历说明，宇树早期先积累的是足式机器人路线。",
+      "sourceTextStart": 1118,
+      "sourceTextEnd": 1142
+    },
+    {
+      "startSec": 189.843,
+      "endSec": 193.981,
+      "text": "今天的人形产品，和那条路线并不是毫无关系。",
+      "sourceTextStart": 1144,
+      "sourceTextEnd": 1165
+    },
+    {
+      "startSec": 193.981,
+      "endSec": 196.648,
+      "text": "控制权也是理解公司的关键。",
+      "sourceTextStart": 1172,
+      "sourceTextEnd": 1185
+    },
+    {
+      "startSec": 196.648,
+      "endSec": 199.473,
+      "text": "正式招股书显示，发行前，",
+      "sourceTextStart": 1187,
+      "sourceTextEnd": 1199
+    },
+    {
+      "startSec": 199.473,
+      "endSec": 204.415,
+      "text": "王兴兴经特别表决权安排控制 68.7816% ",
+      "sourceTextStart": 1199,
+      "sourceTextEnd": 1222
+    },
+    {
+      "startSec": 204.415,
+      "endSec": 205.316,
+      "text": "表决权。",
+      "sourceTextStart": 1222,
+      "sourceTextEnd": 1226
+    },
+    {
+      "startSec": 205.316,
+      "endSec": 210.419,
+      "text": "发行后，这个比例将降至不超过 65.3090%。",
+      "sourceTextStart": 1228,
+      "sourceTextEnd": 1252
+    },
+    {
+      "startSec": 210.419,
+      "endSec": 215.072,
+      "text": "技术、组织和控制权，都仍然和创始人紧密相连。",
+      "sourceTextStart": 1254,
+      "sourceTextEnd": 1276
+    },
+    {
+      "startSec": 215.072,
+      "endSec": 216.586,
+      "text": "这不是好坏判断。",
+      "sourceTextStart": 1278,
+      "sourceTextEnd": 1286
+    },
+    {
+      "startSec": 216.586,
+      "endSec": 219.827,
+      "text": "它只是理解公司决策结构的一条线索。",
+      "sourceTextStart": 1288,
+      "sourceTextEnd": 1305
+    },
+    {
+      "startSec": 219.827,
+      "endSec": 223.811,
+      "text": "收入增长，并不自动等于经营质量已经稳定。",
+      "sourceTextStart": 1312,
+      "sourceTextEnd": 1332
+    },
+    {
+      "startSec": 223.811,
+      "endSec": 225.478,
+      "text": "先看 2025 年。",
+      "sourceTextStart": 1334,
+      "sourceTextEnd": 1344
+    },
+    {
+      "startSec": 225.478,
+      "endSec": 227.977,
+      "text": "宇树营收 16.99 亿元。",
+      "sourceTextStart": 1346,
+      "sourceTextEnd": 1360
+    },
+    {
+      "startSec": 227.977,
+      "endSec": 231.135,
+      "text": "主营业务毛利率是 60.13%。",
+      "sourceTextStart": 1362,
+      "sourceTextEnd": 1378
+    },
+    {
+      "startSec": 231.135,
+      "endSec": 233.971,
+      "text": "归母净利润是 2.78 亿元。",
+      "sourceTextStart": 1380,
+      "sourceTextEnd": 1395
+    },
+    {
+      "startSec": 233.971,
+      "endSec": 237.139,
+      "text": "扣非归母净利润是 5.91 亿元。",
+      "sourceTextStart": 1397,
+      "sourceTextEnd": 1414
+    },
+    {
+      "startSec": 237.139,
+      "endSec": 239.148,
+      "text": "这两个利润数字不一样。",
+      "sourceTextStart": 1416,
+      "sourceTextEnd": 1427
+    },
+    {
+      "startSec": 239.148,
+      "endSec": 240.974,
+      "text": "画面必须把它们分开。",
+      "sourceTextStart": 1429,
+      "sourceTextEnd": 1439
+    },
+    {
+      "startSec": 240.974,
+      "endSec": 245.123,
+      "text": "一句“公司赚了多少钱”，解释不了这张利润表。",
+      "sourceTextStart": 1441,
+      "sourceTextEnd": 1463
+    },
+    {
+      "startSec": 245.123,
+      "endSec": 247.676,
+      "text": "再看 2026 年第一季度。",
+      "sourceTextStart": 1470,
+      "sourceTextEnd": 1484
+    },
+    {
+      "startSec": 247.676,
+      "endSec": 250.463,
+      "text": "营收同比增长 68.49%。",
+      "sourceTextStart": 1486,
+      "sourceTextEnd": 1500
+    },
+    {
+      "startSec": 250.463,
+      "endSec": 254.524,
+      "text": "扣非归母净利润却同比下降 52.55%。",
+      "sourceTextStart": 1502,
+      "sourceTextEnd": 1522
+    },
+    {
+      "startSec": 254.524,
+      "endSec": 257.459,
+      "text": "这组反差比一串数字更值得记住。",
+      "sourceTextStart": 1524,
+      "sourceTextEnd": 1539
+    },
+    {
+      "startSec": 257.459,
+      "endSec": 258.604,
+      "text": "收入还在长。",
+      "sourceTextStart": 1541,
+      "sourceTextEnd": 1547
+    },
+    {
+      "startSec": 258.604,
+      "endSec": 260.549,
+      "text": "利润的节奏已经变了。",
+      "sourceTextStart": 1549,
+      "sourceTextEnd": 1559
+    },
+    {
+      "startSec": 260.549,
+      "endSec": 264.559,
+      "text": "招股书把研发和销售费用更快增长列为背景。",
+      "sourceTextStart": 1561,
+      "sourceTextEnd": 1581
+    },
+    {
+      "startSec": 264.559,
+      "endSec": 268.429,
+      "text": "它是不是短期波动，要等后续报告继续验证。",
+      "sourceTextStart": 1583,
+      "sourceTextEnd": 1603
+    },
+    {
+      "startSec": 268.429,
+      "endSec": 272.031,
+      "text": "把宇树放进同行里，第一步不是排座次。",
+      "sourceTextStart": 1610,
+      "sourceTextEnd": 1628
+    },
+    {
+      "startSec": 272.031,
+      "endSec": 274.704,
+      "text": "先看每家公司展示的是什么产品。",
+      "sourceTextStart": 1630,
+      "sourceTextEnd": 1645
+    },
+    {
+      "startSec": 274.704,
+      "endSec": 277.721,
+      "text": "优必选的 Walker S，是工业人形机器人。",
+      "sourceTextStart": 1647,
+      "sourceTextEnd": 1670
+    },
+    {
+      "startSec": 277.721,
+      "endSec": 281.49,
+      "text": "越疆的 CRA，是协作机械臂产品线。",
+      "sourceTextStart": 1672,
+      "sourceTextEnd": 1690
+    },
+    {
+      "startSec": 281.49,
+      "endSec": 286.049,
+      "text": "云深处的绝影 X30，面向行业级四足场景。",
+      "sourceTextStart": 1692,
+      "sourceTextEnd": 1713
+    },
+    {
+      "startSec": 286.049,
+      "endSec": 290.277,
+      "text": "乐聚展示 KUAVO 5 和 5-W 等人形形态。",
+      "sourceTextStart": 1715,
+      "sourceTextEnd": 1740
+    },
+    {
+      "startSec": 290.277,
+      "endSec": 291.624,
+      "text": "产品范围不同。",
+      "sourceTextStart": 1742,
+      "sourceTextEnd": 1749
+    },
+    {
+      "startSec": 291.624,
+      "endSec": 294.299,
+      "text": "经营数据也不能读成技术总榜。",
+      "sourceTextStart": 1751,
+      "sourceTextEnd": 1765
+    },
+    {
+      "startSec": 294.299,
+      "endSec": 297.745,
+      "text": "不过，同一张招股书表给了一个经营样本。",
+      "sourceTextStart": 1772,
+      "sourceTextEnd": 1791
+    },
+    {
+      "startSec": 297.745,
+      "endSec": 300.806,
+      "text": "2025 年，优必选营收约 20 亿元。",
+      "sourceTextStart": 1793,
+      "sourceTextEnd": 1813
+    },
+    {
+      "startSec": 300.806,
+      "endSec": 302.247,
+      "text": "宇树约 17 亿元。",
+      "sourceTextStart": 1815,
+      "sourceTextEnd": 1825
+    },
+    {
+      "startSec": 302.247,
+      "endSec": 305.886,
+      "text": "宇树的扣非净利率是 34.77%。",
+      "sourceTextStart": 1827,
+      "sourceTextEnd": 1844
+    },
+    {
+      "startSec": 305.886,
+      "endSec": 308.273,
+      "text": "云深处是 4.48%。",
+      "sourceTextStart": 1846,
+      "sourceTextEnd": 1857
+    },
+    {
+      "startSec": 308.273,
+      "endSec": 312.268,
+      "text": "优必选、越疆和乐聚，在这项口径下仍是亏损。",
+      "sourceTextStart": 1859,
+      "sourceTextEnd": 1880
+    },
+    {
+      "startSec": 312.268,
+      "endSec": 314.764,
+      "text": "这组数字说明经营结果差异。",
+      "sourceTextStart": 1882,
+      "sourceTextEnd": 1895
+    },
+    {
+      "startSec": 314.764,
+      "endSec": 318.424,
+      "text": "智能水平要回到任务、客户和产品范围。",
+      "sourceTextStart": 1897,
+      "sourceTextEnd": 1915
+    },
+    {
+      "startSec": 318.424,
+      "endSec": 320.049,
+      "text": "海外比较也一样。",
+      "sourceTextStart": 1922,
+      "sourceTextEnd": 1930
+    },
+    {
+      "startSec": 320.049,
+      "endSec": 323.525,
+      "text": "Atlas、Optimus 和 Figure，",
+      "sourceTextStart": 1932,
+      "sourceTextEnd": 1955
+    },
+    {
+      "startSec": 323.525,
+      "endSec": 325.225,
+      "text": "都应该先看公开产品路线。",
+      "sourceTextStart": 1955,
+      "sourceTextEnd": 1967
+    },
+    {
+      "startSec": 325.225,
+      "endSec": 329.237,
+      "text": "Atlas 的公开材料强调运动、操作和工业任务。",
+      "sourceTextStart": 1969,
+      "sourceTextEnd": 1993
+    },
+    {
+      "startSec": 329.237,
+      "endSec": 331.473,
+      "text": "Tesla 把 Optimus ",
+      "sourceTextStart": 1995,
+      "sourceTextEnd": 2011
+    },
+    {
+      "startSec": 331.473,
+      "endSec": 333.742,
+      "text": "放进自己的人工智能和制造体系。",
+      "sourceTextStart": 2011,
+      "sourceTextEnd": 2026
+    },
+    {
+      "startSec": 333.742,
+      "endSec": 336.967,
+      "text": "Figure 重点展示人形机器人和企业任务。",
+      "sourceTextStart": 2028,
+      "sourceTextEnd": 2050
+    },
+    {
+      "startSec": 336.967,
+      "endSec": 338.206,
+      "text": "它们的公开材料，",
+      "sourceTextStart": 2052,
+      "sourceTextEnd": 2060
+    },
+    {
+      "startSec": 338.206,
+      "endSec": 341.734,
+      "text": "不提供一套能和宇树直接并列的经营数据。",
+      "sourceTextStart": 2060,
+      "sourceTextEnd": 2079
+    },
+    {
+      "startSec": 341.734,
+      "endSec": 346.92,
+      "text": "更有用的画法，是把产品形态、任务方向和披露边界拆开。",
+      "sourceTextStart": 2086,
+      "sourceTextEnd": 2112
+    },
+    {
+      "startSec": 346.92,
+      "endSec": 350.52,
+      "text": "中国公司之间，也不能因为都叫机器人，",
+      "sourceTextStart": 2114,
+      "sourceTextEnd": 2132
+    },
+    {
+      "startSec": 350.52,
+      "endSec": 352.491,
+      "text": "就假设经营模式相同。",
+      "sourceTextStart": 2132,
+      "sourceTextEnd": 2142
+    },
+    {
+      "startSec": 352.491,
+      "endSec": 356.187,
+      "text": "不同国家、不同公司，比较要先问口径。",
+      "sourceTextStart": 2144,
+      "sourceTextEnd": 2162
+    },
+    {
+      "startSec": 356.187,
+      "endSec": 359.898,
+      "text": "否则，一张热闹的图表只会制造错觉。",
+      "sourceTextStart": 2164,
+      "sourceTextEnd": 2181
+    },
+    {
+      "startSec": 359.898,
+      "endSec": 361.17,
+      "text": "8 月 14 日，",
+      "sourceTextStart": 2188,
+      "sourceTextEnd": 2197
+    },
+    {
+      "startSec": 361.17,
+      "endSec": 365.899,
+      "text": "上交所披露了宇树的发行结果公告和正式招股说明书。",
+      "sourceTextStart": 2197,
+      "sourceTextEnd": 2221
+    },
+    {
+      "startSec": 365.899,
+      "endSec": 368.263,
+      "text": "这说明发行结果已经公告。",
+      "sourceTextStart": 2223,
+      "sourceTextEnd": 2235
+    },
+    {
+      "startSec": 368.263,
+      "endSec": 371.729,
+      "text": "当前公开公告页还没有出现上市公告书。",
+      "sourceTextStart": 2237,
+      "sourceTextEnd": 2255
+    },
+    {
+      "startSec": 371.729,
+      "endSec": 375.762,
+      "text": "所以，这里不讨论交易价格，也不做市值预测。",
+      "sourceTextStart": 2262,
+      "sourceTextEnd": 2283
+    },
+    {
+      "startSec": 375.762,
+      "endSec": 380.477,
+      "text": "对一家机器人公司来说，公开市场真正会持续追问的，",
+      "sourceTextStart": 2285,
+      "sourceTextEnd": 2309
+    },
+    {
+      "startSec": 380.477,
+      "endSec": 381.856,
+      "text": "还是经营本身。",
+      "sourceTextStart": 2309,
+      "sourceTextEnd": 2316
+    },
+    {
+      "startSec": 381.856,
+      "endSec": 385.231,
+      "text": "人形销量放大以后，产品组合会怎么变？",
+      "sourceTextStart": 2318,
+      "sourceTextEnd": 2336
+    },
+    {
+      "startSec": 385.231,
+      "endSec": 388.75,
+      "text": "四足的行业任务，能不能带来持续交付？",
+      "sourceTextStart": 2338,
+      "sourceTextEnd": 2356
+    },
+    {
+      "startSec": 388.75,
+      "endSec": 392.119,
+      "text": "收入增长以后，利润和现金能不能跟上？",
+      "sourceTextStart": 2358,
+      "sourceTextEnd": 2376
+    },
+    {
+      "startSec": 392.119,
+      "endSec": 393.673,
+      "text": "研发和销售投入，",
+      "sourceTextStart": 2378,
+      "sourceTextEnd": 2386
+    },
+    {
+      "startSec": 393.673,
+      "endSec": 397.811,
+      "text": "最后能不能换来更稳定的产品能力和客户需求？",
+      "sourceTextStart": 2386,
+      "sourceTextEnd": 2407
+    },
+    {
+      "startSec": 397.811,
+      "endSec": 401.944,
+      "text": "这些问题，都没有一张春晚画面能替它回答。",
+      "sourceTextStart": 2409,
+      "sourceTextEnd": 2429
+    },
+    {
+      "startSec": 401.944,
+      "endSec": 404.995,
+      "text": "这段表演，只是认识宇树的开始。",
+      "sourceTextStart": 2436,
+      "sourceTextEnd": 2451
+    },
+    {
+      "startSec": 404.995,
+      "endSec": 408.882,
+      "text": "现在能确认的是，它已经有三类产品收入。",
+      "sourceTextStart": 2453,
+      "sourceTextEnd": 2472
+    },
+    {
+      "startSec": 408.882,
+      "endSec": 412.586,
+      "text": "人形和四足，都已经进入收入结构。",
+      "sourceTextStart": 2474,
+      "sourceTextEnd": 2490
+    },
+    {
+      "startSec": 412.586,
+      "endSec": 416.11,
+      "text": "同样能确认的是，增长、利润和产品交付，",
+      "sourceTextStart": 2492,
+      "sourceTextEnd": 2511
+    },
+    {
+      "startSec": 416.11,
+      "endSec": 418.886,
+      "text": "还没有走到可以少看一眼的阶段。",
+      "sourceTextStart": 2511,
+      "sourceTextEnd": 2526
+    },
+    {
+      "startSec": 418.886,
+      "endSec": 421.939,
+      "text": "接下来最值得盯住的，不是一个口号。",
+      "sourceTextStart": 2528,
+      "sourceTextEnd": 2545
+    },
+    {
+      "startSec": 421.939,
+      "endSec": 424.085,
+      "text": "是产品卖出去以后，收入、",
+      "sourceTextStart": 2547,
+      "sourceTextEnd": 2559
+    },
+    {
+      "startSec": 424.085,
+      "endSec": 426.765,
+      "text": "利润和现金之间能不能继续对上。",
+      "sourceTextStart": 2559,
+      "sourceTextEnd": 2574
+    },
+    {
+      "startSec": 426.765,
+      "endSec": 431.1,
+      "text": "这才是宇树从舞台走向更大市场，要交出的下一份答卷。",
+      "sourceTextStart": 2576,
+      "sourceTextEnd": 2601
+    }
+  ]
+}

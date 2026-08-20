@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "Bill-纯纯的爸爸",
+  "mode": "publish",
+  "state": "published",
+  "title": "Falcon 9 上面级撞上月面",
+  "body_file": "post.md",
+  "images": [
+    {"path": "images/00-nasa-moon-official.jpg", "origin": "official", "label": "NASA official lunar surface photo, preserved unmodified"},
+    {"path": "images/01-cover.png", "origin": "approved-brand-asset-derived-layout", "label": "纯纯AI｜原创制图"},
+    {"path": "images/02-what-happened.png", "origin": "approved-brand-asset-derived-layout", "label": "纯纯AI｜原创制图"},
+    {"path": "images/03-scale.png", "origin": "approved-brand-asset-derived-layout", "label": "纯纯AI｜原创制图"},
+    {"path": "images/04-boundary.png", "origin": "approved-brand-asset-derived-layout", "label": "纯纯AI｜原创制图"}
+  ],
+  "sources": [
+    "https://www.nasa.gov/humans-in-space/commercial-space/nasa-will-attempt-to-observe-rocket-parts-lunar-impact/",
+    "https://x.com/NASA/status/2085101081260904717"
+  ],
+  "claim_boundary": "NASA officially confirmed the impact. The object was a Falcon 9 upper stage. The first image is an unmodified NASA lunar surface photo, not an impact photograph; the remaining visuals are original PurePure AI illustrations.",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_path_in_body": false,
+  "base64_in_body": false,
+  "editor_check": {
+    "checked_at": "2026-08-06T12:08:00+08:00",
+    "result": "published_list_verified",
+    "reason": "Xiaohongshu creator portal's published-notes list displayed this exact title at 2026-08-06 11:55."
+  },
+  "published_at_observed": "2026-08-06T11:55:00+08:00",
+  "public_url": null,
+  "publication_note": "2026-08-06 12:08（北京时间）在小红书创作服务平台的“笔记管理 > 已发布”列表中核对。平台未暴露公开笔记 URL，因此保留为空。",
+  "metrics_observed_at": "2026-08-06T12:08:00+08:00",
+  "metrics_observed_display_order": [26, 0, 1, 0, 0],
+  "metrics_note": "已发布列表只在当前可见 DOM 中提供五项无标签数值，按页面顺序原样记录，不推断字段含义。",
+  "unpublished_reason": null
+}

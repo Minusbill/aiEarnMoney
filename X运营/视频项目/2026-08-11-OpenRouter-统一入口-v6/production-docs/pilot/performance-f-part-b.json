@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/performance-audition-part-b.txt",
+  "audioFile": "audio/performance-auditions/f-directed-part-b.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 48000,
+  "performance": {
+    "sectionId": "openrouter-pilot-performance-f-part-b-v1",
+    "contextTexts": [
+      "接着上一段自然拆解答案。接口、账单、备用路线三项逐个落重，节奏比开场稍紧；转到 OpenRouter 时明显放松，在‘一个入口’稳稳收束。",
+      "自然成年女声，像讲给一个朋友听。不要重新起一个节目式开头，不要播音腔，不要拖长尾音。"
+    ]
+  },
+  "audition": {
+    "id": "f-directed-part-b",
+    "purpose": "segmented expressive performance resolution"
+  },
+  "measured": {
+    "durationSec": 9.72,
+    "sha256": "89d614bc4c2bf982dfa18b0adfc3c3afe12c7b2ef14c7b1a88a2726ae4b2e7d0",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-11T21:07:47.117Z",
+  "ttsChars": 50
+}

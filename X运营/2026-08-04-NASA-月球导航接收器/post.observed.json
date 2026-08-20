@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "月球也要“蹭”GPS 了。\n\n\nNASA 刚交付一颗半个鞋盒大、约 1.6 公斤的导航接收器；它功耗不到 20 瓦，准备搭载 Intuitive Machines 的首颗月球中继卫星，测试在月球距离接收地球 GPS 和欧洲 Galileo 的信号。\n\n\n它面向未来绕月器、着陆器和月球南极任务提供导航数据。月球上还没有完整定位网，这先是一项技术验证；但“月球版 GPS”的第一批设备，已经开始装机了。\n\n\n官方：https://www.nasa.gov/technology/space-comms/nasa-delivers-navigation-system-for-commercial-lunar-relay/\n\n\n月球导航，先从把地球的信号听清开始。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

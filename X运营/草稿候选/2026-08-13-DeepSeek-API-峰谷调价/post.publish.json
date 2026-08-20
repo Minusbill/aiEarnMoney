@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T20:10:20+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-DeepSeek-API-峰谷调价/post.md",
+    "sha256": "4f8f0ad99793adfdaac50cc9982dd9f095b942d28c47cc5f66fffdcb62ebdfb6"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "ced580c85eacbc9a714db41d490d6775d0a97f222f9ad35e6b28878dba6779ae",
+    "body_start_sentinel": "DeepSeek API 要涨价了。\n\n\n官方价格页显示，8 月 17 日起改为峰谷计费。V4 Pro 的高峰是 9:00-12:00、14:00-18:00：缓存命中输入从 0.025 涨到 0.30 元/百万 token，未命中输入 3→9 元，输出 6→27 元。\n\n\n低谷价减半，分别为 0.15、4.5、13.5 元。\n\n\n“全面涨 12 倍”不准确",
+    "body_end_sentinel": "半，分别为 0.15、4.5、13.5 元。\n\n\n“全面涨 12 倍”不准确：12 倍只对应高峰的缓存命中输入；低谷未命中输入和输出分别是当前的 1.5 倍、2.25 倍。\n\n\n长期跑 agent，调度到低谷、提高缓存命中率，开始直接影响账单。\n\n\nhttps://api-docs.deepseek.com/zh-cn/quick_start/pricing",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "DeepSeek API 中文官方价格页截图：现价、峰谷时段、新价格与生效时间",
+        "source": "images/deepseek-official-pricing-2026-08-13.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-DeepSeek-API-峰谷调价/images/deepseek-official-pricing-2026-08-13.png",
+        "exists": true,
+        "sha256": "ed3906276545745b78ce5452ea876a8fab5df3178f46a9957f964c51bb7051eb"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-13T12:10:20.963Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

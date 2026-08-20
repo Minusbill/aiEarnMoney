@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "Base 今天有个项目，把 AI agent 框架和 Meme 交易叙事撞到了一起。\n\naeon.fun 自称开源 MIT agent framework，网站列出 67 个 skills；GitHub 页面显示 586 stars。与此同时，$aeon 登上 Base 1h 成交榜首，GMGN 当前快照约有 120 万美元成交、38 万美元流动性。\n\n但这条只适合当观察，不适合喊单：GMGN 同时标出疑似诱导交易指标 58.5%，创建者历史上开过 182 个 token，社区接管（CTO）标记为 1。\n\n产品可以研究，币的风险要单独算。\n\n官方项目：https://www.aeon.fun/\n代码仓库：https://github.com/aeonfun/aeon\n链上快照：https://gmgn.ai/base/token/0xbf8e8f0e8866a7052f948c16508644347c57aba3\n\n来源：aeon 官方网站、GitHub 与 GMGN",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

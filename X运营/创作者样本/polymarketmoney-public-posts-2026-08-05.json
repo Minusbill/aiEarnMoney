@@ -1,0 +1,859 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-05T09:11:10.626Z",
+  "handle": "PolymarketMoney",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 50,
+      "returned": 21,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2083181899741364613",
+          "url": "https://x.com/PolymarketMoney/status/2083181899741364613",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: Leopold Aschenbrenner tells investors he will keep investing in stocks but stop using leverage.",
+          "createdAt": "2026-07-31T13:24:03.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 117,
+            "retweets": 94,
+            "likes": 2297,
+            "views": 321273
+          },
+          "media": []
+        },
+        {
+          "id": "2084830007143338372",
+          "url": "https://x.com/PolymarketMoney/status/2084830007143338372",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: Michael Burry declares the stock market is “near a major top” and warns of a possible 1987-style crash.",
+          "createdAt": "2026-08-05T02:33:02.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 23,
+            "retweets": 7,
+            "likes": 111,
+            "views": 9422
+          },
+          "media": []
+        },
+        {
+          "id": "2084803309274276207",
+          "url": "https://x.com/PolymarketMoney/status/2084803309274276207",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: Trump declares stocks are at all-time highs because \"America is winning\"",
+          "createdAt": "2026-08-05T00:46:57.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 13,
+            "retweets": 7,
+            "likes": 112,
+            "views": 8489
+          },
+          "media": []
+        },
+        {
+          "id": "2084788453192142982",
+          "url": "https://x.com/PolymarketMoney/status/2084788453192142982",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: Rocket Lab wins a U.S. Space Force contract worth up to $397 million to build, launch and operate a Flatellite constellation tracking airborne threats in real time.",
+          "createdAt": "2026-08-04T23:47:55.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 8,
+            "retweets": 14,
+            "likes": 240,
+            "views": 11241
+          },
+          "media": []
+        },
+        {
+          "id": "2084776270945288364",
+          "url": "https://x.com/PolymarketMoney/status/2084776270945288364",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: President Trump urges the Senate to pass the Sunshine Protection Act and make daylight saving time permanent.",
+          "createdAt": "2026-08-04T22:59:30.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 14,
+            "retweets": 10,
+            "likes": 108,
+            "views": 8054
+          },
+          "media": []
+        },
+        {
+          "id": "2084763659478396946",
+          "url": "https://x.com/PolymarketMoney/status/2084763659478396946",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: Elon Musk reveals memory is now AI’s “limiting factor” as demand grows 200%+ against just 20% annual supply growth.",
+          "createdAt": "2026-08-04T22:09:24.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 14,
+            "retweets": 18,
+            "likes": 346,
+            "views": 13153
+          },
+          "media": []
+        },
+        {
+          "id": "2084755757757510046",
+          "url": "https://x.com/PolymarketMoney/status/2084755757757510046",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: Cloudflare launches Cloudflare Wallets, enabling AI agents to make internet payments with stablecoins.",
+          "createdAt": "2026-08-04T21:38:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 6,
+            "retweets": 3,
+            "likes": 22,
+            "views": 5797
+          },
+          "media": []
+        },
+        {
+          "id": "2084754442679943231",
+          "url": "https://x.com/PolymarketMoney/status/2084754442679943231",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: Elon Musk reveals SpaceX Starship is expected to safely carry humans by the end of 2027.",
+          "createdAt": "2026-08-04T21:32:46.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 24,
+            "retweets": 48,
+            "likes": 855,
+            "views": 17825
+          },
+          "media": []
+        },
+        {
+          "id": "2084750724647530513",
+          "url": "https://x.com/PolymarketMoney/status/2084750724647530513",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: Elon Musk reveals SpaceX will build factories on the moon.",
+          "createdAt": "2026-08-04T21:18:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 67,
+            "retweets": 52,
+            "likes": 1217,
+            "views": 32632
+          },
+          "media": []
+        },
+        {
+          "id": "2084749141046128960",
+          "url": "https://x.com/PolymarketMoney/status/2084749141046128960",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: President Trump declares the market keeps setting records because investors know “America is winning” calling this “the Golden Age of America.”",
+          "createdAt": "2026-08-04T21:11:42.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 8,
+            "retweets": 0,
+            "likes": 73,
+            "views": 6742
+          },
+          "media": []
+        },
+        {
+          "id": "2084746446679490840",
+          "url": "https://x.com/PolymarketMoney/status/2084746446679490840",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: SpaceX selects Nvidia for its orbital AI data-center satellites.",
+          "createdAt": "2026-08-04T21:01:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 7,
+            "retweets": 13,
+            "likes": 269,
+            "views": 9293
+          },
+          "media": []
+        },
+        {
+          "id": "2084745476436586660",
+          "url": "https://x.com/PolymarketMoney/status/2084745476436586660",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: Elon Musk reveals Grok 4.6 likely launches next week.",
+          "createdAt": "2026-08-04T20:57:08.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 10,
+            "retweets": 7,
+            "likes": 258,
+            "views": 10384
+          },
+          "media": []
+        },
+        {
+          "id": "2084744366804156649",
+          "url": "https://x.com/PolymarketMoney/status/2084744366804156649",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: Elon Musk declares SpaceX could eventually deliver “majority” of world’s internet.",
+          "createdAt": "2026-08-04T20:52:44.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 10,
+            "retweets": 14,
+            "likes": 420,
+            "views": 10879
+          },
+          "media": []
+        },
+        {
+          "id": "2084725462434201654",
+          "url": "https://x.com/PolymarketMoney/status/2084725462434201654",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: SpaceX taps Nvidia Rubin GPUs and Vera CPUs to power data center-class AI in orbit.",
+          "createdAt": "2026-08-04T19:37:37.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 8,
+            "retweets": 13,
+            "likes": 150,
+            "views": 10013
+          },
+          "media": []
+        },
+        {
+          "id": "2084718942036406568",
+          "url": "https://x.com/PolymarketMoney/status/2084718942036406568",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: DoJ reaches a $3.2M settlement with OpenAI over allegations it favored temporary visa holders over U.S. workers in hiring.",
+          "createdAt": "2026-08-04T19:11:42.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 9,
+            "retweets": 4,
+            "likes": 38,
+            "views": 8363
+          },
+          "media": []
+        },
+        {
+          "id": "2084708010669293590",
+          "url": "https://x.com/PolymarketMoney/status/2084708010669293590",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: SpaceX shorts may be offsides heading into its first quarterly earnings report.\n\n31% chance of a beat. https://t.co/KsTa9ZwWu5",
+          "createdAt": "2026-08-04T18:28:16.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 13,
+            "retweets": 4,
+            "likes": 84,
+            "views": 21991
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO5e43KasAAwim6.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084708177980117448",
+          "url": "https://x.com/PolymarketMoney/status/2084708177980117448",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "Live forecast: \n\nhttps://t.co/veN5gXD46U",
+          "createdAt": "2026-08-04T18:28:56.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 0,
+            "likes": 3,
+            "views": 2361
+          },
+          "media": []
+        },
+        {
+          "id": "2084701148095881291",
+          "url": "https://x.com/PolymarketMoney/status/2084701148095881291",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: JPMorgan now expects the Fed to raise rates as soon as December after Chair Warsh’s press conference rattles bond markets.",
+          "createdAt": "2026-08-04T18:01:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 3,
+            "retweets": 4,
+            "likes": 79,
+            "views": 7495
+          },
+          "media": []
+        },
+        {
+          "id": "2084701042491683168",
+          "url": "https://x.com/PolymarketMoney/status/2084701042491683168",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: U.S. senators call on the SEC to investigate President Trump’s crypto memecoin over an alleged “rug pull.”",
+          "createdAt": "2026-08-04T18:00:35.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 18,
+            "retweets": 7,
+            "likes": 127,
+            "views": 11029
+          },
+          "media": []
+        },
+        {
+          "id": "2084697477018739157",
+          "url": "https://x.com/PolymarketMoney/status/2084697477018739157",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: Chipotle plunges more than 7% on reports of a potential salmonella outbreak linked to jalapeños.",
+          "createdAt": "2026-08-04T17:46:24.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 37,
+            "retweets": 46,
+            "likes": 781,
+            "views": 186320
+          },
+          "media": []
+        },
+        {
+          "id": "2084696675013312602",
+          "url": "https://x.com/PolymarketMoney/status/2084696675013312602",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: Tom Lee declares that 2027 will be \"one of the best years\" in stock market",
+          "createdAt": "2026-08-04T17:43:13.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 15,
+            "retweets": 12,
+            "likes": 185,
+            "views": 13730
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "SearchTimeline",
+      "requested": 50,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084593340604141714",
+          "url": "https://x.com/PolymarketMoney/status/2084593340604141714",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: United States reportedly moves to ban Chinese data center components.",
+          "createdAt": "2026-08-04T10:52:36.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 8,
+            "retweets": 16,
+            "likes": 175,
+            "views": 12186
+          },
+          "media": []
+        },
+        {
+          "id": "1948758597229240664",
+          "url": "https://x.com/PolymarketMoney/status/1948758597229240664",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "A trader @​BuckMySalls (yes, his real name) is printing money betting that nothing will happen.\n\nNearly $1 million in profit… https://t.co/IbR2qOl6U1",
+          "createdAt": "2025-07-25T14:53:50.000Z",
+          "ageDays": 375,
+          "metrics": {
+            "replies": 316,
+            "retweets": 1069,
+            "likes": 26477,
+            "views": 1882024
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GwthXp4WUAAx7qJ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2055684264415416644",
+          "url": "https://x.com/PolymarketMoney/status/2055684264415416644",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "https://t.co/8HZJvUDP8K",
+          "createdAt": "2026-05-16T16:18:16.000Z",
+          "ageDays": 80,
+          "metrics": {
+            "replies": 38,
+            "retweets": 176,
+            "likes": 3815,
+            "views": 136235
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HIdB7zgXYAAT_OG.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2055638052043628741",
+            "url": "https://x.com/KobeissiLetter/status/2055638052043628741",
+            "handle": "KobeissiLetter",
+            "authorName": "The Kobeissi Letter",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1975243710846640128/fwYCe67Y_normal.jpg",
+            "verified": true,
+            "text": "BREAKING: The US and China have agreed to lower tariffs on some unspecified products to promote bilateral trade, per China’s Commerce Ministry.\n\nThe statement confirmed China’s plan to purchase US planes and it said China would address US concerns on agricultural imports.",
+            "createdAt": "2026-05-16T13:14:38.000Z",
+            "ageDays": 80,
+            "metrics": {
+              "replies": 449,
+              "retweets": 1377,
+              "likes": 13457,
+              "views": 6478739
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084618846560985460",
+          "url": "https://x.com/PolymarketMoney/status/2084618846560985460",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: U.S. wages and salaries fall to 43% of gross domestic income, near the lowest share since records began in 1929.",
+          "createdAt": "2026-08-04T12:33:58.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 343,
+            "retweets": 2268,
+            "likes": 10164,
+            "views": 4213090
+          },
+          "media": []
+        },
+        {
+          "id": "2009430886807450017",
+          "url": "https://x.com/PolymarketMoney/status/2009430886807450017",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "Update: The Venezuelan Stock Exchange is now up 123% since the U.S captured their president.",
+          "createdAt": "2026-01-09T01:03:51.000Z",
+          "ageDays": 208,
+          "metrics": {
+            "replies": 82,
+            "retweets": 226,
+            "likes": 2019,
+            "views": 198339
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2008694331935518904",
+            "url": "https://x.com/PolymarketMoney/status/2008694331935518904",
+            "handle": "PolymarketMoney",
+            "authorName": "Polymarket Money",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1992023020618092544/oixU2_L2_normal.jpg",
+            "verified": true,
+            "text": "This isn’t a meme coin:\n\nIt's the Venezuelan Stock Exchange, and it's up 74.68% since the U.S captured their president. https://t.co/Ov4XeTdy7Q",
+            "createdAt": "2026-01-07T00:17:03.000Z",
+            "ageDays": 210,
+            "metrics": {
+              "replies": 577,
+              "retweets": 1734,
+              "likes": 15696,
+              "views": 2729433
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/G-A_i3JWkAEe2xp.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "1940822810391466266",
+          "url": "https://x.com/PolymarketMoney/status/1940822810391466266",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "A highly profitable Polymarket trader put $2,040 on Jesus Christ returning this year.  \n\nIt'll pay out $86,789 if he does. https://t.co/sypyo9JwZj",
+          "createdAt": "2025-07-03T17:19:51.000Z",
+          "ageDays": 397,
+          "metrics": {
+            "replies": 406,
+            "retweets": 251,
+            "likes": 5050,
+            "views": 726326
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/Gu8v_FiW8AAeOWK.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084776270945288364",
+          "url": "https://x.com/PolymarketMoney/status/2084776270945288364",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: President Trump urges the Senate to pass the Sunshine Protection Act and make daylight saving time permanent.",
+          "createdAt": "2026-08-04T22:59:30.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 14,
+            "retweets": 10,
+            "likes": 108,
+            "views": 8054
+          },
+          "media": []
+        },
+        {
+          "id": "2063999699632193658",
+          "url": "https://x.com/PolymarketMoney/status/2063999699632193658",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: Polymarket traders are pricing SpaceX's IPO closing market cap at $2.17T, implying a 23% day 1 pop. https://t.co/ZcHpviulux",
+          "createdAt": "2026-06-08T15:00:50.000Z",
+          "ageDays": 57,
+          "metrics": {
+            "replies": 112,
+            "retweets": 190,
+            "likes": 1797,
+            "views": 925989
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HKTLU2tW0AAHjgc.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HKTLU3oWsAAvbIz.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2056863474228318445",
+          "url": "https://x.com/PolymarketMoney/status/2056863474228318445",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "SpaceX is reportedly planning to acquire Cursor 30 days after its IPO. https://t.co/fIcEYHB9zY",
+          "createdAt": "2026-05-19T22:24:01.000Z",
+          "ageDays": 77,
+          "metrics": {
+            "replies": 57,
+            "retweets": 141,
+            "likes": 2491,
+            "views": 152771
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HItyX_cawAA41De.png"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HItybYlboAEPaF0.png"
+            }
+          ]
+        },
+        {
+          "id": "2068835199467593771",
+          "url": "https://x.com/PolymarketMoney/status/2068835199467593771",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "NEW IN: Anthropic has reportedly developed a more powerful model than “Mythos” which is already banned due to its advanced capabilities.",
+          "createdAt": "2026-06-21T23:15:23.000Z",
+          "ageDays": 44,
+          "metrics": {
+            "replies": 403,
+            "retweets": 515,
+            "likes": 9546,
+            "views": 1354487
+          },
+          "media": []
+        },
+        {
+          "id": "2003512458191994919",
+          "url": "https://x.com/PolymarketMoney/status/2003512458191994919",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "Year to date performance: https://t.co/jE4dVKueg3",
+          "createdAt": "2025-12-23T17:06:08.000Z",
+          "ageDays": 224,
+          "metrics": {
+            "replies": 211,
+            "retweets": 1130,
+            "likes": 11635,
+            "views": 643416
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G83n5o8XQAE3pSP.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2068686800143675494",
+          "url": "https://x.com/PolymarketMoney/status/2068686800143675494",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: NSA Director General Joshua Rudd says Mythos broke into “almost all” classified systems in hours. https://t.co/MINKoMhXKX",
+          "createdAt": "2026-06-21T13:25:42.000Z",
+          "ageDays": 44,
+          "metrics": {
+            "replies": 107,
+            "retweets": 236,
+            "likes": 2896,
+            "views": 239957
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HLVzqhibkAA-xmI.png"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HLVzrBNbsAAoNnQ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084449230165541037",
+          "url": "https://x.com/PolymarketMoney/status/2084449230165541037",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: Palantir's U.S. government revenue surges 90% YoY.",
+          "createdAt": "2026-08-04T01:19:58.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 7,
+            "retweets": 17,
+            "likes": 324,
+            "views": 18970
+          },
+          "media": []
+        },
+        {
+          "id": "2081795753479958827",
+          "url": "https://x.com/PolymarketMoney/status/2081795753479958827",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: U.S. dollar has lost roughly 97% of its purchasing power since the Federal Reserve was created in 1913.",
+          "createdAt": "2026-07-27T17:36:00.000Z",
+          "ageDays": 8,
+          "metrics": {
+            "replies": 24,
+            "retweets": 67,
+            "likes": 517,
+            "views": 27725
+          },
+          "media": []
+        },
+        {
+          "id": "2003101538567536860",
+          "url": "https://x.com/PolymarketMoney/status/2003101538567536860",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "Warren Buffett is entering his final full week as CEO of Berkshire Hathaway. https://t.co/a7Y4kB61IU",
+          "createdAt": "2025-12-22T13:53:17.000Z",
+          "ageDays": 225,
+          "metrics": {
+            "replies": 79,
+            "retweets": 250,
+            "likes": 5187,
+            "views": 242219
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G8xyOcNaIAAzW9F.png"
+            }
+          ]
+        },
+        {
+          "id": "2009768031669379337",
+          "url": "https://x.com/PolymarketMoney/status/2009768031669379337",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "Update: The Venezuelan Stock Exchange is now up 169% since the U.S captured their president.",
+          "createdAt": "2026-01-09T23:23:33.000Z",
+          "ageDays": 207,
+          "metrics": {
+            "replies": 86,
+            "retweets": 260,
+            "likes": 1984,
+            "views": 292798
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2008694331935518904",
+            "url": "https://x.com/PolymarketMoney/status/2008694331935518904",
+            "handle": "PolymarketMoney",
+            "authorName": "Polymarket Money",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1992023020618092544/oixU2_L2_normal.jpg",
+            "verified": true,
+            "text": "This isn’t a meme coin:\n\nIt's the Venezuelan Stock Exchange, and it's up 74.68% since the U.S captured their president. https://t.co/Ov4XeTdy7Q",
+            "createdAt": "2026-01-07T00:17:03.000Z",
+            "ageDays": 210,
+            "metrics": {
+              "replies": 577,
+              "retweets": 1734,
+              "likes": 15696,
+              "views": 2729433
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/G-A_i3JWkAEe2xp.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2000598387285205084",
+          "url": "https://x.com/PolymarketMoney/status/2000598387285205084",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "Google Co-founder Sergey Brin got bored on his $450M superyacht, came out of retirement and added $2.35T to the $GOOG market cap. https://t.co/B6HlJTbNoO",
+          "createdAt": "2025-12-15T16:06:39.000Z",
+          "ageDays": 232,
+          "metrics": {
+            "replies": 60,
+            "retweets": 130,
+            "likes": 3303,
+            "views": 151899
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G8ONmwPWUAICdcy.png"
+            }
+          ]
+        },
+        {
+          "id": "2071731997039587751",
+          "url": "https://x.com/PolymarketMoney/status/2071731997039587751",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "BREAKING: SpaceX is reportedly in talks with the U.S. government over a stock donation for Trump Accounts.",
+          "createdAt": "2026-06-29T23:06:13.000Z",
+          "ageDays": 36,
+          "metrics": {
+            "replies": 86,
+            "retweets": 316,
+            "likes": 5029,
+            "views": 417340
+          },
+          "media": []
+        },
+        {
+          "id": "2067253232796381301",
+          "url": "https://x.com/PolymarketMoney/status/2067253232796381301",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "JUST IN: President Trump says negotiations with Anthropic are going well. https://t.co/6TFRneixok",
+          "createdAt": "2026-06-17T14:29:13.000Z",
+          "ageDays": 48,
+          "metrics": {
+            "replies": 112,
+            "retweets": 96,
+            "likes": 2497,
+            "views": 172562
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HLBb0dSbIAARF-T.png"
+            }
+          ]
+        },
+        {
+          "id": "2065463938842599553",
+          "url": "https://x.com/PolymarketMoney/status/2065463938842599553",
+          "handle": "PolymarketMoney",
+          "authorName": "Polymarket Money",
+          "verified": true,
+          "text": "Google's $900 million investment in SpaceX is now worth an estimated $140+ billion. https://t.co/wAeYOIQxcz",
+          "createdAt": "2026-06-12T15:59:12.000Z",
+          "ageDays": 53,
+          "metrics": {
+            "replies": 32,
+            "retweets": 236,
+            "likes": 3200,
+            "views": 129421
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HKn__rJWwAAk4Uj.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "evidenceGaps": []
+}

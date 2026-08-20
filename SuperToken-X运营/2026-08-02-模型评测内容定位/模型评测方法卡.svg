@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AI 评测不是总榜</title>
+  <desc id="desc">SuperToken 的模型观察方法卡，展示从任务、同一输入、复跑到失败样例的四步流程。</desc>
+  <rect width="1600" height="900" fill="#f6f7f8"/>
+  <rect x="88" y="72" width="1424" height="756" rx="12" fill="#ffffff" stroke="#d7dde2" stroke-width="2"/>
+  <rect x="88" y="72" width="14" height="756" fill="#10a37f"/>
+  <text x="164" y="174" fill="#10a37f" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="28" font-weight="700">SUPERTOKEN · 模型观察</text>
+  <text x="164" y="280" fill="#18212b" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="74" font-weight="700">AI 评测，不是总榜</text>
+  <text x="164" y="336" fill="#5b6672" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="30">先说明任务，再展示证据，最后给出适用边界。</text>
+  <line x1="164" y1="404" x2="1436" y2="404" stroke="#dfe4e8" stroke-width="2"/>
+  <g font-family="PingFang SC, Noto Sans CJK SC, sans-serif">
+    <g transform="translate(164 468)">
+      <rect width="272" height="194" rx="8" fill="#edf8f4"/>
+      <text x="28" y="52" fill="#10a37f" font-size="24" font-weight="700">01</text>
+      <text x="28" y="108" fill="#18212b" font-size="36" font-weight="700">先看任务</text>
+      <text x="28" y="154" fill="#5b6672" font-size="25">要减少哪种返工？</text>
+    </g>
+    <path d="M455 565h52" stroke="#10a37f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M495 553l14 12-14 12" fill="none" stroke="#10a37f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(528 468)">
+      <rect width="272" height="194" rx="8" fill="#eef4ff"/>
+      <text x="28" y="52" fill="#2574d9" font-size="24" font-weight="700">02</text>
+      <text x="28" y="108" fill="#18212b" font-size="36" font-weight="700">同一输入</text>
+      <text x="28" y="154" fill="#5b6672" font-size="25">版本与设置透明</text>
+    </g>
+    <path d="M819 565h52" stroke="#10a37f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M859 553l14 12-14 12" fill="none" stroke="#10a37f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(892 468)">
+      <rect width="272" height="194" rx="8" fill="#fff6e8"/>
+      <text x="28" y="52" fill="#c47d16" font-size="24" font-weight="700">03</text>
+      <text x="28" y="108" fill="#18212b" font-size="36" font-weight="700">多轮复跑</text>
+      <text x="28" y="154" fill="#5b6672" font-size="25">别把运气当能力</text>
+    </g>
+    <path d="M1183 565h52" stroke="#10a37f" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1223 553l14 12-14 12" fill="none" stroke="#10a37f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(1256 468)">
+      <rect width="180" height="194" rx="8" fill="#fbeef0"/>
+      <text x="28" y="52" fill="#bd4354" font-size="24" font-weight="700">04</text>
+      <text x="28" y="108" fill="#18212b" font-size="34" font-weight="700">保留失败</text>
+      <text x="28" y="154" fill="#5b6672" font-size="23">边界也要说</text>
+    </g>
+  </g>
+  <line x1="164" y1="736" x2="1436" y2="736" stroke="#dfe4e8" stroke-width="2"/>
+  <text x="164" y="787" fill="#5b6672" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="27">不急着问谁最强，先问：这个任务该从谁开始试？</text>
+  <text x="1436" y="787" fill="#7b8794" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" text-anchor="end">SuperToken｜模型观察</text>
+</svg>

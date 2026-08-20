@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T12:59:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Kimi-Code-0.33.0/post.md",
+    "sha256": "7438a1bd5643a4b228ceffe87bf586055c6bea1c7e5a6b7215ed65129eb7f185"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Kimi Code 0.33.0：CLI 运行时与 Agent 工具接入更新",
+    "summary": "官方 Release 列出 Computer Use/WebBridge、agent-core-v2、MCP 字段传递和 macOS 修复。",
+    "body_heading": "X正文",
+    "body_sha256": "e8f1c0086d928c19e08c32f632d7b89c68636302c64f9da6e5aa2e15111c6b42",
+    "body_start_sentinel": "Kimi Code 0.33.0 的变化，重点不在版本号：",
+    "body_end_sentinel": "官方 release：https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%400.33.0",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T05:02:18.526Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

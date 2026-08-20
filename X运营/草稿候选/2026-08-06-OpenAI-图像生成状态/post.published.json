@@ -1,0 +1,25 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "status_id": "2085036285761294715",
+  "public_url": "https://x.com/memegoai/status/2085036285761294715",
+  "published_at": "2026-08-05T16:12:43.000Z",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "body_text": "OpenAI 状态页显示：图像生成错误已从“调查”进入“监控恢复”。\n\n官方记录显示事件于 14:55 UTC 开始，15:28 UTC 已实施缓解；当前状态仍是 monitoring，不等于所有用户都已恢复。\n\n需要赶工的先看状态页：https://status.openai.com/incidents/01KZ96S5HEWX0CX26W2WFYFKE6",
+  "image_count": 0,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_status_id": "2085036285761294715",
+    "visible_text_exact": true,
+    "visible_source_card": "OpenAI Status",
+    "metrics_at_verification": {
+      "views": 0,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0
+    }
+  }
+}

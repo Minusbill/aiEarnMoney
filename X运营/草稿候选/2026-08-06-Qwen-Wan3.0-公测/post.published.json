@@ -1,0 +1,23 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085377024202555769",
+  "account": "@memegoai",
+  "content_kind": "x-post-quote",
+  "quoted_post_url": "https://x.com/qwen_cloud/status/2085355445850439799",
+  "image_count": 0,
+  "body_text": "万相 Wan3.0 开始公测，先看它到底给了什么。\n\nQwen Cloud 官方模型页列出的能力是：最长 30 秒视频，支持文字、图片和音视频输入；还能解析常见文件与网页。API 价格也已经公开：480P 每秒 0.05 美元、720P 每秒 0.10 美元、1080P 每秒 0.20 美元；并发 2，RPM 30。\n\n这更像把视频创作入口做成全模态工作流。效果和稳定性我还没实测，公测申请：https://www.qwencloud.com/models/wan3.0-video",
+  "verifiedAt": "2026-08-06T14:49:00.235Z",
+  "textMatch": true,
+  "linkMap": [
+    {
+      "placeholder": "<URL_1>",
+      "sourceUrl": "https://www.qwencloud.com/models/wan3.0-video",
+      "publishedUrl": "https://t.co/B44zm1QoIy",
+      "platformRewritten": true
+    }
+  ],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

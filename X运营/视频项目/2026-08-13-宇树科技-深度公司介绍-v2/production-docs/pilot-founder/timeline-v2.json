@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "1.3",
+  "purpose": "创始人章节 20-35 秒真实素材代表段合同；从现有审核稿与试听音轨中选择原句，不修改全片 narration、timeline 或共享运行时。",
+  "status": "asset_audit_complete_render_blocked_pending_rights_review",
+  "renderer": "not_wired_shared_runtime_untouched",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationFrames": 987,
+  "durationSec": 32.9,
+  "captionContract": {
+    "language": "zh-CN",
+    "wordingAuthority": "production-docs/narration.txt selected verbatim through pilot-founder/timeline-v1.json",
+    "asrRole": "none",
+    "position": "bottom_center",
+    "singleLine": true,
+    "safeAreaPx": { "x": 100, "y": 872, "width": 1720, "height": 142 },
+    "fontSizePx": 56,
+    "background": "opaque_high_contrast",
+    "rules": [
+      "只用简体审核稿原句，不用 ASR 改写。",
+      "字幕不遮人物、人脸、XDog、学校原文、公司成立日期、职务或 68.7816%。",
+      "句子过宽时退回文稿或缩短选段，不换行、不缩到低于有效字高。"
+    ]
+  },
+  "audio": {
+    "sourceFile": "audio/narration.mp3",
+    "sourceFileSha256": "46321e1d8b48bc2a08393b637913207a627859b88f21415ff7cf83d6775aee62",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "selection": "user-approved full-film B take",
+    "status": "pending_deterministic_derivation_and_seam_listening",
+    "sourceSegmentsSec": [
+      { "start": 172.1, "end": 196.7, "duration": 24.6, "contains": "早期作品、两段教育经历、XDog 与 2016 年创业" },
+      { "start": 204.9, "end": 213.2, "duration": 8.3, "contains": "三项职务与发行前表决权" }
+    ],
+    "removedExistingRangeSec": { "start": 196.7, "end": 204.9, "reason": "本 32.9 秒代表段只验证人物、教育、XDog、设立和控制权；技术路线原句保留在全片审核稿但不进入此短样片。" },
+    "derivedDurationSec": 32.9,
+    "frameRoundedDurationSec": 32.9,
+    "tailHoldSec": 0,
+    "boundary": "必须从同一正式 B 原轨确定性派生，并人工复听 24.60 秒拼接点。当前合同没有生成新音频，不能声称声音或同步通过。"
+  },
+  "visualLayout": {
+    "factZonePx": { "x": 72, "y": 58, "width": 1776, "height": 762 },
+    "sourceCreditZonePx": { "x": 72, "y": 824, "width": 1776, "height": 34 },
+    "captionZonePx": { "x": 100, "y": 872, "width": 1720, "height": 142 },
+    "faceSafeAreas": [
+      { "assetId": "P01", "normalized": { "x1": 0.43, "y1": 0.03, "x2": 0.73, "y2": 0.75 }, "rule": "不放标题、年份、来源角标或字幕。" },
+      { "assetId": "P02", "normalized": { "x1": 0.39, "y1": 0.12, "x2": 0.61, "y2": 0.58 }, "rule": "不放标题、年份、来源角标或字幕。" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "founder-v2-01-identity",
+      "startFrame": 0,
+      "endFrame": 101,
+      "startSec": 0,
+      "endSec": 3.4,
+      "caption": "要理解宇树为什么先把机器人做成产品，",
+      "scene": "verified-current-portrait",
+      "assetIds": ["P01"],
+      "sourceStatus": "央视画面下三分之一直接标注王兴兴姓名与职务；照片只建立人物身份。"
+    },
+    {
+      "id": "founder-v2-02-question",
+      "startFrame": 102,
+      "endFrame": 176,
+      "startSec": 3.4,
+      "endSec": 5.9,
+      "caption": "得回到王兴兴早期的作品。",
+      "scene": "portrait-to-date-rail",
+      "assetIds": ["P01"],
+      "sourceStatus": "编辑时间线只承担导航，不推断人物动机。"
+    },
+    {
+      "id": "founder-v2-03-zstu",
+      "startFrame": 177,
+      "endFrame": 329,
+      "startSec": 5.9,
+      "endSec": 11,
+      "caption": "王兴兴是浙江理工大学 2013 届机械电子工程专业的。",
+      "scene": "zstu-source-record",
+      "assetIds": ["F02"],
+      "sourceStatus": "浙江理工大学校友官网；先显示完整页，再聚焦校友记录。"
+    },
+    {
+      "id": "founder-v2-04-shu",
+      "startFrame": 330,
+      "endFrame": 473,
+      "startSec": 11,
+      "endSec": 15.8,
+      "caption": "后来到上海大学读机械工程硕士，2016 年毕业。",
+      "scene": "shu-source-record",
+      "assetIds": ["F01"],
+      "sourceStatus": "上海大学校友会公开页；完整来源先于局部聚焦。"
+    },
+    {
+      "id": "founder-v2-05-xdog",
+      "startFrame": 474,
+      "endFrame": 581,
+      "startSec": 15.8,
+      "endSec": 19.4,
+      "caption": "读研期间，他开发了四足机器人 XDog。",
+      "scene": "founder-and-xdog-to-xdog",
+      "assetIds": ["P02", "X01", "F01"],
+      "sourceStatus": "上海大学页面同时提供人物、XDog 照片和文字上下文；不使用生成机器人。"
+    },
+    {
+      "id": "founder-v2-06-company",
+      "startFrame": 582,
+      "endFrame": 737,
+      "startSec": 19.4,
+      "endSec": 24.6,
+      "caption": "毕业后去杭州创业，宇树的前身在 2016 年 8 月成立。",
+      "scene": "xdog-to-company-record",
+      "assetIds": ["X01", "D04"],
+      "sourceStatus": "创业叙事来自上海大学材料；2016-08-26 成立日期和杭州登记由招股意向书原页证明。"
+    },
+    {
+      "id": "founder-v2-07-roles",
+      "startFrame": 738,
+      "endFrame": 878,
+      "startSec": 24.6,
+      "endSec": 29.3,
+      "caption": "王兴兴现在同时担任董事长、总经理和首席技术官。",
+      "scene": "primary-record-roles",
+      "assetIds": ["D05"],
+      "sourceStatus": "招股意向书第 65 页；职务按签署时点表达。"
+    },
+    {
+      "id": "founder-v2-08-control",
+      "startFrame": 879,
+      "endFrame": 986,
+      "startSec": 29.3,
+      "endSec": 32.9,
+      "caption": "发行前，他合计控制近七成表决权。",
+      "scene": "primary-record-control",
+      "assetIds": ["D05"],
+      "sourceStatus": "发行前表决权口径；不写成发行后持股比例。"
+    }
+  ],
+  "stopCondition": "P01/P02/X01 未发现开放再许可，本批已停止在素材与镜头合同，不生成派生音频或视频。若后续发布责任人明确认可署名编辑性引用边界，才可进入内部渲染；若 P01/P02 身份上下文、F01/F02 学校来源或 D04/D05 原始披露会被裁掉、遮挡或替换，继续停止，不生成替身。"
+}

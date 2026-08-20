@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot/timeline-rebuild-v2.json",
+  "methodBoundary": "本段用四个真实来源画面验证人物传记的连续状态：共同创业、达喀尔、重庆重启、WorldSSP。它不把同一公司阶段的赛车成绩迁移给张雪个人或 ZXMOTO，也不验证全片的权利、最终声音或发布资格。",
+  "shots": [
+    {
+      "id": "pilot-rebuild-kove-founded",
+      "timelineBeatId": "pilot-rebuild-kove-founded",
+      "renderer": "ffmpeg",
+      "narrativeAction": "先让凯越赛车作为共同创业后进入整车制造的真实对象出现，随后把事实推进到达喀尔。",
+      "mainMotion": "稳定建立态，不做推镜、拉镜或图上漂移。字幕落稳后以明确硬切进入达喀尔赛道。",
+      "factualSubjects": [
+        { "id": "kove-rally-2024-81", "label": "2024 达喀尔现场的凯越 450 Rally 赛车与 #81 Fang Xiangliang", "assetFile": "assets/rebuild-v2/kove-2024-dakar-ss1-source-rider.jpg" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/rebuild-v2/kove-2024-dakar-ss1-source-rider.jpg",
+          "kind": "reliable_media_event_photo",
+          "evidenceRole": "factual_subject",
+          "subjectId": "kove-rally-2024-81",
+          "subject": "2024 达喀尔现场的凯越赛车与 #81 Fang Xiangliang",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "6989e5d1a076a3e75a541478c20e7cd3b34c02094c4fa3dfed98bb7aac35399a",
+          "source": "https://chinamotorworld.com/2024-dakar-rally-kove-moto-shines-in-stage1/",
+          "rightsBoundary": "MEGA CHINAMOTOR 公开图片仅作为凯越达喀尔语境的必要短引候选；未取得整组照片的转载或转授权。2017 年共同创业事实不由该照片证明。"
+        }
+      ],
+      "startState": "凯越赛车、车手和补给现场完整可读，字幕位于顶部天空。",
+      "endState": "第一句收束后仍是同一张稳定照片，没有数字运镜或图层叠入。",
+      "camera": { "kind": "source_static", "vector": "原图 16:9 填充画布；不人为缩放、不平移。" },
+      "sharedObjectIds": [],
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "共同创业事实已落位，硬切到赛道动作，改变的只是被讲述的年份与事实对象。" },
+      "hold": { "minSec": 0.6, "reviewFrames": [0, 60, 114] },
+      "audioAnchor": { "kind": "narration", "cue": "2017 年，他和合伙人共同创立凯越机车。" }
+    },
+    {
+      "id": "pilot-rebuild-kove-dakar",
+      "timelineBeatId": "pilot-rebuild-kove-dakar",
+      "renderer": "ffmpeg",
+      "narrativeAction": "把凯越带到达喀尔的真实赛车和扬沙状态，承接三辆赛车完赛这一团队结果。",
+      "mainMotion": "稳定的赛道照片保持可读，照片里的扬沙是动作信息而非人为相机运动。",
+      "factualSubjects": [
+        { "id": "kove-rally-2024-29", "label": "2024 达喀尔现场的凯越 450 Rally 赛车与 #29 Neels Theric", "assetFile": "assets/rebuild-v2/kove-2024-dakar-ss1-source-main.jpg" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/rebuild-v2/kove-2024-dakar-ss1-source-main.jpg",
+          "kind": "reliable_media_event_photo",
+          "evidenceRole": "factual_subject",
+          "subjectId": "kove-rally-2024-29",
+          "subject": "2024 达喀尔现场的凯越赛车与 #29 Neels Theric",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "36c26c79fd2d452b17b626cec5a4189b27e301a4cc21f5d031799e7c1e7e488a",
+          "source": "https://chinamotorworld.com/2024-dakar-rally-kove-moto-shines-in-stage1/",
+          "rightsBoundary": "MEGA CHINAMOTOR 公开图片仅作为凯越达喀尔语境的必要短引候选；未取得整组照片的转载或转授权。2023 年三车完赛由达喀尔官网报道证明，照片不冒充 2023 现场或 Mason Klein。"
+        }
+      ],
+      "startState": "#29 凯越赛车在沙地中完整可读，顶部字幕不遮挡车辆与右下水印。",
+      "endState": "第二句结束时保留同一稳定赛道状态。",
+      "camera": { "kind": "source_static", "vector": "原图 16:9 填充画布；不人为缩放、不平移。" },
+      "sharedObjectIds": [],
+      "transitionOut": { "mechanism": "hard_cut_boundary", "reason": "从凯越达喀尔阶段明确切到 2024 年另一家公司，避免把两条创业线剪成同一品牌延续。" },
+      "hold": { "minSec": 0.6, "reviewFrames": [126, 210, 270] },
+      "audioAnchor": { "kind": "narration", "cue": "2023 年，凯越第一次参加达喀尔，三辆赛车全部完赛。" }
+    },
+    {
+      "id": "pilot-rebuild-zxmoto-chongqing",
+      "timelineBeatId": "pilot-rebuild-zxmoto-chongqing",
+      "renderer": "ffmpeg",
+      "narrativeAction": "将成年张雪置于真实工厂与摩托车之间，建立重庆重新造车后的真实人物和工作场景。",
+      "mainMotion": "人物、车辆和手势保持稳定阅读；不做面部推近或照片慢推。",
+      "factualSubjects": [
+        { "id": "zhang-xue-zxmoto-factory-2026", "label": "2026 年在重庆张雪机车工厂接受新华社采访的张雪", "assetFile": "assets/research-xinhua-20260404/01-zhangxue-factory-interview.jpg" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/research-xinhua-20260404/01-zhangxue-factory-interview.jpg",
+          "kind": "reliable_media_factory_photo",
+          "evidenceRole": "factual_subject",
+          "subjectId": "zhang-xue-zxmoto-factory-2026",
+          "subject": "2026 年在重庆张雪机车工厂接受新华社采访的张雪",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "48dce73789f1910dc95cdec95b8948a15e8ef87e7baa21fe624c2404b95d1080",
+          "source": "http://www.china.org.cn/2026-04/04/content_118420138.shtml",
+          "rightsBoundary": "新华社照片用于建立成年张雪与工厂的事实关系；未获原图转授权。2024 年成立日期由中国青年网与福建省国资委转载《证券日报》证明，照片不冒充成立当天。"
+        }
+      ],
+      "startState": "张雪、身旁摩托车与工厂空间完整可读，字幕不进入面部和手势。",
+      "endState": "第三句结尾保留完整人物与工厂状态。",
+      "camera": { "kind": "source_static", "vector": "原图 16:9 填充画布；不人为缩放、不平移。" },
+      "sharedObjectIds": [],
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "张雪在工厂的现实状态建立后，硬切到 WorldSBK 官方赛图，让赛果由赛场证据承接。" },
+      "hold": { "minSec": 0.55, "reviewFrames": [292, 342, 390] },
+      "audioAnchor": { "kind": "narration", "cue": "2024 年，他在重庆创立张雪机车。" }
+    },
+    {
+      "id": "pilot-rebuild-worldssp-double",
+      "timelineBeatId": "pilot-rebuild-worldssp-double",
+      "renderer": "ffmpeg",
+      "narrativeAction": "让 WorldSBK 官方照片承接 820RR、Debise 与葡萄牙站双胜，作为中段的结果落点。",
+      "mainMotion": "稳定建立赛事照片，在旁白结束后保持结果画面，不追加奖杯、庆祝或非来源动画。",
+      "factualSubjects": [
+        { "id": "debise-zxmoto-820rr-race2-photo", "label": "WorldSSP 葡萄牙站 Race 2 中 Valentin Debise 驾驶的 ZXMOTO 820RR", "assetFile": "assets/worldsbk-race2-zxmoto-official.jpg" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/worldsbk-race2-zxmoto-official.jpg",
+          "kind": "official_event_photo",
+          "evidenceRole": "factual_subject",
+          "subjectId": "debise-zxmoto-820rr-race2-photo",
+          "subject": "WorldSSP 葡萄牙站 Race 2 中 Valentin Debise 驾驶的 ZXMOTO 820RR",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "292dd8d5bc590185c6f795112498fc9b2ff9b381dc1b3a829da5d80e5dbce0af",
+          "source": "https://www.worldsbk.com/en/news/2026/03/29/debises-double-two-races-in-portimao-two-wins-for-zxmoto-while-masia-makes-a-miraculous-podium-comeback/1014564",
+          "rightsBoundary": "WorldSBK 官方公开报道的必要短引候选；不主张转授权。Race 1 由 2026-03-28 官方赛报单独核验，双胜不等于赛季总冠军。"
+        }
+      ],
+      "startState": "820RR、车手和终点线完整可读，字幕位于顶部安全区。",
+      "endState": "旁白结束后照片稳定停留至少 0.33 秒，不发生缩放、闪白或叠页。",
+      "camera": { "kind": "source_static", "vector": "官方原图 16:9 原尺度建立；不人为缩放、不平移。" },
+      "sharedObjectIds": ["zxmoto-820rr"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段在官方赛事结果稳定落下后结束；正式全片随后才展开人物、车手、车队与品牌的归属边界。" },
+      "hold": { "minSec": 0.33, "reviewFrames": [408, 510, 570] },
+      "audioAnchor": { "kind": "narration", "cue": "不到两年，法国车手德比斯驾驶 820RR，在葡萄牙站连赢两场。" }
+    }
+  ]
+}

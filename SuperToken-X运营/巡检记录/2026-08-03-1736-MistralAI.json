@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T17:37:33.535Z",
+  "handle": "MistralAI",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 8,
+      "returned": 15,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2079598447234064801",
+          "url": "https://x.com/MistralAI/status/2079598447234064801",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "Mistral is announcing an expanded global strategic partnership with @Microsoft to give enterprises and regulated industries frontier AI they can control.\n\nAs Mistral is expanding its AI compute capacity in Europe, the companies are expanding their strategic partnership with Microsoft’s commitment to leverage part of this capacity, bringing Mistral’s frontier and efficient models across Microsoft’s AI platform and giving customers flexible deployment options from cloud to fully disconnected environments.\n\nLearn more from @arthurmensch and @BradSmi on what this means for enterprises.\n\nWatch here: https://t.co/xNQ3HcUBoE",
+          "createdAt": "2026-07-21T16:04:41.000Z",
+          "ageDays": 13,
+          "metrics": {
+            "replies": 80,
+            "retweets": 153,
+            "likes": 1031,
+            "views": 95561
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2079593480674779136/vid/avc1/1920x1080/v2yVt8x0KOEL3QUe.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2075131809638088865",
+          "url": "https://x.com/MistralAI/status/2075131809638088865",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "The Solutions team @MistralAI is hiring globally!\n\nIf you’re entrepreneurial, hands-on, and want to shape how enterprises adopt AI, let’s talk.\n\nApply: https://t.co/MV0YiejYgb https://t.co/hgLP8rFTYE",
+          "createdAt": "2026-07-09T08:15:52.000Z",
+          "ageDays": 25,
+          "metrics": {
+            "replies": 52,
+            "retweets": 79,
+            "likes": 778,
+            "views": 115506
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2075131553491849216/vid/avc1/1080x1920/t44kUsG9cmauQulD.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2074856309438980145",
+          "url": "https://x.com/MistralAI/status/2074856309438980145",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "Announcing Robostral Navigate, our first model for embodied navigation: an 8B robotics navigation model that guides robots to autonomously perform tasks specified with natural language. Single RGB camera. State-of-the-art on R2R-CE. https://t.co/UlmUsXNxhX",
+          "createdAt": "2026-07-08T14:01:07.000Z",
+          "ageDays": 26,
+          "metrics": {
+            "replies": 111,
+            "retweets": 326,
+            "likes": 2674,
+            "views": 280960
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2074853105745686528/vid/avc1/1280x720/g3Q0YrphZ5_nGgaw.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2074856314132410755",
+          "url": "https://x.com/MistralAI/status/2074856314132410755",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "Trained entirely in simulation: ~400,000 trajectories across 6,000 scenes. A prefix-caching recipe cuts training tokens by 22×, turning months-long runs into days. Online RL (CISPO) pushes success rates higher still.",
+          "createdAt": "2026-07-08T14:01:08.000Z",
+          "ageDays": 26,
+          "metrics": {
+            "replies": 2,
+            "retweets": 10,
+            "likes": 89,
+            "views": 14654
+          },
+          "media": []
+        },
+        {
+          "id": "2074856315655000552",
+          "url": "https://x.com/MistralAI/status/2074856315655000552",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "It runs on wheeled, legged, and flying robots and generalizes across sizes, unlocking delivery, logistics, manufacturing, and hospitality.\nRead more: https://t.co/ZuBRgU1Wm3",
+          "createdAt": "2026-07-08T14:01:09.000Z",
+          "ageDays": 26,
+          "metrics": {
+            "replies": 8,
+            "retweets": 13,
+            "likes": 104,
+            "views": 15391
+          },
+          "media": []
+        },
+        {
+          "id": "2073163455910330528",
+          "url": "https://x.com/MistralAI/status/2073163455910330528",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "Customers are not an abstraction for us: we exist to help enterprises, public institutions, and industries build their own intelligence, so the value created from their data, workflows, feedback, and models accrues to them rather than to model providers.",
+          "createdAt": "2026-07-03T21:54:20.000Z",
+          "ageDays": 30,
+          "metrics": {
+            "replies": 38,
+            "retweets": 61,
+            "likes": 654,
+            "views": 131914
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2073157738276749354",
+            "url": "https://x.com/arthurmensch/status/2073157738276749354",
+            "handle": "arthurmensch",
+            "authorName": "Arthur Mensch",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1887904839931248640/2_rjHToC_normal.jpg",
+            "verified": true,
+            "text": "https://t.co/mdgAEQBp4i",
+            "createdAt": "2026-07-03T21:31:36.000Z",
+            "ageDays": 30,
+            "metrics": {
+              "replies": 69,
+              "retweets": 111,
+              "likes": 742,
+              "views": 298799
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2069420263825895917",
+          "url": "https://x.com/MistralAI/status/2069420263825895917",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "Introducing Mistral OCR 4. It creates structure with bounding boxes, block classification, and inline confidence scores in 170 languages. 🧵👇 https://t.co/jR78NkL4xK",
+          "createdAt": "2026-06-23T14:00:13.000Z",
+          "ageDays": 41,
+          "metrics": {
+            "replies": 210,
+            "retweets": 488,
+            "likes": 5549,
+            "views": 1307019
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HLgKXVjWEAA79GD.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2069420269748269179",
+          "url": "https://x.com/MistralAI/status/2069420269748269179",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "Why the structure matters: OCR 4 localizes each block with a bounding box, classifies it (title, table, equation, signature…), and scores confidence per region, the foundation for source-grounded citations, redactions, RAG chunking, and human-in-the-loop review.",
+          "createdAt": "2026-06-23T14:00:14.000Z",
+          "ageDays": 41,
+          "metrics": {
+            "replies": 3,
+            "retweets": 7,
+            "likes": 162,
+            "views": 45152
+          },
+          "media": []
+        },
+        {
+          "id": "2069420271438573780",
+          "url": "https://x.com/MistralAI/status/2069420271438573780",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "Available today: the API, Document AI in Mistral AI Studio, Amazon SageMaker, Microsoft Foundry, coming soon Snowflake Parse Document, or self-hosted on a single container, so your documents never leave your environment. 👉 https://t.co/vhIHq4dNiN",
+          "createdAt": "2026-06-23T14:00:15.000Z",
+          "ageDays": 41,
+          "metrics": {
+            "replies": 12,
+            "retweets": 14,
+            "likes": 265,
+            "views": 43081
+          },
+          "media": []
+        },
+        {
+          "id": "2069077356266795207",
+          "url": "https://x.com/MistralAI/status/2069077356266795207",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "Mistral officially has 1,000 team members around the world!\n\nThank you to our incredible talent for believing in the mission and contributing to what we are building each and every day.\n\nYou too can be a part of the next chapter in our journey as we continue to grow and serve our customers. Apply for open roles at Mistral across all functions here: https://t.co/tFpS6Fcjg9",
+          "createdAt": "2026-06-22T15:17:37.000Z",
+          "ageDays": 42,
+          "metrics": {
+            "replies": 35,
+            "retweets": 68,
+            "likes": 1066,
+            "views": 119752
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HLbW4NbXMAAVWnW.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2060012083748430213",
+          "url": "https://x.com/MistralAI/status/2060012083748430213",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "RT @mistralvibe: SHIPPED. Mistral Vibe is now the AI agent for long-horizon productivity and coding, and the home for Work mode, Code mode,…",
+          "createdAt": "2026-05-28T14:55:28.000Z",
+          "ageDays": 67,
+          "metrics": {
+            "replies": 0,
+            "retweets": 111,
+            "likes": 0,
+            "views": 20
+          },
+          "media": []
+        },
+        {
+          "id": "2059951137839616110",
+          "url": "https://x.com/MistralAI/status/2059951137839616110",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "We're taking on the hardest problems in the real world 🏗️🚚 🛫⚛️\n\nToday at The AI Now Summit, held at the Louvre, we announced AI solutions for aerospace, automotive, energy, and physics.\n\nDeployed in production at @Airbus , @BMW, @EDFofficiel , and more. \n\nMore below: https://t.co/L6Vq7RdABg",
+          "createdAt": "2026-05-28T10:53:17.000Z",
+          "ageDays": 67,
+          "metrics": {
+            "replies": 58,
+            "retweets": 196,
+            "likes": 1724,
+            "views": 238883
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HJZqUReXsAIGe8q.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HJZqURbW8AQKEqw.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HJZqUT0WgAI8y24.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2059951141195075833",
+          "url": "https://x.com/MistralAI/status/2059951141195075833",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "https://t.co/Csa5EhxjWw",
+          "createdAt": "2026-05-28T10:53:18.000Z",
+          "ageDays": 67,
+          "metrics": {
+            "replies": 8,
+            "retweets": 13,
+            "likes": 134,
+            "views": 91666
+          },
+          "media": []
+        },
+        {
+          "id": "2049988769928056852",
+          "url": "https://x.com/MistralAI/status/2049988769928056852",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "Mistral AI made the TIME100 Most Influential Companies list for 2026 — and the top 10 for AI.\n\nWhy we're proud: customers run frontier models in production on their own terms, on their own infrastructure.\n\nThank you to our customers for their trust and for joining us on the journey. Grateful to our incredible team members around the world and congrats to all the businesses recognized this year.\n\nLearn more at: https://t.co/LnDhK7zCHD\n\n#TIME100Companies #TIME100CompaniesIndustryLeader",
+          "createdAt": "2026-04-30T23:06:24.000Z",
+          "ageDays": 94,
+          "metrics": {
+            "replies": 58,
+            "retweets": 70,
+            "likes": 601,
+            "views": 108600
+          },
+          "media": []
+        },
+        {
+          "id": "2049511803529363849",
+          "url": "https://x.com/MistralAI/status/2049511803529363849",
+          "handle": "MistralAI",
+          "authorName": "Mistral AI",
+          "verified": true,
+          "text": "RT @mistralvibe: Introducing remote agents in Vibe and Mistral Medium 3.5. You can now launch remote agents in the cloud, including from th…",
+          "createdAt": "2026-04-29T15:31:06.000Z",
+          "ageDays": 96,
+          "metrics": {
+            "replies": 0,
+            "retweets": 123,
+            "likes": 0,
+            "views": 4
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

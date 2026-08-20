@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T22:25:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-NVIDIA-六大机构-AI算力融资/post.md",
+    "sha256": "e7e8719914c13d4912e465199fe7701f392955ca67666d3160d5931866193943"
+  },
+  "content": {
+    "kind": "quote-post",
+    "title": "NVIDIA 联合六大机构推动 AI 算力基础设施融资",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "9b0200f984b97887a85e61bdc4ef97e4acdaaa5fb1c025eb4a977cd383b8c98f",
+    "body_start_sentinel": "英伟达开始把 AI 算力拉进华尔街的融资模型了。",
+    "body_end_sentinel": "下一阶段比的不只是芯片能跑多快，也是谁能把数据中心这笔账融出来。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/nvidia/status/2086936400830861440",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-11T14:32:51.833Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

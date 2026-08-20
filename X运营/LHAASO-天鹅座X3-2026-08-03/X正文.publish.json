@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T10:58:31+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/LHAASO-天鹅座X3-2026-08-03/X正文.md",
+    "sha256": "30bac7733a85398da2392f9a8a47ec3ee69dcf72f3b23c2229899cb45ddb0401"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "拉索抓到“会变”的拍电子伏伽马射线",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "4793c32460e961d6052d0ba85b87068c39dd6718c4c74548a1cfd98e9160d0d8",
+    "body_start_sentinel": "中国“拉索”这次抓到的，不只是高能量，而是“会变”的高能量。🌌",
+    "body_end_sentinel": "论文 7 月 22 日在线发表：https://doi.org/10.1093/nsr/nwag435",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

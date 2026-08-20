@@ -1,0 +1,15 @@
+{
+  "platform": "x",
+  "content_kind": "x-reply",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "OpenAI Custom GPT Actions 状态更正",
+  "body_text": "更新（北京时间 02:28）：OpenAI 状态页已把 Custom GPT Actions 从 investigating 更新为 identified，官方说仍在实施缓解，尚未宣布恢复。原帖中的“仍在 investigating”已过时。\nhttps://status.openai.com/incidents/01KZ9DMQD2GJ8JJWDN7572RH78",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "published",
+  "public_url": "https://x.com/memegoai/status/2085076730780537246",
+  "in_reply_to": "https://x.com/memegoai/status/2085056848999379020"
+}

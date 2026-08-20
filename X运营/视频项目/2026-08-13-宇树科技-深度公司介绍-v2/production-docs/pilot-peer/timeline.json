@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.2",
+  "title": "国内同行经营比较代表段",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationSec": 52.1,
+  "audioFile": "audio/pilot-peer/narration-peer-374.2-426.3.wav",
+  "audioSha256": "b1c8a117b33868bddae9f2823b998371bee8c7748846173d4c0266736ad7bf94",
+  "sourceRange": { "startSec": 374.2, "endSec": 426.3 },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "sourceRole": "reviewed_narration_excerpt",
+    "authoritativeText": "production-docs/pilot-peer/narration.txt",
+    "sourceText": "production-docs/narration.txt",
+    "sourceTextRange": { "start": 2061, "end": 2348 },
+    "captionsFile": "production-docs/pilot-peer/captions.json",
+    "asr": {
+      "role": "timing_only",
+      "file": "production-docs/alignment/full-b-whisper-small.json"
+    }
+  },
+  "beats": [
+    { "id": "peer-revenue", "startSec": 0, "endSec": 15.9, "action": "原始表建立后，营收条按口播逐项出现" },
+    { "id": "peer-profit", "startSec": 15.9, "endSec": 31.3, "action": "同一公司行切换到扣非净利率，并单列综合毛利率" },
+    { "id": "peer-products", "startSec": 31.3, "endSec": 44.7, "action": "按口播顺序展示四家同行的官方真实产品" },
+    { "id": "peer-boundary", "startSec": 44.7, "endSec": 52.1, "action": "经营结果、产品形态和具体任务分层收束" }
+  ]
+}

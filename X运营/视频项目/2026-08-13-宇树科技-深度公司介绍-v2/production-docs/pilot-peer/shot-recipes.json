@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot-peer/timeline.json",
+  "status": "candidate_pending_render_and_human_review",
+  "shots": [
+    {
+      "id": "peer-revenue",
+      "timelineBeatId": "peer-revenue",
+      "renderer": "remotion_implemented",
+      "narrativeAction": "先建立招股书原始表，再按口播顺序生成五家公司营收条，不给技术排名。",
+      "mainMotion": "source-to-revenue-bars",
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p140-peers-operating-table.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subject": "招股书五家公司 2025 年经营表",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9dd953ef26df6ef0f3d407929331080030fd71b93e591c07123c265785745c3d",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf"
+        }
+      ],
+      "startState": "完整原始表与来源先建立。",
+      "endState": "五家公司营收位置落稳，产品范围标签保持可读。",
+      "camera": { "kind": "locked", "vector": "原表不漂移；不透明轴线承接到条形图。" },
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "peer-company-rows", "reason": "公司行与年份不变，只更换经营指标。" },
+      "hold": { "minSec": 0.8, "reviewFrames": [468] },
+      "audioAnchor": { "kind": "narration", "cue": "00:00.000-00:15.900" }
+    },
+    {
+      "id": "peer-profit",
+      "timelineBeatId": "peer-profit",
+      "renderer": "remotion_implemented",
+      "narrativeAction": "同一公司行展开扣非净利率，宇树综合毛利率作为独立口径出现。",
+      "mainMotion": "diverging-margin-bars",
+      "sourceAssets": [
+        {
+          "file": "assets/charts/chart-china-peers-2025.png",
+          "kind": "editorial_data_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "五家公司营收与扣非净利率关系图",
+          "sourceAuthenticity": "editorial_from_primary_record",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "e242abbc0bdf7b22d9475d5f635e0459acfc1cf894ddb26ecea60849581faac7",
+          "source": "上交所招股书 p140；纯纯AI 原创制图"
+        }
+      ],
+      "startState": "五家公司行和 2025 年口径保持不变。",
+      "endState": "正负利润率与综合毛利率分开落稳。",
+      "camera": { "kind": "locked", "vector": "只沿既有公司行生长数据条，不移动标签。" },
+      "transitionOut": { "mechanism": "opaque_section_cut", "reason": "经营结果收住后，再用官方产品建立业务范围。" },
+      "hold": { "minSec": 0.8, "reviewFrames": [927] },
+      "audioAnchor": { "kind": "narration", "cue": "00:15.900-00:31.300" }
+    },
+    {
+      "id": "peer-products",
+      "timelineBeatId": "peer-products",
+      "renderer": "remotion_implemented",
+      "narrativeAction": "按口播顺序用官方产品素材建立优必选、越疆、云深处和乐聚的业务形态。",
+      "mainMotion": "official-product-relay",
+      "sourceAssets": [
+        {
+          "file": "assets/peer-official/ubtech-walker-s-official.webp",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "优必选 Walker S 工业版人形机器人",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "539f395701d22bb2819f5f4fb1b4a441bb456afa288d9e1da1ff81f007c16aa5",
+          "source": "https://www.ubtrobot.com/cn/humanoid/products/walker-s"
+        },
+        {
+          "file": "assets/peer-official/dobot-cra-safe-1.10-4.70.mp4",
+          "kind": "official_product_video_derived_safe_range",
+          "evidenceRole": "factual_subject",
+          "subject": "越疆 CRA 系列协作机器人",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "00804f271f12a00ffd79ee0ec7159820c8922bd29590d72aa12389b91db9efa4",
+          "source": "https://www.dobot.cn/products/cra-series/cra.html",
+          "visualFlashSource": {
+            "reportFile": "production-docs/peer-source-qa/dobot-cra-safe-visual-flash-scan.json",
+            "reportSha256": "d9d2b0473869ce73ca325cfe80fe80140932c92d1c7b23fb2ef46aa7dec1fc84",
+            "sourceSha256": "00804f271f12a00ffd79ee0ec7159820c8922bd29590d72aa12389b91db9efa4",
+            "usedRange": { "startSec": 0, "endSec": 2.3 },
+            "entryStrategy": "opaque_cut_to_stable_source",
+            "entryStrategyNote": "派生源从原片 1.10 秒开始，已避开 0.92 秒内部切镜。",
+            "exitStrategy": "opaque_cut_before_source_end",
+            "exitStrategyNote": "在派生源 2.30 秒退出，未接近下一原片硬切。",
+            "sustainedChanges": []
+          }
+        },
+        {
+          "file": "assets/peer-official/deeprobotics-x30-safe-0.15-2.60-hold.mp4",
+          "kind": "official_product_video_derived_safe_range",
+          "evidenceRole": "factual_subject",
+          "subject": "云深处绝影 X30 四足机器人",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "989002e873e13467194dc7614be4c9b14354cf36d693d8e701e8b5590880151e",
+          "source": "https://www.deeprobotics.cn/robot/index/product3.html",
+          "visualFlashSource": {
+            "reportFile": "production-docs/peer-source-qa/deeprobotics-x30-safe-0.15-2.60-hold-visual-flash-scan.json",
+            "reportSha256": "1f25eb98adedfb8fbffc4195750f839eaac044587ad76aee1847d752ad3a147d",
+            "sourceSha256": "989002e873e13467194dc7614be4c9b14354cf36d693d8e701e8b5590880151e",
+            "usedRange": { "startSec": 0, "endSec": 2.8 },
+            "entryStrategy": "opaque_cut_to_stable_source",
+            "entryStrategyNote": "4:3 视频完整置于 16:9 安全框，不中心裁切主体。",
+            "exitStrategy": "same_source_cloned_hold",
+            "exitStrategyNote": "在原片 2.60 秒前停止，并在同一派生文件内复制安全末帧。",
+            "sustainedChanges": []
+          }
+        },
+        {
+          "file": "assets/peer-official/leju-kuavo-5-official.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "乐聚 KUAVO 5 / 5-W",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "beb1b42efd1c3bb49bd00d131c8244c251daa6f4d9a79c35870d9fda2877996b",
+          "source": "https://www.lejurobot.cn/zh/products/kuavo-5"
+        }
+      ],
+      "startState": "经营图完全退出，第一家官方产品完整出现。",
+      "endState": "四家产品各完成一次稳定建立，未被生成图替代。",
+      "camera": { "kind": "locked_product_stage", "vector": "静态图只做短入场落稳；动态源按安全范围播放。" },
+      "transitionOut": { "mechanism": "opaque_section_cut", "reason": "产品差异建立后进入比较边界。" },
+      "hold": { "minSec": 0.7, "reviewFrames": [1023, 1122, 1197, 1284, 1338] },
+      "audioAnchor": { "kind": "narration", "cue": "00:31.300-00:44.700" }
+    },
+    {
+      "id": "peer-boundary",
+      "timelineBeatId": "peer-boundary",
+      "renderer": "remotion_implemented",
+      "narrativeAction": "将经营结果、产品形态和具体任务拆成三层，明确不做技术总排名。",
+      "mainMotion": "comparison-boundary-lock",
+      "sourceAssets": [],
+      "startState": "乐聚产品页先被全屏深色边界标题完全遮住，旧标题和产品信息退出阅读。",
+      "endState": "同一份边界标题保持在深色顶栏，浅色内容面板不透明进入；三层比较边界与五家公司识别带稳定可读。",
+      "camera": { "kind": "opaque_panel_reveal", "vector": "深色标题状态先锁定；浅色内容面板从下方进入并落稳，三条边界随后依次出现。" },
+      "transitionOut": { "mechanism": "held_end_state", "reason": "末态用于人工阅读，不追加装饰转场。" },
+      "hold": { "minSec": 1.0, "reviewFrames": [1530, 1560] },
+      "audioAnchor": { "kind": "narration", "cue": "00:44.700-00:52.100" }
+    }
+  ]
+}

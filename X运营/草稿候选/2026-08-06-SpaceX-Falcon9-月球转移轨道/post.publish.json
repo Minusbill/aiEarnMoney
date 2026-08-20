@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T01:05:00Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-SpaceX-Falcon9-月球转移轨道/post.md",
+    "sha256": "515f5d162f8cd8669b00d1e443e5ba22ce7ffcc4f09b1735da238d8527f3fac7"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Falcon 9 月球转移轨道：上面级为什么不一定能收尾",
+    "summary": "SpaceX 对月球转移轨道任务的上面级处置约束作出解释。",
+    "body_heading": "X正文",
+    "body_sha256": "3d1af3224d451d3a4af5377a9773de4e7341018ac7fd551c63100aca83cb32ce",
+    "body_start_sentinel": "去月球的火箭，上面级不一定能“收尾”。",
+    "body_end_sentinel": "https://x.com/SpaceX/status/2085121782315446613",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/SpaceX/status/2085121782315446613",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T01:13:07.720Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

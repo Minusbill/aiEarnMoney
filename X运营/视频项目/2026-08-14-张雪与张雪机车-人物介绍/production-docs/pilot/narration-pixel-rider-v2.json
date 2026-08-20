@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "pixel_rider_v2_pilot_only",
+  "status": "generated_unreviewed",
+  "audioFile": "audio/pilot/pixel-rider-v2-xiaohe2.mp3",
+  "sourceText": "production-docs/pilot/narration-pixel-rider-v2.txt",
+  "sourceBoundary": "这段只验证从 2006 年开始的横向像素成长路线、人物和通用车的渐变关系，以及 2026 年赛事资料窗。它不替代逐字稿的正式单轨、同稿盲听或最终声线选择。",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "performance": {
+    "delivery": "成熟、克制、有行动感的成年女性讲解。年份、公司、车手和车型按信息块读清；成长线有向前的节奏，但不使用新闻腔、鸡汤腔或逐句拔高。",
+    "emphasisPhrases": [
+      "想进摩托车队",
+      "共同创立凯越",
+      "三辆赛车完成达喀尔",
+      "重庆创立张雪机车",
+      "法国车手德比斯",
+      "ZXMOTO 820RR",
+      "两场比赛"
+    ],
+    "pausePolicy": "每一个年份节点之间留自然气口；2009 至 2013 的经历按车队、浙江工厂、重庆造车三个动作读清；结尾先读车手和车型，再读两场胜利，平稳落下。",
+    "sectionId": "zhangxue-pixel-rider-v2-pilot",
+    "contextTexts": [
+      "成熟、克制、有行动感的成年女性讲解。年份、公司、车手和车型按信息块读清；成长线有向前的节奏，但不使用新闻腔、鸡汤腔或逐句拔高。",
+      "需要自然强调的词语：想进摩托车队、共同创立凯越、三辆赛车完成达喀尔、重庆创立张雪机车、法国车手德比斯、ZXMOTO 820RR、两场比赛。",
+      "停顿策略：每一个年份节点之间留自然气口；2009 至 2013 的经历按车队、浙江工厂、重庆造车三个动作读清；结尾先读车手和车型，再读两场胜利，平稳落下。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceTextSha256": "0dab00b64868e8b77dcec696d74d8cf566a15bc41ea8039cbb2007045aacf883",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "fddd63e7b1fe82c3ae01533aa12dc875f4166c2bfa3215dfe127228b3c32b70f",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "201045234bd170536366883cfd3b2fa3ac4c95cd0cfdcd06675319970c4d0699"
+  },
+  "measured": {
+    "durationSec": 31.08,
+    "sha256": "8a9b2f5be9abc2e901d6df1af95cd3afda213adb3061c4b57eaabba164f257e0",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T11:18:33.760Z",
+  "ttsChars": 167,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "0dab00b64868e8b77dcec696d74d8cf566a15bc41ea8039cbb2007045aacf883",
+    "reconstructedTextSha256": "0dab00b64868e8b77dcec696d74d8cf566a15bc41ea8039cbb2007045aacf883",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 167,
+      "sourceSegmentSha256": "0dab00b64868e8b77dcec696d74d8cf566a15bc41ea8039cbb2007045aacf883",
+      "requestChars": 167,
+      "requestText": "2006 年，十九岁的张雪想进摩托车队。\n\n后来，他进过职业车队，在浙江工厂从事摩托车工作，又到重庆造车。\n\n2017 年，他和合伙人共同创立凯越。\n\n2023 年，凯越三辆赛车完成达喀尔。\n\n2024 年 4 月，他在重庆创立张雪机车。\n\n2026 年 3 月，法国车手德比斯驾驶 ZXMOTO 820RR，在葡萄牙站赢下两场比赛。",
+      "requestTextSha256": "0dab00b64868e8b77dcec696d74d8cf566a15bc41ea8039cbb2007045aacf883",
+      "ttsChars": 167,
+      "sectionId": "zhangxue-pixel-rider-v2-pilot"
+    }
+  ]
+}

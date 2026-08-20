@@ -1,0 +1,16 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T16:16:34+08:00",
+  "public_url": "https://x.com/memegoai/status/2084554032975364562",
+  "title": "方桃子报价 25.8 万：AI 虚拟角色开始卖什么了？",
+  "image_count": 4,
+  "image_sources": [
+    "04-feifeifei-public-post.png: user-provided public news screenshot",
+    "05-public-price-sheet.png: user-provided public price-sheet screenshot",
+    "01-value-chain.png: original explanatory value-chain graphic",
+    "02-checklist.png: original explanatory checklist graphic"
+  ],
+  "selection_basis": "Verified public-price discussion with explicit limits on unverified transaction, conversion, and rights claims; preview confirmed each image immediately follows its corresponding section.",
+  "publish_gate": "PASS"
+}

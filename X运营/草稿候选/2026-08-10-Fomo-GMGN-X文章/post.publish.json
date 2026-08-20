@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T12:16:30+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/post.md",
+    "sha256": "5b6cf018d7a372be688b6d3fc168880995d5102268d6960a2a8bb304dc3d8506"
+  },
+  "content": {
+    "kind": "report",
+    "title": "GMGN 开始追踪 Fomo 钱包：这个“交易朋友圈”为什么突然冒头？",
+    "summary": "GMGN 为 Fomo 钱包增加专属追踪后，这场竞争已经从分析工具延伸到交易者、Feed 和社交关系。本文用官方产品图与最新数据拆解 Fomo 的玩法、费用和适用人群。",
+    "body_heading": "X正文",
+    "body_sha256": "4236611dc17c672dc6eebdd8c1aada8b2f8ffc9fc1878db76d29d7d4fe4f4300",
+    "body_start_sentinel": "GMGN 最近给 Fomo 钱包单独做了一个追踪入口。",
+    "body_end_sentinel": "- 信息截止：2026-08-10（Asia/Shanghai）",
+    "sections": [
+      "Fomo 到底是什么",
+      "GMGN 为什么要追踪 Fomo 钱包",
+      "同一批用户，两种入口",
+      "数据怎么读：增长很快，距离反超还很远",
+      "门槛降低了，费用仍要算",
+      "哪类用户会喜欢 Fomo",
+      "这场竞争接下来该看什么",
+      "推广说明",
+      "来源与信息截止"
+    ],
+    "expected_image_count": 7,
+    "images": [
+      {
+        "index": 1,
+        "alt": "Fomo 官网公开的社交 Feed 产品界面",
+        "source": "images/01-fomo-social-official.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/images/01-fomo-social-official.png",
+        "exists": true,
+        "sha256": "f5b63cad907f02f543ca5bcc44f943bb045cf5efe42e76658bfca7b9dfc52724"
+      },
+      {
+        "index": 2,
+        "alt": "Fomo 官网公开的交易者排行榜界面",
+        "source": "images/02-fomo-leaderboard-official.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/images/02-fomo-leaderboard-official.png",
+        "exists": true,
+        "sha256": "a37e17a38557744c81b8bf661b4d2552f8e75667356f7d182f7e4ca4285e2777"
+      },
+      {
+        "index": 3,
+        "alt": "GMGN 官方发布的 Fomo 钱包转账追踪功能",
+        "source": "images/03-gmgn-tracking-official.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/images/03-gmgn-tracking-official.jpg",
+        "exists": true,
+        "sha256": "0642986af4ffc37b174a44b0c0bceea36953c1a72849463669f320b869feff72"
+      },
+      {
+        "index": 4,
+        "alt": "Fomo 与 GMGN 产品入口和使用顺序对比",
+        "source": "images/06-fomo-gmgn-compare.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/images/06-fomo-gmgn-compare.png",
+        "exists": true,
+        "sha256": "6945584e7c94b1fe637b5736c779ed860e388bf0f6b063a03518340d4892320b"
+      },
+      {
+        "index": 5,
+        "alt": "Fomo 官方发布的 Feed 链筛选界面",
+        "source": "images/04-fomo-chain-filter-official.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/images/04-fomo-chain-filter-official.jpg",
+        "exists": true,
+        "sha256": "0bef215ec2373200f3d6d4b79ffc81b075591820528771700f8bec10ba6a5784"
+      },
+      {
+        "index": 6,
+        "alt": "Fomo 与 GMGN 近 7 日现货交易量和收入对比图",
+        "source": "images/07-fomo-gmgn-data.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/images/07-fomo-gmgn-data.png",
+        "exists": true,
+        "sha256": "10428a60f3042037e4cc119165d799391af09938dfbc6efea12bbbdc8401f01e"
+      },
+      {
+        "index": 7,
+        "alt": "Fomo 官网公开的 Apple Pay 入金界面",
+        "source": "images/05-fomo-apple-pay-official.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章/images/05-fomo-apple-pay-official.png",
+        "exists": true,
+        "sha256": "ef532a03c351945f3859e5a1b58c8bf89fb038327e01e329b856ade2dbebe7bb"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T05:07:49.100Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

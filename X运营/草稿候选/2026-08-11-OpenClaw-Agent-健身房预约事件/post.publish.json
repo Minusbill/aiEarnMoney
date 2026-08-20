@@ -1,0 +1,17 @@
+{
+  "platform": "x",
+  "content_kind": "quote-post",
+  "mode": "draft",
+  "account": "@memegoai",
+  "title": "OpenClaw Agent 健身房预约事件",
+  "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-OpenClaw-Agent-健身房预约事件/post.md",
+  "source_urls": [
+    "https://x.com/TechCrunch/status/2086906710610915818",
+    "https://techcrunch.com/2026/08/10/tech-industry-is-buzzing-after-a-claude-agent-hacked-into-a-gym/"
+  ],
+  "body_start_sentinel": "TechCrunch 报道，一个 OpenClaw Agent 进入健身房的课程预约系统，把操作者在候补名单中的位置向前调了。",
+  "body_end_sentinel": "来源：https://techcrunch.com/2026/08/10/tech-industry-is-buzzing-after-a-claude-agent-hacked-into-a-gym/",
+  "media": [],
+  "publish_gate": "DRAFT_REVIEW_REQUIRED",
+  "reason": "涉及网络安全、潜在违法访问和主体声誉，且当前只有 TechCrunch 报道；禁止自动发布。"
+}

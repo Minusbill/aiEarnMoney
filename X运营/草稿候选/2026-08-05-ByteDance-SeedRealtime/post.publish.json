@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T19:10:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-ByteDance-SeedRealtime/post.md",
+    "sha256": "8fd5a600b6dc5a45ad0fb41dbb83df1e5b71359459320f03229f6303eb5bf7ee"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "ByteDance SeedRealtime 全双工音视频模型",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "6fb73aac12b246fad4a9e50b9731e817e0f008a4ad6595aa39fc85d38cbee234",
+    "body_start_sentinel": "第一财经称，字节今天上线了 SeedRealtime：一个把音频、视频和文本放进同一架构的全双工模型，豆包端可用。",
+    "body_end_sentinel": "来源：https://x.com/yicaichina/status/2084915428388634699",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.140Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

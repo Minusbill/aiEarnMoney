@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0",
+  "status": "rejected_semantic_alignment_before_human_review",
+  "renderer": "remotion:UnitreeOverseasRoutesPilotV2",
+  "timingAuthority": "production-docs/timeline.json",
+  "sourceBeat": {
+    "id": "beat-10-overseas-routes",
+    "startSec": 236.953,
+    "endSec": 262.072,
+    "sentenceBoundary": "开场从审核字幕‘海外比较也一样。’开始；结尾在‘所以，先只看公开路线。’结束。"
+  },
+  "durationSec": 25.133333,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "narration": {
+    "file": "audio/narration.mp3",
+    "sha256": "8153d34988e87d55671709439ec46603fd068e4c4f36d954158770c83e8ff3c2",
+    "selection": "236.953s-262.086333s",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "performance": "v5 B single-request",
+    "humanListening": "pending"
+  },
+  "captionContract": {
+    "authoritativeFile": "production-docs/narration.txt",
+    "timingFile": "production-docs/captions.json",
+    "asrRole": "timing_only",
+    "displayRule": "逐字继承审核稿；仅显示层移除每条末尾标点。"
+  },
+  "beats": [
+    { "id": "overseas-01-overview", "startSec": 0, "endSec": 7.333333, "purpose": "先以三家官方真实对象建立公开产品路线；第一帧即有实际产品，不以空标题起镜。" },
+    { "id": "overseas-02-atlas", "startSec": 7.333333, "endSec": 11.4, "purpose": "落到 Atlas 的运动、操作和工业任务路线。" },
+    { "id": "overseas-03-optimus", "startSec": 11.4, "endSec": 14.9, "purpose": "落到 Optimus 的人工智能与制造体系语境。" },
+    { "id": "overseas-04-figure", "startSec": 14.9, "endSec": 18.3, "purpose": "落到 Figure 03 的人形机器人与企业任务路线。" },
+    { "id": "overseas-05-route-axis", "startSec": 18.3, "endSec": 25.133333, "purpose": "首帧保留 Atlas 真实对象行，随后逐项建立任务轴与不可比边界。" }
+  ]
+}

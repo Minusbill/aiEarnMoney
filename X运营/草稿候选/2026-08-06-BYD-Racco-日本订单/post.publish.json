@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T21:16:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-BYD-Racco-日本订单/post.md",
+    "sha256": "9b39db5fc94c0bf31acbedb042e5ba94709b2c71da0ea5b97be735b7e9998af5"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "BYD Racco：日本订单与销量口径",
+    "summary": "BYD 称 Racco 在日本收到 700+ 个订单，但行业数据统计首四天销量为 125 辆；订单、销量和交付不能混写。",
+    "body_heading": "X正文",
+    "body_sha256": "19ea9a766dbf26e02c3ee06c6e8e3978d01bf3048c08c2d5db4eb6d76d79ab64",
+    "body_start_sentinel": "BYD 面向日本 kei-car 市场的小电动车 Racco，上市一周收到超过 700 个订单；但日本行业数据统计，首四天只有 125 辆销量。",
+    "body_end_sentinel": "https://technode.com/2026/08/06/byds-racco-tops-700-orders-in-japan/",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T13:38:42.803Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

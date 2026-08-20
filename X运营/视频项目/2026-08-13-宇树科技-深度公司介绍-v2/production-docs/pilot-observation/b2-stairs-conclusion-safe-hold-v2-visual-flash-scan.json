@@ -1,0 +1,281 @@
+{
+  "schemaVersion": "1.2",
+  "generatedAt": "2026-08-14T16:31:27.137Z",
+  "input": {
+    "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/assets/official-video/b2-stairs-conclusion-safe-hold-v2.mp4",
+    "sha256": "f523a9db234c62f7677e4001b664390b7d8df0bbaa5d1ff3a8677fda3c70dcb3",
+    "durationSec": 6.96,
+    "averageFrameRate": "50/1",
+    "sampledFrames": 348
+  },
+  "threshold": {
+    "ydif": 18,
+    "units": "8-bit luma average absolute frame difference",
+    "localSample": {
+      "width": 160,
+      "height": 90,
+      "severePixelDelta": 48,
+      "changedAreaRatio": 0.08,
+      "brightOrDarkAreaRatio": 0.025
+    },
+    "pulseReturnWindowSec": 1
+  },
+  "candidates": [
+    {
+      "startFrame": 15,
+      "endFrame": 36,
+      "startSec": 0.3,
+      "endSec": 0.72,
+      "signals": [
+        "global_luma_delta",
+        "local_changed_area"
+      ],
+      "maxYdif": 23.982,
+      "maxLocalChangedAreaRatio": 0.098,
+      "maxNewBrightAreaRatio": 0.004,
+      "maxNewDarkAreaRatio": 0.004,
+      "classification": "sustained_change",
+      "direction": "brighten",
+      "yavgBefore": 106.263,
+      "yavgAfter": 112.481,
+      "peakDistance": 6.061,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 40,
+      "endFrame": 40,
+      "startSec": 0.8,
+      "endSec": 0.8,
+      "signals": [
+        "global_luma_delta"
+      ],
+      "maxYdif": 21.286,
+      "maxLocalChangedAreaRatio": 0.075,
+      "maxNewBrightAreaRatio": 0.003,
+      "maxNewDarkAreaRatio": 0.002,
+      "classification": "sustained_change",
+      "direction": "brighten",
+      "yavgBefore": 113.475,
+      "yavgAfter": 114.485,
+      "peakDistance": 0.955,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 45,
+      "endFrame": 45,
+      "startSec": 0.9,
+      "endSec": 0.9,
+      "signals": [
+        "global_luma_delta"
+      ],
+      "maxYdif": 20.188,
+      "maxLocalChangedAreaRatio": 0.062,
+      "maxNewBrightAreaRatio": 0.002,
+      "maxNewDarkAreaRatio": 0.003,
+      "classification": "sustained_change",
+      "direction": "darken",
+      "yavgBefore": 115.14,
+      "yavgAfter": 115.021,
+      "peakDistance": 0.317,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 51,
+      "endFrame": 51,
+      "startSec": 1.02,
+      "endSec": 1.02,
+      "signals": [
+        "global_luma_delta"
+      ],
+      "maxYdif": 19.587,
+      "maxLocalChangedAreaRatio": 0.058,
+      "maxNewBrightAreaRatio": 0.001,
+      "maxNewDarkAreaRatio": 0.002,
+      "classification": "sustained_change",
+      "direction": "darken",
+      "yavgBefore": 114.638,
+      "yavgAfter": 114.505,
+      "peakDistance": 0.409,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 56,
+      "endFrame": 56,
+      "startSec": 1.12,
+      "endSec": 1.12,
+      "signals": [
+        "global_luma_delta"
+      ],
+      "maxYdif": 19.393,
+      "maxLocalChangedAreaRatio": 0.053,
+      "maxNewBrightAreaRatio": 0.001,
+      "maxNewDarkAreaRatio": 0.001,
+      "classification": "sustained_change",
+      "direction": "darken",
+      "yavgBefore": 114.302,
+      "yavgAfter": 114.292,
+      "peakDistance": 0.312,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 61,
+      "endFrame": 61,
+      "startSec": 1.22,
+      "endSec": 1.22,
+      "signals": [
+        "global_luma_delta"
+      ],
+      "maxYdif": 18.895,
+      "maxLocalChangedAreaRatio": 0.051,
+      "maxNewBrightAreaRatio": 0.001,
+      "maxNewDarkAreaRatio": 0.001,
+      "classification": "sustained_change",
+      "direction": "brighten",
+      "yavgBefore": 114.766,
+      "yavgAfter": 114.871,
+      "peakDistance": 0.455,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 66,
+      "endFrame": 66,
+      "startSec": 1.32,
+      "endSec": 1.32,
+      "signals": [
+        "global_luma_delta"
+      ],
+      "maxYdif": 18.967,
+      "maxLocalChangedAreaRatio": 0.049,
+      "maxNewBrightAreaRatio": 0.002,
+      "maxNewDarkAreaRatio": 0.001,
+      "classification": "sustained_change",
+      "direction": "brighten",
+      "yavgBefore": 114.907,
+      "yavgAfter": 115.974,
+      "peakDistance": 0.613,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 71,
+      "endFrame": 71,
+      "startSec": 1.42,
+      "endSec": 1.42,
+      "signals": [
+        "global_luma_delta"
+      ],
+      "maxYdif": 18.416,
+      "maxLocalChangedAreaRatio": 0.039,
+      "maxNewBrightAreaRatio": 0.001,
+      "maxNewDarkAreaRatio": 0,
+      "classification": "sustained_change",
+      "direction": "brighten",
+      "yavgBefore": 116.325,
+      "yavgAfter": 116.71,
+      "peakDistance": 0.514,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 76,
+      "endFrame": 76,
+      "startSec": 1.52,
+      "endSec": 1.52,
+      "signals": [
+        "global_luma_delta"
+      ],
+      "maxYdif": 18.62,
+      "maxLocalChangedAreaRatio": 0.048,
+      "maxNewBrightAreaRatio": 0.001,
+      "maxNewDarkAreaRatio": 0.001,
+      "classification": "sustained_change",
+      "direction": "brighten",
+      "yavgBefore": 117.475,
+      "yavgAfter": 117.821,
+      "peakDistance": 0.127,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 81,
+      "endFrame": 81,
+      "startSec": 1.62,
+      "endSec": 1.62,
+      "signals": [
+        "global_luma_delta"
+      ],
+      "maxYdif": 18.579,
+      "maxLocalChangedAreaRatio": 0.043,
+      "maxNewBrightAreaRatio": 0.001,
+      "maxNewDarkAreaRatio": 0.001,
+      "classification": "sustained_change",
+      "direction": "darken",
+      "yavgBefore": 117.635,
+      "yavgAfter": 117.606,
+      "peakDistance": 0.275,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 91,
+      "endFrame": 91,
+      "startSec": 1.82,
+      "endSec": 1.82,
+      "signals": [
+        "global_luma_delta"
+      ],
+      "maxYdif": 18.425,
+      "maxLocalChangedAreaRatio": 0.041,
+      "maxNewBrightAreaRatio": 0.001,
+      "maxNewDarkAreaRatio": 0,
+      "classification": "sustained_change",
+      "direction": "darken",
+      "yavgBefore": 118.464,
+      "yavgAfter": 118.024,
+      "peakDistance": 0.074,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 104,
+      "endFrame": 104,
+      "startSec": 2.08,
+      "endSec": 2.08,
+      "signals": [
+        "global_luma_delta",
+        "local_changed_area"
+      ],
+      "maxYdif": 38.729,
+      "maxLocalChangedAreaRatio": 0.342,
+      "maxNewBrightAreaRatio": 0.004,
+      "maxNewDarkAreaRatio": 0.01,
+      "classification": "sustained_change",
+      "direction": "brighten",
+      "yavgBefore": 117.505,
+      "yavgAfter": 117.823,
+      "peakDistance": 0.115,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    }
+  ],
+  "status": "review_required",
+  "reviewBoundary": "此扫描同时标记全屏亮度突变与缩小画面中的局部亮/暗块突变，不能把有意场景切换判为通过，也不能证明不存在低对比度闪烁、抖动、叠页或字幕时序问题。每个候选必须由人工结合全分辨率帧和镜头配方判定；未知或无叙事意义的瞬时脉冲不得进入候选成片。"
+}

@@ -1,0 +1,46 @@
+{
+  "source": {
+    "markdown": "post.md",
+    "sha256": "1f42cb924af58cfb04defdc75acfe31ee848aba55aa5b1a1e44a0ad4c74de813"
+  },
+  "content": {
+    "body_heading": "X正文",
+    "body_sha256": "823aab35ba7180d9f9311450369a893d141537e5d9587196261e57a87fc884f4",
+    "body_start_sentinel": "alpha",
+    "body_end_sentinel": "https://example.com/source",
+    "sections": [
+      "发布核验夹具",
+      "X正文"
+    ],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T02:32:02.390Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

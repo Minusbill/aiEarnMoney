@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0",
+  "title": "",
+  "audioFile": "audio/narration.mp3",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "transition": { "type": "wipeleft", "durationSec": 0.45 },
+  "beats": [
+    {
+      "id": "beat-01",
+      "startSec": 0,
+      "endSec": 0,
+      "caption": "",
+      "sourceStatus": "",
+      "visual": { "kind": "image", "src": "assets/beat-01.png", "fit": "contain" }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "source": {
+    "markdown": "post.md",
+    "sha256": "a2d17e23ddca6ad269fec0f570d3f85e06b9b8d60c70b352d342af848fc4d803"
+  },
+  "content": {
+    "body_heading": "X正文",
+    "body_sha256": "6b3f05050d59f0de6b7b23967ef1a9b0c7774c663b37e8deeac55f393dab5aa4",
+    "body_start_sentinel": "alpha",
+    "body_end_sentinel": "omega",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "zero_placeholders",
+        "detail": "body contains a placeholder"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-14T00:38:56.883Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

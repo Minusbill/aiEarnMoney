@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "capturedAt": "2026-08-18",
+  "scope": "R02 Codex 隔离实操",
+  "result": "passed",
+  "provider": {
+    "name": "supertoken",
+    "model": "gpt-5.6-sol",
+    "gateway": "https://api.supertoken.cc/v1",
+    "wireApi": "responses",
+    "configurationEvidence": "本地配置仅白名单读取 model、provider、gateway、wireApi 字段；未读取或输出 Key。"
+  },
+  "task": {
+    "file": "fixtures/codex-live-task/LIVE_TASK.md",
+    "fileSha256": "43f6d27cbcaeb006212c7e78f252dce1e45606f22109af8b3611376fdeaf6039",
+    "allowedWrite": ["fixtures/codex-live-task/src/estimate.js"],
+    "initialCheck": "CHECK FAILED: expected 60 minutes, received 90.",
+    "finalCheck": "CHECK PASSED: unfinished-task estimate is 60 minutes.",
+    "modifiedFiles": ["fixtures/codex-live-task/src/estimate.js"],
+    "finalSourceSha256": "d49ae7a5331ef8076c65b4d5742b569c1544453d09fc42048e63bbefb3c54ae2",
+    "checkFileSha256": "2a430064c8af16b06527ac9a46c9f847fb6adf4cdca1c0ab30366f3adc3c2065"
+  },
+  "rawRunLog": {
+    "retainedOutsideProject": true,
+    "sha256": "b397a0325a5fbc72470d5f0ab87c0d204fdd3490149e2380f4f3cebc0f2ff9e7",
+    "reason": "原始 CLI 日志含无关运行时噪声和本机路径，不作为公开视频或项目素材保存。"
+  },
+  "privacy": {
+    "keyShown": false,
+    "keyCopied": false,
+    "credentialFileCopied": false,
+    "privatePathInPublicAsset": false,
+    "customerDataShown": false
+  },
+  "claimBoundary": "该记录只证明这次隔离任务通过 SuperToken provider 得到修改并通过检查；不证明 CC-Switch 诊断按钮、所有模型、图片/视频任务、稳定性或价格。"
+}

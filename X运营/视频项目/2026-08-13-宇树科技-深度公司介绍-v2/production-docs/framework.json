@@ -1,0 +1,275 @@
+{
+  "version": "2.2",
+  "methodology": "科普视频口播方法论-v2.8.1",
+  "techTier": "B",
+  "topic": "宇树科技究竟是一家什么公司：产品、创始人、经营、全球坐标与估值",
+  "contentType": "company_deep_dive",
+  "audience": "知道宇树机器人动作视频或发行新闻，但尚不了解公司产品、创始人、经营质量、同行差异和估值口径的泛科技观众",
+  "durationSecTarget": 930,
+  "durationProfile": "deep_dive",
+  "durationRationale": "文字审稿版 v2 约 2,500 个汉字，按自然中文女声约 180–200 汉字/分钟、章节间 0.4–0.8 秒气口和图表停留，目标约 15–16 分钟。最终时长以用户批准稿生成的实测火山 TTS 为准；若需缩短，先删除章节，不加快语速。",
+  "chapterPlan": [
+    {
+      "id": "ch00-company-identity",
+      "question": "看过会跑、会跳的机器人之后，宇树究竟是一家什么公司？",
+      "evidenceGoal": "用招股意向书确认公司法律主体、2016 年设立节点、主营业务和客户类型，并用 Unitree 官网总览建立四足、人形与组件三条业务线。",
+      "visibleChange": "一台完整的 G1 从动作印象停稳，随后缩成公司快照中的人形节点；四足、组件和客户类型沿同一能力链展开。"
+    },
+    {
+      "id": "ch01-company-products",
+      "question": "G1、Go2 和 B2 分别面向什么产品位置，组件业务又承担什么作用？",
+      "evidenceGoal": "通过 Unitree 的 G1、Go2、B2 公开产品页说明人形、消费/科研四足和工业四足的公司定位，再用招股书产品收入表确认这些产品如何形成收入。",
+      "visibleChange": "官网受控滚动依次停在 G1、Go2 和 B2 的完整产品对象，三类产品沿组件节点汇入 2025 年收入结构。"
+    },
+    {
+      "id": "ch02-founder",
+      "question": "王兴兴的教育、XDog 和创业节点，哪些确实改变了宇树的技术与控制权？",
+      "evidenceGoal": "用浙江理工大学、上海大学校友材料和招股书核对本科、硕士、XDog、2016 年创业、现任职务与表决权。",
+      "visibleChange": "人物照片与 XDog 原始材料沿日期轴展开，最终收束为技术、经营、控制权三个当前节点。"
+    },
+    {
+      "id": "ch03-growth-engine",
+      "question": "宇树从四足走到人形，收入增长是由价格、销量还是产品结构驱动？",
+      "evidenceGoal": "用 2023–2025 年销量、平均售价、收入结构和产品毛利率拆分增长机制。",
+      "visibleChange": "四足产品积累的部组件和供应链沿共享节点转移到人形产品，价格下降与销量放大同步显现。"
+    },
+    {
+      "id": "ch04-operating-quality",
+      "question": "17 亿元收入背后，利润、现金流、毛利率和研发投入的质量如何？",
+      "evidenceGoal": "统一展示 2025 年营收、归母与扣非利润、经营现金流、毛利率、研发费用和 2026 年一季度变化。",
+      "visibleChange": "收入柱被拆成利润、现金流和研发投入三层，随后出现 2026 年一季度增收降利的反向箭头。"
+    },
+    {
+      "id": "ch05-china-peers",
+      "question": "在中国机器人公司中，宇树的规模、盈利和产品路径处于什么位置？",
+      "evidenceGoal": "在招股书汇编口径下比较宇树、优必选、云深处、越疆和乐聚的 2025 年营收与扣非净利率，并单列产品范围差异。",
+      "visibleChange": "同行散点先按营收定位，再展开扣非净利率；不可比的产品范围始终以边界标签保留。"
+    },
+    {
+      "id": "ch06-us-routes",
+      "question": "Tesla、Boston Dynamics 和 Figure 代表的美国路线，与宇树可比在哪里？",
+      "evidenceGoal": "只用各公司官方产品材料比较本体、模型、目标场景与公开商业化状态；融资估值另表且保留私募边界。",
+      "visibleChange": "同一任务轴依次聚焦 Optimus、Atlas、Figure 与宇树，产品路线可见，财务空白以锁定状态显示。"
+    },
+    {
+      "id": "ch07-industry-scenarios",
+      "question": "行业增长如果兑现，宇树还必须跨过哪些商业化门槛？",
+      "evidenceGoal": "把 GGII 2030 年市场预测与编辑部悲观、基准、乐观情景严格分层，每个情景写明销量、平均售价、复购、工业验收和利润假设及失效条件。",
+      "visibleChange": "同一行业规模扇面分成三个情景路径，每条路径在缺少复购或稳定运行证据处显示断点。"
+    },
+    {
+      "id": "ch08-valuation",
+      "question": "理解这家公司和行业之后，127 亿元融资估值、609.93 亿元发行估值与同行价格究竟在押注什么？",
+      "evidenceGoal": "在产品、经营、同行和行业情景已经建立后，再分开股权融资估值、IPO 发行后估值、上市公司特定日期市值和私募估值，并核对 PS、扣非 PE、归母 PE。",
+      "visibleChange": "前七章建立的产品、利润、同行和行业对象汇入估值天平；不同价格标签分流至四个口径容器，609.93 亿元再展开为 35.89 倍 PS、103.25 倍扣非 PE 和 219.23 倍归母 PE。"
+    },
+    {
+      "id": "ch09-watchlist",
+      "question": "看完之后，哪些后续数据能验证或推翻这套判断？",
+      "evidenceGoal": "收束为销量与平均售价、工业验收与复购、毛利与现金流、模型收入和海外准入五项观察指标。",
+      "visibleChange": "前文产品、人物、财务和地区对象汇入五项观察仪表，最后停在可验证的下一期披露。"
+    }
+  ],
+  "splitDecision": {
+    "requiredAboveSec": 900,
+    "decision": "single",
+    "rationale": "当前文字版自然朗读约 15–16 分钟，高于拆分门槛。仍选择单片，因为产品、创始人、经营、同行、行业和估值共同回答一个公司商业问题；每章可独立预览和返修，但拆成系列会让估值或同行章节失去前文口径。",
+    "standaloneChapterIds": []
+  },
+  "format": "16:9 横版公司科普，真实官网与原始材料 + 中文女性口播 + 编辑数据图",
+  "fourSignatures": {
+    "question": "宇树究竟是一家怎样的机器人公司，它凭什么已经实现量产与盈利，在全球同行中处于什么位置，当前发行估值又要求它继续兑现什么？",
+    "viewerDecision": "观众看完应先能说明宇树卖什么、如何增长和怎样盈利，再把已验证的量产能力与尚待验证的工业复购、具身模型和全球扩张分开，最后判断当前发行估值包含了哪些预期。",
+    "motionThesis": "见 motion-thesis.md",
+    "factBoundary": [
+      "信息截点为 2026-08-13 中国标准时间；当日查询的上交所最新公告仍为 2026-08-12 中签结果，未据此声称已经挂牌交易。",
+      "产品动作和公司官网只能证明公开展示与公司定位，不能单独证明工业任务成功率、长期运行、验收或复购。",
+      "国内同行的 2025 年经营数据只在招股书汇编口径内比较；不同产品范围仍需保留，不据此宣布技术排名。",
+      "美国公司只比较产品和应用路线；Tesla 集团市值、Boston Dynamics 母公司估值、Figure 私募估值均不能直接套用到宇树。",
+      "欧洲、日本和韩国缺少同口径商业数据，不设独立地区章节；本片不把“国外”视作单一市场，也不给国家综合胜负分。",
+      "GGII 数据属于机构预测，悲观、基准和乐观表属于编辑情景；均不是公司指引、目标价、交易或申购建议。"
+    ]
+  },
+  "videoGoal": "公司深度科普：解释宇树的业务发动机、创始人节点、经营质量、全球路线和估值兑现条件",
+  "contentContract": {
+    "factProtagonist": "宇树科技股份有限公司及其由四足机器人、人形机器人和组件构成的业务发动机；所有人物、同行、海外路线和估值章节都服务于公司价值如何形成与兑现这一问题。",
+      "openingEvidenceObject": "先用约 2 秒 Unitree H1 春晚官方回顾或央视公开群舞画面建立破圈事件；‘会跳舞’只作为编辑标签。动作定格后，H1 收束为明确标注的‘春晚表演’节点，能力链再展开到 G1、Go2 和组件；H1 与 G1 是不同型号，不伪装成同一实物做 Morph。首章不出现估值数字。",
+    "evidenceChain": [
+      {
+        "claim": "宇树在招股意向书中披露，2025 年初春晚演出使公司在全国范围内的品牌知名度与关注度持续提升。",
+        "evidenceObject": "Unitree H1 春晚官方回顾画面与招股意向书对应表述；只证明公开表演与公司披露的品牌影响。",
+        "source": "https://www.unitree.com/news/31",
+        "sourceType": "official"
+      },
+      {
+        "claim": "2025 年 6 月最后一轮市场化融资投后估值为 127 亿元，2026 年 8 月发行价为 150.80 元，发行后估值为 609.93 亿元。",
+        "evidenceObject": "招股意向书融资记录与上交所发行公告估值页。",
+        "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+        "sourceType": "primary"
+      },
+      {
+        "claim": "2025 年宇树营收 16.99 亿元、扣非归母净利润 5.91 亿元、经营现金流 6.70 亿元、综合毛利率 60.44%。",
+        "evidenceObject": "招股意向书财务报表、非经常性损益和主营业务毛利率表。",
+        "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+        "sourceType": "primary"
+      },
+      {
+        "claim": "2025 年人形机器人主营收入占 51.78%，四足占 41.62%；人形销量 5,215 台、出货 5,511 台，四足销量 23,037 台。",
+        "evidenceObject": "招股意向书产品收入表和产销表，画面中区分销量与出货。",
+        "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+        "sourceType": "primary"
+      },
+      {
+        "claim": "王兴兴为浙江理工大学 2013 届机械电子工程校友、上海大学 2013 级机械工程硕士研究生，读研期间开发 XDog，2016 年赴杭州创业。",
+        "evidenceObject": "两所学校校友页面中的人物介绍、XDog 图片与时间节点。",
+        "source": "https://alumni.shu.edu.cn/info/1018/3152.htm",
+        "sourceType": "official"
+      },
+      {
+        "claim": "宇树官网公开展示 G1、Go2、B2 等人形与四足产品。",
+        "evidenceObject": "1920×1080 公开官网受控滚动与产品页定焦录制。",
+        "source": "https://www.unitree.com/g1",
+        "sourceType": "official"
+      },
+      {
+        "claim": "招股书汇编的 2025 年同行表可用于比较宇树、优必选、云深处、越疆和乐聚的营收与扣非净利率，但产品范围不同。",
+        "evidenceObject": "同期间、同单位的同行经营散点图，常驻显示产品范围边界。",
+        "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+        "sourceType": "primary"
+      },
+      {
+        "claim": "Tesla Optimus、Boston Dynamics Atlas 和 Figure 只能按官方公开产品与目标场景比较路线，不能按未披露的同口径财务排名。",
+        "evidenceObject": "各公司官方产品页并列的任务轴与披露空白标记。",
+        "source": "https://bostondynamics.com/products/atlas/",
+        "sourceType": "official"
+      },
+      {
+        "claim": "招股书引用 GGII 预测，2030 年全球人形机器人市场为 150 亿美元、60.57 万台，全球四足机器人市场超过 80 亿元、56 万台。",
+        "evidenceObject": "明确标记为机构预测的行业规模图，不与公司订单混排。",
+        "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+        "sourceType": "primary"
+      }
+    ],
+    "closingBoundary": "本片只把当前披露拆成已确认事实、公司陈述、第三方预测和编辑情景。后续判断看销量与平均售价、工业验收与复购、毛利与现金流、模型收入和海外准入；不提供目标价或交易建议。",
+    "timeSensitivity": "current_event",
+    "observedAt": "2026-08-13T00:00:00+08:00",
+    "typeSpecificPlan": "先用完整机器人和真实官网回答宇树是一家什么公司，再以学校与招股书原始材料解释创始人节点，用经营数据和国内同行表检验商业化；海外公司只按公开产品和任务路线比较。行业空间与情景建立后才讨论估值，最后收束到未来可核验指标。"
+  },
+  "comparisonContract": {
+    "applicable": true,
+    "subjectsOrGeographies": [
+      "宇树、优必选、云深处、越疆、乐聚的中国公司样本",
+      "Tesla Optimus、Boston Dynamics Atlas、Figure 的海外公司样本"
+    ],
+    "dimensions": [
+      "产品形态、目标任务和公开商业化状态",
+      "同口径经营规模、利润率与现金流",
+      "数据披露与可比边界"
+    ],
+    "comparableMetrics": [
+      {
+        "name": "中国公司营业收入",
+        "period": "2025 年",
+        "unit": "万元人民币",
+        "definition": "招股书同行表列示的各公司营业收入；产品业务范围不完全相同，图中保留范围标签。",
+        "sourceBoundary": "只用于宇树、优必选、云深处、越疆和乐聚；不填补未公开的海外公司收入。"
+      },
+      {
+        "name": "中国公司扣非净利率",
+        "period": "2025 年",
+        "unit": "%",
+        "definition": "扣除非经常性损益后的净利润除以同期营业收入，统一由招股书同行表数据计算或列示。",
+        "sourceBoundary": "只比较招股书列示的同期间中国公司；不同会计与产品范围造成的限制常驻显示。"
+      },
+      {
+        "name": "宇树发行市销率与上市同行市销率",
+        "period": "宇树 2026-08-07 发行口径；同行市值取 2026-08-05",
+        "unit": "倍",
+        "definition": "发行后股权价值或指定日期市值除以 2025 年营业收入。",
+        "sourceBoundary": "宇树发行 PS 与优必选、越疆指定日期 PS 可作估值参照；不与私募估值、Tesla 集团市值或未来情景混排。"
+      }
+    ],
+    "nonComparableItems": [
+      "宇树人形出货量、优必选全尺寸人形销量与 Figure/Agility 第三方估算没有完全一致的型号和确认口径。",
+      "Tesla 集团市值、Boston Dynamics 的母公司价值、Figure 私募融资估值与宇树发行后估值不是同一种资产或流动性口径。",
+      "国家供应链能力、基础模型能力、科研论文、演示视频和商业订单不能合成一个国家总分。",
+      "欧洲、日本和韩国若缺少同期间、同定义的通用机器人商业数据，只保留公司与产业案例，不推导地区领先。"
+    ],
+    "conclusionBoundary": "本片最多判断宇树在哪些已披露经营指标上领先部分样本，以及各公司公开路线正在解决什么问题；不宣布公司技术总排名、国家胜负或可交易估值结论。"
+  },
+  "sources": [
+    {
+      "title": "宇树科技首次公开发行股票并在科创板上市招股意向书",
+      "tier": "A",
+      "date": "2026-07-31",
+      "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+      "localEvidence": "tmp/unitree/unitree-prospectus-20260731.real.pdf",
+      "sha256": "e4853787132a0030649ffe4ca6608b281e59aed0d6e3d0fe8667cfb1cdcff01f"
+    },
+    {
+      "title": "宇树科技首次公开发行股票并在科创板上市发行公告",
+      "tier": "A",
+      "date": "2026-08-07",
+      "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+      "localEvidence": "tmp/unitree-valuation-20260807/unitree-issuance-20260807.pdf"
+    },
+    {
+      "title": "上海证券交易所宇树科技公告索引",
+      "tier": "A",
+      "date": "2026-08-13",
+      "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688836"
+    },
+    {
+      "title": "上海大学校友会：王兴兴",
+      "tier": "B",
+      "date": "2026-08-13",
+      "url": "https://alumni.shu.edu.cn/info/1018/3152.htm"
+    },
+    {
+      "title": "浙江理工大学校友网：王兴兴",
+      "tier": "B",
+      "date": "2026-08-13",
+      "url": "https://alumni.zstu.edu.cn/info/1093/3057.htm"
+    },
+    {
+      "title": "Unitree 官方 G1 产品页",
+      "tier": "B",
+      "date": "2026-08-13",
+      "url": "https://www.unitree.com/g1"
+    },
+    {
+      "title": "Boston Dynamics 官方 Atlas 产品页",
+      "tier": "B",
+      "date": "2026-08-13",
+      "url": "https://bostondynamics.com/products/atlas/"
+    },
+    {
+      "title": "Figure 官方网站",
+      "tier": "B",
+      "date": "2026-08-13",
+      "url": "https://www.figure.ai/"
+    }
+  ],
+  "cannotClaim": [
+    "宇树已经挂牌交易或发行后估值等同于二级市场成交市值",
+    "宇树、Tesla、Boston Dynamics、Figure 或任一国内同行技术第一或全面领先",
+    "动作演示等同于通用任务能力、工厂验收、长期稳定运行或客户复购",
+    "王兴兴未经学校、招股书或具名可靠来源确认的性格、动机、私生活和创业传闻",
+    "中国、美国、欧洲、日本或韩国在机器人产业中获得无来源的综合排名",
+    "融资估值、发行估值、上市市值、私募估值或衍生品价格可以直接互换",
+    "行业预测和编辑情景是公司指引、目标价、申购或交易建议"
+  ],
+  "trialRulesThisFilm": [
+    "motion-thesis",
+    "beat-map",
+    "controlled-public-ui-capture",
+    "evidence-led-comparison",
+    "xiaohe2-human-delivery-review",
+    "shared-object-handoff"
+  ],
+  "status": {
+    "runbookStep": 0,
+    "pilotPassed": false,
+    "publishBlocked": true
+  }
+}

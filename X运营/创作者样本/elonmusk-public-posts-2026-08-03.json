@@ -1,0 +1,995 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T10:04:08.860Z",
+  "handle": "elonmusk",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 20,
+      "returned": 21,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2083353705504469233",
+          "url": "https://x.com/elonmusk/status/2083353705504469233",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "SpaceX is hiring exceptional engineering &amp; skilled trades talent to build &amp; operate the most powerful AI supercomputer clusters on &amp; off Earth. \n\nIf interested, please email 3 bullet points demonstrating evidence of exceptional ability &amp; your resume to datacenters@spacex.com.",
+          "createdAt": "2026-08-01T00:46:44.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 6129,
+            "retweets": 7980,
+            "likes": 59641,
+            "views": 8568947
+          },
+          "media": []
+        },
+        {
+          "id": "2084157239548383723",
+          "url": "https://x.com/elonmusk/status/2084157239548383723",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @thatsKAIZEN: I was in Madrid when Spain won the World Cup.\n\nAlmost 2 million people celebrated in the streets. \n\nI saw 0 violence.\n\n0 p…",
+          "createdAt": "2026-08-03T05:59:42.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 1009,
+            "likes": 0,
+            "views": 514410
+          },
+          "media": []
+        },
+        {
+          "id": "2084156180713079101",
+          "url": "https://x.com/elonmusk/status/2084156180713079101",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @teslaownersSV: Grok can now analyze any video. \n\nFrom identifying AI-generated content to explaining what's happening frame by frame, G…",
+          "createdAt": "2026-08-03T05:55:29.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 153,
+            "likes": 0,
+            "views": 431120
+          },
+          "media": []
+        },
+        {
+          "id": "2084156097405849727",
+          "url": "https://x.com/elonmusk/status/2084156097405849727",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Grok Build improvements \n\nhttps://t.co/lOJK57wDP5",
+          "createdAt": "2026-08-03T05:55:10.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 789,
+            "retweets": 434,
+            "likes": 2089,
+            "views": 1192593
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084010242329981059",
+            "url": "https://x.com/XFreeze/status/2084010242329981059",
+            "handle": "XFreeze",
+            "authorName": "X Freeze",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_normal.jpg",
+            "verified": true,
+            "text": "Grok Build keeps getting smarter.....this update expands Auto mode, gives developers more control over Bash permissions, speeds up /btw, and makes long conversations easier to navigate\n\nRelease Notes: v0.2.119\n\nFeatures:\n• Always allow for bash commands now lets you edit a free-form glob pattern instead of only word-prefix scopes.\n• Long responses now show a clickable arrow that jumps back to the start of the answer.\n• Auto mode now auto-approves more common read-only git commands and harmless file appends.\n• Plan previews now show Mermaid diagram buttons (Open Image, Copy Image Path, Copy Source).\n\nBug Fixes:\n• Gateway connections now detect and recover from dead sockets more reliably.\n• Question cards now let you Tab through answers instead of losing focus to the scrollback.\n• Resume picker no longer tries to load a session from pasted garbage when you press Enter.\n• Background task completion messages no longer grow unbounded when the task produced a huge log.\n• Plan viewer scrollbar now responds to clicks on the border column and renders without dark stripes in https://t.co/YEJ9WX5oD4.\n• Expired external auth provider credentials now correctly trigger the interactive sign-in flow instead of a silent 401 loop.\n\nPerformance:\n• /btw side questions now reuse the parent session’s cached prefix for faster responses.\n• Doctor and tmux-backed startup are now faster when no live tmux processes remain.",
+            "createdAt": "2026-08-02T20:15:35.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 45,
+              "retweets": 47,
+              "likes": 278,
+              "views": 871136
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOvjGfIWwAAhHs6.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084151542383362450",
+          "url": "https://x.com/elonmusk/status/2084151542383362450",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @minchoi: Damn... new Grok Imagine 1.5 update is wild https://t.co/2v3Pyimez5",
+          "createdAt": "2026-08-03T05:37:04.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 138,
+            "likes": 0,
+            "views": 529609
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084126845583126528/vid/avc1/1280x720/KOFEoScxNDGrTfGg.mp4?tag=25"
+            }
+          ]
+        },
+        {
+          "id": "2084150939670225208",
+          "url": "https://x.com/elonmusk/status/2084150939670225208",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @BasilTheGreat: Did you know more white slaves were taken to Africa than Black slaves taken to the United States of America\n\nWhere are o…",
+          "createdAt": "2026-08-03T05:34:40.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 1317,
+            "likes": 0,
+            "views": 433633
+          },
+          "media": []
+        },
+        {
+          "id": "2084150100759044203",
+          "url": "https://x.com/elonmusk/status/2084150100759044203",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @XFreeze: my MacBook was heating up my lap and nearly cooking my balls, so I asked Grok Build to investigate\n\nIt found the culprit 😂 htt…",
+          "createdAt": "2026-08-03T05:31:20.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 136,
+            "likes": 0,
+            "views": 470400
+          },
+          "media": []
+        },
+        {
+          "id": "2084130332643643630",
+          "url": "https://x.com/elonmusk/status/2084130332643643630",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @boringcompany: Midnight on Saturday at Boring Factory in Bastrop, TX!  \n\nTeam is welding Prufrock-MB3, which ships to Nashville in Sept…",
+          "createdAt": "2026-08-03T04:12:47.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 374,
+            "likes": 0,
+            "views": 560174
+          },
+          "media": []
+        },
+        {
+          "id": "2084130238238187774",
+          "url": "https://x.com/elonmusk/status/2084130238238187774",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @astro_anil: The Pacific Ocean this morning from the cupola with an iPhone https://t.co/YNrjAvaPMH",
+          "createdAt": "2026-08-03T04:12:24.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 3460,
+            "likes": 0,
+            "views": 449143
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOtYfVxWAAAE1-4.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084114848338567361",
+          "url": "https://x.com/elonmusk/status/2084114848338567361",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @Rothmus: Every intellectual who invents excuses for mass murder eventually learns the commie regime has no permanent use for useful idi…",
+          "createdAt": "2026-08-03T03:11:15.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 1023,
+            "likes": 0,
+            "views": 545664
+          },
+          "media": []
+        },
+        {
+          "id": "2084112901384643051",
+          "url": "https://x.com/elonmusk/status/2084112901384643051",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @postagixyz: Emad Mostaque @EMostaque came on PostAGI and said AI had already found 121 years of missing algebra in Einstein's equations…",
+          "createdAt": "2026-08-03T03:03:31.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 328,
+            "likes": 0,
+            "views": 491560
+          },
+          "media": []
+        },
+        {
+          "id": "2084109495827931344",
+          "url": "https://x.com/elonmusk/status/2084109495827931344",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Suicidal empathy",
+          "createdAt": "2026-08-03T02:49:59.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2032,
+            "retweets": 6059,
+            "likes": 39819,
+            "views": 3873629
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083977417266254018",
+            "url": "https://x.com/BasilTheGreat/status/2083977417266254018",
+            "handle": "BasilTheGreat",
+            "authorName": "Basil the Great",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1870853024798715904/f7G0cKa9_normal.jpg",
+            "verified": true,
+            "text": "This is Elizabeth Ross\nShe went to Greece to help illegal migrants cross into Europe\nThere she met an Afghan man and spent time with him\nThe Afghan man murdered her and put her body in a suitcase\nHe also used her bank cards to rob money\n\nThere is a valuable lesson here https://t.co/Rz2yEmtZ4c",
+            "createdAt": "2026-08-02T18:05:09.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 1560,
+              "retweets": 6179,
+              "likes": 24874,
+              "views": 3611315
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOvGDysW0AEasio.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084108995980108154",
+          "url": "https://x.com/elonmusk/status/2084108995980108154",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "AI is a supersonic tsunami https://t.co/JSaE91DkHS",
+          "createdAt": "2026-08-03T02:48:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2201,
+            "retweets": 2123,
+            "likes": 22022,
+            "views": 3946490
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw-FlfWEAAm9RX.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084099749922165199",
+          "url": "https://x.com/elonmusk/status/2084099749922165199",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Project Hail Mary has sick beats \nhttps://t.co/heS2004ej8",
+          "createdAt": "2026-08-03T02:11:15.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 1474,
+            "retweets": 918,
+            "likes": 6544,
+            "views": 3217535
+          },
+          "media": []
+        },
+        {
+          "id": "2084032763280138546",
+          "url": "https://x.com/elonmusk/status/2084032763280138546",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "The fake alive human fraud is 10 times worse in America &amp; Europe",
+          "createdAt": "2026-08-02T21:45:04.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 1605,
+            "retweets": 3121,
+            "likes": 19347,
+            "views": 5572393
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083719789676044719",
+            "url": "https://x.com/cremieuxrecueil/status/2083719789676044719",
+            "handle": "cremieuxrecueil",
+            "authorName": "Crémieux",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1637507712983375875/EQHiqVq8_normal.jpg",
+            "verified": true,
+            "text": "After a supposedly 111-year-old man was found to have been dead since 81 and unreported so his daughter could keep collecting his pension checks, Japanese authorities began investigating the country's oldest old.\n\nThey found an insane situation. https://t.co/1JMbGzvB9A",
+            "createdAt": "2026-08-02T01:01:26.000Z",
+            "ageDays": 1,
+            "metrics": {
+              "replies": 117,
+              "retweets": 316,
+              "likes": 4034,
+              "views": 5220378
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOrb2l5X0AEuZ2J.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084031001223725344",
+          "url": "https://x.com/elonmusk/status/2084031001223725344",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @nickshirleyy: Spain, I’ve come to assess the situation.\nThe West must stand strong or fall. https://t.co/KabYEIphUS",
+          "createdAt": "2026-08-02T21:38:04.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 9271,
+            "likes": 0,
+            "views": 568407
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOuS-HSXwAA9WKn.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083979613156340154",
+          "url": "https://x.com/elonmusk/status/2083979613156340154",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Accurate 😂 https://t.co/24UdrFlT5F",
+          "createdAt": "2026-08-02T18:13:52.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 3189,
+            "retweets": 3759,
+            "likes": 34526,
+            "views": 7344797
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOvIaZcXYAIqX15.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083800942927839307",
+          "url": "https://x.com/elonmusk/status/2083800942927839307",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Grok can analyze any video \nhttps://t.co/rpWSsv5C6t",
+          "createdAt": "2026-08-02T06:23:54.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 2254,
+            "retweets": 1807,
+            "likes": 9851,
+            "views": 6275824
+          },
+          "media": []
+        },
+        {
+          "id": "2083800687561908662",
+          "url": "https://x.com/elonmusk/status/2083800687561908662",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "True",
+          "createdAt": "2026-08-02T06:22:53.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 1415,
+            "retweets": 1751,
+            "likes": 8326,
+            "views": 5593092
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083762133313929263",
+            "url": "https://x.com/cb_doge/status/2083762133313929263",
+            "handle": "cb_doge",
+            "authorName": "DogeDesigner",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_normal.jpg",
+            "verified": true,
+            "text": "Grok can watch and analyze videos for you.\n\nJust upload a video the same way you upload an image and ask Grok anything about it. https://t.co/G2thUXYeBj",
+            "createdAt": "2026-08-02T03:49:41.000Z",
+            "ageDays": 1,
+            "metrics": {
+              "replies": 267,
+              "retweets": 225,
+              "likes": 1273,
+              "views": 4110177
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2039032902558814209/vid/avc1/1092x1080/JQZGkTU0TB2rf8Zd.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083799455736709601",
+          "url": "https://x.com/elonmusk/status/2083799455736709601",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @Rothmus: In stark contrast to what Deng did in China, up to a million North Koreans starved to death in the 1990s because their governm…",
+          "createdAt": "2026-08-02T06:18:00.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 0,
+            "retweets": 1263,
+            "likes": 0,
+            "views": 639679
+          },
+          "media": []
+        },
+        {
+          "id": "2083743602627297283",
+          "url": "https://x.com/elonmusk/status/2083743602627297283",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "RT @FFmpeg: Thank you, @cursor_ai, for providing free credits to several FFmpeg developers. These credits will support their ongoing work o…",
+          "createdAt": "2026-08-02T02:36:03.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 0,
+            "retweets": 513,
+            "likes": 0,
+            "views": 721315
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "SearchTimeline",
+      "requested": 20,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2083034836097192096",
+          "url": "https://x.com/elonmusk/status/2083034836097192096",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Wow, the situation in Spain looks crazy! https://t.co/MrxMS4OCvG",
+          "createdAt": "2026-07-31T03:39:40.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 21193,
+            "retweets": 53018,
+            "likes": 446632,
+            "views": 25547266
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083034652650975233/vid/avc1/1080x1344/NHZCbR2hZCp_Psgn.mp4"
+            }
+          ]
+        },
+        {
+          "id": "1823742501884453312",
+          "url": "https://x.com/elonmusk/status/1823742501884453312",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Haters will say this is AI  🕺🕺 https://t.co/vqWVxiYXeD",
+          "createdAt": "2024-08-14T15:24:30.000Z",
+          "ageDays": 718,
+          "metrics": {
+            "replies": 99012,
+            "retweets": 203692,
+            "likes": 1730059,
+            "views": 145926599
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/1823742429050417152/vid/avc1/720x1280/Jjkm71VS_QRjWT3p.mp4?tag=16"
+            }
+          ]
+        },
+        {
+          "id": "2084108995980108154",
+          "url": "https://x.com/elonmusk/status/2084108995980108154",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "AI is a supersonic tsunami https://t.co/JSaE91DkHS",
+          "createdAt": "2026-08-03T02:48:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2201,
+            "retweets": 2123,
+            "likes": 22022,
+            "views": 3946490
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw-FlfWEAAm9RX.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083659022150815997",
+          "url": "https://x.com/elonmusk/status/2083659022150815997",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "@CuriosityonX https://t.co/yyOoBOlbhj",
+          "createdAt": "2026-08-01T20:59:58.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 1476,
+            "retweets": 671,
+            "likes": 14844,
+            "views": 667802
+          },
+          "media": [
+            {
+              "type": "animated_gif",
+              "url": "https://video.twimg.com/tweet_video/HOqk1ZFWsAAhwSh.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082243743013614012",
+          "url": "https://x.com/elonmusk/status/2082243743013614012",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "https://t.co/XneE327cx9",
+          "createdAt": "2026-07-28T23:16:09.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 3887,
+            "retweets": 16793,
+            "likes": 105948,
+            "views": 8393161
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/1945927921241137153/vid/avc1/1280x720/xXjCZn0JTNMbSD2M.mp4?tag=14"
+            }
+          ]
+        },
+        {
+          "id": "2082346677961465948",
+          "url": "https://x.com/elonmusk/status/2082346677961465948",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "@paulg Yeah",
+          "createdAt": "2026-07-29T06:05:10.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 53,
+            "retweets": 38,
+            "likes": 538,
+            "views": 59869
+          },
+          "media": []
+        },
+        {
+          "id": "2082655819657875858",
+          "url": "https://x.com/elonmusk/status/2082655819657875858",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "True",
+          "createdAt": "2026-07-30T02:33:35.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 5606,
+            "retweets": 22569,
+            "likes": 124427,
+            "views": 8159516
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2082549080035868732",
+            "url": "https://x.com/DrEliDavid/status/2082549080035868732",
+            "handle": "DrEliDavid",
+            "authorName": "Dr. Eli David",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1883187249740681216/OYvBZ0Ym_normal.jpg",
+            "verified": true,
+            "text": "Hitler wasn't \"far right\". He was far left, and today's woke left shares nearly identical ideology with him. https://t.co/pbwOzu9zj3",
+            "createdAt": "2026-07-29T19:29:27.000Z",
+            "ageDays": 4,
+            "metrics": {
+              "replies": 2315,
+              "retweets": 5748,
+              "likes": 33851,
+              "views": 12171318
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/1945927921241137153/vid/avc1/1280x720/xXjCZn0JTNMbSD2M.mp4?tag=14"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083304103799664685",
+          "url": "https://x.com/elonmusk/status/2083304103799664685",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Nigeria alone had 4 million more births than the entire EU last year! https://t.co/CuQ3B8YHks",
+          "createdAt": "2026-07-31T21:29:38.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 9066,
+            "retweets": 8092,
+            "likes": 37072,
+            "views": 6789026
+          },
+          "media": []
+        },
+        {
+          "id": "2084109495827931344",
+          "url": "https://x.com/elonmusk/status/2084109495827931344",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Suicidal empathy",
+          "createdAt": "2026-08-03T02:49:59.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 2032,
+            "retweets": 6058,
+            "likes": 39816,
+            "views": 3869898
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083977417266254018",
+            "url": "https://x.com/BasilTheGreat/status/2083977417266254018",
+            "handle": "BasilTheGreat",
+            "authorName": "Basil the Great",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1870853024798715904/f7G0cKa9_normal.jpg",
+            "verified": true,
+            "text": "This is Elizabeth Ross\nShe went to Greece to help illegal migrants cross into Europe\nThere she met an Afghan man and spent time with him\nThe Afghan man murdered her and put her body in a suitcase\nHe also used her bank cards to rob money\n\nThere is a valuable lesson here https://t.co/Rz2yEmtZ4c",
+            "createdAt": "2026-08-02T18:05:09.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 1560,
+              "retweets": 6177,
+              "likes": 24872,
+              "views": 3611315
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOvGDysW0AEasio.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "1594500655724609536",
+          "url": "https://x.com/elonmusk/status/1594500655724609536",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "And lead us not into temptation … https://t.co/8qNOXzwXS9",
+          "createdAt": "2022-11-21T01:19:15.000Z",
+          "ageDays": 1351,
+          "metrics": {
+            "replies": 57762,
+            "retweets": 75045,
+            "likes": 934397,
+            "views": null
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/FiDN441XEAEq5lc.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083267800227815725",
+          "url": "https://x.com/elonmusk/status/2083267800227815725",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Talk to @Grok. \n\nYou can leave Grok voice on and just tap mute when you’re talking to someone else.",
+          "createdAt": "2026-07-31T19:05:23.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 861,
+            "retweets": 1025,
+            "likes": 4424,
+            "views": 2883574
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083162039908794795",
+            "url": "https://x.com/dvorahfr/status/2083162039908794795",
+            "handle": "dvorahfr",
+            "authorName": "Déborah",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1605451924144373760/K27zpEfc_normal.jpg",
+            "verified": true,
+            "text": "Have you ever tried prompting by talking to Grok? It's really cool.\nI don't know why, but I'd never tried it before—it's really good!",
+            "createdAt": "2026-07-31T12:05:08.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 44,
+              "retweets": 16,
+              "likes": 206,
+              "views": 2471002
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "1517707521343082496",
+          "url": "https://x.com/elonmusk/status/1517707521343082496",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "in case u need to lose a boner fast https://t.co/fcHiaXKCJi",
+          "createdAt": "2022-04-23T03:30:45.000Z",
+          "ageDays": 1563,
+          "metrics": {
+            "replies": 60051,
+            "retweets": 113649,
+            "likes": 1234037,
+            "views": null
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/FQ_68lnWQAIuYMM.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082955718743761002",
+          "url": "https://x.com/elonmusk/status/2082955718743761002",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "All military age males means it is an invasion",
+          "createdAt": "2026-07-30T22:25:17.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 10450,
+            "retweets": 54633,
+            "likes": 267609,
+            "views": 9707766
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2082911773469127065",
+            "url": "https://x.com/CollinRugg/status/2082911773469127065",
+            "handle": "CollinRugg",
+            "authorName": "Collin Rugg",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1325087660428447746/4DL2iq76_normal.jpg",
+            "verified": true,
+            "text": "NEW: Spain is now deploying its military after thousands of military-aged men stormed over the border into Ceuta, Spain.\n\nCeuta authorities are calling on Madrid to declare a national emergency after the border \"totally collapsed.\"\n\n\"The situation is absolute chaos. It’s not possible to give precise numbers, but there are thousands of migrants crossing,\" said head of the association that represents Spain’s Civil Guard officers in Ceuta, Rachid Sbihi, to AP. \n\nThe Trump White House is now ripping Europe for its far-left policies.\n\n\"President Trump has long warned Europe what would happen if they continue to implement far-left, globalist policies, including enabling mass migration,\" said WH principal deputy press secretary Anna Kelly to Fox.\n\n\"Spain and other countries who have adopted this destructive philosophy should immediately reverse course or risk their own demise.\"",
+            "createdAt": "2026-07-30T19:30:40.000Z",
+            "ageDays": 3,
+            "metrics": {
+              "replies": 2114,
+              "retweets": 5257,
+              "likes": 22758,
+              "views": 11793701
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2082911541398237184/vid/avc1/1080x1080/qZAKLnZfg6tLsmLa.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083353705504469233",
+          "url": "https://x.com/elonmusk/status/2083353705504469233",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "SpaceX is hiring exceptional engineering &amp; skilled trades talent to build &amp; operate the most powerful AI supercomputer clusters on &amp; off Earth. \n\nIf interested, please email 3 bullet points demonstrating evidence of exceptional ability &amp; your resume to datacenters@spacex.com.",
+          "createdAt": "2026-08-01T00:46:44.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 6128,
+            "retweets": 7981,
+            "likes": 59642,
+            "views": 8568947
+          },
+          "media": []
+        },
+        {
+          "id": "1514720245113577473",
+          "url": "https://x.com/elonmusk/status/1514720245113577473",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "i♥️u",
+          "createdAt": "2022-04-14T21:40:23.000Z",
+          "ageDays": 1571,
+          "metrics": {
+            "replies": 75794,
+            "retweets": 69700,
+            "likes": 1039295,
+            "views": null
+          },
+          "media": []
+        },
+        {
+          "id": "2082615702884872698",
+          "url": "https://x.com/elonmusk/status/2082615702884872698",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "@TRobinsonNewEra I suspect that crime from Chinese, Japanese or Koreans in the UK is close to zero",
+          "createdAt": "2026-07-29T23:54:11.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 749,
+            "retweets": 745,
+            "likes": 20613,
+            "views": 720274
+          },
+          "media": []
+        },
+        {
+          "id": "2083979613156340154",
+          "url": "https://x.com/elonmusk/status/2083979613156340154",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Accurate 😂 https://t.co/24UdrFlT5F",
+          "createdAt": "2026-08-02T18:13:52.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 3189,
+            "retweets": 3759,
+            "likes": 34527,
+            "views": 7344797
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOvIaZcXYAIqX15.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1812256998588662068",
+          "url": "https://x.com/elonmusk/status/1812256998588662068",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "I fully endorse President Trump and hope for his rapid recovery https://t.co/ZdxkF63EqF",
+          "createdAt": "2024-07-13T22:45:13.000Z",
+          "ageDays": 750,
+          "metrics": {
+            "replies": 82569,
+            "retweets": 331212,
+            "likes": 2189291,
+            "views": 224162129
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/1812256938383568896/vid/avc1/1280x720/52mor4g7sXNKZebp.mp4?tag=16"
+            }
+          ]
+        },
+        {
+          "id": "1523465632502906880",
+          "url": "https://x.com/elonmusk/status/1523465632502906880",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "If I die under mysterious circumstances, it’s been nice knowin ya",
+          "createdAt": "2022-05-09T00:51:26.000Z",
+          "ageDays": 1547,
+          "metrics": {
+            "replies": 129285,
+            "retweets": 147476,
+            "likes": 1653950,
+            "views": null
+          },
+          "media": []
+        },
+        {
+          "id": "2082712206169256279",
+          "url": "https://x.com/elonmusk/status/2082712206169256279",
+          "handle": "elonmusk",
+          "authorName": "Elon Musk",
+          "verified": true,
+          "text": "Congratulations to the Tesla Team!\n\n10 million vehicles manufactured is an incredible amount of work.",
+          "createdAt": "2026-07-30T06:17:39.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 5127,
+            "retweets": 8596,
+            "likes": 85356,
+            "views": 8405932
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2082707648148099363",
+            "url": "https://x.com/Tesla/status/2082707648148099363",
+            "handle": "Tesla",
+            "authorName": "Tesla",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_normal.png",
+            "verified": true,
+            "text": "Produced our 10 millionth Tesla globally at Fremont Factory this week!\n\nOnly 6 years ago, Fremont Factory made our 1 millionth vehicle https://t.co/ps4H6tFgUQ",
+            "createdAt": "2026-07-30T05:59:32.000Z",
+            "ageDays": 4,
+            "metrics": {
+              "replies": 1101,
+              "retweets": 2194,
+              "likes": 19015,
+              "views": 8104174
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2082707383021895680/vid/avc1/3840x2160/3TqETmRZOCHc1hNC.mp4"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "evidenceGaps": []
+}

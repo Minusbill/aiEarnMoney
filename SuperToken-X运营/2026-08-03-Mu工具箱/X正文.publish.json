@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T08:30:41+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-03-Mu工具箱/X正文.md",
+    "sha256": "bbf26e505c1c64a18b5ab25b55b5bca60701a508aa53e1d8dce3a003c3e80f29"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Mu：把“日常互联网”做成 Agent 工具箱",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "cf861ad9c2de0c86c748b6979d87fd6cc4a7f71e2deacaada5bece90b5bae8f5",
+    "body_start_sentinel": "一个挺实用的开源项目刚在 Hacker News 出现：Mu，想把“日常互联网”直接做成 Agent 的工具箱。",
+    "body_end_sentinel": "来源：Mu 官方仓库 README 与 GitHub 页面；工具数量和能力以当前版本为准。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

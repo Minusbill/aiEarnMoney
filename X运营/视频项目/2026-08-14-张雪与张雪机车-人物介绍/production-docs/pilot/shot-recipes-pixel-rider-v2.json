@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot/timeline-pixel-rider-v2.json",
+  "methodBoundary": "本代表段只验证横向像素人物路线、概念和事实边界、字幕安全区与 2026 年资料窗。它不构成正式声线、完整片视觉或第三方素材发布授权。",
+  "shots": [
+    {
+      "id": "pixel-rider-horizontal-route",
+      "timelineBeatIds": ["pixel-rider-2006", "pixel-rider-2009-2013", "pixel-rider-2017", "pixel-rider-2023", "pixel-rider-2024", "pixel-rider-2026"],
+      "renderer": "remotion-2d",
+      "narrativeAction": "从 2006 年的车队愿望出发，把职业、造车、共同创业、达喀尔和重庆重新造车放在一条水平线上。",
+      "mainMotion": "六个小型像素人物与通用车依次穿过不透明检查点并向右前进。角色只有 1 至 2 像素的步伐上下位移，镜头、道路和节点不抖动。",
+      "cameraVector": "locked orthographic 16:9",
+      "sourceAssets": [
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-teen-repair-v2-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "7bc46816216618844c963a680b6e3436a21ccf862e4c15fc20e80c96ec54f71d"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-2006-rider-v2-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "c6cbc226f48d8aeabe2cbf470e85e8f7065efde7697e2386c142f8188e29ffbf"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-young-builder-v2-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "bd46d72b1fdf6714ae7d24ed7caa86163379815949a69918956e050357301ae2"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-kove-era-v2-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "14b0609188dac7a40ee67b2b0d95b7c9a71696b18acc9e6dcc9dfe77a3200be8"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-current-street-v2-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "49e9f8e3ddbfe2ae93c531675d2e6c3895fa9ca867d5834a09c82da9ed86284d"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-current-sport-v2-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "fba6da9039293467c10fa9d0d62ced949925571bbb38f7521c845b58a1a2741f"
+        }
+      ],
+      "startState": "2006 节点、少年修车角色和事实说明已经可读；路线保持水平。",
+      "endState": "2026 节点与最终概念车抵达右侧终点，路线退为资料窗的背景。",
+      "transitionOut": {
+        "mechanism": "single_state_expand",
+        "reason": "只有 2026 概念路线降低权重后，真实赛事资料窗才成为主要可读状态。"
+      },
+      "hold": { "minSec": 0.45, "reviewFrames": [0, 126, 328, 560, 685, 720] }
+    },
+    {
+      "id": "pixel-rider-worldssp-evidence-window",
+      "timelineBeatIds": ["pixel-rider-2026"],
+      "renderer": "remotion-factual-photo-window",
+      "narrativeAction": "路线抵达 2026 年后，以官方图片和明确文本落到车手、车型和两场分站胜利。",
+      "mainMotion": "官方资料窗从终点节点平移展开，完成后保持静止；不使用未获授权的赛事转播视频。",
+      "cameraVector": "locked 16:9, no crop motion",
+      "sourceAssets": [
+        {
+          "file": "assets/derived/worldsbk-race2-zxmoto-official-quiet-evidence.jpg",
+          "evidenceRole": "factual_subject",
+          "subject": "WorldSSP 葡萄牙站 Race 2 的 ZXMOTO 820RR、Debise 与终点现场",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "8d54064d1dea7c303e88bc821182bd677856889f6bf67c5ca91a332898987ad8",
+          "rightsBoundary": "官方公开图片仅作内部候选事实窗口；公开使用前仍需按图片权利边界审核。"
+        }
+      ],
+      "startState": "照片缩在 2026 终点附近，人物路线仍可辨认。",
+      "endState": "官方图片、车手、车型、两场胜利和来源行完整可读，底部字幕不交叠。",
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段在资料窗稳定阅读后结束。" },
+      "hold": { "minSec": 1, "reviewFrames": [780, 932] }
+    }
+  ]
+}

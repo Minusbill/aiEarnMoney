@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T20:54:52+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-Palantir-Q2财报前瞻/post.md",
+    "sha256": "f49ece432fc3e72230f2b4cabe6f7d4bf53fdd93f2f10a52215b728adab029d2"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Palantir 今晚盘后财报：该盯哪一行",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "4c84d8a4c24a75c73d7f8873f05fa89184c330100c392cbf7cfa6f9dbf5ed63c",
+    "body_start_sentinel": "今晚美股盘后，Palantir 要交二季度成绩单。👀",
+    "body_end_sentinel": "实际数字，等盘后再看。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

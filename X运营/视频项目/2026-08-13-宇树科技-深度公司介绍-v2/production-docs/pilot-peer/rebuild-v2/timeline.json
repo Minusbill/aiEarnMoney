@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "purpose": "新版正式 B 旁白的国内同行代表段。先建立每家真实产品形态，再呈现 2025 年同口径经营样本，并明确比较边界。",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 48.6,
+  "timingAuthority": {
+    "file": "audio/pilots/peer-chapter-v2-200.232-248.803.wav",
+    "sha256": "281dbf2cf6af3610e93f4c93896cecb2d21d900123dd4c26a5dc1a07e6528c38",
+    "durationSec": 48.571,
+    "sourceRangeSec": { "start": 200.232, "end": 248.803 },
+    "sourceAudio": "audio/narration.mp3",
+    "sourceAudioSha256": "18b3da2988648e44a050b422758739a041ec9650684c2c2833df5714ca0f7461",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "performance": "B：成熟、亲近、思路型科技讲解。"
+  },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "sourceRole": "reviewed_narration",
+    "authoritativeText": "production-docs/narration.txt",
+    "captionsFile": "production-docs/pilot-peer/rebuild-v2/captions.json",
+    "asr": { "role": "timing_only", "file": "production-docs/captions.json" }
+  },
+  "renderer": "remotion:UnitreePeerComparisonPilotV2",
+  "beats": [
+    { "id": "peer-product-ubtech", "startSec": 0, "endSec": 5, "intent": "用 Walker S 真实官网图建立工业人形对象。" },
+    { "id": "peer-product-dobot", "startSec": 5, "endSec": 8.9, "intent": "用 CRA 官网连续动作建立协作机械臂对象。" },
+    { "id": "peer-product-deeprobotics", "startSec": 8.9, "endSec": 13.2, "intent": "用绝影 X30 官网连续演示建立行业四足对象。" },
+    { "id": "peer-product-leju", "startSec": 13.2, "endSec": 19.2, "intent": "用 KUAVO 5 / 5-W 官网图建立人形和轮式人形对象。" },
+    { "id": "peer-operating-chart", "startSec": 19.2, "endSec": 42.834, "intent": "按旁白顺序展开同口径收入与扣非净利率，不让数据替代产品范围。" },
+    { "id": "peer-boundary", "startSec": 42.834, "endSec": 48.6, "intent": "明确经营样本不等于技术排名，收束到任务、客户和产品范围。" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "OpenAI 状态页刚新增两起服务事件：\n\n使用文件和图片的 ChatGPT 对话，错误率已改善，状态是 monitoring；Custom GPT Actions 仍在 investigating。\n\n先别把它们概括成“ChatGPT 全面宕机”。前一项在观察恢复，后一项的影响范围和恢复时间还没有官方结论。\n\n文件/图片对话：https://status.openai.com/incidents/01KZ9E7QD8WFJD5DMF73QGVYH8  \nCustom GPT Actions：https://status.openai.com/incidents/01KZ9DMQD2GJ8JJWDN7572RH78",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

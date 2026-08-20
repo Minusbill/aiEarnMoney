@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">SuperToken Token Core S</title>
+  <desc id="desc">A fluid white S wraps around a bright mint token on a graphite background.</desc>
+  <rect width="1024" height="1024" fill="#0B0F0E"/>
+  <path
+    d="M718 300C661 221 557 190 438 205C327 219 259 281 259 372C259 466 346 501 493 520C635 539 705 571 705 652C705 735 628 786 519 798C406 811 316 777 263 707"
+    fill="none"
+    stroke="#F4F7F5"
+    stroke-width="154"
+    stroke-linecap="round"
+  />
+  <rect x="441" y="449" width="142" height="142" rx="28" fill="#24E39A" stroke="#0B0F0E" stroke-width="24"/>
+</svg>

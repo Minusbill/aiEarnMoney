@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-longform",
+  "account": "纯纯AI",
+  "mode": "publish",
+  "state": "ready_to_publish",
+  "title": "AI漫剧怎么做？先看这3条路线",
+  "longform_title": "MiniMax H3、Seedance与可灵：全民漫剧进入前夜",
+  "body_file": "../../MiniMax-H3-视频大模型-公众号-2026-08-06/公众号文章.md",
+  "template": "简约基础",
+  "generated_page_count": 6,
+  "uploaded_media_count": 0,
+  "retained_local_images": [
+    "images/01-cover.png",
+    "images/02-minimax-h3-official.png",
+    "images/03-seedance-official.jpg",
+    "images/04-kling-official.jpg",
+    "images/05-workflow.png"
+  ],
+  "sources": [
+    "https://www.minimaxi.com/blog/minimax-h3",
+    "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+    "https://seed.bytedance.com/zh/seedance2_0",
+    "https://klingai.com/"
+  ],
+  "claim_boundary": "不做三者画质排名；官方展示素材不作为独立实测；“全民漫剧”是内容趋势判断，不写成既成事实。",
+  "editor_check": {
+    "checked_at": "2026-08-06T19:49:12+08:00",
+    "result": "ready_to_publish",
+    "reason": "账号纯纯AI；短标题、106 字摘要、1538 字正文和简约基础模板生成的 6 页长文均在编辑器可见；未上传图片，保留本地素材以备后续图文版使用。"
+  },
+  "published_at_observed": null,
+  "public_url": null,
+  "unpublished_reason": null
+}

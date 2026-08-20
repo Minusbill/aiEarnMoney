@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0",
+  "status": "machine_aligned_pending_human_review",
+  "method": "whisper.cpp small zh sentence timestamps on selected B master, then add exact 2 second opening silence",
+  "source": {
+    "selectedLabel": "B",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "rawAudioFile": "audio/auditions/unitree-deep-pilot-minus5.mp3",
+    "rawAudioSha256": "a4143da6ed4b03760923ffe33f395302e275f9fca0fb02891283dda9ec410139",
+    "masterAudioFile": "audio/pilot-narration-xiaohe-b-master.wav",
+    "masterAudioSha256": "93cffc5225f3c81681939c8247df24aa81887891359925b8580aaa49d4cb240a",
+    "masterDurationSec": 11.616,
+    "referenceAudioFile": "audio/pilot-narration-xiaohe-selected.wav",
+    "referenceAudioSha256": "ee6338e6a935039149ff2fcacdf7d4b432298986b95dec47cba969a37fa0e940",
+    "referenceDurationSec": 13.616,
+    "openingSilenceSec": 2,
+    "asrArtifact": "production-docs/alignment/pilot-b-whisper-small.json",
+    "asrModel": "/Users/bill/.cache/chunchunai-video/whisper/ggml-small.bin",
+    "asrModelSha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b"
+  },
+  "audioProcessing": {
+    "operation": "decode selected MP3 to mono PCM WAV and apply fixed +3.5 dB linear gain; prepend 2.000 seconds of mono PCM silence",
+    "forbiddenOperationsApplied": [],
+    "timeStretch": false,
+    "pitchShift": false,
+    "pauseEdit": false,
+    "limiter": false,
+    "measuredIntegratedLufs": -18.5,
+    "measuredTruePeakDb": -1.8
+  },
+  "sentences": [
+    {
+      "id": "s1",
+      "authoritativeText": "2025 年春晚，是宇树进入大众视野的关键节点。",
+      "asrStartSec": 0,
+      "asrEndSec": 4.6,
+      "timelineStartSec": 2,
+      "timelineEndSec": 6.6
+    },
+    {
+      "id": "s2",
+      "authoritativeText": "可它真的只会跳秧歌吗？",
+      "asrStartSec": 4.6,
+      "asrEndSec": 6.8,
+      "timelineStartSec": 6.6,
+      "timelineEndSec": 8.8
+    },
+    {
+      "id": "s3",
+      "authoritativeText": "今天先把舞蹈按下暂停。",
+      "asrStartSec": 6.8,
+      "asrEndSec": 9.2,
+      "timelineStartSec": 8.8,
+      "timelineEndSec": 11.2
+    },
+    {
+      "id": "s4",
+      "authoritativeText": "宇树究竟是一家什么公司？",
+      "asrStartSec": 9.2,
+      "asrEndSec": 11.6,
+      "timelineStartSec": 11.2,
+      "timelineEndSec": 13.6
+    }
+  ],
+  "knownAsrLimit": "ASR 将‘宇树’误写为‘宇宿’，并把部分简体字规范为繁体。ASR 文本不进入字幕；只使用四个句群边界。最后 0.016 秒保留原始音频尾部。",
+  "humanChecksRequired": [
+    "确认 00:02.00 首句进入自然，没有第一帧立即发声。",
+    "确认 00:06.60、00:08.80、00:11.20 的字幕切换都在前句完整结束后发生。",
+    "确认 00:13.60 旁白收住且画面终态已经建立，不出现卡半屏或继续漂移。"
+  ]
+}

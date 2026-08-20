@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "timelineAuthority": "production-docs/pilot-peer/rebuild-v2/timeline.json",
+  "renderer": "remotion:UnitreePeerComparisonPilotV2",
+  "scopeBoundary": "四家同行的画面只建立官网公开产品形态。图表只比较招股书 p140 的 2025 年经营样本；两者不能合成技术、国家或全行业排名。",
+  "shots": [
+    {
+      "id": "peer-product-ubtech",
+      "timelineBeatIds": ["peer-product-ubtech"],
+      "narrativeAction": "以 Walker S 真实官网图开始，先否定排座次的错误观看方式。",
+      "mainMotion": "settled_official_product_still",
+      "startState": "Walker S 官网主视觉是唯一主要可读状态。",
+      "endState": "产品形态和来源已读清，再直接切入 CRA。",
+      "cameraVector": "1.025→1.000 的确定性轻微定镜。",
+      "handoff": "direct_hard_cut_distinct_company_no_blank_frame",
+      "hold": { "minSec": 7.852, "reviewFrames": [0, 76, 160, 235] },
+      "audioAnchor": "看同行，第一步不是排座次。／先看每家公司做什么产品。",
+      "sourceAssets": [{ "file": "assets/peer-official/ubtech-walker-s-official.webp", "runtimeFile": "motion-runtime/public/unitree-deep-dive-peer-pilot/assets/peer-official/ubtech-walker-s-official.webp", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "优必选 Walker S", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "539f395701d22bb2819f5f4fb1b4a441bb456afa288d9e1da1ff81f007c16aa5", "source": "https://www.ubtrobot.com/cn/humanoid/products/walker-s", "rightsBoundary": "只证明官网公开的工业人形产品形态和公司定位。" }]
+    },
+    {
+      "id": "peer-product-dobot",
+      "timelineBeatIds": ["peer-product-dobot"],
+      "narrativeAction": "以 CRA 真实官网动作建立协作机械臂产品线。",
+      "mainMotion": "continuous_official_product_action",
+      "startState": "CRA 官网公开动作是唯一主要可读状态。",
+      "endState": "连续动作保持完整，再直接切入 X30。",
+      "cameraVector": "源片原生取景。",
+      "handoff": "direct_hard_cut_distinct_company_no_blank_frame",
+      "hold": { "minSec": 3.033, "reviewFrames": [236, 280, 326] },
+      "audioAnchor": "优必选的 Walker S 是工业人形。／越疆的 CRA 是协作机械臂产品线。",
+      "sourceAssets": [{ "file": "assets/peer-official/dobot-cra-safe-1.10-4.70.mp4", "runtimeFile": "motion-runtime/public/unitree-deep-dive-peer-pilot/assets/peer-official/dobot-cra-safe-1.10-4.70.mp4", "kind": "official_product_video_safe_derivative", "evidenceRole": "factual_subject", "subject": "越疆 CRA 系列协作机械臂官网公开演示", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "00804f271f12a00ffd79ee0ec7159820c8922bd29590d72aa12389b91db9efa4", "source": "https://www.dobot.cn/products/cra-series/cra.html", "rightsBoundary": "只证明官网公开的协作机械臂产品形态，不比较任务效果或产品优劣。", "visualFlashSource": { "reportFile": "production-docs/pilot-peer/rebuild-v2/source-qa/dobot-cra-safe-visual-flash-scan.json", "reportSha256": "bfc3983cb129d308a3b66e5e50f9a7e77bff49b884a5667b2e21b4a97851edfe", "sourceSha256": "00804f271f12a00ffd79ee0ec7159820c8922bd29590d72aa12389b91db9efa4", "usedRange": { "startSec": 0, "endSec": 3.033333 }, "entryStrategy": "direct_safe_range", "entryStrategyNote": "CRA 安全派生从已扫描的稳定首帧开始，直接切入独立公司产品镜头。", "exitStrategy": "hold_then_cut", "exitStrategyNote": "安全片段在稳定末态停留后直接切入 X30 官网产品图，不叠加两套可读状态。", "sustainedChanges": [], "humanReview": "pending" } }]
+    },
+    {
+      "id": "peer-product-deeprobotics",
+      "timelineBeatIds": ["peer-product-deeprobotics"],
+      "narrativeAction": "以绝影 X30 的官网产品图建立行业级四足产品对象；不再把被栏杆遮挡的官网演示当作主视觉。",
+      "mainMotion": "settled_official_product_still",
+      "startState": "X30 官网产品图完整可见，主体没有被 16:9 裁切。",
+      "endState": "产品形态稳定可读后切入乐聚官网图。",
+      "cameraVector": "contain 保留原始 4:3 构图；1.025→1.000 的确定性轻微定镜。",
+      "handoff": "direct_hard_cut_distinct_company_no_blank_frame",
+      "hold": { "minSec": 4, "reviewFrames": [327, 350, 400, 446] },
+      "audioAnchor": "云深处的绝影 X30 面向行业级四足场景。",
+      "sourceAssets": [{ "file": "assets/peer-official/deeprobotics-x30-official-product-20260815.jpg", "runtimeFile": "motion-runtime/public/unitree-deep-dive-peer-pilot/assets/peer-official/deeprobotics-x30-official-product-20260815.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "云深处绝影 X30 官网产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "eeb925ea346993dcca1a24f793cf47f20a23ce91d764e4c8ff8915c24d6d7c0a", "source": "https://www.deeprobotics.cn/robot/index/product3.html", "rightsBoundary": "只证明官网公开的行业级四足产品形态，不把官网参数或产品图改写成第三方性能。" }]
+    },
+    {
+      "id": "peer-product-leju",
+      "timelineBeatIds": ["peer-product-leju"],
+      "narrativeAction": "以 KUAVO 5 / 5-W 官网图建立双足和轮式人形的产品范围。",
+      "mainMotion": "settled_official_product_still",
+      "startState": "KUAVO 5 / 5-W 官网图是唯一主要可读状态。",
+      "endState": "产品标签读清后，同色深底直接进入经营图表。",
+      "cameraVector": "1.025→1.000 的确定性轻微定镜。",
+      "handoff": "same_dark_canvas_chart_reveal",
+      "hold": { "minSec": 4.306, "reviewFrames": [447, 500, 550, 575] },
+      "audioAnchor": "乐聚展示 KUAVO 5 和 5-W 等人形形态。／产品范围不同。",
+      "sourceAssets": [{ "file": "assets/peer-official/leju-kuavo-5-official.jpg", "runtimeFile": "motion-runtime/public/unitree-deep-dive-peer-pilot/assets/peer-official/leju-kuavo-5-official.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "乐聚 KUAVO 5 / 5-W", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "beb1b42efd1c3bb49bd00d131c8244c251daa6f4d9a79c35870d9fda2877996b", "source": "https://www.lejurobot.cn/zh/products/kuavo-5", "rightsBoundary": "只证明官网公开的双足与轮式人形形态，不推断量产规模、交付或性能。" }]
+    },
+    {
+      "id": "peer-operating-chart",
+      "timelineBeatIds": ["peer-operating-chart"],
+      "narrativeAction": "把五家公司按产品范围、营收和扣非净利率同时呈现，收入与利润率按口播落点展开。",
+      "mainMotion": "progressive_two_axis_operating_chart",
+      "startState": "深色画布承接乐聚图，图表标题先建立，没有白色空页或双状态叠读。",
+      "endState": "五家公司产品缩略图、收入和扣非净利率可读，比较边界已出现。",
+      "cameraVector": "二维图层按旁白顺序建立，无漂移缩放。",
+      "handoff": "same_dark_canvas_to_boundary_cards",
+      "hold": { "minSec": 2.981, "reviewFrames": [576, 698, 880, 1080, 1285] },
+      "audioAnchor": "经营数据也不能读成技术总榜。至这组数字只说明经营结果的差异。",
+      "dataEvidence": [{ "file": "assets/source-pages/prospectus-p140-peers-operating-table.png", "fileSha256": "9dd953ef26df6ef0f3d407929331080030fd71b93e591c07123c265785745c3d", "kind": "primary_record", "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf", "period": "2025", "unit": "亿元 / %", "definition": "营业收入、扣非归母净利率；五家公司同表经营样本", "rightsBoundary": "编辑图只解释同表经营结果，不构成技术、国家或全行业排名。" }]
+    },
+    {
+      "id": "peer-boundary",
+      "timelineBeatIds": ["peer-boundary"],
+      "narrativeAction": "用三张逐步建立的边界卡回扣经营结果与技术问题不同。",
+      "mainMotion": "progressive_boundary_cards_with_real_product_strip",
+      "startState": "深色图表已退出，首张边界卡建立在同一深色画布。",
+      "endState": "三张边界卡和五家公司真实产品缩略图可读，收束到下一章海外比较。",
+      "cameraVector": "确定性逐卡建立，无白色或纯色空帧。",
+      "handoff": "chapter_hard_cut_after_stable_hold",
+      "hold": { "minSec": 1.628, "reviewFrames": [1286, 1350, 1410, 1457] },
+      "audioAnchor": "技术水平，还要回到任务、客户和产品范围。／海外比较也一样。",
+      "sourceAssets": [{ "file": "assets/official-g1-hero-original.jpg", "runtimeFile": "motion-runtime/public/unitree-deep-dive-peer-pilot/assets/unitree/official-g1-hero-original.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "Unitree G1 人形机器人", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "3c00dbc254aadbd3b713d41c586d35dbd306e5c06f61c63f941e07b6cfeceaf7", "source": "https://www.unitree.com/g1", "rightsBoundary": "缩略图仅用于识别宇树的公开产品形态。" }]
+    }
+  ]
+}

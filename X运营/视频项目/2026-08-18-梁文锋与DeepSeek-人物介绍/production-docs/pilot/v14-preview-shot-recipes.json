@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot/v14-preview-timeline.json",
+  "methodBoundary": "v14 只验证当前脚本的钩子、一个日期反转、事实对象短读、字幕安全区与人物问题的稳定停留；不构成正式声音选择、完整片时间线或发布签收。",
+  "shots": [
+    {
+      "id": "pilot-v14-shot-01-market-reaction",
+      "timelineBeatId": "pilot-v14-market-reaction",
+      "renderer": "ffmpeg",
+      "narrativeAction": "先建立 2025 年 1 月 27 日的市场反应，再用一条时间关系线提示它发生在 R1 发布后一周，避免把市场画面误听成模型成绩。",
+      "mainMotion": "量级、日期和一周关系在同一稳定画面内可读；不添加推镜、数字跳动或新闻截图翻飞。",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "assets/pilot-v14/market-reaction.png",
+          "kind": "deterministic_editorial_data_relationship",
+          "evidenceRole": "editorial_explanation",
+          "subject": "R1 发布到 2025-01-27 市场反应的日期和量级关系",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "b039709219ebbfe3cfb6bf7867ba8bae3e5c5c980751f37d8fbc8a520b735c37",
+          "source": "C20 / Reuters 2025-01-28 引用 LSEG 数据；画面由 production-docs/build-pilot-v14-assets.mjs 构建",
+          "rightsBoundary": "自制关系图只表达来源已登记的日期与市值变动；不展示 Reuters 页面，不把数据说成 R1 的技术评测或股价因果。"
+        }
+      ],
+      "startState": "2025.01.27、5930 亿美元、市场反应边界和两端日期钉已完整可读。",
+      "endState": "市场数据保持稳定；R1 发布端已留在底部路线中，准备在整句结束后回到官方论文。",
+      "camera": { "kind": "source_static", "vector": "固定 1920×1080 建立态；无缩放、无平移。" },
+      "sharedObjectIds": ["r1-release-date", "market-reaction"],
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "数字句完整读完后的静音中，硬切到 R1 官方论文标题页，让“发布”回到真实对象。" },
+      "hold": { "minSec": 0.48, "reviewFrames": [0, 120, 224] },
+      "audioAnchor": { "kind": "pilot_narration", "cue": "0.000–8.020：英伟达单日市值损失与纪录。" }
+    },
+    {
+      "id": "pilot-v14-shot-02-r1-release",
+      "timelineBeatId": "pilot-v14-r1-release",
+      "renderer": "ffmpeg",
+      "narrativeAction": "将开场数据拨回一周前，用 DeepSeek-R1 官方技术报告标题页建立模型发布的真实对象。",
+      "mainMotion": "官方论文标题页按原比例稳定停留；只有日期路线继续作为阅读锚点，不做伪装的页面滚动。",
+      "factualSubjects": [
+        { "id": "deepseek-r1-official-paper", "label": "DeepSeek-R1 官方技术报告标题页", "assetFile": "assets/deepseek-r1-official-paper-title-crop.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-r1-official-paper-title-crop.png",
+          "kind": "official_public_paper_title_crop",
+          "evidenceRole": "factual_subject",
+          "subjectId": "deepseek-r1-official-paper",
+          "subject": "DeepSeek-R1 官方技术报告的标题、蓝鲸标识与作者区域",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "8d7a79a8110839b99fd4ec4d162c557927e01cd0f7934d12cc66c2912b24695c",
+          "source": "https://github.com/deepseek-ai/DeepSeek-R1/blob/main/DeepSeek_R1.pdf",
+          "rightsBoundary": "只裁取官方论文标题区，建立 R1 的真实识别与发布节点；不展示或解释下方 benchmark，不把论文标题页当作技术比较或新闻现场。"
+        },
+        {
+          "file": "assets/pilot-v14/r1-release.png",
+          "kind": "deterministic_editorial_evidence_layout",
+          "evidenceRole": "editorial_explanation",
+          "subject": "R1 官方论文标题页与一周时间关系的排版承接",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "995ff07f2241a7015561922c1aa247095ac7873f16889f200742f4b46bee492b",
+          "source": "production-docs/build-pilot-v14-assets.mjs",
+          "rightsBoundary": "只承接已登记的官方论文和日期关系；没有模拟产品界面、没有新增事实文字。"
+        }
+      ],
+      "startState": "R1 官方论文标题、蓝鲸标识和作者区完整可辨认，字幕在左侧暗场。",
+      "endState": "论文仍保持可读；R1 发布日期与一周关系可读到句末。",
+      "camera": { "kind": "source_static", "vector": "固定 1920×1080 建立态；论文按完整宽度 contain 放入右侧画框，不缩放、不平移。" },
+      "sharedObjectIds": ["r1-release-date"],
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "R1 发布句结束后，切至梁文锋公开照片；同一发布日期对象退出，人物问题进入。" },
+      "hold": { "minSec": 0.44, "reviewFrames": [250, 300, 348] },
+      "audioAnchor": { "kind": "pilot_narration", "cue": "8.020–12.000：一周前发布推理模型 R1。" }
+    },
+    {
+      "id": "pilot-v14-shot-03-person-question",
+      "timelineBeatId": "pilot-v14-person-question",
+      "renderer": "ffmpeg",
+      "narrativeAction": "在梁文锋真实公开形象上把市场事件收束为职业转向问题，为后文的机器视觉、量化与基础模型路线打开入口。",
+      "mainMotion": "照片、三个短关系标签和问句完整建立后保持不动；不做人物推拉或照片抖动。",
+      "factualSubjects": [
+        { "id": "liangwenfeng-public-photo", "label": "梁文锋公开讲话形象", "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "kind": "named_reliable_media_public_photo",
+          "evidenceRole": "factual_subject",
+          "subjectId": "liangwenfeng-public-photo",
+          "subject": "具名媒体公开报道中的梁文锋蓝色西装讲台照片",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "rightsBoundary": "说明性引用，只建立人物公开形象；不据此说明活动名称、时间、履历或 DeepSeek 的技术结果。"
+        },
+        {
+          "file": "assets/pilot-v14/person-question.png",
+          "kind": "deterministic_editorial_relationship_layout",
+          "evidenceRole": "editorial_explanation",
+          "subject": "机器视觉、量化交易与基础模型的叙事关系标签",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "0917aed6da8ab69d368190f974a9f32993261f797bd96bb42bdaf96d4cc3f266",
+          "source": "production-docs/build-pilot-v14-assets.mjs",
+          "rightsBoundary": "标签只解释下一章的叙事方向，不能代替履历、主体关系或技术结果的来源。"
+        }
+      ],
+      "startState": "梁文锋公开讲台照完整建立，问句位于左侧暗场，标签与底部路线均不遮挡人物。",
+      "endState": "问句完整可读，人物和路线保持至少 0.22 秒稳定停留。",
+      "camera": { "kind": "source_static", "vector": "固定 1920×1080 建立态；不缩放、不平移。" },
+      "sharedObjectIds": ["liangwenfeng-question"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段以职业问题的稳定终态结束；正片下一拍才回到浙江大学和自动化交易的有日期资料。" },
+      "hold": { "minSec": 0.22, "reviewFrames": [380, 470, 514] },
+      "audioAnchor": { "kind": "pilot_narration", "cue": "12.000–17.376：机器视觉、量化交易与基础模型的职业转向问题。" }
+    }
+  ]
+}

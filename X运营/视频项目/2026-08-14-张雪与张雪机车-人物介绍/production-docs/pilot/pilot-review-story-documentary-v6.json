@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "verdict": "review_required",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "scope": "internal_v6_story_documentary_pilot",
+  "video": "final/pilot/story-documentary-v6/candidate-layout-v2.mp4",
+  "videoSha256": "7df79dc79671216723ad6ce798617350fda35b29e2022ad54b3a41a6120c2621",
+  "qaFile": "final/pilot/story-documentary-v6/qa-layout-v2.json",
+  "qaSha256": "2a8115dbfee57f1daa683623864926cfdb9c6051f2e1336d904b574353a10387",
+  "motionReview": {
+    "reportFile": "final/pilot/story-documentary-v6/motion-review-layout-v2/motion-review.json",
+    "reportSha256": "5e66efe8d610e505b69cfb0e4df0e9ddf0a9cbff692b563d8ff2d978fa52742b",
+    "reviewStatus": "pending_human_review"
+  },
+  "audioSync": {
+    "referenceAudio": "final/pilot/story-documentary-v6/reference-audio-trimmed.m4a",
+    "referenceAudioSha256": "460f98194cabab4ad6f2471bef7c7264cbbccb842bfc97034fee3526e8e555e9",
+    "status": "pass",
+    "maxAbsoluteOffsetMs": 0,
+    "toleranceMs": 20
+  },
+  "machineChecks": {
+    "fullDecode": "pass",
+    "dimensions": "pass",
+    "duration": "pass",
+    "transientVisualFlash": "pass",
+    "sustainedVisualChanges": {
+      "count": 30,
+      "status": "pending_human_review"
+    }
+  },
+  "requiredHumanChecks": [
+    "确认 2006 原采访后，年轻张雪真实资料与概念骑手不在同一帧。",
+    "确认早年、职业和 2024 新起点的单个概念骑手都沿水平路线向右骑行，而非圆点或静止贴图。",
+    "确认路线、节点连接杆、Race 1 / Race 2 连接线、静态事实文字与两行本片字幕互不遮挡。",
+    "确认 Race 2 精华和官方庆祝原声实际播放，且本片字幕不覆盖转播自身的排名、Race 2 标记或底部文字。",
+    "逐帧审阅 32 个持续构图变化，并确认没有重叠可读状态、焦点漂移或非预期闪动。",
+    "确认第三方节目、KOVE 与 WorldSBK 视频仍仅为内部候选，未取得转载授权前不进入正式母版或发布版本。"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-motion-v2.txt",
+  "audioFile": "audio/pilot-motion-v2.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "speedRatio": -3,
+  "audioSampleRate": 48000,
+  "performance": {
+    "contextTexts": [
+      "自然、有判断力的成年女性科技创作者，在和朋友面对面讲一件值得弄懂的产品逻辑。第一句带一点好奇；第二句短、干脆；列举“选模型、适配接口、算账单、留备用路线”时一项接一项，语速自然加快但每项清楚；“真正变多的”和“一个入口”自然加重，最后放松收束。使用真实说话的气口，不要播音腔、拖字、逐句重启、刻意煽情，也不要赶拍。"
+    ],
+    "sectionId": "openrouter-v5-motion-v2-female-natural"
+  },
+  "continuity": {
+    "selectedVoiceEvidence": "2026-08-11-OpenRouter-统一入口-v6/audio/performance-auditions/index.json",
+    "userSelectionBoundary": "用户确认过 E/F 女声候选可用；本片沿用 F 对应的邻家女孩 2.0。C 候选曾被反馈为男声，不得复用。",
+    "reason": "相较 v1 缩短文本并提高节奏，目标是更自然的科技讲解而不是更慢的朗读。人感仍须人工试听。"
+  },
+  "reviewStatus": "pending_human_listening",
+  "measured": {
+    "durationSec": 15.912,
+    "sha256": "7f45715b44c221a520b847eb96eb97700940e4008e7b57b3683ad68f74f01db7",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-12T03:52:28.188Z",
+  "ttsChars": 91
+}

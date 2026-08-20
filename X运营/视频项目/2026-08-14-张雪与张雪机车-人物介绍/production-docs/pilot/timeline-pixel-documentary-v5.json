@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.3",
+  "title": "张雪人物片代表段：水平成长路线与关键资料窗 V5",
+  "status": "candidate_pending_human_review",
+  "timingAuthority": "production-docs/pilot/timeline-pixel-documentary-v5.json",
+  "captionMapFile": "production-docs/pilot/captions-pixel-documentary-v5.json",
+  "audioFile": "audio/pilot/pixel-rider-v2-xiaohe2.mp3",
+  "audioSha256": "8a9b2f5be9abc2e901d6df1af95cd3afda213adb3061c4b57eaabba164f257e0",
+  "durationSec": 31.1,
+  "narrationDurationSec": 31.08,
+  "durationBoundary": "视觉时间线固定为 933 帧 / 30fps = 31.100 秒；临时旁白原轨为 31.080 秒。MP4 的 AAC 封装尾部时长另由候选 QA 记录，不能与上述两种时长混用。",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "visualContract": {
+    "mainMotion": "一条低位水平像素道路把人物经历串成连续路线；关键事实节点由资料窗接管画面。道路只在资料窗关闭时可读，资料窗打开时不与路线争夺第一阅读点。",
+    "factualBoundary": "V02 只建立 2006 年张雪想进摩托车队的原始采访语境。2017 用协作关系解释。2023 先用 KOVE MOTO 2023 官方视频建立凯越车手团队与赛车的同届语境，再收回由 Dakar 官方 C30 支撑的三条完赛进度轨；不把短引说成三车到终点的现场。2024 仍由来源短牌建立。V05 只建立 Debise 驾驶 ZXMOTO 820RR 的 Race 2 赛道语境；两场赛果由 C17/C18 分别承担。",
+    "conceptBoundary": "像素角色只表示人生阶段和路径前进，不是张雪的历史肖像、服装、车辆或驾驶记录；概念车不标为凯越、ZXMOTO 或 820RR。",
+    "captionBoundary": "字幕文本逐字来自临时旁白。采访窗固定在右侧黑边中下部，赛事窗固定在右上安全区；避开源片的节目文字、左侧排名和底部原字幕。"
+  },
+  "beats": [
+    {
+      "id": "pixel-documentary-v5-2006",
+      "startSec": 0,
+      "endSec": 4.165,
+      "caption": "2006 年，十九岁的张雪想进摩托车队。",
+      "visual": "2006 年湖南卫视采访必要短引全幅静音播放，末尾以不透明路线桥接至成长路线。",
+      "evidence": "C01、C02；V02 原始采访短派生。"
+    },
+    {
+      "id": "pixel-documentary-v5-2009-2013",
+      "startSec": 4.165,
+      "endSec": 10.932,
+      "caption": "后来，他进过职业车队，在浙江工厂从事摩托车工作，又到重庆造车。",
+      "visual": "低位水平路线连接车队、工厂、重庆三个抽象地标；小型无名像素角色前进，只作阶段解释。",
+      "evidence": "C11；个人座驾型号未公开。"
+    },
+    {
+      "id": "pixel-documentary-v5-2017",
+      "startSec": 10.932,
+      "endSec": 14.805,
+      "caption": "2017 年，他和合伙人共同创立凯越。",
+      "visual": "两条同权支线从人物与合伙人标签汇入一张工程蓝图轮廓；不放后年照片或具名车型。",
+      "evidence": "C12；保留与合伙人共同创业的主体关系。"
+    },
+    {
+      "id": "pixel-documentary-v5-2023",
+      "startSec": 14.805,
+      "endSec": 18.695,
+      "caption": "2023 年，凯越三辆赛车完成达喀尔。",
+      "visual": "路线抵达节点后，KOVE MOTO 2023 官方视频从节点展开为资料窗；资料窗播放后缩回，三条抽象进度轨同时抵达终点。视频只建立凯越车手团队的同届语境，三车完赛仍由 Dakar 官方回顾建立；不画张雪骑车。",
+      "evidence": "R01 KOVE MOTO 官方视频 + C30 Dakar 官方回顾；R01 仅限内部代表段候选，未取得公开转载授权。"
+    },
+    {
+      "id": "pixel-documentary-v5-2024",
+      "startSec": 18.695,
+      "endSec": 22.848,
+      "caption": "2024 年 4 月，他在重庆创立张雪机车。",
+      "visual": "铜色旧路线结束，绿色新路线从 2024.04 节点起线；来源短牌建立公司成立月份和重庆关系，随后切入明确标注实际日期的 2026-04-01 工厂回访照片。",
+      "evidence": "C14、C27；不裁定离开原企业原因。"
+    },
+    {
+      "id": "pixel-documentary-v5-2026",
+      "startSec": 22.848,
+      "endSec": 31.1,
+      "caption": "2026 年 3 月，法国车手德比斯驾驶 ZXMOTO 820RR，在葡萄牙站赢下两场比赛。",
+      "visual": "03.28 与 03.29 两个日期钉先落到终点，V05 真实赛事短引全幅静音播放；随后同一视频窗缩回 Race 2 日期钉，画面最后稳定停在双日期钉与两场分站胜利。",
+      "evidence": "C17、C18；V05 仅限内部代表段候选，未取得公开转载授权。"
+    }
+  ],
+  "reviewFrames": [0, 60, 117, 123, 125, 140, 225, 320, 326, 328, 340, 390, 436, 442, 444, 455, 463, 470, 500, 520, 528, 536, 548, 560, 561, 620, 678, 684, 686, 692, 700, 760, 855, 871, 888, 900, 926, 932]
+}

@@ -1,0 +1,15 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "draft",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "MiniMax 的 GitHub 里有个挺好玩的项目：VibeApps。\n\n它把音乐、棋盘、五子棋、邮件、日记、相册和一个社交信息流，做成了浏览器里的可拖拽桌面。旁边的 Agent 不只聊天，还能执行动作：播放下一首歌、写一篇日记、开一盘棋。\n\nREADME 写明，桌面和数据可以在浏览器本地运行，Agent 面板仍要自己配置 LLM API key；我还没实际跑过。这个项目有意思的地方，是把“工具调用”变成了能看见窗口和状态变化的东西。\n\nhttps://github.com/MiniMax-AI/OpenRoom",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "draft_saved",
+  "verified_at": "2026-08-05T18:53:00+08:00",
+  "verification_note": "X 未发送的帖子列表显示完整正文；未点击发帖。"
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.3",
+  "channel": "article",
+  "topicClass": "serious_fact",
+  "headline": "湖人补强后，究竟更强还是更弱？",
+  "subtitle": "名单变厚了，顶端却变薄了。",
+  "layout": {
+    "kind": "evidence",
+    "headlineLines": [
+      "湖人补强后，",
+      "究竟更强还是更弱？"
+    ],
+    "eyebrow": "2026 休赛期阵容分析",
+    "factLabel": "2024 湖人｜詹姆斯"
+  },
+  "visualMetaphor": "一侧是离队的顶端持球与尺寸，另一侧是变厚的轮换和护筐资源，用不对称阵容天平表现取舍。",
+  "verifiedClaims": [
+    {
+      "claim": "湖人 2025-26 赛季取得 53 胜 29 负，排名西部第四，SRS 为 1.68。",
+      "source": "https://www.basketball-reference.com/leagues/NBA_2026_standings.html",
+      "sourceType": "data_reference"
+    },
+    {
+      "claim": "2026 年休赛期，詹姆斯离开湖人，凯斯勒、格莱姆斯和塞克斯顿等球员加入。",
+      "source": "https://www.nba.com/news/nba-offseason-deals-2026",
+      "sourceType": "official"
+    }
+  ],
+  "characterMode": "none",
+  "officialAssets": [
+    {
+      "file": "assets/lebron-james-lakers-2024-cc0.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:LeBron_James_shooting_basketball_(April_3,_2024).jpg",
+      "role": "2024 湖人｜詹姆斯（CC0）",
+      "fit": "cover",
+      "evidenceRole": "factual_subject",
+      "subjectId": "lebron-james-lakers-2024-cc0",
+      "subject": "勒布朗·詹姆斯",
+      "sourceAuthenticity": "licensed_original",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "b320af295c0e6c108d0aa5eedf2e1f8666e02524c8a8af847e661946960f7622"
+    },
+    {
+      "file": "assets/luka-doncic-lakers-2026-ccby4.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Luka_Doncic_(55095317361)_(cropped).jpg",
+      "role": "2026 湖人｜东契奇（CC BY 4.0）",
+      "fit": "cover",
+      "evidenceRole": "factual_subject",
+      "subjectId": "luka-doncic-lakers-2026-ccby4",
+      "subject": "卢卡·东契奇",
+      "sourceAuthenticity": "licensed_original",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "8154e56212ed074f3b77f7672fba71ea69f964e832d4bbbce8f02fc7626f3148"
+    }
+  ],
+  "conceptAssets": [
+    {
+      "id": "roster-balance-image2",
+      "file": "assets/cover-balance-image2.png",
+      "role": "Image2 生成的无字阵容天平概念层，仅表现深度与顶端取舍",
+      "evidenceRole": "nonfactual_concept",
+      "subject": "无人物、无队标的抽象篮球馆与不对称阵容天平",
+      "sourceAuthenticity": "generated",
+      "depictsClaimedObject": false,
+      "containsNamedFactualSubject": false,
+      "placeholder": false,
+      "fileSha256": "e3d31c7ccdfd86acf9bcafb19bc895053fbe336e515187a623cf6cc9de9c3c2f"
+    }
+  ],
+  "evidenceBoundary": "题目中的强弱是编辑分析，不是官方排名。人物照片只用于识别上赛季湖人核心，原始比赛场景不表示休赛期操作或 2026-27 新赛季现场。",
+  "output": {
+    "file": "assets/cover-article-2400x960.png",
+    "width": 2400,
+    "height": 960
+  },
+  "qa": {
+    "sha256": "50009b916de957436f024d7bb81b469b4554b10a80ef97362917ab100f5537b1",
+    "status": "pending_human_review"
+  }
+}

@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>公众号粘贴版</title></head><body style="margin:0;background:#eef1f5;font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;color:#202124;letter-spacing:0;"><div id="toolbar" style="position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:12px;padding:12px 16px;background:#111318;color:#fff;"><button id="copy" style="border:0;border-radius:4px;background:#ef493f;color:#fff;padding:10px 16px;font-size:14px;font-weight:700;cursor:pointer;">复制公众号正文</button><span id="status" style="font-size:13px;color:#d8dde5;"></span></div><article id="article" style="box-sizing:border-box;max-width:677px;margin:0 auto;padding:28px 22px 64px;background:#fff;"><p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">过去一周，X 上关于中国大模型的讨论很难错过。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">截至 8 月 3 日，Kimi K3 的官方发布帖显示约 <strong style="font-weight:700;color:#111318;">1423 万次浏览、4.6
+万点赞</strong>；DeepSeek V4-Flash 官方 API 公测帖约 <strong style="font-weight:700;color:#111318;">834
+万次浏览、2.9 万点赞</strong>。两条帖子合计超过 2200
+万次浏览。这里的相加只是两个页面计数之和，不代表 2200 万名不同用户。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">开发者圈的跟进也很快。一条拆解 K3 模型代码的帖子超过 205
+万次浏览；OpenCode 宣布接入 DeepSeek V4-Flash 后，帖子获得约 39
+万次浏览和 7300
+多个点赞。最新搜索里，英语、中文、日语、西班牙语和葡萄牙语的测试、部署与价格讨论仍在继续。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">这些数字能说明热度，不能直接说明谁更强。更有分量的变化发生在热搜之外：<strong style="font-weight:700;color:#111318;">中国模型正在被下载、量化、接入海外
+API，甚至被别国团队拿去做自己的模型底座。</strong></p>
+<h3 style="margin:2em 0;padding-left:18px;border-left:5px solid rgb(30,99,213);font-size:22px;font-weight:700;line-height:2em;color:rgba(0,0,0,.87);background-image:linear-gradient(to right,rgba(30,99,213,.14) 10%,rgb(248,249,250) 50%,rgb(255,255,255) 100%);border-radius:3px;letter-spacing:0;;font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;box-sizing:border-box;">
+一、X为什么会被这两款中国模型点燃
+</h3>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">Kimi K3
+提供了一个海外开发者很容易理解的组合：高能力、开放权重、原生多模态，以及
+100 万上下文窗口。官方模型卡显示，它采用 2.8 万亿总参数、1040
+亿激活参数的 MoE
+架构。参数规模并不自动等于效果，但它让海外社区第一次可以把一款中国团队的超大规模前沿模型下载下来，自己量化、部署和改造。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">DeepSeek V4 带来的刺激不完全一样。7 月 31 日，DeepSeek 把 V4-Flash
+官方 API 更新到公测版，支持 Responses API 和 Codex
+集成。对开发者来说，这比一张榜单更直接：现有的 Agent
+和编码工作流可以较低成本接入，OpenCode、vLLM
+等海外开发者项目也迅速公开跟进。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">所以 X
+上的兴奋点并不只有“中国模型分数很高”。许多帖子在讨论一件更现实的事：过去必须依赖少数美国闭源模型完成的任务，现在出现了可下载、可替换、可接入的中国选项。</p>
+<figure>
+<img src="images/02-Kimi-K3-官方技术报告.jpg" alt="Kimi K3 官方技术报告与基准概览" style="display:block;width:100%;height:auto;margin:24px auto 8px;border:0;">
+<figcaption aria-hidden="true">Kimi K3
+官方技术报告与基准概览</figcaption>
+</figure>
+<p style="margin:0 0 26px;font-size:13px;line-height:1.7;color:#737984;text-align:center;letter-spacing:0;"><em>图源：Kimi 官方 X 发布帖，编辑性引用；原图未裁剪。</em></p>
+<h3 style="margin:2em 0;padding-left:18px;border-left:5px solid rgb(30,99,213);font-size:22px;font-weight:700;line-height:2em;color:rgba(0,0,0,.87);background-image:linear-gradient(to right,rgba(30,99,213,.14) 10%,rgb(248,249,250) 50%,rgb(255,255,255) 100%);border-radius:3px;letter-spacing:0;;font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;box-sizing:border-box;">
+二、已经进入第一排，但还没有统一的世界第一
+</h3>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">独立评测给了 Kimi K3 一个很亮眼的位置。Artificial Analysis 7 月 17
+日的报告中，K3 在其 Intelligence Index 上得到 57 分，排在第 3，处于
+Claude Opus 4.8 和 GPT-5.5 附近，落后于 Claude Fable 5 与 GPT-5.6
+Sol。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">这个结果足以支持“中国模型进入全球第一梯队”，但还不足以写成“中国已经全面超越美国”。Kimi
+自己在发布材料里也承认，K3 的综合能力仍落后 Fable 5 和 GPT-5.6
+Sol。Artificial Analysis 的同一套测试还显示，K3 的幻觉率从 K2.6 的
+39%升到
+51%。这是该机构特定测试口径下的结果，不能套用到所有场景，却提醒了一个常被热度遮住的问题：能力上限提高，不代表稳定性同步提高。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">DeepSeek
+的官方榜单也要保留测试边界。公司在更新页明确提示，成绩会受到评测工具和设置影响。V4-Flash
+的优势更适合描述为“Agent
+与代码能力显著升级、接入成本低”，而不是凭公司自测就宣布它击败了所有闭源旗舰。</p>
+<figure>
+<img src="images/03-DeepSeek-V4-Flash-官方评测.jpg" alt="DeepSeek V4-Flash 0731 官方评测表" style="display:block;width:100%;height:auto;margin:24px auto 8px;border:0;">
+<figcaption aria-hidden="true">DeepSeek V4-Flash 0731
+官方评测表</figcaption>
+</figure>
+<p style="margin:0 0 26px;font-size:13px;line-height:1.7;color:#737984;text-align:center;letter-spacing:0;"><em>图源：DeepSeek 官方 X
+公测帖。表格为公司自测结果，测试框架与设置见原图脚注；原图未裁剪。</em></p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">当前更准确的说法是：<strong style="font-weight:700;color:#111318;">中国已经拥有一组能在全球前沿模型牌桌上持续出现的产品，但不同模型在推理、编码、多模态、幻觉率、速度和价格上仍有明显取舍。</strong></p>
+<h3 style="margin:2em 0;padding-left:18px;border-left:5px solid rgb(30,99,213);font-size:22px;font-weight:700;line-height:2em;color:rgba(0,0,0,.87);background-image:linear-gradient(to right,rgba(30,99,213,.14) 10%,rgb(248,249,250) 50%,rgb(255,255,255) 100%);border-radius:3px;letter-spacing:0;;font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;box-sizing:border-box;">
+三、下载、量化和API上架，比一次刷榜更重要
+</h3>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">截至 8 月 3 日，Kimi K3 的 Hugging Face 页面显示，过去一个月下载量约
+83.7 万，还有 31 个微调版本、29 个量化版本和 19 个 Spaces。DeepSeek V4
+Pro 页面显示的过去一个月下载量约 159.9 万，另有 13 个微调版本、26
+个量化版本和 100 个 Spaces。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">这里要把版本边界说清楚：DeepSeek 的 159.9 万来自 <strong style="font-weight:700;color:#111318;">V4 Pro
+权重页</strong>，并不是 7 月 31 日刚公测的 V4-Flash API。Hugging Face
+的“下载”也不等于 159.9 万名用户，更不等于 159.9
+万次完整部署。它仍然是一个有用的采用信号，因为量化、微调和 Spaces
+说明社区已经开始围绕模型做工程工作。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">海外分发也在变得具体。Together AI 已经把 Kimi K3 和 DeepSeek V4 Pro
+都做成无服务器 API 产品。开发者不需要先认识月之暗面或
+DeepSeek，也不需要自己准备一整套 GPU
+集群，就能像调用其他国际模型一样调用它们。</p>
+<figure>
+<img src="images/04-Together-Kimi-K3.jpeg" alt="Together AI 上的 Kimi K3 产品页官方卡片" style="display:block;width:100%;height:auto;margin:24px auto 8px;border:0;">
+<figcaption aria-hidden="true">Together AI 上的 Kimi K3
+产品页官方卡片</figcaption>
+</figure>
+<p style="margin:0 0 26px;font-size:13px;line-height:1.7;color:#737984;text-align:center;letter-spacing:0;"><em>图源：Together AI 模型产品页。</em></p>
+<figure>
+<img src="images/05-Together-DeepSeek-V4-Pro.jpeg" alt="Together AI 上的 DeepSeek V4 Pro 产品页官方卡片" style="display:block;width:100%;height:auto;margin:24px auto 8px;border:0;">
+<figcaption aria-hidden="true">Together AI 上的 DeepSeek V4 Pro
+产品页官方卡片</figcaption>
+</figure>
+<p style="margin:0 0 26px;font-size:13px;line-height:1.7;color:#737984;text-align:center;letter-spacing:0;"><em>图源：Together AI
+模型产品页。产品上架可证明海外分发渠道存在，不代表实际调用量。</em></p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">这一步很关键。模型出海过去常被理解成海外发布会、英文官网和媒体报道；现在，中国模型正在进入海外开发者每天使用的模型菜单。</p>
+<h3 style="margin:2em 0;padding-left:18px;border-left:5px solid rgb(30,99,213);font-size:22px;font-weight:700;line-height:2em;color:rgba(0,0,0,.87);background-image:linear-gradient(to right,rgba(30,99,213,.14) 10%,rgb(248,249,250) 50%,rgb(255,255,255) 100%);border-radius:3px;letter-spacing:0;;font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;box-sizing:border-box;">
+四、最值得看的信号：外国团队开始拿中国模型做底座
+</h3>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">日本 AI 公司 Sakana AI
+的做法，比一条夸奖中国模型的帖子更能说明问题。</p>
+<figure>
+<img src="images/06-Sakana-Namazu.png" alt="Sakana Namazu 官方产品图" style="display:block;width:100%;height:auto;margin:24px auto 8px;border:0;">
+<figcaption aria-hidden="true">Sakana Namazu 官方产品图</figcaption>
+</figure>
+<p style="margin:0 0 26px;font-size:13px;line-height:1.7;color:#737984;text-align:center;letter-spacing:0;"><em>图源：Sakana AI 官方产品页。</em></p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">Sakana 推出的日语商务模型 Sakana Namazu，底层使用的是开放权重的 Kimi
+K2.6。团队在上面加入了日语与商务领域训练、搜索、代码执行和 OpenAI 兼容
+API。这里用的不是 K3，时间上也早于
+K3，但这恰好展示了一条更长的影响路径：K2.6
+打底，海外公司做本地语言和行业适配，再向本国客户提供服务。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">当一个国家的模型开始成为另一个国家区域模型的技术底座，它的角色就从“被比较的产品”变成了“别人用来生产产品的基础设施”。K3
+与 V4
+把这种可能性继续往前推，因为它们提供了更高的能力上限和更活跃的开发者生态。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">当然，一个日本案例不能推出全球趋势已经完成。接下来要看的是，会不会出现更多基于中国模型的欧洲、东南亚、中东和拉美本地模型，以及这些产品是否能获得持续付费客户。</p>
+<h3 style="margin:2em 0;padding-left:18px;border-left:5px solid rgb(30,99,213);font-size:22px;font-weight:700;line-height:2em;color:rgba(0,0,0,.87);background-image:linear-gradient(to right,rgba(30,99,213,.14) 10%,rgb(248,249,250) 50%,rgb(255,255,255) 100%);border-radius:3px;letter-spacing:0;;font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;box-sizing:border-box;">
+五、中国大模型现在到底站在哪
+</h3>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">如果把国际地位拆开看，答案比“中美谁赢了”更清楚。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">在技术上限上，中国模型已经进入全球第一梯队。至少在部分独立指数、Agent、编码和长上下文任务里，它们不再只是追赶者。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">在开放权重与价格性能上，中国形成了目前最有竞争力的模型集群之一。海外开发者的讨论重心已经从“能不能用”转向“该选
+Kimi、DeepSeek、Qwen 还是 GLM”。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">在社区和分发上，Hugging Face 的下载、量化与微调，以及 Together
+AI、OpenCode、vLLM
+等渠道的接入，说明中国模型正在进入全球开发工具链。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">短板同样清楚。最强闭源模型的综合体验仍在变化，中国模型还没有在企业销售、服务支持、合规网络、全球渠道和收入上证明自己占据第一。公开下载量无法替代企业续费，X
+上的赞叹也无法替代长期稳定运行。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">因此，Kimi K3 与 DeepSeek V4 带来的地位变化，可以压缩成一句话：</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;"><strong style="font-weight:700;color:#111318;">中国大模型已经进了全球第一梯队，并开始向海外输出模型基础设施；王座还没拿，但牌桌已经离不开中国玩家。</strong></p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">下一阶段，最值得盯的不是又一张榜单，而是四个更难伪装的数字：海外 API
+的持续调用、企业客户续费、基于中国模型的海外衍生产品数量，以及真实任务中的故障率。</p>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">这些数据一旦连续出现，中国大模型的国际影响力才会从“技术冲击”走向“产业地位”。</p>
+<hr style="height:1px;border:0;background:#d9dde5;margin:38px 0;">
+<h3 id="主要资料" style=";font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;box-sizing:border-box;">主要资料</h3>
+<h4 id="官方与产品资料" style="margin:32px 0 14px;font-size:18px;line-height:1.8;font-weight:700;color:#111318;letter-spacing:0;">官方与产品资料</h4>
+<ol type="1" style="margin:0 0 22px;padding-left:24px;font-size:14px;line-height:1.9;color:#4f5661;">
+<li style="margin:0 0 7px;padding-left:2px;"><a href="https://www.kimi.com/blog/kimi-k3" style="color:#1e63d5;text-decoration:none;word-break:break-all;">Kimi K3
+官方博客</a></li>
+<li style="margin:0 0 7px;padding-left:2px;"><a href="https://huggingface.co/moonshotai/Kimi-K3" style="color:#1e63d5;text-decoration:none;word-break:break-all;">Kimi K3 Hugging
+Face 模型卡</a></li>
+<li style="margin:0 0 7px;padding-left:2px;"><a href="https://api-docs.deepseek.com/updates/" style="color:#1e63d5;text-decoration:none;word-break:break-all;">DeepSeek
+官方更新日志</a></li>
+<li style="margin:0 0 7px;padding-left:2px;"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro" style="color:#1e63d5;text-decoration:none;word-break:break-all;">DeepSeek V4
+Pro Hugging Face 模型卡</a></li>
+<li style="margin:0 0 7px;padding-left:2px;"><a href="https://www.together.ai/models/kimi-k3" style="color:#1e63d5;text-decoration:none;word-break:break-all;">Together AI：Kimi
+K3</a>；<a href="https://www.together.ai/models/deepseek-v4-pro" style="color:#1e63d5;text-decoration:none;word-break:break-all;">Together
+AI：DeepSeek V4 Pro</a></li>
+<li style="margin:0 0 7px;padding-left:2px;"><a href="https://sakana.ai/namazu" style="color:#1e63d5;text-decoration:none;word-break:break-all;">Sakana Namazu 官方页面</a></li>
+</ol>
+<h4 id="第三方评测与-x-取样" style="margin:32px 0 14px;font-size:18px;line-height:1.8;font-weight:700;color:#111318;letter-spacing:0;">第三方评测与 X 取样</h4>
+<ol start="7" type="1" style="margin:0 0 22px;padding-left:24px;font-size:14px;line-height:1.9;color:#4f5661;">
+<li style="margin:0 0 7px;padding-left:2px;"><a href="https://artificialanalysis.ai/articles/kimi-k3-achieves-3-in-the-artificial-analysis-intelligence-index-comparable-to-opus-4-8-and-gpt-5-5" style="color:#1e63d5;text-decoration:none;word-break:break-all;">Artificial
+Analysis：Kimi K3 评测</a></li>
+<li style="margin:0 0 7px;padding-left:2px;"><a href="https://x.com/Kimi_Moonshot/status/2081760186235289764" style="color:#1e63d5;text-decoration:none;word-break:break-all;">Kimi K3
+官方 X 发布帖</a></li>
+<li style="margin:0 0 7px;padding-left:2px;"><a href="https://x.com/deepseek_ai/status/2083084415157022911" style="color:#1e63d5;text-decoration:none;word-break:break-all;">DeepSeek
+V4-Flash 官方 X 公测帖</a></li>
+<li style="margin:0 0 7px;padding-left:2px;">X 互动指标由 Apidance 在 2026-08-03 只读获取；Top 与 Latest
+搜索均为单页样本，不代表全站帖子总量或独立用户数。</li>
+</ol>
+<p style="margin:0 0 16px;font-size:16px;line-height:2;color:#202124;letter-spacing:0;">信息截止：2026 年 8 月 3 日
+10:40，Asia/Shanghai。模型、页面下载量、API 状态与 X
+互动数据会继续变化。</p>
+</article><script>(function(){const b=document.getElementById("copy"),s=document.getElementById("status"),a=document.getElementById("article");b.addEventListener("click",async()=>{try{const html=a.innerHTML,plain=a.innerText;if(navigator.clipboard&&window.ClipboardItem){await navigator.clipboard.write([new ClipboardItem({"text/html":new Blob([html],{type:"text/html"}),"text/plain":new Blob([plain],{type:"text/plain"})})]);}else{const r=document.createRange();r.selectNodeContents(a);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);document.execCommand("copy");sel.removeAllRanges();}s.textContent="已复制正文；图片如未随粘贴上传，请按原顺序插入 images 文件夹中的 5 张图。";}catch(e){s.textContent="复制失败，请全选正文区域后复制。";}});})();</script></body></html>

@@ -1,0 +1,43 @@
+{
+  "version": "2.0",
+  "methodology": "科普视频口播方法论-v2",
+  "techTier": "B",
+  "topic": "统一模型入口，究竟替你省掉了什么",
+  "audience": "正在接入多个模型、需要理解路由与供应商选择边界的中文产品和开发者观众",
+  "durationSecTarget": 78,
+  "format": "16:9 横版讲解，画面 + 中文口播",
+  "fourSignatures": {
+    "question": "当模型、接口和供应商不断增加时，统一模型入口具体替团队省掉了什么，又在哪些情况下仍该直连？",
+    "viewerDecision": "判断自己的任务是否已经需要一个统一接口与备用供应商路径，还是继续直接对接单一厂商更合适。",
+    "motionThesis": "见 motion-thesis.md",
+    "factBoundary": [
+      "本片引用的模型数、供应商数和产品能力，均是 OpenRouter 在 2026-08-11 官方公开网页上的自述，不是第三方审计。",
+      "OpenRouter 的路由和可用性机制以其公开文档为准；本片不承诺任何具体请求一定成功，也不替观众判断数据合规要求。",
+      "何时使用统一入口、何时直连，是面向具体任务的编辑分析，不是 OpenRouter 的官方推荐。",
+      "本片不讨论收购、估值或长期护城河，也不把公开截图外推为登录态或普遍使用体验。"
+    ]
+  },
+  "videoGoal": "解释机制 + 任务决策边界",
+  "oneLiner": "统一入口把多供应商的接入关系收进一层，但它不是所有团队都必须增加的一层。",
+  "sources": [
+    "https://openrouter.ai/（首页：Unified Interface、400+ Models、70+ Providers；2026-08-11 公开采集）",
+    "https://openrouter.ai/docs/guides/best-practices/uptime-optimization（可用性与路由说明；2026-08-11 公开核验）"
+  ],
+  "cannotClaim": [
+    "OpenRouter 对所有模型或供应商始终可用",
+    "统一入口必然更便宜、更快或更合规",
+    "观众的具体数据、合同或合规风险已被解决",
+    "未公开的产品内界面、用户数或真实使用结果"
+  ],
+  "trialRulesThisFilm": [
+    "motion-thesis",
+    "beat-map",
+    "state-change-ratio-80",
+    "effective-type-size"
+  ],
+  "status": {
+    "runbookStep": 4,
+    "pilotPassed": false,
+    "publishBlocked": true
+  }
+}

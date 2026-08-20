@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.3",
+  "scope": "internal_v8r3_story_documentary_pilot",
+  "timingAuthority": "production-docs/pilot/timeline-story-documentary-v8r3.json",
+  "methodBoundary": "真实资料承担人物、车型、赛事和工厂事实；封面只承担非事实概念。2006 节目、凯越与 WorldSBK 动态资料只可用于内部候选，未获转授权前不得进入正式母版或发布。",
+  "shots": [
+    {
+      "id": "opening-wish",
+      "timelineBeatIds": ["cover", "2006-wish", "2006-practice"],
+      "renderer": "remotion-still + remotion-video",
+      "narrativeAction": "封面提出“把热爱造进世界赛场”，立即让 2006 年张雪的原声说出他想进车队；雨中练车将愿望落到行动。",
+      "mainMotion": "封面停留后不透明硬切进入两段各自连续的原始资料，无运行时推镜。",
+      "camera": {"kind": "source_static", "vector": "opaque cut; portrait-fit derived video"},
+      "sourceAssets": [
+        {"file": "assets/cover-video-1920x1080.png", "kind": "editorial_cover", "evidenceRole": "nonfactual_concept", "subject": "纯纯、无名修车人与无标识跑车的编辑关系", "sourceAuthenticity": "generated", "depictsClaimedObject": false, "placeholder": false, "fileSha256": "3b6cc9703325bb38ab760cf74a90286467d9e1a8387ac56bf97457656e955e61"},
+        {"file": "assets/safe/interview-2006-29.3-33.4-portrait-fit-16x9-v7.mp4", "kind": "primary_record_video_derived", "evidenceRole": "factual_subject", "subject": "2006 年节目中谈进入摩托车队的张雪", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "06e8f048b294e6f67a438688c1bf9b180d1872a2f6bd98f63a400223dd87b97a", "rightsBoundary": "内部候选；未获节目和配乐转载授权。", "visualFlashSource": {"sourceSha256": "06e8f048b294e6f67a438688c1bf9b180d1872a2f6bd98f63a400223dd87b97a", "reportFile": "production-docs/pilot/source-qa/interview-2006-29.3-33.4-portrait-fit-v7-visual-flash-scan.json", "reportSha256": "ed3e8295f90270be102ca1b9047da1eecd8cfd0dbb78852489d3dad4adedbc0d", "usedRange": {"startSec": 0, "endSec": 4.1}, "entryStrategy": "opaque_cut", "exitStrategy": "opaque_cut", "sustainedChanges": []}},
+        {"file": "assets/safe/interview-2006-681.6-684.5-practice-original-audio-internal.mp4", "kind": "primary_record_video_derived", "evidenceRole": "factual_context", "subject": "2006 年张雪雨中练车同期资料", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "6022877b31f08300ac122530fa3ae9b56d7c08c3eda4e4ad413bac5844cda4d1", "rightsBoundary": "内部候选；未获节目和配乐转载授权。", "visualFlashSource": {"sourceSha256": "6022877b31f08300ac122530fa3ae9b56d7c08c3eda4e4ad413bac5844cda4d1", "reportFile": "production-docs/pilot/source-qa/interview-2006-practice-v7-safe-visual-flash-scan.json", "reportSha256": "1f6785fd30be700f80344a4f6df9e500ebc5bf42b01ce99a90b2a69bf3735ac6", "usedRange": {"startSec": 0, "endSec": 2.9}, "entryStrategy": "opaque_cut", "exitStrategy": "opaque_cut", "sustainedChanges": []}}
+      ],
+      "startState": "封面建立问题。",
+      "endState": "雨中练车原始资料完整显示。",
+      "transitionOut": {"mechanism": "opaque_cut", "reason": "原声收束后，由旁白回答他怎样靠近机会。"},
+      "hold": {"minSec": 1.4, "reviewFrames": [48, 171, 257]},
+      "audioAnchor": {"kind": "source_audio", "cue": "张雪关于进入摩托车队的同期原话。"}
+    },
+    {
+      "id": "ability-is-built",
+      "timelineBeatIds": ["wish-and-repair", "craft"],
+      "renderer": "remotion-photo",
+      "narrativeAction": "年轻骑行实录先回应修车和练车，再接成年张雪与车间，让“想上场”具体变成骑行、机械与制造能力。",
+      "mainMotion": "每张真实照片只出现一次，最多 2.4% 单向稳定推进；照片之间只用不透明切换，无复位推镜、摇镜或大字页。",
+      "camera": {"kind": "stable_one_way_push", "vector": "2006 rider -> adult founder -> inspection -> factory"},
+      "sourceAssets": [
+        {"file": "assets/research-xinhua-20260404/02-2006-footage-still.jpg", "kind": "reliable_media_photo", "evidenceRole": "factual_subject", "subject": "2006 年节目资料中的年轻张雪骑行", "sourceAuthenticity": "reliable_media", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "7c4d4807a8bb0f3d4558eaff46000e0d51eedd153b821b7abe184420a26504f3"},
+        {"file": "assets/research-xinhua-20260404/01-zhangxue-factory-interview.jpg", "kind": "reliable_media_photo", "evidenceRole": "factual_subject", "subject": "2026 年在重庆工厂受访的张雪", "sourceAuthenticity": "reliable_media", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "48dce73789f1910dc95cdec95b8948a15e8ef87e7baa21fe624c2404b95d1080"},
+        {"file": "assets/research-xinhua-20260404/03-zxmoto-workshop-inspection.jpg", "kind": "reliable_media_photo", "evidenceRole": "factual_context", "subject": "重庆张雪机车车间中的检查与摩托车", "sourceAuthenticity": "reliable_media", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "de2a3abc59869165fd94e08158ca3c1a4956486cb3ccfb76a7602fd57d2a0ea7"},
+        {"file": "assets/research-xinhua-20260404/06-zxmoto-820rr-product.jpg", "kind": "reliable_media_photo", "evidenceRole": "factual_context", "subject": "重庆张雪机车生产车间", "sourceAuthenticity": "reliable_media", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "75be9dd0431e9d8cecfcc80cb7ea14d8360a0b4f7f3781464a5a6d7b550c9bb2"}
+      ],
+      "startState": "年轻张雪的真实骑行画面完整可见。",
+      "endState": "工厂照片完整停留。",
+      "transitionOut": {"mechanism": "opaque_cut", "reason": "能力积累说清后，交给凯越团队验证能否把车带进长距离比赛。"},
+      "hold": {"minSec": 3.1, "reviewFrames": [258, 509, 760, 933, 1106, 1278]},
+      "audioAnchor": {"kind": "temporary_narration", "cue": "一辆车得先被做出来，才有机会跑到发车线。"}
+    },
+    {
+      "id": "kove-dakar-proof",
+      "timelineBeatIds": ["kove-dakar"],
+      "renderer": "remotion-video",
+      "narrativeAction": "凯越团队动态资料承接共同创业，并用三车完赛说明团队已把车带进真实的长距离赛事。",
+      "mainMotion": "两段同届连续资料用不透明硬切衔接，第二段在同源安全末帧停留；不叠本片字幕。",
+      "camera": {"kind": "source_static_then_locked", "vector": "no zoom"},
+      "sourceAssets": [
+        {"file": "assets/safe/kove-2023-dakar-26.95-28.95-v7-hold.mp4", "kind": "official_event_video", "evidenceRole": "factual_context", "subject": "2023 年凯越达喀尔团队与赛车", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "d7fe50321228760a89b8d732590a6534bbb49f47281a37e69748a73a11e9401f", "rightsBoundary": "内部候选；未获公开转载授权。", "visualFlashSource": {"sourceSha256": "d7fe50321228760a89b8d732590a6534bbb49f47281a37e69748a73a11e9401f", "reportFile": "production-docs/pilot/source-qa/kove-2023-dakar-26.95-28.95-v7-hold-visual-flash-scan.json", "reportSha256": "62661a6a036c1a06ae6e6ebcfe43b6624073e7adb9f81bcd837f23f48a734418", "usedRange": {"startSec": 0, "endSec": 5.433}, "entryStrategy": "opaque_cut", "exitStrategy": "opaque_cut", "sustainedChanges": []}},
+        {"file": "assets/safe/kove-2023-dakar-42.8-44.8-v8-long-hold.mp4", "kind": "official_event_video_derived", "evidenceRole": "factual_context", "subject": "2023 年凯越达喀尔团队完成赛事后的资料", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "03866600865fbb897846dec7a38ab257b003593f411335e654fa8ffc6f09ea7b", "rightsBoundary": "内部候选；末尾只在同一派生文件内克隆安全末帧。", "visualFlashSource": {"sourceSha256": "03866600865fbb897846dec7a38ab257b003593f411335e654fa8ffc6f09ea7b", "reportFile": "production-docs/pilot/source-qa/kove-2023-dakar-42.8-44.8-v8-long-hold-visual-flash-scan.json", "reportSha256": "5fa871a86aa7ae595ad53ccf57a63c11e934a35d1fb3607a8a6c60b6cbd7bfde", "usedRange": {"startSec": 0, "endSec": 10.167}, "entryStrategy": "opaque_cut", "exitStrategy": "opaque_cut", "sustainedChanges": []}}
+      ],
+      "startState": "凯越团队与赛车独占画面。",
+      "endState": "同源安全末帧停留。",
+      "transitionOut": {"mechanism": "opaque_cut", "reason": "凯越团队段结束，再进入张雪机车。"},
+      "hold": {"minSec": 1.2, "reviewFrames": [1279, 1442, 1734]},
+      "audioAnchor": {"kind": "temporary_narration", "cue": "三辆赛车全部抵达终点。"}
+    },
+    {
+      "id": "zxmoto-builds-the-next-car",
+      "timelineBeatIds": ["zxmoto-820rr"],
+      "renderer": "remotion-photo",
+      "narrativeAction": "重庆人物与车间资料建立新品牌的制造场景，让 820RR 成为“把自己做的车送进车队”的具体对象。",
+      "mainMotion": "不透明状态切换和最多 2.4% 单向稳定推进。",
+      "camera": {"kind": "stable_one_way_push", "vector": "founder -> inspection -> factory"},
+      "sourceAssets": [
+        {"file": "assets/research-xinhua-20260404/01-zhangxue-factory-interview.jpg", "kind": "reliable_media_photo", "evidenceRole": "factual_subject", "subject": "2026 年在重庆工厂受访的张雪", "sourceAuthenticity": "reliable_media", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "48dce73789f1910dc95cdec95b8948a15e8ef87e7baa21fe624c2404b95d1080"},
+        {"file": "assets/research-xinhua-20260404/03-zxmoto-workshop-inspection.jpg", "kind": "reliable_media_photo", "evidenceRole": "factual_context", "subject": "重庆张雪机车车间中的检查与摩托车", "sourceAuthenticity": "reliable_media", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "de2a3abc59869165fd94e08158ca3c1a4956486cb3ccfb76a7602fd57d2a0ea7"},
+        {"file": "assets/research-xinhua-20260404/06-zxmoto-820rr-product.jpg", "kind": "reliable_media_photo", "evidenceRole": "factual_context", "subject": "重庆张雪机车生产车间", "sourceAuthenticity": "reliable_media", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "75be9dd0431e9d8cecfcc80cb7ea14d8360a0b4f7f3781464a5a6d7b550c9bb2"}
+      ],
+      "startState": "张雪的成年工厂资料完整可见。",
+      "endState": "生产车间完整停留。",
+      "transitionOut": {"mechanism": "opaque_cut", "reason": "造车目标说清后，再让真实赛场承担检验。"},
+      "hold": {"minSec": 3.3, "reviewFrames": [1735, 1919, 2103, 2286]},
+      "audioAnchor": {"kind": "temporary_narration", "cue": "他要把自己做的车送进车队。"}
+    },
+    {
+      "id": "worldssp-answer-and-source-audio",
+      "timelineBeatIds": ["worldssp-result", "race-two", "celebration"],
+      "renderer": "remotion-photo + remotion-video",
+      "narrativeAction": "先建立 820RR 的赛场事实，再由 Race 2 冲线和庆祝原声回应开头“想进车队”的愿望。",
+      "mainMotion": "两张赛图一前一后完整停留；官方裁图作低饱和事实窗，随后原声动态资料全幅独占。",
+      "camera": {"kind": "stable_one_way_push", "vector": "race context -> 820RR crop -> finish -> celebration"},
+      "sourceAssets": [
+        {"file": "assets/research-xinhua-20260404/04-zxmoto-workshop-detail.jpg", "kind": "reliable_media_photo", "evidenceRole": "factual_context", "subject": "2026 年 WorldSSP 葡萄牙站赛车与赛道", "sourceAuthenticity": "reliable_media", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "5bc89bb1c6c6cfe53945ebd86ffcc3670970d9add2dedab37c19abcf615430c9"},
+        {"file": "assets/worldsbk-race2-zxmoto-crop.png", "kind": "official_event_photo_derived", "evidenceRole": "factual_subject", "subject": "WorldSSP 葡萄牙站 Race 2 的 ZXMOTO 820RR、Debise 与终点线", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "4da069abf4aa32d3aca8d09f35b192531727144e399fcc82cbb0307e8da2c37a", "displayTreatment": "仅在本候选中以 saturate(.58) contrast(.94) brightness(.92) 降低红色赛车墙和涂装的视觉权重；不裁改人物、车型、赛号或终点线。"},
+        {"file": "assets/safe/worldsbk-portimao-race2-finish-and-pit-138.4-151.6-original-audio-internal.mp4", "kind": "official_event_video", "evidenceRole": "factual_subject", "subject": "WorldSSP 葡萄牙站 Race 2 冲线与 pit lane", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "3855b02c9d3f7cf6879e221c8b03d07b15e376733597488f683aca0e8de2da2a", "rightsBoundary": "内部候选；未取得赛事转播或公开视频转载授权。", "visualFlashSource": {"sourceSha256": "3855b02c9d3f7cf6879e221c8b03d07b15e376733597488f683aca0e8de2da2a", "reportFile": "production-docs/pilot/source-qa/worldsbk-portimao-race2-finish-and-pit-v6-visual-flash-scan.json", "reportSha256": "d054d0c2d2ecb5d16ea8360481944f6fc5a262ee9678c16bee0120ba3cd252b1", "usedRange": {"startSec": 0, "endSec": 13.2}, "entryStrategy": "opaque_cut", "exitStrategy": "opaque_cut", "sustainedChanges": []}},
+        {"file": "assets/safe/worldsbk-portimao-double-celebration-7.2-17.4-original-audio-internal.mp4", "kind": "official_event_video", "evidenceRole": "factual_context", "subject": "WorldSBK 官方发布的 ZXMOTO 双胜庆祝现场", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "594e65a0681c41892eb09ba1859636b529db98fe5bf222cc7563b16fc9e58a2d", "rightsBoundary": "内部候选；未取得公开视频转载授权。", "visualFlashSource": {"sourceSha256": "594e65a0681c41892eb09ba1859636b529db98fe5bf222cc7563b16fc9e58a2d", "reportFile": "production-docs/pilot/source-qa/worldsbk-portimao-double-celebration-v6-visual-flash-scan.json", "reportSha256": "68c6eabfa76d99311221cf0fe038a9c75cfbd0b8adb09d302822e4cfa8bc03e7", "usedRange": {"startSec": 0, "endSec": 10.2}, "entryStrategy": "opaque_cut", "exitStrategy": "opaque_cut", "sustainedChanges": []}}
+      ],
+      "startState": "WorldSSP 赛事资料可读。",
+      "endState": "WorldSBK 官方庆祝资料独占画面。",
+      "transitionOut": {"mechanism": "opaque_cut", "reason": "赛事原声完成后才回到 2006 节目片尾。"},
+      "hold": {"minSec": 1.1, "reviewFrames": [2287, 2738, 3288, 3684, 3990]},
+      "audioAnchor": {"kind": "source_audio", "cue": "Race 2 冲线与庆祝现场原声。"}
+    },
+    {
+      "id": "2006-closing-return",
+      "timelineBeatIds": ["2006-closing"],
+      "renderer": "remotion-video",
+      "narrativeAction": "高潮后回到同一档 2006 节目里张雪骑行的画面，让原始字幕“有梦想就去追”自行收束，不制作名言卡。",
+      "mainMotion": "同一竖幅派生视频播放到“有梦想就去追”稳定帧后，在同一解码源内克隆末帧；不切到独立静帧，不叠本片字幕。",
+      "camera": {"kind": "source_static", "vector": "portrait-fit derived video, no runtime zoom"},
+      "sourceAssets": [
+        {"file": "assets/safe/interview-2006-1088.9-1091.1-phrase-hold-v8r3.mp4", "kind": "primary_record_video_derived", "evidenceRole": "factual_subject", "subject": "2006 年节目片尾的张雪骑行和“有梦想就去追”原始字幕", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "625ca9c33a5fd752933444aa482953e811cb44effcda5bd45359859382b8e836", "rightsBoundary": "内部候选；未获节目和配乐转载授权；字幕不归因为张雪本人语录。", "visualFlashSource": {"sourceSha256": "625ca9c33a5fd752933444aa482953e811cb44effcda5bd45359859382b8e836", "reportFile": "production-docs/pilot/source-qa/interview-2006-1088.9-1091.1-phrase-hold-v8r3-visual-flash-scan.json", "reportSha256": "ec453986f0fe464bd7cdc456a966854367382663b2161066746dd90cbf3e409a", "usedRange": {"startSec": 0, "endSec": 5.7}, "entryStrategy": "opaque_cut", "exitStrategy": "source_end_same_file_freeze", "sustainedChanges": []}}
+      ],
+      "startState": "2006 年节目片尾成为唯一画面。",
+      "endState": "“有梦想就去追”稳定停留。",
+      "transitionOut": {"mechanism": "source_end", "reason": "候选片自然结束。"},
+      "hold": {"minSec": 3.4, "reviewFrames": [3991, 4057, 4161]},
+      "audioAnchor": {"kind": "source_audio", "cue": "节目原声在 2.2 秒内自然淡出，画面继续在同源末帧停留。"}
+    }
+  ]
+}

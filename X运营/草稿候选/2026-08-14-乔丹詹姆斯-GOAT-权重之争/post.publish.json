@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-14T22:42:35+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-乔丹詹姆斯-GOAT-权重之争/post.md",
+    "sha256": "804560eeb96ad5c4a9d69ed4832a2e31f2f669522a488c2762bc5cf1b4d53847"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "65c3fbbb9a443798c050a37cb9f548f57258029b36f8b2d972ea921885238f19",
+    "body_start_sentinel": "“6 冠对 4 冠，詹姆斯还配谈 GOAT 吗？”",
+    "body_end_sentinel": "数据：NBA / Basketball-Reference",
+    "sections": [],
+    "expected_image_count": 4,
+    "images": [
+      {
+        "index": 1,
+        "alt": "乔丹与詹姆斯跨时代假想对位概念图",
+        "source": "images/01-cover.png",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-乔丹詹姆斯-GOAT-权重之争/images/01-cover.png",
+        "exists": true,
+        "sha256": "b4d4f54ae4a6b1159f328b9211f11fdb919a332c681d8520fcff18d9073035e7"
+      },
+      {
+        "index": 2,
+        "alt": "乔丹与詹姆斯九回合数据对照",
+        "source": "images/02-scoreboard.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-乔丹詹姆斯-GOAT-权重之争/images/02-scoreboard.png",
+        "exists": true,
+        "sha256": "898f0c94b30fc42bd4dfe576aba2396dfdd2007988dd31f02388261a8ca1c140"
+      },
+      {
+        "index": 3,
+        "alt": "单一指标不能结束 GOAT 争论的数据边界",
+        "source": "images/03-boundary.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-乔丹詹姆斯-GOAT-权重之争/images/03-boundary.png",
+        "exists": true,
+        "sha256": "49c5ca234ed19d244baa82ed2b83e3a2733a1020e2720477f74ef24aac9d52cd"
+      },
+      {
+        "index": 4,
+        "alt": "乔丹与詹姆斯两套判断权重",
+        "source": "images/04-weighting.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-乔丹詹姆斯-GOAT-权重之争/images/04-weighting.png",
+        "exists": true,
+        "sha256": "e21d976cd50d86c7ae16dc39e3a4eb85e75b275b365ca55ba95980e8b6e9bb6b"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "state": "published",
+  "published_at_observed": "2026-08-14T14:45:37.000Z",
+  "public_url": "https://x.com/memegoai/status/2088275860055036385",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-14T14:43:45.130Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

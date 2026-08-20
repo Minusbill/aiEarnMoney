@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T20:24:38+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-PokeBot-PreA融资/post.md",
+    "sha256": "1567ea08300663cf2c955bec091837787dab41bb2cd239896de2099b48301e61"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "PokeBot Pre-A 融资",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "85930d004f5623f19d49eb437ca77e443e56270d55d26de9d2631d395bdd7c91",
+    "body_start_sentinel": "TechNode 报道，中国具身 AI 初创 PokeBot 完成数亿美元 Pre-A 融资，顺为资本和 Matrix Partners 领投。",
+    "body_end_sentinel": "来源：https://technode.com/2026/08/06/pokebot-raises-hundreds-of-millions-of-dollars-in-pre-a-funding/",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T12:29:44.728Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

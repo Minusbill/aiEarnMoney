@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.3",
+  "purpose": "创始人与技术路径章节的独立试听样片；不替代全片 timeline.json，也不表示步骤 5 已签收。",
+  "status": "pending_human_review",
+  "renderer": "remotion:UnitreeFounderEvidencePilotV2",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationSec": 43.88,
+  "audio": {
+    "file": "audio/auditions/founder-chapter/narration-audition-xiaohe2-minus12.wav",
+    "fileSha256": "5e976aa63aefbade88838b5aafb1d3300f423755541463ff21abaa5c970808d7",
+    "sourceFile": "audio/auditions/xiaohe-full-rate-minus12-boundary-v2.mp3",
+    "sourceFileSha256": "06d0a6e3abfaf86d79d118810b6b56cc432be41076a252025212bb6521378694",
+    "sourceRangeSec": {
+      "start": 181.88,
+      "end": 225.76
+    },
+    "voice": "xiaohe2",
+    "speedRatio": -12,
+    "status": "audition_derived_pending_full_blind_listening",
+    "boundary": "该裁切只用于章节节奏、字幕和镜头审看。完整候选尚未完成人工盲听选择，不得覆盖 audio/narration.mp3 或作为全片主时钟。"
+  },
+  "beats": [
+    {
+      "id": "founder-01-question",
+      "startSec": 0,
+      "endSec": 3.56,
+      "caption": "要理解宇树为什么先把机器人做成产品。",
+      "scene": "source-spread",
+      "sourceStatus": "F01/F02 两份学校官方校友页先完整建立。"
+    },
+    {
+      "id": "founder-02-early-work",
+      "startSec": 3.56,
+      "endSec": 6.16,
+      "caption": "得回到王兴兴早期的作品。",
+      "scene": "source-spread",
+      "sourceStatus": "只建立资料入口，不在此处推断性格或动机。"
+    },
+    {
+      "id": "founder-03-zstu",
+      "startSec": 6.16,
+      "endSec": 11.52,
+      "caption": "浙江理工大学，2013 届机械电子工程。",
+      "scene": "zstu-focus",
+      "sourceStatus": "F02：浙江理工大学官方校友页。"
+    },
+    {
+      "id": "founder-04-shu-master",
+      "startSec": 11.52,
+      "endSec": 16.6,
+      "caption": "后来到上海大学读机械工程硕士，2016 年毕业。",
+      "scene": "shu-focus",
+      "sourceStatus": "F01：上海大学官方校友页。"
+    },
+    {
+      "id": "founder-05-xdog",
+      "startSec": 16.6,
+      "endSec": 20.44,
+      "caption": "读研期间，他开发了四足机器人 XDog。",
+      "scene": "shu-focus",
+      "sourceStatus": "F01 中出现的 XDog 与人物材料。"
+    },
+    {
+      "id": "founder-06-startup",
+      "startSec": 20.44,
+      "endSec": 26.04,
+      "caption": "毕业后去杭州创业，宇树前身在 2016 年 8 月成立。",
+      "scene": "timeline-bridge",
+      "sourceStatus": "F01 的创业叙述与招股书公司设立日期交叉使用。"
+    },
+    {
+      "id": "founder-07-technology-path",
+      "startSec": 26.04,
+      "endSec": 35.04,
+      "caption": "先做电驱四足，再把能力扩到人形。",
+      "scene": "timeline-bridge",
+      "sourceStatus": "编辑关系梳理，不将因果方向伪装为学校页面或招股书的逐字结论。"
+    },
+    {
+      "id": "founder-08-roles",
+      "startSec": 35.04,
+      "endSec": 40.08,
+      "caption": "董事长、总经理、首席技术官。",
+      "scene": "primary-record-control",
+      "sourceStatus": "D05：上交所招股意向书第 65 页。"
+    },
+    {
+      "id": "founder-09-control",
+      "startSec": 40.08,
+      "endSec": 43.88,
+      "caption": "发行前控制 68.7816% 表决权。",
+      "scene": "primary-record-control",
+      "sourceStatus": "D05：发行前、特别表决权口径；不外推公司未来经营结果。"
+    }
+  ]
+}

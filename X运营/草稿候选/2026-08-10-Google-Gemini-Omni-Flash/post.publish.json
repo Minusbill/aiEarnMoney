@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T22:28:28+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Google-Gemini-Omni-Flash/post.md",
+    "sha256": "95c5670d9ceeda29e58b5e8d3e65ab66b396e694443168c700751dd7d55f3aaf"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Gemini Omni Flash：视频不只生成，也开始可编辑",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "86925beb36330272d65f81f597f6c2b4e257d62b48371b0fa2a2b63c6a3bbeef",
+    "body_start_sentinel": "视频生成的竞争，开始从“做出一段片”转向“能不能反复改一段片”。",
+    "body_end_sentinel": "Omni 已可在 Gemini、Flow、AI Studio、Gemini API 和 Gemini Enterprise Agent Platform 体验。对做分镜、产品演示或素材改稿的人来说，保留已有镜头再继续编辑，可能比从头生成更有用。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/Google/status/2086814383582118356",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2086822862103760990 2026-08-10-Google-Gemini-Omni-Flash SIMILAR 1 https://x.com/memegoai/status/2086822862103760990 2026-08-10-Google-Gemini-Omni-Flash SIMILAR 0.0198 https://x.com/memegoai/status/2086806665144471688 2026-08-10-M"
+      },
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: url_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2086822862103760990 2026-08-10-Google-Gemini-Omni-Flash Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/X运营/运营系统/publish_dedupe.mjs check --url https://x.com/Google/status/20868143835821"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-10T14:33:31.892Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

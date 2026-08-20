@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "Bill-纯纯的爸爸",
+  "mode": "draft",
+  "state": "ready_for_editor",
+  "earliest_publish_at": "2026-08-04T19:42:00+08:00",
+  "interval_override": {
+    "authorized_by_user_at": "2026-08-04T16:54:00+08:00",
+    "reason": "用户明确要求不受默认小红书发文间隔限制，立即发布该科技趣闻候选。"
+  },
+  "title": "月球也能听地球GPS？",
+  "body_file": "post.md",
+  "images": [
+    {
+      "path": "images/01-cover-v4-3x4.png",
+      "origin": "approved-brand-asset-derived-layout",
+      "label": "纯纯封面样张 v4 3:4 底图，标题后期排版；角色仅作轻量解释引导"
+    },
+    {
+      "path": "images/02-receiver-facts.png",
+      "origin": "original",
+      "label": "纯纯AI｜原创制图"
+    },
+    {
+      "path": "images/03-signal-path.png",
+      "origin": "original",
+      "label": "纯纯AI｜原创制图"
+    }
+  ],
+  "sources": [
+    "https://www.nasa.gov/technology/space-comms/nasa-delivers-navigation-system-for-commercial-lunar-relay/"
+  ],
+  "claim_boundary": "NASA technical validation only; no lunar GPS service or in-orbit performance claim.",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_path_in_body": false,
+  "base64_in_body": false,
+  "unpublished_reason": null
+}

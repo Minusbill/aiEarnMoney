@@ -1,0 +1,15 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "Google 7 月 30 日更新 Gemini Spark：它开始直接接入 Chrome，替你处理一些网页差事。\n\n官方给的例子很具体：在你授权后，Spark 可以调用已登录账号和保存的密码，帮你预约看房、查航班，甚至走到预订流程；涉及付款等敏感动作，会交回用户确认。Chrome 自动浏览先在美国推出。\n\n同一篇公告还说，Spark 已向 160 多个国家的 Google AI Pro 用户开放。对中文用户来说，真正值得看的不是“又多了一个 Agent”，而是 AI 开始进入真实账号和真实流程了：权限、误操作和责任边界，才是接下来最难的产品题。👀\n\n官方原文：https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/\n\n来源：Google Blog，2026 年 7 月 30 日",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "published",
+  "public_url": "https://x.com/memegoai/status/2083985632674951487",
+  "verified_at": "2026-08-03T02:37:56+08:00"
+}

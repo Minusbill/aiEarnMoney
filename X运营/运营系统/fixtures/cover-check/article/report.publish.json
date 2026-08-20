@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T11:08:38+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/运营系统/fixtures/cover-check/article/report.md",
+    "sha256": "ddf1bc980d4e22d4588b79b62b4acbcedf34e26586e1706709c56ba0cf5b7a94"
+  },
+  "content": {
+    "kind": "report",
+    "title": "隔离封面文章",
+    "summary": "用于验证文章封面与发布清单的一致性。",
+    "body_heading": "公众号正文",
+    "body_sha256": "7f392e38a0e356afdce09515fe87765774ac9c7a3b08ceb5ee8b689afde9c4fa",
+    "body_start_sentinel": "这是第一段正文，用于验证封面进入发布清单后的顺序。",
+    "body_end_sentinel": "信息截止：2026 08 12。",
+    "sections": [
+      "来源"
+    ],
+    "expected_image_count": 2,
+    "images": [
+      {
+        "index": 1,
+        "alt": "审计通过的文章封面",
+        "source": "images/cover-article.png",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/运营系统/fixtures/cover-check/article/images/cover-article.png",
+        "exists": true,
+        "sha256": "c095bdb66bc35416ee628cb34e7881359445b14df8cd1c08d82bbc8c07ddc412"
+      },
+      {
+        "index": 2,
+        "alt": "官方事实画面",
+        "source": "images/official.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/运营系统/fixtures/cover-check/article/images/official.png",
+        "exists": true,
+        "sha256": "fabb64b9f5a79fd7c01e6437b9c05004656c52a937d94314cf630adda2f4308c"
+      }
+    ],
+    "cover": {
+      "contract": "/Users/bill/Documents/AI赚钱/X运营/运营系统/fixtures/cover-check/article/cover.json",
+      "contract_sha256": "ffe4c28d5d3fa4bd022a66ce901ef963323bdea87ea4a98bec71e60969d0aa49",
+      "profile": "article",
+      "output_path": "/Users/bill/Documents/AI赚钱/X运营/运营系统/fixtures/cover-check/article/images/cover-article.png",
+      "output_sha256": "c095bdb66bc35416ee628cb34e7881359445b14df8cd1c08d82bbc8c07ddc412"
+    }
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact",
+    "cover_contract_exact",
+    "cover_is_first_image"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

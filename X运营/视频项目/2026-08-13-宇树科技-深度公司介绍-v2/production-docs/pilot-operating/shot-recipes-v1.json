@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "timelineAuthority": "production-docs/pilot-operating/timeline-v1.json",
+  "renderer": "remotion:UnitreeOperatingChapterPilotV1",
+  "scopeBoundary": "本段只解释正式招股说明书披露的 2025 年与经审阅的 2026Q1 指标。归母、扣非归母和现金流不混读；季度数据不外推全年；不包含估值、交易建议或行业排名。",
+  "shots": [
+    {
+      "id": "operating-2025-build",
+      "timelineBeatIds": ["operating-2025-build"],
+      "narrativeAction": "先短暂展示完整的财务摘要原页建立出处，再依口播建立营收、主营业务毛利率、归母与扣非归母的不同口径。",
+      "mainMotion": "source_page_to_progressive_operating_metrics",
+      "startState": "深色画布和完整原始披露页稳定可读；原页不是长时间主画面。",
+      "endState": "四个指标与“股份支付影响当期口径”关系稳定可读，字幕位于独立底部安全区。",
+      "cameraVector": "固定二维画布；原页仅从右侧滑入后退场，指标卡按旁白顺序进入，禁止页面与指标半透明叠读。",
+      "handoff": "opaque_dark_canvas_boundary_to_q1_contrast",
+      "hold": { "minSec": 1.4, "reviewFrames": [0, 45, 120, 214, 330, 500, 600] },
+      "audioAnchor": "增长很快，不等于经营质量已经稳定。／两个利润数字之所以差得很大，和当年的股份支付有关。",
+      "dataEvidence": [
+        {
+          "file": "assets/source-pages/prospectus-p035-financial-highlights.png",
+          "fileSha256": "89a2ee9b0daded3330080290ef3f86726f65fdca593f0547a6e5315f68a592ff",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-14/688836_20260814_AJKD.pdf",
+          "period": "2025",
+          "unit": "人民币万元 / %",
+          "definition": "营业收入 169,926.93 万元，主营业务毛利率 60.13%，归母净利润 27,821.05 万元，扣非归母净利润 59,075.28 万元。",
+          "rightsBoundary": "主营业务毛利率不与旧稿综合毛利率混写；股份支付的会计说明不等于没有经济成本。"
+        }
+      ]
+    },
+    {
+      "id": "q1-contrast-build",
+      "timelineBeatIds": ["q1-contrast-build"],
+      "narrativeAction": "先提示归母、扣非和现金必须一起看，再用并列的收入与扣非归母信号呈现一季度反差。",
+      "mainMotion": "two_signal_contrast_build",
+      "startState": "经营质量结论页已不透明退出，深色背景稳定，避免浅色披露页的瞬时脉冲。",
+      "endState": "营收同比增长与扣非归母同比下降 52.55% 两个信号并列可读，费用增长更快明确标为公司披露背景。",
+      "cameraVector": "固定二维画布；两个同权卡片在各自时间进入，不制造虚假的同轴数值比例。",
+      "handoff": "opaque_dark_canvas_boundary_to_observation",
+      "hold": { "minSec": 1.5, "reviewFrames": [620, 720, 850, 980, 1065] },
+      "audioAnchor": "2026 年第一季度，营收同比还在增长。／扣非归母净利润却同比下降 52.55%。",
+      "dataEvidence": [
+        {
+          "file": "assets/source-pages/prospectus-p037-q1-update.png",
+          "fileSha256": "e17d2e0bfc40383ab966322db86a5d579b0bb71a8eeff8dc44612edb0b574414",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-14/688836_20260814_AJKD.pdf",
+          "period": "2026 年 1–3 月",
+          "unit": "人民币万元 / 同比 %",
+          "definition": "营业收入 42,284.05 万元，同比增长 68.49%；扣非归母净利润 4,025.36 万元，同比下降 52.55%。",
+          "rightsBoundary": "当前旁白只念“营收同比增长”和扣非归母 -52.55%，不把单季变化外推全年，也不把公司披露背景改写为确定因果。"
+        }
+      ]
+    },
+    {
+      "id": "operating-observation-boundary",
+      "timelineBeatIds": ["operating-observation-boundary"],
+      "narrativeAction": "把一季度反差回收为下一次披露的观察项，不给确定性结论。",
+      "mainMotion": "known_to_observation_boundary",
+      "startState": "收入上行、扣非下行两个已披露信号已建立。",
+      "endState": "“等待后续报告验证”在深色画布稳定停留，字幕、标题与边界卡不相互遮挡。",
+      "cameraVector": "无相机漂移；两张信号卡依次退到观察边界卡。",
+      "handoff": "chapter_hard_cut_after_stable_hold",
+      "hold": { "minSec": 1.8, "reviewFrames": [1088, 1180, 1295, 1415] },
+      "audioAnchor": "这组反差，比一串报表数字更值得记住。／这是不是短期波动，要等后续报告继续验证。",
+      "dataEvidence": [
+        {
+          "file": "assets/source-pages/prospectus-p037-q1-update.png",
+          "fileSha256": "e17d2e0bfc40383ab966322db86a5d579b0bb71a8eeff8dc44612edb0b574414",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-14/688836_20260814_AJKD.pdf",
+          "period": "2026 年 1–3 月",
+          "unit": "人民币万元 / 同比 %",
+          "definition": "该页只支持当前季度披露和公司对费用变化的背景说明。",
+          "rightsBoundary": "“等待后续报告验证”是编辑边界，不构成全年预测或交易判断。"
+        }
+      ]
+    }
+  ]
+}

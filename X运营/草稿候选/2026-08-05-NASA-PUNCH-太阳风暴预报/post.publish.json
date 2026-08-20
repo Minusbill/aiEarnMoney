@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T14:08:36+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-NASA-PUNCH-太阳风暴预报/post.md",
+    "sha256": "b28f7927829855136d401c143df69977dc60e9ad91ae8c9058a338c0a1bbc7ff"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "NASA PUNCH：太阳风暴预测初步验证",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "0b53d746428842f0a540e659f3295d5d92f1b8d45458d0645fa62b5572ea396d",
+    "body_start_sentinel": "太阳喷发什么时候抵达地球附近？NASA 的 PUNCH 任务在一次初步验证里，把预测做到“约 30 分钟以内”。",
+    "body_end_sentinel": "这还不是成熟的业务预报系统：NASA 说结果已在 COSPAR 会议介绍，但论文仍在《Space Weather》审阅中。先把它看成一次很具体的技术验证。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.614Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

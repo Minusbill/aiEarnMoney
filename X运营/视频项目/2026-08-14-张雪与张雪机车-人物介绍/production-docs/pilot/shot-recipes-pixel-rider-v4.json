@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot/timeline-pixel-rider-v4.json",
+  "methodBoundary": "本代表段验证同一路线上的像素年龄、体态、身份与车辆用途演进，事实/概念边界、字幕安全区与 2026 年真实资料窗。它不构成正式声线、完整片视觉或第三方素材发布授权。",
+  "shots": [
+    {
+      "id": "pixel-rider-v4-horizontal-growth-route",
+      "timelineBeatIds": ["pixel-rider-v4-2006", "pixel-rider-v4-2009-2013", "pixel-rider-v4-2017", "pixel-rider-v4-2023", "pixel-rider-v4-2024", "pixel-rider-v4-2026"],
+      "renderer": "remotion-2d",
+      "narrativeAction": "从 2006 年车队愿望出发，让同一路径上的概念角色在字幕句群边界依次从青年修车人、车手兼机械师、创业者、团队赛事节点到成熟创始人；车辆只按用途变化，不补造张雪的实际座驾。",
+      "mainMotion": "道路从左向右画出；每个角色到达检查点时，上一阶段立即退出、下一年龄层从同一坐标出现，检查点只短暂飞出像素碎片。身份卡明确“张雪本人”“凯越车手团队”“赛事车手 Debise”，没有同时可读的两个人物状态、镜头移动、道路抖动或旋转。",
+      "motionPrimitives": ["reveal-path", "opaque-single-reading-bridge", "relation-grow"],
+      "cameraVector": "locked orthographic 16:9",
+      "sharedElement": { "id": "pixel-road-v4", "handoff": "每次换代持续保留同一道路、检查点和右行方向；像素碎片只标记概念状态更替。" },
+      "sourceAssets": [
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-teen-v4-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "157e1b92691442648c9d46ab1bd7978692f107259099245ea85e4b78ce7c2c8c"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-2006-v4-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "f5e8f071086840625e4de1bae66ebfb7d4db16ae295c0c03b8a0f6ff7b0663ee"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-2013-v4-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "c24dcc26afd3b4cb329d3b19a21d258f2e046d2c8e99323919c925cc85bb1a87"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-kove-team-v4-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "dee637f41c2ebc5ae09cf8961ee315558ffb5ac102767d517c7622a1c0721120"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-founder-v4-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "e0ef471e32ac29da35d3d7be7055b0428e88132012e765c0fa881569b6ae0593"
+        },
+        {
+          "file": "assets/concept-zhangxue-pixel-stage-sport-v4-20260817.png",
+          "evidenceRole": "nonfactual_concept",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "370babdcfd54c1ccade03905852178d4d80a23610efdcc5334aaa49e0ad95be7"
+        }
+      ],
+      "startState": "2006 节点、少年修车人的概念角色、无名旧车、修理铺地标和事实说明已经可读。",
+      "endState": "2026 概念终点、成熟概念角色和路线抵达右侧；身份卡已经把张雪、团队车手和 Debise 区分，概念路线上所有车均不承担具体车型事实。",
+      "transitionOut": { "mechanism": "single_state_expand", "reason": "概念路线降低权重后，才展开单一真实赛事资料窗。" },
+      "hold": { "minSec": 0.45, "reviewFrames": [0, 105, 125, 328, 444, 561, 686, 742, 770] }
+    },
+    {
+      "id": "pixel-rider-v4-worldssp-evidence-window",
+      "timelineBeatIds": ["pixel-rider-v4-2026"],
+      "renderer": "remotion-factual-photo-window",
+      "narrativeAction": "路线到达 2026 年后，以 WorldSBK 官方图片和文本建立真正的车手、车型、车队和两场分站胜利。",
+      "mainMotion": "资料窗从终点区域扩大，完成后保持静止；不使用未获授权的赛事转播片段，也不把概念运动型车当作 820RR。",
+      "cameraVector": "locked 16:9, no crop motion",
+      "sourceAssets": [
+        {
+          "file": "assets/derived/worldsbk-race2-zxmoto-official-quiet-evidence.jpg",
+          "evidenceRole": "factual_subject",
+          "subject": "WorldSSP 葡萄牙站 Race 2 的 ZXMOTO 820RR、Debise 与终点现场",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "8d54064d1dea7c303e88bc821182bd677856889f6bf67c5ca91a332898987ad8",
+          "rightsBoundary": "官方公开图片仅作内部候选事实窗口；公开使用前仍需按图片权利边界审核。"
+        }
+      ],
+      "startState": "资料窗尚未进入阅读，路线和 2026 终点仍是唯一主状态。",
+      "endState": "官方图片、车手、车型、车队、两场胜利和来源完整可读，底部字幕不交叠。",
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段在资料窗稳定阅读后结束。" },
+      "hold": { "minSec": 1, "reviewFrames": [780, 870, 932] }
+    }
+  ]
+}

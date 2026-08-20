@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0",
+  "title": "OpenRouter 统一入口 v6 - representative pilot",
+  "audioFile": "audio/pilot-female-master.wav",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "transition": { "type": "slideleft", "durationSec": 0.34 },
+  "beats": [
+    {
+      "id": "pilot-01-cover",
+      "startSec": 0,
+      "endSec": 3.62,
+      "caption": "模型越多，接入真的会更简单吗？",
+      "sourceStatus": "OpenRouter 官方首页公开采集，2026-08-11",
+      "visual": {
+        "kind": "image",
+        "src": "assets/cover-openrouter-v6.png",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pilot-02-models-page",
+      "startSec": 3.62,
+      "endSec": 7,
+      "caption": "其实，你选的不只是模型。",
+      "sourceStatus": "OpenRouter Models 公开采集，2026-08-11",
+      "visual": {
+        "kind": "image",
+        "src": "assets/openrouter-models-2026-08-11.png",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pilot-03-relationships",
+      "startSec": 7,
+      "endSec": 12.02,
+      "caption": "接口、账单、备用路线，也得一起处理。",
+      "sourceStatus": "本项目编辑分析图；不代表官方系统架构",
+      "visual": {
+        "kind": "image",
+        "src": "assets/route-map-02.png",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pilot-04-unified-interface",
+      "startSec": 12.02,
+      "endSec": 17.344,
+      "caption": "OpenRouter 用一个入口，先把这些连接收拢起来。",
+      "sourceStatus": "OpenRouter 官网公开定位 + 本项目编辑关系图",
+      "visual": {
+        "kind": "image",
+        "src": "assets/route-map-03.png",
+        "fit": "cover"
+      }
+    }
+  ]
+}

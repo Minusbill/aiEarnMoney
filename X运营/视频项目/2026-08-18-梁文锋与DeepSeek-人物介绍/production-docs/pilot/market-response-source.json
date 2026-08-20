@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "artifact": "开场市场反应编辑量尺",
+  "purpose": "代表段中用于解释 2025-01-27 的市场与公众使用反应；它是自制关系图，不是 Reuters 页面、技术评测或因果模型。",
+  "claims": [
+    {
+      "id": "market-cap-loss",
+      "text": "2025 年 1 月 27 日，英伟达市值单日减少 5930 亿美元，Reuters 报道称这是华尔街公司单日纪录。",
+      "source": "https://www.reuters.com/technology/chinas-deepseek-sets-off-ai-market-rout-2025-01-27/",
+      "sourceType": "named_reliable_media",
+      "claimLedger": "C20",
+      "boundary": "该数字说明当天的市场反应，不能证明技术能力、单一因果或长期市场结果。"
+    },
+    {
+      "id": "app-download-ranking",
+      "text": "Reuters 报道称，当时 DeepSeek 助手在美国苹果应用商店的下载量超过 ChatGPT。",
+      "source": "https://www.reuters.com/technology/chinas-deepseek-sets-off-ai-market-rout-2025-01-27/",
+      "sourceType": "named_reliable_media",
+      "claimLedger": "C20",
+      "boundary": "该关系只说明报道中的公众使用热度，不展示 App 界面，也不外推留存、收入或模型质量。"
+    }
+  ],
+  "visualBoundary": "量尺、折线、时间钉和文字均由本项目确定性绘制。画面不复刻 Reuters 版式、网页截图、图表或标志。"
+}

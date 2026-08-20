@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "claims": {
+    "stale-body": {
+      "state": "claimed",
+      "artifactDirectory": "fixture/stale",
+      "claimedAt": "2026-08-20T08:00:00.000Z"
+    }
+  }
+}

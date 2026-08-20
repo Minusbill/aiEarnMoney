@@ -1,0 +1,20 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T23:24:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084661741393473783",
+  "quoted_post_url": "https://x.com/KobeissiLetter/status/2084623916744544484",
+  "image_count": 0,
+  "native_quote_media_count": 0,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "body_text": "这不是 Anthropic 再融资。\n\n据帖中转述的报道，Anthropic 签的是一份 6 年、约 100 亿美元的算力合同；融到 3 亿美元、估值 24 亿美元的是 Volta。\n\n钱的方向变了：模型公司先锁机房和芯片。",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_quote_source": "@KobeissiLetter",
+    "visible_attached_media_count": 0,
+    "visible_quote_card": true
+  }
+}

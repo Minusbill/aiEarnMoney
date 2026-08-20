@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "AI 评测最容易误导人的地方：同一个模型，只跑一遍，就开始排座次。\n\n但用户真正关心的从来不是“谁总分第一”。而是：这份中文会议纪要、30 页 PDF、要改的图，交给谁返工更少？\n\nSuperToken 之后的模型观察会把同一输入、版本和设置、复跑次数、成功与失败样例都摆出来。\n\n不急着说谁最强。先把每个任务该从谁开始试，说清楚。",
+  "image_count": 1,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

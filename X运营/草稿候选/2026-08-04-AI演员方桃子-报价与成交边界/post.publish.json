@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T12:43:25+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-AI演员方桃子-报价与成交边界/post.md",
+    "sha256": "a8ea69c93bfdec9e9172e0cac0d30418916a36f2f2c0494b531e3512ca82b469"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "AI 虚拟角色的报价与成交边界",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "31fee5cf2fd362adb5820f03fa45b7d5dbc7a0fde657ccd0ec03abf69e812886",
+    "body_start_sentinel": "报价能不能落地另说。",
+    "body_end_sentinel": "AI 角色被持续写进作品和日常内容，才会积累成长线 IP。接下来盯两件事：哪个品牌公开买单、会不会复投。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json exists but body_text is missing"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:55.781Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

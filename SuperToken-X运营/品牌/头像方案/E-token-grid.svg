@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">SuperToken Token Grid</title>
+  <desc id="desc">A modular S built from rounded token tiles on an acid-lime background.</desc>
+  <rect width="1024" height="1024" fill="#DFFF45"/>
+  <g fill="#111412">
+    <rect x="240" y="180" width="122" height="122" rx="24"/>
+    <rect x="380" y="180" width="122" height="122" rx="24"/>
+    <rect x="520" y="180" width="122" height="122" rx="24"/>
+    <rect x="660" y="180" width="122" height="122" rx="24"/>
+    <rect x="240" y="320" width="122" height="122" rx="24"/>
+    <rect x="240" y="460" width="122" height="122" rx="24"/>
+    <rect x="380" y="460" width="122" height="122" rx="24"/>
+    <rect x="520" y="460" width="122" height="122" rx="24"/>
+    <rect x="660" y="600" width="122" height="122" rx="24"/>
+    <rect x="240" y="740" width="122" height="122" rx="24"/>
+    <rect x="380" y="740" width="122" height="122" rx="24"/>
+    <rect x="520" y="740" width="122" height="122" rx="24"/>
+    <rect x="660" y="740" width="122" height="122" rx="24"/>
+  </g>
+  <rect x="660" y="460" width="122" height="122" rx="24" fill="#FF5B47"/>
+</svg>

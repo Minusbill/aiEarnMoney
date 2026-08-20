@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "topic": "OpenRouter 为什么会成为模型调用的统一入口",
+  "audience": "对 AI 产品和基础设施感兴趣、但不一定写代码的科技观众",
+  "oneLiner": "OpenRouter 的价值不在于训练模型，而在于把模型选择、路由和账单组织成一个统一入口。",
+  "targetDurationSec": 100,
+  "format": "16:9 横版讲解，PPT 画面加自然中文口播",
+  "factBoundary": [
+    "Stripe 与 OpenRouter 尚未宣布交易完成。",
+    "约 100 亿美元为《华尔街日报》报道的潜在价格，不是官方估值或成交价。",
+    "模型、供应商与平台费数据均按 OpenRouter 公开口径呈现。"
+  ],
+  "pages": [
+    {"page": 1, "role": "钩子", "durationSec": 12, "point": "模型供给增加带来的选择成本"},
+    {"page": 2, "role": "背景", "durationSec": 12, "point": "Alex Atallah 从 OpenSea 到 OpenRouter"},
+    {"page": 3, "role": "机制与规模", "durationSec": 13, "point": "统一 API、路由、账单与公开规模"},
+    {"page": 4, "role": "比较", "durationSec": 12, "point": "OpenSea 与 OpenRouter 的市场结构共性"},
+    {"page": 5, "role": "商业化", "durationSec": 12, "point": "融资与统一入口的商业化信号"},
+    {"page": 6, "role": "边界", "durationSec": 15, "point": "Stripe 传闻与支付、计量协同只能按媒体报道和编辑分析呈现"},
+    {"page": 7, "role": "长期检验", "durationSec": 13, "point": "统一入口仍需面对的可替代性"},
+    {"page": 8, "role": "收束", "durationSec": 14, "point": "统一入口的长期检验"}
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v8_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v8-origin",
+    "delivery": "纪录片旁白接住刚刚结束的 2006 年张雪原声。先平实地讲清他想争取什么，再把语气落到修车和练车的日常，不渲染苦难。",
+    "emphasisPhrases": [
+      "真正上场的机会",
+      "江边的沙洲",
+      "先做在了车上"
+    ],
+    "pausePolicy": "“拿到一次真正上场的机会”后停顿；两处年龄信息逐句说；最后一句落稳。",
+    "contextTexts": [
+      "纪录片旁白接住刚刚结束的 2006 年张雪原声。先平实地讲清他想争取什么，再把语气落到修车和练车的日常，不渲染苦难。",
+      "需要自然强调的词语：真正上场的机会、江边的沙洲、先做在了车上。",
+      "停顿策略：“拿到一次真正上场的机会”后停顿；两处年龄信息逐句说；最后一句落稳。"
+    ]
+  },
+  "sourceText": "production-docs/pilot/narration-v8-voice-a.txt",
+  "audioFile": "audio/pilot/v8-voice-a.mp3",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceTextSha256": "42c873817d37bdfc51e05d1f037c6c97095107ec0597d3cfc6be23bd9e475508",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "65bc86959c1485a2e2a6c718ece5aee210be4d94ca19d6a6c9f4bb80209233d2",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "cfc7e9bba23106519d8c88d7f5e89a24860c56f6f42d01fe65ec6f3c24f30b62"
+  },
+  "measured": {
+    "durationSec": 18.576,
+    "sha256": "d36ecda65489e62b33729cb03809928107c33d6111f77896cd5acd7a47195725",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T17:21:16.862Z",
+  "ttsChars": 89,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "42c873817d37bdfc51e05d1f037c6c97095107ec0597d3cfc6be23bd9e475508",
+    "reconstructedTextSha256": "42c873817d37bdfc51e05d1f037c6c97095107ec0597d3cfc6be23bd9e475508",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 89,
+      "sourceSegmentSha256": "42c873817d37bdfc51e05d1f037c6c97095107ec0597d3cfc6be23bd9e475508",
+      "requestChars": 89,
+      "requestText": "十九岁的张雪，说想进摩托车队。对他来说，进车队意味着拿到一次真正上场的机会。那时他在修车行里干活，江边的沙洲也成了练车场。十六岁修车，十七岁开车行，他把能做的事，都先做在了车上。",
+      "requestTextSha256": "42c873817d37bdfc51e05d1f037c6c97095107ec0597d3cfc6be23bd9e475508",
+      "ttsChars": 89,
+      "sectionId": "zhangxue-v8-origin"
+    }
+  ]
+}

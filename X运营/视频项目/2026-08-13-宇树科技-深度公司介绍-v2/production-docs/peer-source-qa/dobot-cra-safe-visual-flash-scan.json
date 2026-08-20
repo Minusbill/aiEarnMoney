@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.2",
+  "generatedAt": "2026-08-14T04:20:01.544Z",
+  "input": {
+    "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/assets/peer-official/dobot-cra-safe-1.10-4.70.mp4",
+    "sha256": "00804f271f12a00ffd79ee0ec7159820c8922bd29590d72aa12389b91db9efa4",
+    "durationSec": 3.6,
+    "averageFrameRate": "30/1",
+    "sampledFrames": 108
+  },
+  "threshold": {
+    "ydif": 18,
+    "units": "8-bit luma average absolute frame difference",
+    "localSample": {
+      "width": 160,
+      "height": 90,
+      "severePixelDelta": 48,
+      "changedAreaRatio": 0.08,
+      "brightOrDarkAreaRatio": 0.025
+    },
+    "pulseReturnWindowSec": 1
+  },
+  "candidates": [],
+  "status": "no_threshold_events_still_needs_human_review",
+  "reviewBoundary": "此扫描同时标记全屏亮度突变与缩小画面中的局部亮/暗块突变，不能把有意场景切换判为通过，也不能证明不存在低对比度闪烁、抖动、叠页或字幕时序问题。每个候选必须由人工结合全分辨率帧和镜头配方判定；未知或无叙事意义的瞬时脉冲不得进入候选成片。"
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-14T10:11:34+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-币安-HK-EQUITY公司名版/post.md",
+    "sha256": "7692762e745a1e5ea68b8f1fd591778ad1163c933878801d4555f51805392d9c"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "8f18501d77239b01b25a43b0791f454d13d5e506e185cce6951658a9c07afdb2",
+    "body_start_sentinel": "币安上的是港股类价格永续，不是股票现货。",
+    "body_end_sentinel": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "币安 HK_EQUITY 合约与公司名称映射对比图",
+        "source": "images/01-binance-hk-equity-names.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-币安-HK-EQUITY公司名版/images/01-binance-hk-equity-names.png",
+        "exists": true,
+        "sha256": "cdb98906460e8b0e0f58e31843f59f69e4b2651b244ab116f5d8ca9277290093"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-14T02:16:06.631Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

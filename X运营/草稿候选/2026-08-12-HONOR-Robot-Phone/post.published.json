@@ -1,0 +1,25 @@
+{
+  "public_url": "https://x.com/memegoai/status/2087432083014926512",
+  "body_text": "荣耀今天发布 Robot Phone，手机开始长出一套会转动的镜头结构。\n\n荣耀官网介绍，这款手机搭载钛合金灵巧云台，镜头拥有 4 个自由度和多种跟随、运镜模式；它还提供 YOYO 机器人模式，可以在播放音乐时舞动、聊天时做出表情。\n\n这条产品线把镜头、机身动作和语音交互放到同一个设备里。价格、首发渠道和实际续航，仍要等发布会和实测。\n\n官网：https://www.honor.com/cn/phones/honor-robot-phone/ 发布会：https://www.honor.com/cn/activity/honor-robotphone-launch/",
+  "verifiedAt": "2026-08-12T06:52:58.727Z",
+  "textMatch": true,
+  "linkMap": [
+    {
+      "placeholder": "<URL_1>",
+      "sourceUrl": "https://www.honor.com/cn/phones/honor-robot-phone/",
+      "publishedUrl": "https://t.co/RaTx6bSVqt",
+      "platformRewritten": true
+    },
+    {
+      "placeholder": "<URL_2>",
+      "sourceUrl": "https://www.honor.com/cn/activity/honor-robotphone-launch/",
+      "publishedUrl": "https://t.co/Okng1ngDMD",
+      "platformRewritten": true
+    }
+  ],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

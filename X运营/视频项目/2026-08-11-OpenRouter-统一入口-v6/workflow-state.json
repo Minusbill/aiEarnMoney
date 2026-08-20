@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "1.0",
+  "generatedBy": "video-gate.mjs",
+  "runbook": {
+    "id": "ke-pu-koubo-runbook",
+    "version": "2.9.7"
+  },
+  "checkedAt": "2026-08-14T06:01:33.433Z",
+  "currentContiguousStep": 1,
+  "productionReadyThroughStep": 1,
+  "steps": [
+    {
+      "id": 0,
+      "name": "选题闸门",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/framework.json"
+      ],
+      "validation": [
+        {
+          "id": "framework-signatures",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-11-OpenRouter-统一入口-v6/production-docs/framework.json"
+          ]
+        },
+        {
+          "id": "content-contract",
+          "ok": true,
+          "evidence": []
+        },
+        {
+          "id": "duration-contract",
+          "ok": true,
+          "evidence": []
+        },
+        {
+          "id": "comparison-contract",
+          "ok": true,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "运动主命题",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/motion-thesis.md"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-11-OpenRouter-统一入口-v6/production-docs/motion-thesis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "钩子三选一",
+      "status": "failed",
+      "missing": [
+        "production-docs/cover.json"
+      ],
+      "evidence": [
+        "production-docs/script-review.md"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "逐字稿",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/script.md",
+        "production-docs/script-review.md"
+      ],
+      "validation": [
+        {
+          "id": "script-beats",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-11-OpenRouter-统一入口-v6/production-docs/script.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "连续节拍图",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/beat-map.md"
+      ],
+      "validation": [
+        {
+          "id": "beat-map",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-11-OpenRouter-统一入口-v6/production-docs/beat-map.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "代表段试片",
+      "status": "failed",
+      "missing": [
+        "production-docs/pilot/shot-recipes.json"
+      ],
+      "evidence": [
+        "production-docs/pilot/timeline.json",
+        "production-docs/pilot/pilot-plan.md",
+        "production-docs/pilot/pilot-notes.md",
+        "production-docs/pilot/pilot-review.json"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "全片画面与采集",
+      "status": "failed",
+      "missing": [
+        "production-docs/reference-study.json"
+      ],
+      "evidence": [
+        "production-docs/scene-plan.md",
+        "production-docs/asset-manifest.md"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "单轨TTS与对齐",
+      "status": "failed",
+      "missing": [
+        "production-docs/shot-recipes.json",
+        "audio/narration.mp3"
+      ],
+      "evidence": [
+        "production-docs/narration.json",
+        "production-docs/narration.txt",
+        "production-docs/timeline.json",
+        "audio/tts-review.json"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "SFX/BGM可选",
+      "status": "skipped",
+      "missing": [],
+      "evidence": [
+        "production-docs/sfx-map.json"
+      ],
+      "validation": [
+        {
+          "id": "sfx-map",
+          "ok": true,
+          "status": "skipped",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-11-OpenRouter-统一入口-v6/production-docs/sfx-map.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "六道终审 + 平台封面预检",
+      "status": "failed",
+      "missing": [
+        "final/video.mp4",
+        "final/qa.json"
+      ],
+      "evidence": [
+        "production-docs/frame-review.md",
+        "production-docs/final-review.json"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "发布后复盘",
+      "status": "failed",
+      "missing": [
+        "文本为空、占位或过短: production-docs/failure-entry.md"
+      ],
+      "evidence": [
+        "production-docs/failure-entry.md"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": false,
+          "message": "文本为空、占位或过短: production-docs/failure-entry.md"
+        }
+      ]
+    }
+  ]
+}

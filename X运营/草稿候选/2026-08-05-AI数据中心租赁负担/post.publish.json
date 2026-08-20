@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T12:05:54+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-AI数据中心租赁负担/post.md",
+    "sha256": "751d8a9e5de17820add917b54bc856e6d04f223ee123d63fbb1f2d503b6ee8c8"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Reuters：AI 数据中心租赁负担报道",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "78040348179e6b004d3960f6b138ef5a8885aca9e73415c85c7ae7858d05902d",
+    "body_start_sentinel": "AI 数据中心的账，可能不只在 GPU 和电费。",
+    "body_end_sentinel": "所以，别把它直接读成“大厂已确认欠下 1 万亿美元”。它更像一条该继续追的线索：长期机房租约，可能是 AI 基建投入里另一条单独的账。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.101Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

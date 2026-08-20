@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T02:30:02+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-03-AEON观察/X正文.md",
+    "sha256": "639d3a5732abc71447ff88116071f5cc83f35f5e9212752abfc840d844024f10"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Base 热门 AEON：产品和代币要分开看",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "60f854f0bfd0aa39179418f6fee13c651cb5f70a135b8377a61031a79b7f7d0a",
+    "body_start_sentinel": "Base 今天有个项目，把 AI agent 框架和 Meme 交易叙事撞到了一起。",
+    "body_end_sentinel": "来源：aeon 官方网站、GitHub 与 GMGN",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

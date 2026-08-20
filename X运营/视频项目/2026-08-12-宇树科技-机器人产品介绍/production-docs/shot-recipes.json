@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "timingAuthority": "production-docs/timeline.json",
+  "methodBoundary": "借鉴镜头配方的一镜一效、真实素材、相对音频锚点和落稳停留；不宣称复刻外部模板或使用其未授权素材。",
+  "shots": [
+    {
+      "id": "shot-01",
+      "timelineBeatId": "beat-01",
+      "renderer": "ffmpeg",
+      "narrativeAction": "说明这一拍只要观众看懂的一个动作。",
+      "mainMotion": "focus-push",
+      "sourceAssets": [
+        {
+          "file": "assets/beat-01.png",
+          "kind": "official_still",
+          "source": "https://example.com/official-source",
+          "rightsBoundary": "待填写：公开引用、授权或原创编辑图。"
+        }
+      ],
+      "startState": "起始状态。",
+      "endState": "终止状态，信息落稳后可读。",
+      "camera": { "kind": "static", "vector": "无运镜。" },
+      "sharedObjectIds": [],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "本拍结束后进入不同问题。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [] },
+      "audioAnchor": { "kind": "narration", "cue": "对应的旁白句群。" }
+    }
+  ]
+}

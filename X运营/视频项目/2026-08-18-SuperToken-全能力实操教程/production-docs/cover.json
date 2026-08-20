@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "1.3",
+  "channel": "video",
+  "topicClass": "ai_tool",
+  "brandContract": {
+    "brand": "SuperToken",
+    "brandRole": "official_product_tutorial",
+    "characterMode": "none",
+    "prohibitedBranding": ["纯纯AI", "ChunchunAI"],
+    "visualRule": "封面只出现 SuperToken 官方字标、官网和本片教程标题；令牌与能力轨道是编辑解释，不是纯纯AI品牌元素。"
+  },
+  "headline": "SuperToken 三类能力，一套入口",
+  "subtitle": "CC-Switch · 生图 · 视频",
+  "layout": {
+    "kind": "product_explainer",
+    "presentation": "card",
+    "theme": "graphite_stage",
+    "brandEmphasis": "first_line",
+    "brandLabel": "SuperToken",
+    "brandMark": false,
+    "headlineLines": [
+      "SuperToken",
+      "三类能力，一套入口"
+    ],
+    "eyebrow": "官方产品 · 全能力实操",
+    "factLabel": "官方品牌名称",
+    "centerpiece": "supertoken_token",
+    "tokenLabel": "KEY",
+    "tokenNote": "CC-SWITCH · IMAGE · VIDEO",
+    "tokenLabels": [
+      "大模型",
+      "生图",
+      "视频"
+    ],
+    "site": "supertoken.cc",
+    "safeAreas": {
+      "titleSafeArea": {
+        "x": 0.06,
+        "y": 0.16,
+        "width": 0.32,
+        "height": 0.44
+      },
+      "factSafeArea": {
+        "x": 0.78,
+        "y": 0.8,
+        "width": 0.17,
+        "height": 0.12
+      }
+    }
+  },
+  "visualMetaphor": "一枚编辑令牌从 CC-Switch 分流到大模型，再把图片结果交接给视频任务；关系图是编辑解释，不是官网界面。",
+  "verifiedClaims": [
+    {
+      "claim": "SuperToken 官方公开品牌名称与产品入口可追溯。",
+      "source": "https://supertoken.cc/",
+      "sourceType": "official"
+    },
+    {
+      "claim": "官方文档分别提供大模型工具、图片和视频的接入路径。",
+      "source": "https://docs.supertoken.cc/tools/",
+      "sourceType": "official"
+    }
+  ],
+  "characterMode": "none",
+  "officialAssets": [
+    {
+      "file": "assets/official/supertoken-logo.png",
+      "source": "https://supertoken.cc/logo.png",
+      "role": "SuperToken 官方公开品牌标识",
+      "evidenceRole": "factual_subject",
+      "subjectId": "supertoken-brand",
+      "subject": "SuperToken 官方公开品牌名称与标识",
+      "sourceAuthenticity": "official_public",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "32132a307cad98d7f93b0384de87411f087bb34c148c932dcd5eea92101cbec3",
+      "fit": "contain"
+    }
+  ],
+  "conceptAssets": [],
+  "evidenceBoundary": "封面只表达 SuperToken 的三类能力入口；令牌、轨道和文字是编辑解释，官方品牌来源只用于确认名称。封面不证明完整模型目录、价格、自动路由、性能排名、SLA 或万能 Key。",
+  "output": {
+    "file": "assets/cover-video-1920x1080-v2.png",
+    "width": 1920,
+    "height": 1080
+  },
+  "qa": {
+    "sha256": "1c6d605b2c519093516c40bc568845c58cf4f492d531806453e3edeeecf7a131",
+    "status": "pending_human_review"
+  },
+  "platformVariants": {}
+}

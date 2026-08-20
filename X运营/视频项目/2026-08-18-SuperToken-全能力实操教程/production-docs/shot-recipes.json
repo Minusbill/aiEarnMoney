@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/timeline.json",
+  "methodBoundary": "借鉴镜头配方的一镜一效、真实素材、相对音频锚点和落稳停留；不宣称复刻外部模板或使用其未授权素材。",
+  "shots": [
+    {
+      "id": "shot-01",
+      "timelineBeatId": "beat-01",
+      "renderer": "ffmpeg",
+      "narrativeAction": "说明这一拍只要观众看懂的一个动作。",
+      "mainMotion": "focus-push",
+      "factualSubjects": [
+        {
+          "id": "beat-01-factual-subject",
+          "label": "待填写：具体事实对象名称。",
+          "assetFile": "assets/beat-01.mp4"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/beat-01.mp4",
+          "kind": "official_video",
+          "evidenceRole": "factual_subject",
+          "subjectId": "beat-01-factual-subject",
+          "subject": "待填写：画面直接证明的具体公司、人物、产品型号、部组件、网页、现场或数据对象。",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "待填写：本地文件 SHA-256。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/source-qa/beat-01-visual-flash-scan.json",
+            "reportSha256": "待填写：扫描报告 SHA-256。",
+            "sourceSha256": "待填写：与动态素材一致的 SHA-256。",
+            "usedRange": { "startSec": 0, "endSec": 0 },
+            "entryStrategy": "trim_to_stable_frame",
+            "entryStrategyNote": "待填写：怎样避开加载帧、首帧解码残影或前一场景残留。",
+            "exitStrategy": "hold_then_cut",
+            "exitStrategyNote": "待填写：怎样在稳定终态后退出，而非直接暴露源视频尾帧。",
+            "sustainedChanges": []
+          },
+          "source": "https://example.com/official-source",
+          "rightsBoundary": "待填写：公开引用、授权或原创编辑图。"
+        }
+      ],
+      "startState": "起始状态。",
+      "endState": "终止状态，信息落稳后可读。",
+      "camera": { "kind": "static", "vector": "无运镜。" },
+      "spatialAssetBoundary": {
+        "enabled": false,
+        "factualSubjectFiles": ["assets/beat-01.mp4"],
+        "editableSpatialLayers": ["待填写：仅解释空间关系的台面、阴影、光线、景深或遮罩。"],
+        "modelLicense": "not_applicable",
+        "forbiddenInferences": ["待填写：无授权 3D 模型时，不展示或暗示真实背面、内部、补全结构、未出现的动作或性能。"]
+      },
+      "sharedObjectIds": [],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "本拍结束后进入不同问题。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [] },
+      "audioAnchor": { "kind": "narration", "cue": "对应的旁白句群。" }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T01:17:30+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/Web3-Uniswap-Earn-2026-08-03/X正文.md",
+    "sha256": "1f2fad3263fa865299cfd8bd10723141b29b7d949a3fde9848c527735476ee14"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Uniswap Earn 发布观察",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "bd6e27d2f91302be796f0429a860b4f9eeab0cecadb1f564b1b48fc214bf36e7",
+    "body_start_sentinel": "Uniswap 又往“链上金融 App”走了一步 👀",
+    "body_end_sentinel": "不过，随时可提不等于无风险：收益会变，合约和借贷市场风险也还在。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

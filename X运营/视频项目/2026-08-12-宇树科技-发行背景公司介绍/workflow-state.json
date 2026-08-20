@@ -1,0 +1,390 @@
+{
+  "schemaVersion": "1.0",
+  "generatedBy": "video-gate.mjs",
+  "runbook": {
+    "id": "ke-pu-koubo-runbook",
+    "version": "2.9.7"
+  },
+  "checkedAt": "2026-08-14T06:01:33.909Z",
+  "currentContiguousStep": 4,
+  "productionReadyThroughStep": 4,
+  "steps": [
+    {
+      "id": 0,
+      "name": "选题闸门",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/framework.json",
+        "production-docs/type-study.md"
+      ],
+      "validation": [
+        {
+          "id": "framework-signatures",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/framework.json"
+          ]
+        },
+        {
+          "id": "content-contract",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/framework.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/type-study.md"
+          ]
+        },
+        {
+          "id": "duration-contract",
+          "ok": true,
+          "evidence": []
+        },
+        {
+          "id": "comparison-contract",
+          "ok": true,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "运动主命题",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/motion-thesis.md"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/motion-thesis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "钩子三选一",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/script-review.md",
+        "production-docs/cover.json",
+        "assets/official-g1-cover.png",
+        "assets/chunchun-unitree-product-lines-concept-v5.png",
+        "assets/cover-video-1920x1080.png"
+      ],
+      "validation": [
+        {
+          "id": "hook-review",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/script-review.md"
+          ]
+        },
+        {
+          "id": "cover-contract",
+          "ok": true,
+          "message": "",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/cover.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/assets/official-g1-cover.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/assets/chunchun-unitree-product-lines-concept-v5.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/assets/cover-video-1920x1080.png"
+          ],
+          "contract": {
+            "schemaVersion": "1.2",
+            "channel": "video",
+            "topicClass": "serious_tech_explainer",
+            "headline": "宇树科技，到底是什么公司？",
+            "subtitle": "从四足到人形，带你拆开看这家机器人公司",
+            "layout": {
+              "kind": "product_explainer",
+              "headlineLines": [
+                "宇树科技，",
+                "到底是什么公司？"
+              ],
+              "eyebrow": "机器人公司解释",
+              "factLabel": "宇树官网公开 G1 产品画面"
+            },
+            "visualMetaphor": "纯纯站在右侧，带着四足和人形机器人的概念层；左侧只保留真实产品画面与标题。她是讲解者，不是产品证言人，公开发行文件在视频开场作为独立证据对象出现。",
+            "verifiedClaims": [
+              {
+                "claim": "宇树科技前身于 2016 年 8 月 26 日设立，发行材料于 2026 年 7 月公开披露。",
+                "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+                "sourceType": "primary"
+              },
+              {
+                "claim": "宇树公开展示四足与人形机器人产品。",
+                "source": "https://www.unitree.com/g1",
+                "sourceType": "official"
+              }
+            ],
+            "characterMode": "chunchun",
+            "officialAssets": [
+              {
+                "file": "assets/official-g1-cover.png",
+                "source": "https://www.unitree.com/g1",
+                "role": "官方人形产品事实层",
+                "fit": "cover"
+              }
+            ],
+            "conceptAssets": [
+              {
+                "file": "assets/chunchun-unitree-product-lines-concept-v5.png",
+                "role": "Image2 基于纯纯角色参考生成的无字 chibi 概念层；保留齐刘海、双马尾、粉色背心与三枚彩扣，完整展示右侧纯纯和两类机器人，只表达“带观众拆产品线”，不构成产品功能、使用效果、创始人经历或公司背书。",
+                "model": "Image2",
+                "nativeDimensions": "2048x1152",
+                "characterReference": {
+                  "file": "小红书运营/品牌资产/纯纯角色参考.png",
+                  "sha256": "4e9fa6456595962957ed98cdab3b294c3243c98c58bb8d9822b40a36173c3b0b"
+                },
+                "sourceArtifact": "https://pre-signed-firefly-prod.s3-accelerate.amazonaws.com/images/8be03a52-c7bf-4896-8344-1ca9f68a3f63"
+              }
+            ],
+            "evidenceBoundary": "右侧纯纯插画是纯纯AI的讲解者视觉，不替代任何事实证据。左侧 G1 画面只证明宇树官网的公开产品呈现；本片开场另展示 2026 年 7 月公开的招股意向书。封面不表示已经上市，也不构成估值、申购或交易建议。",
+            "output": {
+              "file": "assets/cover-video-1920x1080.png",
+              "width": 1920,
+              "height": 1080
+            },
+            "qa": {
+              "sha256": "da6efe32a25811e15b76ed767cac97342edc1b04a14226fc4327ff90b13f873e",
+              "status": "pending_human_review"
+            },
+            "platformVariants": {}
+          },
+          "target": {
+            "profile": "video",
+            "definition": {
+              "channel": "video",
+              "width": 1920,
+              "height": 1080,
+              "shape": "landscape",
+              "placement": "横版视频首帧",
+              "variant": false
+            },
+            "isVariant": false,
+            "variant": null,
+            "output": {
+              "file": "assets/cover-video-1920x1080.png",
+              "width": 1920,
+              "height": 1080
+            },
+            "layout": {
+              "kind": "product_explainer",
+              "headlineLines": [
+                "宇树科技，",
+                "到底是什么公司？"
+              ],
+              "eyebrow": "机器人公司解释",
+              "factLabel": "宇树官网公开 G1 产品画面"
+            },
+            "qa": {
+              "sha256": "da6efe32a25811e15b76ed767cac97342edc1b04a14226fc4327ff90b13f873e",
+              "status": "pending_human_review"
+            },
+            "recomposition": null,
+            "placement": "横版视频首帧"
+          },
+          "profile": "video"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "逐字稿",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/script.md",
+        "production-docs/script-review.md"
+      ],
+      "validation": [
+        {
+          "id": "script-beats",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/script.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "连续节拍图",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/beat-map.md"
+      ],
+      "validation": [
+        {
+          "id": "beat-map",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/beat-map.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "代表段试片",
+      "status": "failed",
+      "missing": [
+        "qa 缺少 visualFlashScan 报告"
+      ],
+      "evidence": [
+        "production-docs/pilot/shot-recipes.json",
+        "production-docs/pilot/timeline.json",
+        "production-docs/pilot/pilot-plan.md",
+        "production-docs/pilot/pilot-notes.md",
+        "production-docs/pilot/pilot-review.json",
+        "final/pilot/pilot.mp4",
+        "final/pilot/qa.json"
+      ],
+      "validation": [
+        {
+          "id": "shot-recipe-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/pilot/shot-recipes.json"
+          ]
+        },
+        {
+          "id": "pilot-proof",
+          "ok": false,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/pilot/pilot-review.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/final/pilot/pilot.mp4",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/final/pilot/qa.json"
+          ],
+          "message": "qa 缺少 visualFlashScan 报告"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "全片画面与采集",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/scene-plan.md",
+        "production-docs/asset-manifest.md",
+        "production-docs/reference-study.json"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/scene-plan.md",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/asset-manifest.md"
+          ]
+        },
+        {
+          "id": "ui-capture-proof",
+          "ok": true,
+          "evidence": []
+        },
+        {
+          "id": "reference-study-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/reference-study.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "单轨TTS与对齐",
+      "status": "failed",
+      "missing": [
+        "镜头 shot-01-cover-question 必须声明 factualSubjects；没有事实对象时使用空数组"
+      ],
+      "evidence": [
+        "production-docs/narration.json",
+        "production-docs/narration.txt",
+        "production-docs/timeline.json",
+        "production-docs/shot-recipes.json",
+        "audio/narration.mp3",
+        "audio/tts-review.json"
+      ],
+      "validation": [
+        {
+          "id": "shot-recipe-proof",
+          "ok": false,
+          "message": "镜头 shot-01-cover-question 必须声明 factualSubjects；没有事实对象时使用空数组"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "SFX/BGM可选",
+      "status": "skipped",
+      "missing": [],
+      "evidence": [
+        "production-docs/sfx-map.json"
+      ],
+      "validation": [
+        {
+          "id": "sfx-map",
+          "ok": true,
+          "status": "skipped",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/sfx-map.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "六道终审 + 平台封面预检",
+      "status": "failed",
+      "missing": [
+        "六道终审闪屏预检失败：qa 缺少 visualFlashScan 报告"
+      ],
+      "evidence": [
+        "production-docs/frame-review.md",
+        "production-docs/final-review.json",
+        "final/video.mp4",
+        "final/qa.json"
+      ],
+      "validation": [
+        {
+          "id": "final-review-proof",
+          "ok": false,
+          "message": "六道终审闪屏预检失败：qa 缺少 visualFlashScan 报告",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/final-review.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/production-docs/frame-review.md",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/final/video.mp4",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-12-宇树科技-发行背景公司介绍/final/qa.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "发布后复盘",
+      "status": "failed",
+      "missing": [
+        "文本为空、占位或过短: production-docs/failure-entry.md"
+      ],
+      "evidence": [
+        "production-docs/failure-entry.md"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": false,
+          "message": "文本为空、占位或过短: production-docs/failure-entry.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T21:45:05+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-DeepGrove-Maple-Preview-手机本地推理/post.md",
+    "sha256": "e905c79e4513ed33aabf19b6c407f07e72c44f04180a70c556b664c5661d3297"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "DeepGrove Maple-Preview 手机本地推理",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "bd7b9b0fe8730a071cf362a68529dacea4fe489f5f1a458e6795bdccc06aee63",
+    "body_start_sentinel": "DeepGrove 的模型卡给出了一组端侧推理对比：一个模型在 iPhone 上约 10 秒完成同一提示词，另一个对比模型接近第 6 分钟仍未完成。",
+    "body_end_sentinel": "来源：DeepGrove 官方模型卡。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.218Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "纯纯AI",
+  "mode": "publish",
+  "state": "local_verified_pending_editor",
+  "title": "6冠对4冠，詹姆斯还配谈GOAT吗？",
+  "body_file": "post.md",
+  "scheduled_for": null,
+  "images": [
+    {"path": "images/01-cover.png", "origin": "original_layout_with_user_supplied_generated_concept", "label": "纯纯AI｜跨时代假想对位概念图上的原创中文封面；不代表真实比赛或数据事实"},
+    {"path": "images/02-rules.png", "origin": "original", "label": "纯纯AI｜原创制图：四项比较标准"},
+    {"path": "images/03-jordan-case.png", "origin": "original_layout_with_public_domain_fact_asset", "label": "Gene Sweeney Jr. 公共领域乔丹比赛照上的纯纯AI原创中文数据排版"},
+    {"path": "images/04-lebron-case.png", "origin": "original_layout_with_cc_by_fact_asset", "label": "Steve Jurvetson CC BY 2.0 詹姆斯比赛照上的纯纯AI原创中文数据排版"},
+    {"path": "images/05-scoreboard.png", "origin": "original_layout_with_licensed_fact_assets_and_generated_concept", "label": "纯纯AI｜原创制图：公共领域和 CC BY 人物照、Image2 概念底图上的九项同表对照"},
+    {"path": "images/06-why-6-4-is-not-answer.png", "origin": "original", "label": "纯纯AI｜原创制图：指标边界"},
+    {"path": "images/07-weighting.png", "origin": "original", "label": "纯纯AI｜原创制图：权重逻辑"},
+    {"path": "images/08-comment.png", "origin": "original", "label": "纯纯AI｜原创制图：评论区投票"}
+  ],
+  "sources": [
+    "https://www.nba.com/news/history-nba-legend-michael-jordan",
+    "https://www.nba.com/news/nba-players-with-multiple-scoring-titles",
+    "https://www.nba.com/news/40-defining-moments-lebron-james-career",
+    "https://www.nba.com/news/lebron-james-scoring-tracker-to-40000",
+    "https://www.nba.com/news/lebron-james-debut-seasons",
+    "https://www.basketball-reference.com/players/j/jordami01.html",
+    "https://www.basketball-reference.com/players/j/jamesle01.html",
+    "https://commons.wikimedia.org/wiki/File:Michael_Jordan_vs_Bullets_(16_Mar_1988).jpg",
+    "https://commons.wikimedia.org/wiki/File:LeBron_James_at_GSW.jpg",
+    "https://creativecommons.org/licenses/by/2.0/"
+  ],
+  "claim_boundary": "生涯荣誉和常规赛数据按来源页面截至 2026-08-14 的口径列示。第 1 张为已标注的跨时代假想对位概念图，不代表两人的真实比赛或任何数据事实。第 5 张的 5:4 只表示九项列举数值中谁更高，不是 GOAT 官方总分。人物照片按公共领域或 CC BY 2.0 条件署名使用；Image2 底图是非事实概念层。",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_in_body": false,
+  "editor_check": {
+    "checked_at": null,
+    "result": "not_started",
+    "reason": "本地素材、事实和视觉检查完成，待进入小红书创作后台逐张上传、核对账号与真实预览。"
+  },
+  "published_at_observed": null,
+  "public_url": null,
+  "unpublished_reason": "待完成小红书编辑器逐图上传、账号与预览核对，以及发布后的实际状态回读。"
+}

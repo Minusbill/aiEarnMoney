@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceScript": "production-docs/script.md",
+  "sourceText": "production-docs/narration.txt",
+  "audioFile": "audio/auditions/voice-audition-v6/unused.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "delivery": "自然、有一点好奇和对话感的成年女性科技讲解者。像纯纯AI带观众现场看产品和资料，而不是照着书面稿念。第一句从容落地，问句有轻微转折；讲产品时更明亮，讲利润、风险和估值时语气收稳。避免撒娇、夸张情绪和播音腔。",
+    "emphasisPhrases": [
+      "宇树到底是一家什么公司",
+      "G1",
+      "Go2",
+      "B2",
+      "16.99 亿元",
+      "23,037 台",
+      "35.89 倍"
+    ],
+    "pausePolicy": "问句后留自然短停；产品、数据和事实边界切换处留短气口；关键数字前微停，数字后完整落字。不要为了节奏加快语速，也不要拉长尾音。"
+  }
+}

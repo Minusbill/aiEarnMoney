@@ -1,0 +1,18 @@
+{
+  "account": "@memegoai",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "published_at": "2026-08-11T02:54:15.000Z",
+  "public_url": "https://x.com/memegoai/status/2087009675116187832",
+  "quoted_post_url": "https://x.com/WSJmarkets/status/2086999001371496726",
+  "image_count": 0,
+  "body_text": "据《华尔街日报》，Anthropic 正与潜在投资者会面，目标是在 9 月下旬或 10 月初启动 IPO。\n\n这个时间窗口来自媒体报道，尚不是公司确认的上市日期。",
+  "verifiedAt": "2026-08-11T02:55:04.199Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

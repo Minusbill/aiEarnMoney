@@ -1,0 +1,15 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "625,000 名用户、40 亿美元累计交易量、1.1 亿次社交互动。Fomo 在 6 月 22 日披露这些数字时，上线约一年，也刚拿到由 Index Ventures 领投的 7500 万美元 B 轮。\n\n它的形态很好理解：把链上交易终端装进关注流。Feed 和排行榜负责发现交易者，动态与提醒让你看到他在买什么、持有什么、为什么下单，再决定要不要继续研究。\n\nFomo 主要做了四件事：\n\n1. 用 Feed、关注和排行榜发现交易者，不只按代币找机会；\n2. 用 Apple ID 或邮箱登录，支持 Apple Pay 入金；\n3. 把多链余额和交易放在同一界面，主打免 Gas 操作；\n4. 手机和网页共用账户、余额与持仓，换设备也能接着处理。\n\n它和 GMGN 的出发点不同。Fomo 先给“人”和交易动态，适合从社交发现开始。GMGN 先给钱包、代币与执行工具，近期加入了钱包评分和带延迟、滑点的跟单回测。批量安全检查、钱包转账追踪与 Agent API 也已经上线。\n\n榜单也要看同一个时间窗口。北京时间 8 月 10 日上午的 DeFiLlama 快照显示，近 7 日 Fomo 现货交易量约 2.28 亿美元，GMGN 约 6.33 亿美元；收入约为 266 万美元和 483 万美元。7 月 20 日曾有媒体记录 Fomo 短暂超过 GMGN 的 7 日收入，但“Fomo 当前交易量已超过 GMGN”不符合今天的数据。\n\n费用同样要算进去。Fomo 现行条款写明，普通买卖最低收取 0.50%，且每笔最低 0.95 美元，第三方费用可能另计。它只是接入第三方 DEX、协议和智能合约的界面，自托管与免 Gas 不会消除私钥、滑点和合约风险。\n\n如果你更喜欢“先看人，再看交易”，Fomo 值得研究；重度钱包分析和自动化执行仍更接近 GMGN 的强项。\n\n想自己看看：\nhttps://fomo.family/r/bill\n\n这是我们的推广链接。通过链接注册并产生合格交易后，我们可能获得平台佣金；不构成收益承诺或交易建议。\n\n官方数据与融资：https://fomo.family/blog/fomo-series-b\n数据口径：https://defillama.com/fees\n服务条款：https://fomo.family/terms",
+  "image_count": 0,
+  "quoted_media_count": 1,
+  "quoted_post_url": "https://x.com/fomo/status/2085109405415063668",
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

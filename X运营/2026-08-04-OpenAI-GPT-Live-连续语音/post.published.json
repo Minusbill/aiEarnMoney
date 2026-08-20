@@ -1,0 +1,20 @@
+{
+  "platform": "x",
+  "content_kind": "quote-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T09:11:35+08:00",
+  "public_url": "https://x.com/memegoai/status/2084447049953734796",
+  "quoted_post_url": "https://x.com/OpenAI/status/2084378415818579975",
+  "official_source_url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live/",
+  "attached_media_count": 0,
+  "quoted_official_media_preserved": true,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_body_start": "语音 AI 最怕工具调用时突然哑火。",
+    "quoted_card_author": "@OpenAI",
+    "visible_self_uploaded_media_count": 0
+  }
+}

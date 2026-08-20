@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-07T02:22:46+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章/post.md",
+    "sha256": "13124c8248208c1c1d104cd226d719b687d6d231a41aaab7d0c7756aa0731e14"
+  },
+  "content": {
+    "kind": "report",
+    "title": "Terafab 是什么？Tesla、SpaceX 正在德州规划的芯片制造项目",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "86b32764121ea48fb5deff6977413358db27f0f1101e4df892184ab93024dc06",
+    "body_start_sentinel": "先纠正一个称呼：Terafab 不是一家独立公司",
+    "body_end_sentinel": "本文中的五张图均来自 Terafab 官方网站公开的项目规划视觉，展示的是设想与规模口径，不是已建成工厂的实拍。",
+    "sections": [],
+    "expected_image_count": 5,
+    "images": [
+      {
+        "index": 1,
+        "alt": "Terafab 官方规划概念图",
+        "source": "images/terafab-site-render.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章/images/terafab-site-render.jpg",
+        "exists": true,
+        "sha256": "4ee7a1f30d218c34d62921778c05671decfb1e9f161bada8e0f272d098591f65"
+      },
+      {
+        "index": 2,
+        "alt": "AI5 官方应用概念图",
+        "source": "images/chip-ai5.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章/images/chip-ai5.png",
+        "exists": true,
+        "sha256": "1760919b13df6876c3ffd492bc9d0f00b5918ab652ebf7eef2fb0b800e79237e"
+      },
+      {
+        "index": 3,
+        "alt": "AI6 官方应用概念图",
+        "source": "images/chip-ai6.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章/images/chip-ai6.png",
+        "exists": true,
+        "sha256": "d498c1b48572d476894c214353d4b74f2421e63f57aa86ef01b6f9dec57bc7d9"
+      },
+      {
+        "index": 4,
+        "alt": "Terafab 官方面积对比图",
+        "source": "images/terafab-size-comparison.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章/images/terafab-size-comparison.jpg",
+        "exists": true,
+        "sha256": "60912ee568340bf389a73219197a80aa51005ba0427927ddb2070ac47289dd29"
+      },
+      {
+        "index": 5,
+        "alt": "D3 官方空间计算概念图",
+        "source": "images/chip-d3.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章/images/chip-d3.jpg",
+        "exists": true,
+        "sha256": "8a25f8c27ea97719ce573bb2039c58b287af68c8ab71ad9980683c306eed71a4"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "title_exact",
+        "detail": "unsupported required gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json body_text does not match post.md"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "x.observed.json body_text does not match post.md"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T18:32:36.340Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

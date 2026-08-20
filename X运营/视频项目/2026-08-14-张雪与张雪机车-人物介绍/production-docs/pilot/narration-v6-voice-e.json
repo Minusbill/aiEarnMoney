@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v6_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v6-internal-pilot-e",
+    "delivery": "自然、成熟、有温度的成年人讲述。赛事日期和车手车队名要清楚，最后两句像回望二十年的路，克制但有力量，不喊口号，不拖尾。",
+    "emphasisPhrases": [
+      "瓦伦丁·德比斯",
+      "ZXMOTO Factory Evan Bros Racing",
+      "WorldSSP 的首胜"
+    ],
+    "pausePolicy": "日期、车手、车型和车队各自读清；“二十年后”前后留短停顿，随后交给原声赛事画面。",
+    "contextTexts": [
+      "自然、成熟、有温度的成年人讲述。赛事日期和车手车队名要清楚，最后两句像回望二十年的路，克制但有力量，不喊口号，不拖尾。",
+      "需要自然强调的词语：瓦伦丁·德比斯、ZXMOTO Factory Evan Bros Racing、WorldSSP 的首胜。",
+      "停顿策略：日期、车手、车型和车队各自读清；“二十年后”前后留短停顿，随后交给原声赛事画面。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v6-voice-e.txt",
+  "sourceTextSha256": "40376bafe49acf321e802a84288ff2313e1fdc214468095b3bce621a611ac225",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "fff8f9d6b1d7ea3e6ee09b5c668730d513fff53f67cca8d3dd3bade4b1d7f97f",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v6-voice-e.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "34ad2815eff5b1b386b5007377bc37b51ad57ca40b2692736b091de7bc6a2875"
+  },
+  "measured": {
+    "durationSec": 24.072,
+    "sha256": "cf1858aeac8f28cf0806a48c1f33891ccfe22863ca3a104d9cc95d79aeb62396",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T15:29:18.132Z",
+  "ttsChars": 152,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "40376bafe49acf321e802a84288ff2313e1fdc214468095b3bce621a611ac225",
+    "reconstructedTextSha256": "40376bafe49acf321e802a84288ff2313e1fdc214468095b3bce621a611ac225",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 152,
+      "sourceSegmentSha256": "40376bafe49acf321e802a84288ff2313e1fdc214468095b3bce621a611ac225",
+      "requestChars": 152,
+      "requestText": "2026 年 3 月 28 日和 29 日，法国车手瓦伦丁·德比斯驾驶 820RR，为 ZXMOTO Factory Evan Bros Racing 连赢两场。\n\n第一场，被中国摩博会称为中国摩托车厂商在 WorldSSP 的首胜。\n\n二十年前，他想让车队看见自己。二十年后，这辆车先被世界赛场看见了。",
+      "requestTextSha256": "40376bafe49acf321e802a84288ff2313e1fdc214468095b3bce621a611ac225",
+      "ttsChars": 152,
+      "sectionId": "zhangxue-v6-internal-pilot-e"
+    }
+  ]
+}

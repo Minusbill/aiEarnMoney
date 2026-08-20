@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2086653281787633751",
+  "body_text": "人类已经丢掉了互联网流量第一名，但“机器”不等于 AI Agent。\n\nCloudflare Q2 电话会确认：2026 年 5 月，非人类流量首次超过人类。CFO 给出的“五年后 1000 倍”是附带条件的预测，他还坦承，此前每次都低估了增速。\n\n图里的 53% 来自 Thales，其中 40% 是恶意 Bot。更值得盯的是机器请求的角色变化：不再只有爬虫，还出现了能调用 API、执行任务、付款的 Agent。网站以后要同时服务人和机器。",
+  "verifiedAt": "2026-08-10T03:18:33.863Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

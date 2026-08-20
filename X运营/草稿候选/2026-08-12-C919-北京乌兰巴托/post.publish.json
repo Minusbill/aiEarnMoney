@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T14:23:37+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-C919-北京乌兰巴托/post.md",
+    "sha256": "25a4c5e08f8f792afff08f952a06d2d6faccd178a66aeefca5058ad85def077c"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "C919 北京乌兰巴托国际航线",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "33396717831af80fd07e5116f35cff2a7b21e087d533d24fc5fed39885700bbb",
+    "body_start_sentinel": "今天，国产 C919 预计首次执行国际商业航线：国航北京—乌兰巴托。",
+    "body_end_sentinel": "来源：https://x.com/yicaichina/status/2087419625629700598",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-12T06:36:35.721Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T22:44:30+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Qwen-Wan3.0-公测/post.md",
+    "sha256": "0ab13da6b4855a2ee362a2f3a1c11448064ddd2059c77e0816c2c182d0fd4ec1"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Wan3.0 公测",
+    "summary": "Qwen Cloud 官方宣布 Wan3.0 进入公测，模型页列出输入类型、API 价格和速率限制。",
+    "body_heading": "X正文",
+    "body_sha256": "da9603ba927d767d50cbd70142f5c5c74a6ba10843c923aed25fa31ee460d81b",
+    "body_start_sentinel": "万相 Wan3.0 开始公测，先看它到底给了什么。",
+    "body_end_sentinel": "这更像把视频创作入口做成全模态工作流。效果和稳定性我还没实测，公测申请：https://www.qwencloud.com/models/wan3.0-video",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/qwen_cloud/status/2085355445850439799",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2085377024202555769 2026-08-06-Qwen-Wan3.0-公测 SIMILAR 1 https://x.com/memegoai/status/2085377024202555769 2026-08-06-Qwen-Wan3.0-公测 SIMILAR 0.0347 https://x.com/memegoai/status/2084869322703598033 2026-08-05-Qwen-Image-3.0-Pro-fa"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T14:49:57.956Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

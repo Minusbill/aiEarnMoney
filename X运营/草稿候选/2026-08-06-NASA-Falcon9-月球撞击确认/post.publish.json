@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T03:21:17.300Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-NASA-Falcon9-月球撞击确认/post.md",
+    "sha256": "df975099e96dbe160949365d4e1bf42859e6cc3da82c2ebc6084bcd4638b27ac"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "NASA 确认 Falcon 9 上面级撞击月面",
+    "summary": "NASA 官方确认 SpaceX Falcon 9 上面级已撞击月面，并说明后续成像边界。",
+    "body_heading": "X正文",
+    "body_sha256": "e3bcdaf85cf6b9806455e170e5fc36b8784f2c6447777db80386f3548d4831d9",
+    "body_start_sentinel": "这次不是登月，是 Falcon 9 上面级撞上了月球。",
+    "body_end_sentinel": "NASA 说明：https://www.nasa.gov/humans-in-space/commercial-space/nasa-will-attempt-to-observe-rocket-parts-lunar-impact/",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/NASA/status/2085101081260904717",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "发送后重跑去重会命中本帖自身及已引用的 NASA 原帖；发送前 gate 已通过，后续复核应使用 publish_verify。"
+    ],
+    "validatedAt": "2026-08-06T03:21:17.300Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

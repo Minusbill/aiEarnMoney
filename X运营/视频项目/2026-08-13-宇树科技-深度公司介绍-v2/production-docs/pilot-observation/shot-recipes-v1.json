@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "timelineAuthority": "production-docs/pilot-observation/timeline-v1.json",
+  "renderer": "remotion:UnitreeObservationChapterPilotV1",
+  "scopeBoundary": "本段只回扣已披露的 2025 年三类主营业务收入和前文已经解释过的收入、利润、现金观察关系。不新增销量、估值、订单、客户复购或价格判断；B2 画面只称官网公开演示。",
+  "shots": [
+    {
+      "id": "observation-stage-to-business",
+      "timelineBeatIds": ["observation-stage-to-business"],
+      "narrativeAction": "春晚回顾对象短暂停留后，原始收入构成页只建立出处，随后三类收入卡按旁白依次出现。",
+      "mainMotion": "stage-still-to-revenue-categories",
+      "startState": "H1 春晚回顾图是唯一可读事实对象。",
+      "endState": "人形、四足和组件三类收入稳定可读；原始披露页已经退出主阅读区。",
+      "cameraVector": "静图仅作轻微确定性推近；原始页以不透明承接进入和退出，不把完整页面作为长时间背景。",
+      "handoff": "same-revenue-cards-to-observation-axis",
+      "hold": { "minSec": 0.9, "reviewFrames": [0, 42, 86, 132, 170] },
+      "audioAnchor": "这段表演，只是认识宇树的开始。／现在能确认的是，它已经有三类产品收入。",
+      "sourceAssets": [
+        {
+          "file": "assets/official-h1-spring-gala.jpg",
+          "runtimeFile": "motion-runtime/public/unitree-deep-dive-observation-pilot/official-h1-spring-gala.jpg",
+          "kind": "official_event_recap_image",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree H1 春晚官方回顾对象",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "81c5a92d7803872199c4c38a114c5ee31eeaca8ff36345dc281ce25f8eb7d372",
+          "source": "https://www.unitree.com/news/31",
+          "rightsBoundary": "只证明 H1 的官方公开回顾，不与 G1 或 B2 混同，不推断业务结果。"
+        },
+        {
+          "file": "assets/source-pages/prospectus-p107-product-revenue-mix.png",
+          "runtimeFile": "motion-runtime/public/unitree-deep-dive-observation-pilot/prospectus-p107-product-revenue-mix.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subject": "2025 年人形、四足和组件主营业务收入构成",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "d92a6d5bf07020849fee377219eb52a496bd28d10c0a78002dd79f2a57aee2b3",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "只建立已披露的 2025 年收入分类，不替代完整财务资料。"
+        }
+      ]
+    },
+    {
+      "id": "observation-product-to-proof",
+      "timelineBeatIds": ["observation-product-to-proof"],
+      "narrativeAction": "两条整机线从已建立的收入卡汇入，随后压缩成不含预测数字的观察轴。",
+      "mainMotion": "revenue-categories-to-observation-axis",
+      "startState": "三类收入卡已完整可读。",
+      "endState": "产品交付是唯一已点亮的观察轴节点，等待收入、利润和现金依次进入。",
+      "cameraVector": "固定二维关系图；卡片移动只表示编辑关系，不伪装为产品结构。",
+      "handoff": "same-observation-axis-to-final-proof",
+      "hold": { "minSec": 0.8, "reviewFrames": [200, 250, 300, 350] },
+      "audioAnchor": "人形和四足，都已经进入收入结构。／接下来最值得盯住的，不是一个口号。",
+      "sourceAssets": []
+    },
+    {
+      "id": "observation-answer",
+      "timelineBeatIds": ["observation-answer"],
+      "narrativeAction": "收入、利润和现金依次进入同一观察轴，随后切到一段连续的 B2 官网公开演示派生，保留原始动作直到同源安全末态。",
+      "mainMotion": "observation-axis-to-continuous-official-product-demonstration",
+      "startState": "产品交付节点已建立；收入、利润和现金尚未进入。",
+      "endState": "B2 官网公开演示在同一派生解码源的安全末态持续，结尾没有白帧、静帧切换或新事实文字。",
+      "cameraVector": "先固定二维关系图，再以不透明承接切到源片原生取景；不额外模拟相机运动。",
+      "handoff": "chapter_hard_cut_after_stable_hold",
+      "hold": { "minSec": 1.3, "reviewFrames": [400, 450, 510, 575, 640, 682] },
+      "audioAnchor": "是产品卖出去以后，收入、利润和现金之间，能不能继续对上。／这才是宇树从舞台走向更大市场，要交出的下一份答卷。",
+      "sourceAssets": [
+        {
+          "file": "assets/official-video/b2-stairs-conclusion-safe-hold-v2.mp4",
+          "runtimeFile": "motion-runtime/public/unitree-deep-dive-observation-pilot/b2-stairs-conclusion-safe-hold-v2.mp4",
+          "kind": "official_product_video_safe_derivative",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree B2 四足机器人官网公开楼梯演示",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "f523a9db234c62f7677e4001b664390b7d8df0bbaa5d1ff3a8677fda3c70dcb3",
+          "source": "https://www.unitree.com/b2；derived from assets/official-video/b2-stairs-continuous-safe-hold-v1.mp4 (SHA-256 a58b57a9c26743389ad91b2167fb601b39dd7012964295a63634c4873703e7d2)",
+          "rightsBoundary": "画面可见工作人员和牵引线；只称官网公开楼梯演示，不称为自主楼梯作业、客户任务或第三方性能。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/pilot-observation/b2-stairs-conclusion-safe-hold-v2-visual-flash-scan.json",
+            "reportSha256": "6c5a765358562b9c0cb50e2d02797f0c0140e344d101e3bd648ffe6a2c9710fb",
+            "sourceSha256": "f523a9db234c62f7677e4001b664390b7d8df0bbaa5d1ff3a8677fda3c70dcb3",
+            "usedRange": { "startSec": 0, "endSec": 6.96 },
+            "entryStrategy": "hard_cut_after_opaque_observation_axis",
+            "exitStrategy": "same_source_safe_end_hold"
+          }
+        }
+      ]
+    }
+  ]
+}

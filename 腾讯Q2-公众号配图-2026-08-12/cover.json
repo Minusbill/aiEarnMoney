@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.2",
+  "channel": "article",
+  "topicClass": "serious_fact",
+  "headline": "腾讯Q2：AI投入先落在现金流",
+  "subtitle": "资本开支增176%，现金流口径要拆开看",
+  "layout": {
+    "kind": "product_explainer",
+    "headlineLines": [
+      "腾讯Q2：AI投入",
+      "先落在现金流"
+    ],
+    "eyebrow": "腾讯业绩 · 现金流解读",
+    "factLabel": "数据口径与来源"
+  },
+  "visualMetaphor": "纯纯查看一份季度账本，右侧的现金流容器表达 AI 资源提前占用现金；左侧数据图承担可核验数字，概念层不代表腾讯真实场景。",
+  "verifiedClaims": [
+    {
+      "claim": "Reuters 报道的腾讯 Q2 业绩信息显示，资本开支为 527.8 亿元，上年同期为 191.1 亿元，同比增加约 176%。",
+      "source": "https://x.com/Reuters/status/2087476777992032456",
+      "sourceType": "named_media"
+    },
+    {
+      "claim": "NBDPress 对同一份业绩材料的拆解给出自由现金流约 -138 亿元，以及剔除 AI 算力预付款后的调整后自由现金流约 376 亿元。",
+      "source": "https://x.com/NBDPress/status/2087472041012396329",
+      "sourceType": "named_media_analysis"
+    }
+  ],
+  "characterMode": "none",
+  "officialAssets": [
+    {
+      "file": "images/01-cashflow-chart.png",
+      "source": "https://x.com/NBDPress/status/2087472041012396329",
+      "role": "基于 Reuters 与 NBDPress 公开口径重绘的数据事实图；不是腾讯官方财报截图。"
+    }
+  ],
+  "conceptAssets": [
+    {
+      "file": "images/00-chunchun-image2-q2-bg.png",
+      "role": "Image2 使用原始纯纯 chibi 参考图生成的无字概念层；表达查看季度账本，不是腾讯真实场景、产品界面或公司背书。",
+      "model": "Image2",
+      "nativeDimensions": "2048x1152",
+      "sha256": "dc8206566125bc862f443be52da41aef100e0ca2a7324b3633842f0784395c10"
+    }
+  ],
+  "evidenceBoundary": "左侧数据图只承担公开报道与第三方拆解中的数字关系；纯纯 chibi 只承担概念表达，不代表腾讯办公室、产品界面、实际使用结果或官方背书。约105亿元是按项目拆分的分析值，不是腾讯官方单列的 AI 亏损。",
+  "output": {
+    "file": "images/00-cover-article.png",
+    "width": 2400,
+    "height": 960
+  },
+  "qa": {
+    "sha256": "a1a5c33f338820c79b5a7943e328e24db6f8d97286a9af4172ab5342cc429f1f",
+    "status": "pending_human_review"
+  }
+}

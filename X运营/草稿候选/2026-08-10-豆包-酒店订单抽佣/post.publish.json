@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T19:43:43+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-豆包-酒店订单抽佣/post.md",
+    "sha256": "4932f777d6f111c20e37c683e29c2438dce2aea555527708f89928a96f7017f9"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "豆包酒店订单抽佣：约 12% 由谁支付",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "d4905acfba1e3da65dbf3d31757ede7c17af1aa4467516441a4e2d6ed34a00ea",
+    "body_start_sentinel": "豆包的商业化，开始进入订单结算。",
+    "body_end_sentinel": "报道援引酒店从业者和后台通知，字节跳动尚未公开回应。AI 同时参与推荐和成交后，平台如何区分内容推荐与商业合作，会成为用户需要看清的新规则。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/TechFlowPost/status/2086765454798856350",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T12:08:29.459Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

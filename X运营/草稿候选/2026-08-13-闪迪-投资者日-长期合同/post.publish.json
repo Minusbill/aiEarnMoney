@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T23:54:25+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-闪迪-投资者日-长期合同/post.md",
+    "sha256": "11c5e99c7f658d51dfabba4b2c5fb284147731f2258911a07ca225346a6a27f7"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "闪迪的现金回报承诺，前提是什么",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "89d127b83fe91695bfdd9954b14fa2763dfbda8bc734a370921d6105bf92ce3c",
+    "body_start_sentinel": "闪迪今晚给出的资本回报政策很直白：",
+    "body_end_sentinel": "https://investor.sandisk.com/news-releases/news-release-details/sandisk-details-growth-strategy-and-long-term-financial-model",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "闪迪资本回报政策信息图",
+        "source": "images/sandisk-capital-return-policy.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-闪迪-投资者日-长期合同/images/sandisk-capital-return-policy.png",
+        "exists": true,
+        "sha256": "6883fcac6402e4cd72c06f3962d8f7221905f60c2e2aca324695f12d93b576a4"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-13T16:00:02.086Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

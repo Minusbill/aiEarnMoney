@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration.txt",
+  "audioFile": "audio/pilot-narration-v2.3-xiaohe.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 48000,
+  "performance": {
+    "delivery": "自然、有好奇心的成年女性科技讲解者，像纯纯AI向朋友解释一家被春晚舞蹈标签遮住的机器人公司。第一句平稳，反问轻微上扬；观察句像发现问题，不做夸张批评；最后一句落到认真追问，不用播音腔。",
+    "emphasisPhrases": [
+      "全国观众面前",
+      "真的只会跳秧歌吗",
+      "标签太亮",
+      "按下暂停",
+      "究竟是一家什么公司"
+    ],
+    "pausePolicy": "反问后留自然气口；‘标签太亮’后轻停；‘按下暂停’后停 0.3–0.45 秒。句群连续讲，不逐句重启，不拖字、不吞字。",
+    "sectionId": "unitree-deep-pilot-v23-xiaohe-minus5",
+    "contextTexts": [
+      "自然、有好奇心的成年女性科技讲解者，像纯纯AI向朋友解释一家被春晚舞蹈标签遮住的机器人公司。第一句平稳，反问轻微上扬；观察句像发现问题，不做夸张批评；最后一句落到认真追问，不用播音腔。",
+      "需要自然强调的词语：全国观众面前、真的只会跳秧歌吗、标签太亮、按下暂停、究竟是一家什么公司。",
+      "停顿策略：反问后留自然气口；‘标签太亮’后轻停；‘按下暂停’后停 0.3–0.45 秒。句群连续讲，不逐句重启，不拖字、不吞字。"
+    ]
+  },
+  "measured": {
+    "durationSec": 18.384,
+    "sha256": "cd01c8c3b8ea8f078df259bf408a4342b1c447d7f41533b102b412df4f1401d4",
+    "codec": "mp3"
+  },
+  "beats": [],
+  "sourceTextSha256": "59403bfd62dd9f9473e9fdebc7aeb534a866d033f2b1d2111e30f365df442da3",
+  "generatedAt": "2026-08-13T05:49:26.050Z",
+  "ttsChars": 99
+}

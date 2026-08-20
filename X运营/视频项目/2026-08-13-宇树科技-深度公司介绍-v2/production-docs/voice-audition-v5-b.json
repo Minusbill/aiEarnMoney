@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.2",
+  "purpose": "成年女声池音色盲听第二包。固定同稿、语速与真人思路型科技讲解表演意图，仅比较音色；不模仿、复刻或训练任何第三方创作者声纹，不替换正式旁白、字幕或时间线。",
+  "input": "production-docs/voice-audition-v4.txt",
+  "baseManifest": "production-docs/voice-audition-v5-base-manifest.json",
+  "speedRatio": -5,
+  "output": "audio/auditions/voice-audition-v5-b/index.json",
+  "takes": [
+    { "id": "v5b-xiaohe", "label": "F", "voice": "xiaohe2" },
+    { "id": "v5b-sophie", "label": "G", "voice": "sophie2" },
+    { "id": "v5b-kailang", "label": "H", "voice": "kailangjiejie2" }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T21:57:54+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Sony-TSMC-图像传感器合资/post.md",
+    "sha256": "754275215e75bbe65ca160eb4d2d377adff27ca37fe76799c58b8718683d3f47"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "索尼与台积电签署图像传感器合资协议",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "a2ac2e5b6bddf5256f76f333ce7b94f5afbc4d75ee277ed3b9e08fd073b9fb4d",
+    "body_start_sentinel": "索尼和台积电把下一代手机图像传感器的合资公司正式签下来了。",
+    "body_end_sentinel": "https://www.sony-semicon.com/ja/news/2026/2026081101.html",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "索尼与台积电图像传感器合资结构和计划投入对比图表",
+        "source": "images/sony-tsmc-image-sensor-jv.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Sony-TSMC-图像传感器合资/images/sony-tsmc-image-sensor-jv.png",
+        "exists": true,
+        "sha256": "a00713f99002973edf7b4c8a6746e8ad556832f28732be39d559d4223539cb89"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2087178001939316845 2026-08-11-Sony-TSMC-图像传感器合资 SIMILAR 1 https://x.com/memegoai/status/2087178001939316845 2026-08-11-Sony-TSMC-图像传感器合资 SIMILAR 0.0084 https://x.com/memegoai/status/2086789078121689505 2026-08-10-Apple-Qwen-支持页 "
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-11T14:06:09.051Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

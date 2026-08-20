@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "timelineAuthority": "production-docs/pilot-valuation/timeline-v1.json",
+  "renderer": "remotion:UnitreeValuationBoundaryPilotV1",
+  "scopeBoundary": "本段只解释融资投后估值、发行定价对应上市时市值和公告列示静态市销率。融资估值、发行时市值和二级市场成交价不可互换；同行均值是公告列示的两家公司部分参照，不是技术排名、价格预测或交易建议。",
+  "shots": [
+    {
+      "id": "valuation-time-basis",
+      "timelineBeatIds": ["valuation-time-basis"],
+      "narrativeAction": "融资与发行两张原始页面短暂建立出处，随后分别进入两个带时间和口径的估值容器。",
+      "mainMotion": "paired-record-to-separated-containers",
+      "startState": "行业条件章节已完全退出；两张原始页面小幅进入，页面不承担长时间解释。",
+      "endState": "127 亿元融资投后估值与约 610 亿元发行定价对应上市时市值独立可读，二级市场成交价边界出现。",
+      "cameraVector": "固定二维画布；来源页短暂向右侧进入后退出，数据容器按时间顺序建立。",
+      "handoff": "same_valuation_canvas_to_multiple_boundary",
+      "hold": { "minSec": 1.2, "reviewFrames": [0, 45, 110, 245, 390, 500] },
+      "audioAnchor": "发行结果已经公告。／2025 年 6 月，宇树最近一轮融资的投后估值是 127 亿元。／本次发行定价对应的上市时市值约 610 亿元。",
+      "dataEvidence": [
+        {
+          "file": "assets/source-pages/prospectus-p039-financing-valuation.png",
+          "fileSha256": "fd1d3c94d1401caafccdfb2fcd1a0f6e53b8046ac0460ec567fa7bd79df07db3",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "period": "2025 年 6 月",
+          "unit": "亿元人民币",
+          "definition": "最近一轮市场化股权融资的投后估值。",
+          "rightsBoundary": "不与发行时市值或二级市场成交市值互换。"
+        },
+        {
+          "file": "assets/source-pages/issuance-p002-price-and-multiples.png",
+          "fileSha256": "ed8408dd60bb5f5dca9e4e668b522514ba9aed4029c108fcab3769e69def4886",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+          "period": "2026 年 8 月发行定价",
+          "unit": "亿元人民币",
+          "definition": "发行定价对应的上市时市值约 609.93 亿元。",
+          "rightsBoundary": "不是已发生的二级市场成交市值或价格预测。"
+        }
+      ]
+    },
+    {
+      "id": "valuation-multiple-boundary",
+      "timelineBeatIds": ["valuation-multiple-boundary"],
+      "narrativeAction": "在已建立的发行容器内先出现摊薄后静态市销率，再出现公告列示的两家可比公司均值；两者均带范围和口径。",
+      "mainMotion": "multiple-and-comparator-sequential-build",
+      "startState": "两类估值容器已分开，市销率与同行参照尚未出现。",
+      "endState": "35.89 倍静态市销率与 19.74 倍两家公司均值分别带分母、日期与比较范围；定价边界稳定可读。",
+      "cameraVector": "固定二维画布；每个数字只在对应旁白后进入，卡片不跨层覆盖。",
+      "handoff": "valuation_canvas_to_operating_conditions",
+      "hold": { "minSec": 1.1, "reviewFrames": [540, 675, 790, 900] },
+      "audioAnchor": "发行公告给出的摊薄后市销率是 35.89 倍。／公告列出的优必选和越疆平均值是 19.74 倍。／这只是定价时的一个可比边界。",
+      "dataEvidence": [
+        {
+          "file": "assets/source-pages/issuance-p002-price-and-multiples.png",
+          "fileSha256": "ed8408dd60bb5f5dca9e4e668b522514ba9aed4029c108fcab3769e69def4886",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+          "period": "发行定价",
+          "unit": "倍",
+          "definition": "摊薄后静态市销率 35.89 倍。",
+          "rightsBoundary": "不构成价格预测或交易建议。"
+        },
+        {
+          "file": "assets/source-pages/issuance-p007-peer-ps-boundary.png",
+          "fileSha256": "315025b21223857e4f197a12887f8257f5886b993e73efef0ca41072d3c14ed9",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+          "period": "2026-08-05 数据截点",
+          "unit": "倍",
+          "definition": "公告列示优必选、越疆两家静态市销率均值 19.74 倍。",
+          "rightsBoundary": "只是一组公告列示的部分同行参照，不是技术或公司总排名。"
+        }
+      ]
+    },
+    {
+      "id": "valuation-to-observation",
+      "timelineBeatIds": ["valuation-to-observation"],
+      "narrativeAction": "从定价边界收束到四个可观察的经营条件，最后用春晚意象回扣“经营证明不能被舞台画面替代”。",
+      "mainMotion": "valuation-to-four-observable-conditions",
+      "startState": "发行时部分可比边界已经完整建立。",
+      "endState": "四项经营条件和“春晚画面不能替代经营证明”稳定可读，不出现价格曲线或目标价。",
+      "cameraVector": "固定二维画布；四张条件卡按口播依次点亮，最后的回扣句单独停住。",
+      "handoff": "chapter_hard_cut_after_stable_hold",
+      "hold": { "minSec": 1.4, "reviewFrames": [1020, 1160, 1280, 1420, 1560, 1648] },
+      "audioAnchor": "它真正要求公司继续证明的，还是经营本身。／这些问题，没有一张春晚画面能替它回答。",
+      "dataEvidence": []
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T09:33:31+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/Sakana-Namazu-API-2026-08-03/X正文.md",
+    "sha256": "b22d27c8a65f6b7a9e3375af48f27e19fc3de1163f559ceba009a84769621c29"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Sakana Namazu API：日本语特化模型开始接入真实工作流",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "105dd46ea7a10fa34728f4aa59c3e6583cb2f2dc0866fe845476542f7e792a03",
+    "body_start_sentinel": "Sakana AI 刚把 Namazu API 放出来了。🐟",
+    "body_end_sentinel": "来源：Sakana AI 官方公告与产品页；模型基础、工具能力和价格按官方口径，独立评测与实际使用体验仍待补充。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

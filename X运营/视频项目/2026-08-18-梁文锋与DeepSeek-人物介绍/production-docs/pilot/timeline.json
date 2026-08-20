@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.3",
+  "title": "梁文锋人物片第 03 章代表段：2023 年路线分开",
+  "purpose": "以实测的 17.592 秒试音验证：量化路线持续运行，2023 年只有一部分工程师和算力进入独立深度求索，研究优先的选择能够被看懂；不构成正式声音、全片时间线或发布签收。",
+  "status": "rendered_and_human_signed",
+  "renderer": "hyperframes:motion/pilot-branch-hyperframes",
+  "renderedVideo": "final/pilot-branch-2023-route-v3.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationSec": 17.592,
+  "renderedDurationSec": 17.6,
+  "timingAuthority": "audio/pilot/liangwenfeng-branch-v1-xiaohe2.mp3@3aabe54ce88a26c4c4d77970920452c0a87435842dc849a5d50a3e6babdf36d9",
+  "audio": {
+    "file": "audio/pilot/liangwenfeng-branch-v1-xiaohe2.mp3",
+    "fileSha256": "3aabe54ce88a26c4c4d77970920452c0a87435842dc849a5d50a3e6babdf36d9",
+    "durationSec": 17.592,
+    "voice": "xiaohe2",
+    "performanceBoundary": "当前仅证明这段试音的节奏与可听性通过代表段签收；它不是正式选声、正式旁白或全片音频时钟。"
+  },
+  "captionContract": {
+    "authoritativeText": "production-docs/pilot-branch/narration-branch-v1.txt",
+    "captionsFile": "production-docs/pilot-branch/captions.json",
+    "displayRule": "字幕逐条保持权威试音文本；烧录层去除句末标点，底部安全带不遮挡访谈短引、关系标签或官方页面年份。"
+  },
+  "beats": [
+    {
+      "id": "branch-beat-01-existing-route",
+      "startSec": 0,
+      "endSec": 4.181,
+      "startFrame": 0,
+      "endFrame": 125,
+      "narration": "2023 年，梁文锋决定再往前走一步。",
+      "visualTask": "幻方官网 2019 节点只作为既有量化路线的真实资料锚点，主线建立并抵达 2023 年钉；不把官网室内图说成梁文锋办公室。",
+      "mainSubject": "幻方官网 2019 年历史页与 2023 年路线节点"
+    },
+    {
+      "id": "branch-beat-02-independent-company",
+      "startSec": 4.181,
+      "endSec": 11.376,
+      "startFrame": 125,
+      "endFrame": 341,
+      "narration": "团队独立建立了深度求索。幻方是出资方之一，前期提供工程师和算力。",
+      "visualTask": "量化主线继续向右；只有工程师、算力两个有来源的资源标签从 2023 节点分到独立公司节点。",
+      "mainSubject": "2023 访谈中的公司主体关系"
+    },
+    {
+      "id": "branch-beat-03-research-priority",
+      "startSec": 11.376,
+      "endSec": 17.592,
+      "startFrame": 341,
+      "endFrame": 528,
+      "narration": "新公司没有先追一款容易变现的应用。目标很直接：做研究，做探索。",
+      "visualTask": "访谈短引收为研究优先终态；官方蓝鲸只作事实锚点，主线与分支一起停住至少 0.72 秒。",
+      "mainSubject": "梁文锋 2023 年访谈中的研究优先短引"
+    }
+  ]
+}

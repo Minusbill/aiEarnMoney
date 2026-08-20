@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.3",
+  "status": "rejected_semantic_alignment_before_human_review",
+  "renderer": "remotion:UnitreeOverseasRoutesPilotV2",
+  "timingAuthority": "production-docs/pilot-overseas/timeline-v2-current-clock.json",
+  "sourceOfTruth": "新的 v5 单请求旁白与其简体审核字幕；v1/v3 仅作历史证据，不作为当前时钟或验收来源。该 v2 候选虽无空场，但在 Figure 句尚未结束时提前进入路线轴，故不得签收或并入母版。",
+  "shots": [
+    {
+      "id": "overseas-v5-01-overview",
+      "timelineBeatId": "overseas-01-overview",
+      "narrativeAction": "建立 Atlas、Optimus、Figure 三条公开产品路线。",
+      "mainMotion": "stable-real-object-overview",
+      "startState": "三张对应官方产品图、三家名称和来源边界从第一帧已完整建立。",
+      "endState": "三家真实对象仍可辨认，未给出经营总榜。",
+      "transitionOut": { "mechanism": "opaque_bridge", "reason": "先清除总览文字，再进入 Atlas 的独立事实对象。" },
+      "assets": ["ui-capture/atlas-2026-08-13/full.png", "assets/overseas-official/tesla-optimus-ai-20260815.avif", "assets/overseas-official/figure-03-official-20260815.jpg"],
+      "audioAnchor": "236.953-244.723：海外比较、三家公开路线与比较边界。",
+      "reviewFrames": [0, 120, 219]
+    },
+    {
+      "id": "overseas-v5-02-atlas",
+      "timelineBeatId": "overseas-02-atlas",
+      "narrativeAction": "用 Atlas 官方页面对应‘运动、操作和工业任务’。",
+      "mainMotion": "gentle-settle-on-official-page",
+      "startState": "Atlas 真实对象独立可读。",
+      "endState": "产品名、任务和来源边界稳定可读。",
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "不同公司事实对象不半透明叠读。" },
+      "assets": ["ui-capture/atlas-2026-08-13/full.png"],
+      "audioAnchor": "244.723-248.911：Atlas。",
+      "reviewFrames": [220, 300, 341]
+    },
+    {
+      "id": "overseas-v5-03-optimus",
+      "timelineBeatId": "overseas-03-optimus",
+      "narrativeAction": "用 Tesla 官方 Optimus 图对应人工智能与制造体系。",
+      "mainMotion": "gentle-settle-on-official-object",
+      "startState": "Optimus 真实对象独立可读。",
+      "endState": "Tesla、Optimus、路线文字和来源边界稳定可读。",
+      "transitionOut": { "mechanism": "opaque_bridge", "reason": "先清出当前事实对象，再建立 Figure。" },
+      "assets": ["assets/overseas-official/tesla-optimus-ai-20260815.avif"],
+      "audioAnchor": "248.911-252.611：Optimus。",
+      "reviewFrames": [342, 400, 446]
+    },
+    {
+      "id": "overseas-v5-04-figure",
+      "timelineBeatId": "overseas-04-figure",
+      "narrativeAction": "用 Figure 03 官方图对应企业任务路线。",
+      "mainMotion": "gentle-settle-on-official-object",
+      "startState": "Figure 03 真实对象独立可读。",
+      "endState": "Figure、企业任务文字和来源边界稳定可读。",
+      "transitionOut": { "mechanism": "opaque_bridge", "reason": "产品图完全离场后才进入编辑任务轴。" },
+      "assets": ["assets/overseas-official/figure-03-official-20260815.jpg"],
+      "audioAnchor": "252.611-256.065：Figure。",
+      "reviewFrames": [447, 500, 548]
+    },
+    {
+      "id": "overseas-v5-05-task-axis-boundary",
+      "timelineBeatId": "overseas-05-route-axis",
+      "narrativeAction": "让已建立的真实对象回归任务轴，明确不可直接按机器人业务财务排榜。",
+      "mainMotion": "route-axis-sequential-lock",
+      "startState": "标题、满宽任务轴和 Atlas 真实对象行第一帧即完整；没有空标题或空容器。",
+      "endState": "四条公开路线与‘不做经营排名’边界同屏稳定至少 0.8 秒。",
+      "transitionOut": { "mechanism": "section_boundary", "reason": "行业章节重新建立预测单位与来源。" },
+      "assets": ["ui-capture/atlas-2026-08-13/full.png", "assets/overseas-official/tesla-optimus-ai-20260815.avif", "assets/overseas-official/figure-03-official-20260815.jpg", "assets/official-g1-hero-original.jpg"],
+      "audioAnchor": "256.065-262.072：不做机器人业务财务排名，只看公开路线。",
+      "reviewFrames": [549, 570, 610, 665, 710, 753]
+    }
+  ]
+}

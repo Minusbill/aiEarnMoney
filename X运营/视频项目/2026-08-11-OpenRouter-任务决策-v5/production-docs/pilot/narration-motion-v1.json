@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-motion-v1.txt",
+  "audioFile": "audio/pilot-motion-v1.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "speedRatio": -4,
+  "audioSampleRate": 48000,
+  "performance": {
+    "contextTexts": [
+      "自然、有判断力的成年女性科技创作者，在和朋友面对面讲一件值得弄懂的产品逻辑。第一句是带一点好奇的提问；第二句简短、干脆；列举“选哪个模型、接口怎么适配、账单怎么算、备用路线又在哪”时逐项推进，速度微微加快但每项清楚；“不是模型本身变难了”和“先把这些关系”做自然重音；最后“一个入口”放松收束。使用真实说话的停顿和气口，不要播音腔、拖字、逐句重启、刻意煽情，也不要赶拍。"
+    ],
+    "sectionId": "openrouter-v5-motion-v1-female-natural"
+  },
+  "continuity": {
+    "selectedVoiceEvidence": "2026-08-11-OpenRouter-统一入口-v6/audio/performance-auditions/index.json",
+    "userSelectionBoundary": "用户确认过 E/F 女声候选可用；本片沿用 F 对应的邻家女孩 2.0。C 候选曾被反馈为男声，不得复用。",
+    "reason": "代表段只测试一条单轨女声；人感仍需要人工试听，不能由音色 ID 或响度自动证明。"
+  },
+  "reviewStatus": "pending_human_listening",
+  "measured": {
+    "durationSec": 19.248,
+    "sha256": "0f6176946d597d74a93cd2a0be8f8ca35b60dd3299a9edc4eca6055f87dd6da7",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-12T03:44:51.799Z",
+  "ttsChars": 103
+}

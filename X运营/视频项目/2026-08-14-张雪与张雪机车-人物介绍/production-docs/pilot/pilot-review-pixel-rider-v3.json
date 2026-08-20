@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.3",
+  "verdict": "review_required",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "scope": "pixel_rider_v3_only",
+  "scopeBoundary": "这只是一段 31.100 秒的内部候选，不能替代正式声音选择、全片时间轴、完整母版、第三方素材授权或六道终审。生成的人物与前五种车辆均为概念演绎，不能被视为张雪的真实外貌或实际座驾。",
+  "video": "final/pilot/pixel-rider-v3/candidate.mp4",
+  "videoSha256": "14de695d05a45cc02bca5ef4308a272c056ba846f150f833bc4f1beb6a7df5fe",
+  "qaFile": "final/pilot/pixel-rider-v3/qa.json",
+  "qaSha256": "7af0e8a0f35eadde2b8f233ae8dcb6bb2c8c021052be7c393fa28a51ee673f0c",
+  "motionReview": {
+    "reportFile": "final/pilot/pixel-rider-v3/motion-review/motion-review.json",
+    "reportSha256": "35b277a41b0aa6ca4e4d6d7e51deb4ab79eefa8d017b91ade7d279dcd5c49162",
+    "videoSha256": "14de695d05a45cc02bca5ef4308a272c056ba846f150f833bc4f1beb6a7df5fe",
+    "reviewStatus": "pending_human_review",
+    "contactSheet": "final/pilot/pixel-rider-v3/motion-review/contact-sheet.png",
+    "contactSheetSha256": "e4814c6fc11dede509a1610e93b919c5bb3d8713a0919a71ba779bab4aee547c",
+    "caption480": "final/pilot/pixel-rider-v3/motion-review/worldssp-caption-480.png",
+    "caption480Sha256": "4dc50827a22f509059c47ca4a81d66970b1e0818e33262671ca80852cacc6a21"
+  },
+  "machineEvidence": {
+    "mediaQa": "pass",
+    "fullDecode": "pass",
+    "visualFlashScan": "pass_no_threshold_events_still_needs_human_review",
+    "audioSync": "pass_0ms_against_temporary_single_track",
+    "videoDurationSec": 31.1,
+    "audioDurationSec": 31.08,
+    "renderTailSec": 0.02,
+    "remotionPrimingSource": "final/pilot/pixel-rider-v3/candidate-remotion-aac-priming.mp4",
+    "remotionPrimingSourceSha256": "169e06a9733e125956be6b86521591aed421b41d0746dc55b0e2ecb29a8cc498",
+    "finalAudioRemux": "approved temporary narration re-encoded at 48k mono against the measured timeline"
+  },
+  "reviewFrames": [0, 105, 121, 125, 130, 225, 324, 328, 333, 390, 440, 444, 449, 510, 557, 561, 566, 620, 682, 686, 692, 742, 769, 780, 797, 870, 932],
+  "checks": {
+    "horizontal_route_and_2006_anchor": {
+      "status": "pending",
+      "timecode": "00:00-00:04",
+      "note": "确认 2006 是第一日期锚点，主道路保持水平，不出现镜头或道路抖动。"
+    },
+    "age_progression_and_vehicle_purpose": {
+      "status": "pending",
+      "timecode": "00:00-00:26",
+      "note": "确认青年、二十多岁、三十岁前后到成熟阶段的替换可读，车辆类型能分别服务修车、车队/工厂、研发、团队越野、重庆造车与赛场终点，且人物和车不会盖住节点或字幕。"
+    },
+    "boundary_aligned_handoffs": {
+      "status": "pending",
+      "timecode": "00:04.17、00:10.93、00:14.81、00:18.70、00:22.85",
+      "note": "确认每次年龄和车辆替换与新的字幕句群同时发生；检查点短暂像素碎片不形成空屏、巨型门洞或两个人物重叠。"
+    },
+    "concept_and_fact_boundary": {
+      "status": "pending",
+      "timecode": "00:00-00:31",
+      "note": "确认前五段通用车不被误读为张雪真实历史车辆；2023 概念越野车不被读成张雪参赛；2026 资料窗清楚写出 Debise 驾驶 820RR。"
+    },
+    "captions_are_white_and_safe": {
+      "status": "pending",
+      "timecode": "00:00-00:31",
+      "note": "确认白色字幕同步、可读，路线段与资料窗段均不遮挡路标、人物、官方图片或事实说明；480px 小窗也可读。"
+    },
+    "worldssp_window_hierarchy": {
+      "status": "pending",
+      "timecode": "00:26-00:31",
+      "note": "确认赛事资料窗只在路线完成后成为主画面，低色度官方图片不压过车手、车型和事实归属。"
+    },
+    "no_unintentional_jitter_or_readable_overlap": {
+      "status": "pending",
+      "timecode": "00:00-00:31",
+      "note": "确认小幅步伐属于角色运动，画面、道路、字幕和资料窗不产生可感知抖动或两套可读状态重叠。"
+    }
+  }
+}

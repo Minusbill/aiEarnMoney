@@ -1,0 +1,36 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-06T01:11:01.794Z",
+  "public_url": "https://x.com/memegoai/status/2085171755535196243",
+  "quoted_post_url": "https://x.com/SpaceX/status/2085121782315446613",
+  "body_text": "去月球的火箭，上面级不一定能“收尾”。\n\nSpaceX 解释：高能量月球转移轨道会吃掉几乎全部性能，受控处置并不总是可行；常规任务则通常让 Falcon 9 二级受控再入海洋。\n\n“发射成功”和“上面级最终怎么处理”，是两件事。\n\nhttps://x.com/SpaceX/status/2085121782315446613",
+  "body_text_match": true,
+  "image_count": 0,
+  "source_urls": [
+    "https://x.com/SpaceX/status/2085121782315446613"
+  ],
+  "publish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "body_matches_post_md": true,
+    "visible_self_uploaded_media_count": 0,
+    "visible_native_quote_source": "https://x.com/SpaceX/status/2085121782315446613",
+    "visible_native_quote_media_count": 1,
+    "apidance_endpoint": "UserTweets",
+    "apidance_raw_count": 21,
+    "apidance_captured_at": "2026-08-06T02:16:31.300Z",
+    "apidance_metrics": {
+      "views": 92,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "bookmarks": null,
+      "follows": null
+    },
+    "note": "X 页面确认已发出，正文与本地 post.md 一致，未上传自有媒体；引用卡保留 SpaceX 原生资料图。h1 指标于帖龄超过 1 小时后通过 Apidance UserTweetsAndReplies 回采：92 次观看、0 喜欢、0 回复、0 转帖；bookmarks/follows 无采集路径保留 null。TweetDetail 路线返回 GraphQL 422，未用其猜测指标。"
+  }
+}

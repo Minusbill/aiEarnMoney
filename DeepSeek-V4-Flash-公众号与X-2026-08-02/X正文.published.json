@@ -1,0 +1,11 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "status_url": "https://x.com/memegoai/status/2083960259090305138",
+  "image_count": 1,
+  "source_manifest": "X正文.publish.json",
+  "publish_gate": "PASS",
+  "verification": "X 成功提示、账号时间线中的正文与单张媒体，以及公开状态 URL 均已核验。"
+}

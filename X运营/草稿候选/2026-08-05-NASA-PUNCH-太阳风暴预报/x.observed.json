@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "太阳喷发什么时候抵达地球附近？NASA 的 PUNCH 任务在一次初步验证里，把预测做到“约 30 分钟以内”。\n\nhttps://science.nasa.gov/science-research/heliophysics/nasas-punch-sharpens-solar-storm-forecasting-in-first-test/\n\n这还不是成熟的业务预报系统：NASA 说结果已在 COSPAR 会议介绍，但论文仍在《Space Weather》审阅中。先把它看成一次很具体的技术验证。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

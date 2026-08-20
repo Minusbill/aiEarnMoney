@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "纯纯AI",
+  "mode": "publish",
+  "state": "published",
+  "title": "看诺兰《奥德赛》前，先懂这5件事",
+  "body_file": "post.md",
+  "images": [
+    {"path": "images/00-cover-chunchun.png", "origin": "approved_brand_asset_derived_layout", "label": "纯纯AI approved 3:4 brand cover with deterministic title"},
+    {"path": "images/00-cover-official.jpg", "origin": "official", "label": "The Odyssey official vertical visual, preserved unmodified"},
+    {"path": "images/02-twenty-year-timeline-xhs.png", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/03-character-map-xhs.png", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/06-circe-met-cc0.jpg", "origin": "met_open_access", "label": "The Met Open Access artwork"},
+    {"path": "images/07-imax70mm-official.jpg", "origin": "official", "label": "The Odyssey official IMAX 70mm visual, preserved unmodified"}
+  ],
+  "sources": [
+    "https://www.odysseymovie.com/",
+    "https://www.britannica.com/topic/Odyssey-epic-by-Homer",
+    "https://www.britannica.com/topic/Iliad-epic-poem-by-Homer",
+    "https://www.metmuseum.org/art/collection/search/383969"
+  ],
+  "claim_boundary": "No plot claims about Nolan's adaptation beyond official public information. Homer's biography remains uncertain. IMAX 70mm, IMAX Laser and ordinary IMAX are not treated as interchangeable.",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_in_body": false,
+  "editor_check": {
+    "checked_at": "2026-08-10T17:08:52+08:00",
+    "result": "ready_to_publish_verified",
+    "reason": "Creator portal displayed account 纯纯AI, exact title, complete body start/end, image marker 6/18, cover preview 1/6, zero placeholders and zero local/Base64 remnants."
+  },
+  "published_at_observed": "2026-08-10T17:09:00+08:00",
+  "public_url": null,
+  "publication_note": "2026-08-10 17:14（北京时间）在小红书创作服务平台的“笔记管理 > 已发布”列表核对，页面显示该标题于 17:09 发布；平台后台未暴露公开笔记 URL。",
+  "metrics_observed_at": "2026-08-10T17:14:00+08:00",
+  "metrics_observed_display_order": [8, 0, 0, 0, 0],
+  "metrics_note": "已发布列表仅显示五项图标旁数值，按页面顺序原样记录，不推断字段含义。",
+  "unpublished_reason": null
+}

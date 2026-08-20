@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v7_story_documentary_pilot",
+  "authoritativeText": "production-docs/pilot/narration-v7-voice-*.txt",
+  "policy": "显示层保留临时旁白原词，只去掉末尾标点。所有字幕为白色；原声资料不叠字幕；达喀尔段固定在源片顶部，其余段固定在安全底部。",
+  "segments": [
+    {"startSec": 8.6, "endSec": 12.4, "displayLines": ["镜头里的张雪才十九岁", "说自己想进摩托车队"], "position": "bottom"},
+    {"startSec": 12.4, "endSec": 16.3, "displayLines": ["镜头之外，他还在修车行干活", "也在江边练车"], "position": "bottom"},
+    {"startSec": 16.3, "endSec": 20.6, "displayLines": ["节目记下他十六岁开始修车", "十七岁自己开起车行"], "position": "bottom"},
+    {"startSec": 20.6, "endSec": 26.767, "displayLines": ["那时他想要的很实在", "有一支车队，愿意让他上场"], "position": "bottom"},
+    {"startSec": 26.767, "endSec": 31.5, "displayLines": ["后来，他进了职业车队", "也做过特技车手和机械师"], "position": "bottom"},
+    {"startSec": 31.5, "endSec": 36.9, "displayLines": ["2009 年到 2012 年，他在浙江的摩托车工厂工作", "2013 年，又到重庆造车"], "position": "bottom"},
+    {"startSec": 36.9, "endSec": 44.1, "displayLines": ["车队、维修和工厂", "让他慢慢摸到一辆车走上赛道的路"], "position": "bottom"},
+    {"startSec": 44.1, "endSec": 48.3, "displayLines": ["2017 年，张雪和合伙人", "共同创立凯越机车"], "position": "source_top"},
+    {"startSec": 48.3, "endSec": 53.0, "displayLines": ["2023 年，凯越第一次参加达喀尔", "三辆赛车都到了终点"], "position": "source_top"},
+    {"startSec": 53.0, "endSec": 56.367, "displayLines": ["这是凯越车手团队", "跑出来的结果"], "position": "source_top"},
+    {"startSec": 56.367, "endSec": 62.0, "displayLines": ["2024 年 4 月，重庆张雪机车工业有限公司成立", "品牌叫 ZXMOTO"], "position": "bottom"},
+    {"startSec": 62.0, "endSec": 65.4, "displayLines": ["张雪又从重庆起步"], "position": "bottom"},
+    {"startSec": 65.4, "endSec": 68.9, "displayLines": ["820RR 是一台", "三缸运动型摩托车"], "position": "bottom"},
+    {"startSec": 68.9, "endSec": 73.3, "displayLines": ["现在的目标，已经从进一支车队", "变成把自己的车送进赛场"], "position": "bottom"},
+    {"startSec": 73.3, "endSec": 78.4, "displayLines": ["2026 年 3 月 28 日", "法国车手瓦伦丁·德比斯驾驶 820RR"], "position": "bottom"},
+    {"startSec": 78.4, "endSec": 83.4, "displayLines": ["为 ZXMOTO Factory Evan Bros Racing", "赢下葡萄牙站 Race 1"], "position": "bottom"},
+    {"startSec": 83.4, "endSec": 86.9, "displayLines": ["这是中国摩托车厂商在 WorldSSP 的首胜"], "position": "bottom"},
+    {"startSec": 86.9, "endSec": 90.4, "displayLines": ["第二天，德比斯又在 Race 2 获胜"], "position": "bottom"},
+    {"startSec": 90.4, "endSec": 95.533, "displayLines": ["二十年前想进车队的人", "终于把自己做的车送上了世界赛场"], "position": "bottom"}
+  ]
+}

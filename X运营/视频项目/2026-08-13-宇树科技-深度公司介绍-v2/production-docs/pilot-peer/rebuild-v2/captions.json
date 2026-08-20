@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "source": "production-docs/narration.txt",
+  "timingOnlySource": "production-docs/captions.json",
+  "segments": [
+    { "startSec": 0, "endSec": 2.539, "text": "看同行，第一步不是排座次。" },
+    { "startSec": 2.539, "endSec": 4.97, "text": "先看每家公司做什么产品。" },
+    { "startSec": 4.97, "endSec": 7.852, "text": "优必选的 Walker S 是工业人形。" },
+    { "startSec": 7.852, "endSec": 10.881, "text": "越疆的 CRA 是协作机械臂产品线。" },
+    { "startSec": 10.881, "endSec": 14.884, "text": "云深处的绝影 X30 面向行业级四足场景。" },
+    { "startSec": 14.884, "endSec": 19.19, "text": "乐聚展示 KUAVO 5 和 5-W 等人形形态。" },
+    { "startSec": 19.19, "endSec": 20.657, "text": "产品范围不同。" },
+    { "startSec": 20.657, "endSec": 23.268, "text": "经营数据也不能读成技术总榜。" },
+    { "startSec": 23.268, "endSec": 24.749, "text": "同一张可比表里，" },
+    { "startSec": 24.749, "endSec": 27.667, "text": "优必选 2025 年营收约 20 亿元。" },
+    { "startSec": 27.667, "endSec": 29.292, "text": "宇树约 17 亿元。" },
+    { "startSec": 29.292, "endSec": 33.043, "text": "宇树的扣非净利率是 34.77%。" },
+    { "startSec": 33.043, "endSec": 35.4, "text": "云深处是 4.48%。" },
+    { "startSec": 35.4, "endSec": 39.853, "text": "优必选、越疆和乐聚，在这个口径下仍是亏损。" },
+    { "startSec": 39.853, "endSec": 42.834, "text": "这组数字只说明经营结果的差异。" },
+    { "startSec": 42.834, "endSec": 46.943, "text": "技术水平，还要回到任务、客户和产品范围。" },
+    { "startSec": 46.943, "endSec": 48.571, "text": "海外比较也一样。" }
+  ]
+}

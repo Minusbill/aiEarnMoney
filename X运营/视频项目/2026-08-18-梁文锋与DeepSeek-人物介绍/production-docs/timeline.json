@@ -1,0 +1,378 @@
+{
+  "schemaVersion": "1.3",
+  "status": "candidate_pending_full_human_review",
+  "renderer": "hyperframes:motion/full-v1-hyperframes",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationSec": 263.568,
+  "timingAuthority": "audio/narration.mp3（当前 v7 单请求 xiaohe2 候选）",
+  "openingPreRollSec": 0,
+  "audio": {
+    "file": "audio/narration.mp3",
+    "fileSha256": "1623c5c8f6e98c45b48c32df623b8bb28a27d0b53cf7d5e9f205c753c33928f1",
+    "sourceAudio": "audio/auditions/xiaohe2-current-script-v7-single-request.mp3",
+    "sourceAudioSha256": "1623c5c8f6e98c45b48c32df623b8bb28a27d0b53cf7d5e9f205c753c33928f1",
+    "durationSec": 263.568,
+    "voice": "xiaohe2",
+    "selectionBoundary": "用户已确认小何 A / pitch 0 为声纹基线；此文件仍待开头、中段、结尾全片人工试听，不能视为正式发布旁白。"
+  },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "authoritativeText": "production-docs/narration.txt",
+    "sourceRole": "reviewed_narration",
+    "captionsFile": "production-docs/captions.json",
+    "asr": {
+      "role": "timing_only",
+      "file": "production-docs/alignment/v7-large-v3/whisper-full.json",
+      "fileSha256": "21616ae4b950008a62dd2e3bca99951d280d7eb807e8639b70295ba71f61abb2",
+      "model": "whisper.cpp large-v3"
+    },
+    "displayRule": "白字，固定深色底部安全带；不覆盖真实资料、路线标签、原始网页文字或可能存在的原始视频字幕。"
+  },
+  "beats": [
+    {
+      "id": "beat-01-global-attention",
+      "index": 1,
+      "year": "2025 / 01 / 27",
+      "title": "一周进入全球视野",
+      "startSec": 0,
+      "endSec": 7.04,
+      "narration": "2025 年 1 月 27 日，DeepSeek 的 App 在美国苹果应用商店下载量超过 ChatGPT。",
+      "visualTask": "一张签收封面先建立人物、DeepSeek 与十六年问题。",
+      "visualType": "cover",
+      "assetKeys": [
+        "liang",
+        "whale"
+      ],
+      "mainSubject": "具名媒体报道中的梁文锋公开讲话形象"
+    },
+    {
+      "id": "beat-02-r1-question",
+      "index": 2,
+      "year": "2025 / 01",
+      "title": "R1 让更多人第一次听见",
+      "startSec": 7.06,
+      "endSec": 24.58,
+      "narration": "一周前，这家杭州公司刚发布推理模型 R1。很多人第一次听到梁文锋，就在这一周。\n\n他自己说，外界看到的是 2015 年以后的幻方，可他们其实已经做了十六年。\n\n一个做量化的人，为什么转向基础模型研究？",
+      "visualTask": "R1 标题页短读后，画面回到人物问题。",
+      "visualType": "release",
+      "assetKeys": [
+        "r1Title",
+        "liang"
+      ],
+      "mainSubject": "DeepSeek-R1 官方技术报告标题页"
+    },
+    {
+      "id": "beat-03-machine-vision",
+      "index": 3,
+      "year": "1985 → 2010",
+      "title": "从机器视觉开始",
+      "startSec": 24.6,
+      "endSec": 36.93,
+      "narration": "1985 年，梁文锋出生在广东湛江，父亲是小学老师。十七岁进入浙江大学电子信息工程专业，后来攻读信息与通信工程硕士，研究机器视觉。",
+      "visualTask": "浙江大学原页建立学历与机器视觉方向。",
+      "visualType": "education",
+      "assetKeys": [
+        "zju",
+        "liang"
+      ],
+      "mainSubject": "浙江大学资料中的梁文锋学历与机器视觉研究记录"
+    },
+    {
+      "id": "beat-04-automated-trading",
+      "index": 4,
+      "year": "2008",
+      "title": "算法进入市场",
+      "startSec": 36.95,
+      "endSec": 49.76,
+      "narration": "后来，他把算法带进股票市场，做量化交易。2008 年起，创始团队从零摸索全自动化交易，没有金融履历，就从数据、模型和程序一点点试。",
+      "visualTask": "特征网格拉直为一条自动化交易数据线。",
+      "visualType": "route",
+      "assetKeys": [
+        "liang"
+      ],
+      "mainSubject": "具名媒体报道中的梁文锋公开讲话形象"
+    },
+    {
+      "id": "beat-05-highflyer",
+      "index": 5,
+      "year": "2015",
+      "title": "共同创立幻方量化",
+      "startSec": 49.78,
+      "endSec": 60.41,
+      "narration": "2015 年，梁文锋和浙大校友共同创立幻方量化。几年里，量化策略几乎全换成 AI 模型，算力从一张卡走到万卡规模。",
+      "visualTask": "幻方官网 2019 节点短读，路线开始有算力刻度。",
+      "visualType": "history",
+      "assetKeys": [
+        "hf2019"
+      ],
+      "mainSubject": "幻方官网 2019 年百亿量化与幻方 AI 节点"
+    },
+    {
+      "id": "beat-06-ai-system",
+      "index": 6,
+      "year": "2019 → 2021",
+      "title": "量化公司里长出 AI 系统",
+      "startSec": 60.43,
+      "endSec": 70.5,
+      "narration": "外界看到的是一家量化基金。幻方内部却长出了一支 AI 团队、训练系统和实验集群。这些给后来的 DeepSeek 准备了起点。",
+      "visualTask": "2020 与 2021 官网节点依次给路线增加训练系统与实验集群。",
+      "visualType": "history-dual",
+      "assetKeys": [
+        "hf2020",
+        "hf2021"
+      ],
+      "mainSubject": "幻方官网 2020 年萤火一号节点"
+    },
+    {
+      "id": "beat-07-compute-pressure",
+      "index": 7,
+      "year": "2022 → 2023",
+      "title": "算力门槛被抬高",
+      "startSec": 70.52,
+      "endSec": 79.16,
+      "narration": "到 2022 年，美国开始管制部分先进计算芯片出口，2023 年又收紧。算力的门槛，被抬高了。",
+      "visualTask": "主路线经过约束门，研究分支仍未出现。",
+      "visualType": "constraint",
+      "assetKeys": [
+        "whale"
+      ],
+      "mainSubject": "DeepSeek 官网蓝色鲸鱼图形标识"
+    },
+    {
+      "id": "beat-08-branch",
+      "index": 8,
+      "year": "2023",
+      "title": "一条路继续，一条路分开",
+      "startSec": 79.18,
+      "endSec": 91.93,
+      "narration": "2023 年，量化业务仍在运行，梁文锋决定再往前走一步。他在采访里说，团队独立建立了一家新公司，名字叫深度求索，幻方是出资方之一。",
+      "visualTask": "沿用通过的 2023 分岔语法：量化主线继续运行，资源进入独立公司。",
+      "visualType": "branch",
+      "assetKeys": [
+        "hf2019",
+        "whale"
+      ],
+      "mainSubject": "幻方官网 2019 年百亿量化与幻方 AI 节点"
+    },
+    {
+      "id": "beat-09-research-choice",
+      "index": 9,
+      "year": "2023 / 07",
+      "title": "做研究，做探索",
+      "startSec": 91.95,
+      "endSec": 111.94,
+      "narration": "新公司没有先追一款容易变现的应用。目标很直接：“做研究，做探索。”\n\n梁文锋说，创新首先是一个信念问题：“为什么硅谷那么有创新精神？首先是敢。”\n\n2023 年 7 月，深度求索成立。量化业务给了他入场券，他把这张券押在了研究上。",
+      "visualTask": "访谈短引成为唯一阅读焦点，路线在此停稳。",
+      "visualType": "quote",
+      "assetKeys": [
+        "whale"
+      ],
+      "mainSubject": "DeepSeek 官网蓝色鲸鱼图形标识"
+    },
+    {
+      "id": "beat-10-young-team",
+      "index": 10,
+      "year": "TEAM",
+      "title": "让年轻团队做难题",
+      "startSec": 111.96,
+      "endSec": 127.87,
+      "narration": "DeepSeek 的成果不是梁文锋一个人做出来的。他定方向、找人、调资源，给研究留出试错空间。\n\n梁文锋说，做出 V2 的团队没有海外归国成员：应届生、没毕业的博士，还有工作才几年的年轻人。",
+      "visualTask": "人物照片退为组织锚点，研究节点从下向上聚拢。",
+      "visualType": "team",
+      "assetKeys": [
+        "liang",
+        "whale"
+      ],
+      "mainSubject": "具名媒体报道中的梁文锋公开讲话形象"
+    },
+    {
+      "id": "beat-11-open-research",
+      "index": 11,
+      "year": "OPEN",
+      "title": "给试错，也把结果公开",
+      "startSec": 127.89,
+      "endSec": 143.12,
+      "narration": "他招人只看热爱和好奇心。一个想法出现，有人愿意做就先聚起来；显示出潜力，公司再集中算力和人员。\n\n论文、代码和模型权重被陆续公开。他把长期价值放在团队身上。",
+      "visualTask": "研究节点聚拢后打开论文、代码与模型权重三条出口。",
+      "visualType": "open",
+      "assetKeys": [
+        "r1Title",
+        "whale"
+      ],
+      "mainSubject": "DeepSeek-R1 官方技术报告标题页"
+    },
+    {
+      "id": "beat-12-v2",
+      "index": 12,
+      "year": "2024 / 05",
+      "title": "V2 先改变了价格",
+      "startSec": 143.14,
+      "endSec": 150.59,
+      "narration": "2024 年 5 月，V2 登场，API 价格直接压了下来。国内大厂，一家接一家跟着降价。",
+      "visualTask": "V2 节点把研究路线推入行业价格反应，但不显示新闻截图。",
+      "visualType": "model",
+      "assetKeys": [
+        "whale"
+      ],
+      "mainSubject": "DeepSeek 官网蓝色鲸鱼图形标识"
+    },
+    {
+      "id": "beat-13-efficiency-question",
+      "index": 13,
+      "year": "QUESTION",
+      "title": "卡更少，能不能训得足够强",
+      "startSec": 150.61,
+      "endSec": 160.28,
+      "narration": "高端算力的获取环境更受约束。训练效率也成了这条路线绕不开的问题：卡更少，模型能不能照样训得足够强？",
+      "visualTask": "约束门收紧为训练效率问题，给 V3 留出因果入口。",
+      "visualType": "constraint",
+      "assetKeys": [
+        "whale"
+      ],
+      "mainSubject": "DeepSeek 官网蓝色鲸鱼图形标识"
+    },
+    {
+      "id": "beat-14-v3-training",
+      "index": 14,
+      "year": "V3",
+      "title": "一次正式训练的边界",
+      "startSec": 160.3,
+      "endSec": 170.12,
+      "narration": "年底，V3 用它回答：一次正式训练，约 278.8 万 H800 GPU 小时；按常用估算，约 560 万美元。",
+      "visualTask": "用确定性数据台展示正式训练口径，不把成本外推为全部投入。",
+      "visualType": "training",
+      "assetKeys": [
+        "whale"
+      ],
+      "mainSubject": "DeepSeek 官网蓝色鲸鱼图形标识"
+    },
+    {
+      "id": "beat-15-v3-boundary",
+      "index": 15,
+      "year": "BOUNDARY",
+      "title": "这不是全部成本",
+      "startSec": 170.14,
+      "endSec": 182.64,
+      "narration": "这笔钱只算一次正式训练。前期研究、基础设施、人员，都在另一本账上。\n\n但这张账本已经让全世界看见：训练效率，能把一支团队推到多远。",
+      "visualTask": "账本边界先扣住，路线才继续走向 R1。",
+      "visualType": "route",
+      "assetKeys": [
+        "whale"
+      ],
+      "mainSubject": "DeepSeek 官网蓝色鲸鱼图形标识"
+    },
+    {
+      "id": "beat-16-r1-table",
+      "index": 16,
+      "year": "2025 / 01 / 20",
+      "title": "R1 走进同一张表",
+      "startSec": 182.66,
+      "endSec": 193.67,
+      "narration": "2025 年 1 月 20 日，R1 上线。DeepSeek 技术报告把它和 OpenAI 当时的 o1 放在同一张表里：有的任务接近或略高，也有项目落后。",
+      "visualTask": "官方标题页只建立 R1，Table 4 随后短读并显示同表的正反差异。",
+      "visualType": "benchmark",
+      "assetKeys": [
+        "r1Title",
+        "r1Table"
+      ],
+      "mainSubject": "DeepSeek-R1 官方技术报告标题页"
+    },
+    {
+      "id": "beat-17-r1-route",
+      "index": 17,
+      "year": "R1",
+      "title": "不是总分，是进入讨论中心",
+      "startSec": 193.69,
+      "endSec": 210.88,
+      "narration": "官方报告没有写“全面超越”，但这张表足够说明，这支中国团队走进了头部模型的讨论中心。\n\n从一张卡，到万卡集群，再到 R1。这条原本藏在量化公司里的研究路线，真正走到了台前。为了这一天，他攒了十六年。",
+      "visualTask": "比较图收回到持续路线，避免把局部同表结果讲成全面胜负。",
+      "visualType": "route-summary",
+      "assetKeys": [
+        "r1Table",
+        "whale"
+      ],
+      "mainSubject": "DeepSeek-R1 官方技术报告 Table 4 同表比较"
+    },
+    {
+      "id": "beat-18-public-route",
+      "index": 18,
+      "year": "2025",
+      "title": "代码和权重，把路线交出去",
+      "startSec": 210.9,
+      "endSec": 219.6,
+      "narration": "2025 年，下载变化和市场震动让 DeepSeek 被更多人看见，开发者从公开代码和权重里直接接住了这条路线。",
+      "visualTask": "下载、市场与开发者是三层外部回应，不互相替代。",
+      "visualType": "impact",
+      "assetKeys": [
+        "whale"
+      ],
+      "mainSubject": "DeepSeek 官网蓝色鲸鱼图形标识"
+    },
+    {
+      "id": "beat-19-nature-capital",
+      "index": 19,
+      "year": "2025 → 2026",
+      "title": "同行讨论与外部下注",
+      "startSec": 219.62,
+      "endSec": 231.44,
+      "narration": "同年，R1 训练方法论文登上《Nature》，进入正式同行讨论。2026 年，DeepSeek 完成首轮外部融资，第二轮仍在推进——外界愿意为这条路线下注。",
+      "visualTask": "Nature 页面只短读题名和发表信息；融资状态单列为外部回应。",
+      "visualType": "nature",
+      "assetKeys": [
+        "nature",
+        "whale"
+      ],
+      "mainSubject": "Nature 页面中的 DeepSeek-R1 论文题名与发表信息"
+    },
+    {
+      "id": "beat-20-decision",
+      "index": 20,
+      "year": "THE DECISION",
+      "title": "把积累交给基础研究",
+      "startSec": 231.46,
+      "endSec": 243.3,
+      "narration": "V2、V3、R1 都是团队的成果。梁文锋的关键决定，是把量化时期攒下的资金、工程能力和算力，交给短期回报并不清楚的基础研究。",
+      "visualTask": "把团队成果与梁文锋的资源配置决定重新分开，回到人物主线。",
+      "visualType": "conclusion",
+      "assetKeys": [
+        "liang",
+        "whale"
+      ],
+      "mainSubject": "具名媒体报道中的梁文锋公开讲话形象"
+    },
+    {
+      "id": "beat-21-statement",
+      "index": 21,
+      "year": "2024 / QUOTE",
+      "title": "不永远处在跟随的位置",
+      "startSec": 243.32,
+      "endSec": 248.5,
+      "narration": "他在 2024 年的采访里说：“中国 AI 不可能永远处在跟随的位置。",
+      "visualTask": "人物原话落在一条已经走到台前的研究路上。",
+      "visualType": "quote",
+      "assetKeys": [
+        "liang",
+        "whale"
+      ],
+      "mainSubject": "具名媒体报道中的梁文锋公开讲话形象"
+    },
+    {
+      "id": "beat-22-route-continues",
+      "index": 22,
+      "year": "2026 / 08",
+      "title": "路线仍在更新",
+      "startSec": 248.52,
+      "endSec": 263.568,
+      "narration": "到 2026 年 8 月，V4-Flash 与 V4-Pro 已在官方文档列出，说明这条路线仍在更新。\n\n十六年后，这支中国团队用论文、代码和模型，让全球同行认真读一条来自中国的 AI 路线。",
+      "visualTask": "V4 只作为官方文档更新节点；最后回到论文、代码和向右的路线。",
+      "visualType": "final",
+      "assetKeys": [
+        "whale",
+        "r1Title"
+      ],
+      "mainSubject": "DeepSeek 官网蓝色鲸鱼图形标识"
+    }
+  ]
+}

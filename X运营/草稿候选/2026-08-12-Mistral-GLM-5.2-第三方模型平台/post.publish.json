@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T00:17:00.000Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Mistral-GLM-5.2-第三方模型平台/post.md",
+    "sha256": "14172d9652e3b4316857d57d65462ce2f0886fdedc78e51c1df3dde4d659bb18"
+  },
+  "content": {
+    "kind": "quote-post",
+    "title": "Mistral 平台将支持智谱 GLM-5.2",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "588dcf607f4be0e90370b92c62915cedce1501644a0d231b9c43bd67af6b3ff9",
+    "body_start_sentinel": "Mistral 宣布将把第三方开源模型接入自家平台，首个是智谱的 GLM-5.2。",
+    "body_end_sentinel": "看点是模型选择开始和部署地点、服务等级绑在一起。公告没有披露 GLM-5.2 的具体地区、价格或全面上线时间，这些还要等后续产品页确认。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/MistralAI/status/2087305196841922782",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-12T00:07:51.654Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

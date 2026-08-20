@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2086992323326759346",
+  "body_text": "Composio 这组 30 项测试里，同一个 DeepSeek V4 Flash 换一套 Agent 运行框架，通过数能从 14 个跳到 20 个。\n\n它一共对比了 8 套 harness。Pi Agent 通过 20 个，Oh My Pi 通过 17 个；Claude Code、Codex 和 Deep Agents 各通过 16 个，OpenCode 通过 14 个。新增的四组里，Pi 每个成功任务约花 0.028 美元，中位耗时 132 秒，也是最省、最快的一套。\n\n工具编排、上下文管理和重试策略，都会改写 Agent 的结果与账单。\n\n样本只有 30 项，Prime Agent 还有 6 次运行未被评分。这张图适合说明 harness 很重要，无法据此宣布谁长期最强。\n\n以后看 Agent 榜单，模型名后面还得再问一句：套的是什么 harness？",
+  "verifiedAt": "2026-08-11T01:46:37.813Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

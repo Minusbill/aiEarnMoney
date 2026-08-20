@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "content_kind": "quote-post",
+  "published_at": "2026-08-03T12:53:00+08:00",
+  "published_url": "https://x.com/memegoai/status/2084140528799809539",
+  "quoted_status_url": "https://x.com/Nature/status/2083960520386707882",
+  "official_source_url": "https://doi.org/10.1126/science.aee6957",
+  "attached_media_count": 0,
+  "quoted_official_link_card_preserved": true,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS"
+}

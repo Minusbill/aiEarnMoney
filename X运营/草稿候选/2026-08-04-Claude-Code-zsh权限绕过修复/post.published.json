@@ -1,0 +1,17 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T12:11:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084492317403341099",
+  "official_source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.221",
+  "attached_media_count": 1,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_body_start": "Claude Code 修了一个会把“该确认”跳过去的边角。",
+    "visible_self_uploaded_media_count": 1
+  }
+}

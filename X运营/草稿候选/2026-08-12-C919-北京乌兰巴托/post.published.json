@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2087431959480053791",
+  "body_text": "今天，国产 C919 预计首次执行国际商业航线：国航北京—乌兰巴托。\n\n第一财经称，航班计划于今天 15:00 起飞。过去 C919 飞往新加坡、迪拜，主要是静态展示和试飞；这次如果按计划完成，将进入一条真实的国际商业航线。\n\n先不把一次航班写成全球化运营已经成熟，但它确实是国产客机从“能飞”走向“持续运营”的一个节点。实际起飞状态仍以国航和机场信息为准。\n\n来源：https://x.com/yicaichina/status/2087419625629700598",
+  "verifiedAt": "2026-08-12T06:52:29.440Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

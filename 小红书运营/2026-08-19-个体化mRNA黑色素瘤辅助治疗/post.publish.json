@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "纯纯AI",
+  "mode": "publish",
+  "state": "ready_to_publish",
+  "title": "mRNA 癌症疫苗三期阳性，能治癌吗？",
+  "body_file": "post.md",
+  "body_sha256": "9ca4dff090b47e2607e41f1de2f9a776ac4ef1ea0f17147d25b4b786a52bf60c",
+  "images": [
+    {"path": "images/01-cover.png", "sha256": "3cd82f319c1bdb4b762671e6fab14612f1ece1d94256f7d1aa6c87cb898b0073", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/02-who-it-is-for.png", "sha256": "4ceda3c18289600af690400edcd5f07aaf423cf1103e08a0d68cba4c7232fc6e", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/03-how-personalized.png", "sha256": "b286e94e8f025245d36701ae55722b5f116d405678ac88bbfdcc0dd122cfbc6f", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/04-what-phase3-says.png", "sha256": "f18433a4a41136928dd34857a26fbe5ddbbe02205f50862c994bf847c69e46c9", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/05-merck-announcement.png", "sha256": "32a9f81d0eefd10d65d57a235cf1d8ac28bf6a9a0d8dcc421171fdbc91e008ff", "origin": "official_page_screenshot_with_original_annotation", "label": "Merck 公开公告截图，来源与日期保留"},
+    {"path": "images/06-clinicaltrials-registry.png", "sha256": "b7f04f2be861cf9b1a0539c0413303de054576c8831272ecedbbb39d09b3e5d9", "origin": "official_page_screenshot_with_original_annotation", "label": "ClinicalTrials.gov 公开登记截图，来源与日期保留"}
+  ],
+  "sources": [
+    "https://www.merck.com/news/merck-and-moderna-announce-phase-3-interpath-001-trial-of-intismeran-autogene-plus-keytruda-met-endpoints-of-recurrence-free-survival-rfs-and-distant-metastasis-free-survival-dmfs-in-patient/",
+    "https://clinicaltrials.gov/study/NCT05933577"
+  ],
+  "claim_boundary": "本笔记只解读 intismeran autogene 联合 Keytruda 在完全切除后、高复发风险 IIB-IV 期皮肤黑色素瘤成人中的三期顶线结果。RFS 与 DMFS 达标归因为公司公告；HR、绝对获益、p 值、中位随访、完整安全性和 OS 结果尚未公开。不得写成健康人防癌、治愈癌症、已获批或适用于所有癌种。二期 49%/59% 不得冒充为本次三期数据。",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_in_body": false,
+  "editor_check": {
+    "account": "纯纯AI",
+    "title_exact": true,
+    "body_complete": true,
+    "image_count": 6,
+    "cover_image_index": 1,
+    "image_order_exact": true,
+    "preview_checked": true,
+    "checked_at": "2026-08-19T14:16:38Z"
+  },
+  "unpublished_reason": null
+}

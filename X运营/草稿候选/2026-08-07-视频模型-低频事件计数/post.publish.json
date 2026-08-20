@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-07T16:11:10+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-视频模型-低频事件计数/post.md",
+    "sha256": "a08277b06c1f6c91b8c863886a0ad1ea623177083b2076dce9f41f4698eb55ce"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "视频模型为什么会数错简单事件",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "d8fcfd429e4a07791ef30f95bff98ab2101cbaa7c243bcd85319394c0d56953b",
+    "body_start_sentinel": "视频模型会“看见”，但不一定数得清。",
+    "body_end_sentinel": "论文：https://arxiv.org/abs/2608.06361v1",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-07T08:16:17.668Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

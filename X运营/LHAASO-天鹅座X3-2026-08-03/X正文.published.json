@@ -1,0 +1,12 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "content_kind": "quote-post",
+  "published_at": "2026-08-03T11:05:00+08:00",
+  "published_url": "https://x.com/memegoai/status/2084113291291562111",
+  "quoted_status_url": "https://x.com/PDChinese/status/2083062601844486318",
+  "official_source_url": "https://doi.org/10.1093/nsr/nwag435",
+  "attached_media_count": 0,
+  "quoted_official_media_preserved": true,
+  "prepublish_gate": "PASS"
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot/timeline.json",
+  "methodBoundary": "代表段只验证真实素材、单一主运动、硬证据切换和稳定停留；不等同于完整片视觉、权利或声音通过。",
+  "shots": [
+    {
+      "id": "pilot-cover-question",
+      "timelineBeatId": "pilot-cover-question",
+      "renderer": "ffmpeg",
+      "narrativeAction": "先让 V3 标题和纯纯与修车人的共同维修动作一起提出问题，再硬切到 2006 年的张雪采访。",
+      "mainMotion": "V3 标题概念封面稳定停留，不叠加人工推镜；问题读完后硬切到 2006 年采访。",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "assets/cover-video-1920x1080.png",
+          "kind": "generated_concept_cover",
+          "evidenceRole": "nonfactual_concept",
+          "subject": "纯纯、无名成年修车人、无标识通用跑车与共同维修动作",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "3b6cc9703325bb38ab760cf74a90286467d9e1a8387ac56bf97457656e955e61",
+          "sourceContract": "production-docs/cover.json",
+        "sourceContractSha256": "7da3e050e4f8125209a23458ce401b0cdd41c853b8daf3b83f4ddeb32c7468b8",
+          "rightsBoundary": "用户确认的 Image2 V3 标题概念封面；不能作为张雪、ZXMOTO 820RR 或赛事事实证据。"
+        }
+      ],
+      "startState": "V3 标题概念封面完整建立：左侧三层标题稳定可读，纯纯的检查灯与修车人的扳手落在同一发动机紧固点。",
+      "endState": "问题读完时仍保持同一 V3 标题概念封面，标题、人物、车轮和维修动作都没有位移。",
+      "camera": { "kind": "source_static", "vector": "固定 1920×1080 建立态；不缩放、不平移。" },
+      "sharedObjectIds": [],
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "从 V3 标题概念开场硬切到 2006 年原始人物记录，明确后续事实由真实画面承担。" },
+      "hold": { "minSec": 0.45, "reviewFrames": [0, 60, 120] },
+      "audioAnchor": { "kind": "narration", "cue": "一个修车少年，怎么把热爱造进世界赛场？" }
+    },
+    {
+      "id": "pilot-2006-interview",
+      "timelineBeatId": "pilot-2006-interview",
+      "renderer": "ffmpeg",
+      "narrativeAction": "用 2006 年连续采访镜头直接建立年轻张雪和进入车队的具体目标。",
+      "mainMotion": "保留原始两人采访中的自然人物动作与字幕变化。",
+      "factualSubjects": [
+        {
+          "id": "young-zhang-xue-2006",
+          "label": "2006 年湖南卫视采访中的年轻张雪",
+          "assetFile": "assets/safe/interview-2006-29.3-33.4-landscape.mp4"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/safe/interview-2006-29.3-33.4-landscape.mp4",
+          "kind": "primary_record_video_derivative",
+          "evidenceRole": "factual_subject",
+          "subjectId": "young-zhang-xue-2006",
+          "subject": "2006 年湖南卫视采访中的年轻张雪及其进入摩托车队的原话字幕",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "4de463c4c1437ec4ebeb813671080a57fc1ab93ef900da775782e557c5f0ec8f",
+          "visualFlashSource": {
+            "reportFile": "production-docs/pilot/source-qa/interview-2006-visual-flash-scan.json",
+            "reportSha256": "7da3fbfe60dfdb8d08cc12478ceaaaa02add6fe7a2140e9248216a0012ef7125",
+            "sourceSha256": "4de463c4c1437ec4ebeb813671080a57fc1ab93ef900da775782e557c5f0ec8f",
+            "usedRange": { "startSec": 0, "endSec": 4.1 },
+            "entryStrategy": "direct_safe_range",
+            "entryStrategyNote": "派生文件从同一稳定两人采访镜头起步，没有加载帧或前一场景残留。",
+            "exitStrategy": "trim_before_unsafe_frame",
+            "exitStrategyNote": "在同一采访镜头内部结束，早于原源片下一个镜位切点。",
+            "sustainedChanges": []
+          },
+          "source": "https://www.douyin.com/video/7623071503642266920",
+          "rightsBoundary": "只保留 4.1 秒必要短引并明确来源；未取得节目整段转载或转授权。"
+        }
+      ],
+      "startState": "年轻张雪与记者同框，画面已经稳定，年代和来源标注可读。",
+      "endState": "原片字幕出现进入摩托车队的具体目标后，在同一镜头内切出。",
+      "camera": { "kind": "source_static", "vector": "不增加人工运镜，只保留原采访镜头内人物动作。" },
+      "sharedObjectIds": [],
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "从 2006 年目标硬切到二十年后的赛事结果，建立时间跨度。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [126, 180, 240] },
+      "audioAnchor": { "kind": "narration", "cue": "2006 年，张雪只想争取一次进入车队的机会。" }
+    },
+    {
+      "id": "pilot-2026-worldssp",
+      "timelineBeatId": "pilot-2026-worldssp",
+      "renderer": "ffmpeg",
+      "narrativeAction": "让 820RR 在公开 WorldSSP 赛道画面中成为运动主角，并用末帧停留收住事实。",
+      "mainMotion": "保留转播镜头对车群的连续追踪，末尾在同一文件内冻结 0.6 秒。",
+      "factualSubjects": [
+        {
+          "id": "debise-zxmoto-820rr-race2",
+          "label": "Valentin Debise 驾驶的 ZXMOTO 820RR 与同场竞赛车辆",
+          "assetFile": "assets/safe/worldssp-race2-8.0-15.4-left-anchor-safe-hold.mp4"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/safe/worldssp-race2-8.0-15.4-left-anchor-safe-hold.mp4",
+          "kind": "reliable_media_event_video_derivative",
+          "evidenceRole": "factual_subject",
+          "subjectId": "debise-zxmoto-820rr-race2",
+          "subject": "WorldSSP 葡萄牙站 Race 2 中 Debise 驾驶的 ZXMOTO 820RR 与同场竞赛车辆",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9dff87cbab9e517bd3106accd230d161763324e3d7039554a2a266800bd2013d",
+          "visualFlashSource": {
+            "reportFile": "production-docs/pilot/source-qa/worldssp-race2-left-anchor-visual-flash-scan.json",
+            "reportSha256": "b322c525d2411334a9c9f6061c59cead88be79c011bb759b4ff48286248a1356",
+            "sourceSha256": "9dff87cbab9e517bd3106accd230d161763324e3d7039554a2a266800bd2013d",
+            "usedRange": { "startSec": 0, "endSec": 8 },
+            "entryStrategy": "direct_safe_range",
+            "entryStrategyNote": "从稳定的同一转播追踪段起步；按左锚定裁去最右侧非核心赛道区域，完整保留原始 Race 2、左侧实时排名和底部中文字幕。",
+            "exitStrategy": "hold_then_cut",
+            "exitStrategyNote": "在派生文件内部复制安全末帧 0.6 秒，避免运行时跨解码源冻结。",
+            "sustainedChanges": [
+              {
+                "startFrame": 98,
+                "endFrame": 99,
+                "midpointFrame": 98,
+                "status": "pass",
+                "narrativeReason": "转播追踪进入弯道构图，车群、排名和中文字幕仍处于同一来源的单一可读状态。",
+                "handoffMechanism": "同一转播机位连续追踪；逐帧检查 97-99 帧没有叠页、黑场或本片转场。",
+                "reviewer": "项目用户",
+                "reviewedAt": "2026-08-17T15:13:30+08:00"
+              },
+              {
+                "startFrame": 199,
+                "endFrame": 210,
+                "midpointFrame": 205,
+                "status": "pass",
+                "narrativeReason": "转播镜头继续跟随车群驶入近景，底部中文字幕、实时排名和赛车均保持完整。",
+                "handoffMechanism": "同一转播机位的连续运动；逐帧检查 198-210 帧没有叠页、黑场或本片转场。",
+                "reviewer": "项目用户",
+                "reviewedAt": "2026-08-17T15:13:30+08:00"
+              }
+            ]
+          },
+          "source": "https://www.douyin.com/video/7622698710506343247",
+          "rightsBoundary": "只保留必要赛事短引并明确公开页来源；未取得转播整段转载或转授权。"
+        }
+      ],
+      "startState": "WorldSSP 车群在同一转播追踪段中进入画面，原始 Race 2、左侧实时排名和底部中文字幕均完整可读。",
+      "endState": "820RR 与车群运动结束后在同一派生文件内保持稳定末帧。",
+      "camera": { "kind": "source_tracking", "vector": "沿原始转播镜头跟随车群；左锚定裁去最右侧非核心赛道区域，不叠加二次数字变焦、顶部标题栏或上下黑边。" },
+      "sharedObjectIds": ["zxmoto-820rr"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段在赛事事实落稳后结束，完整片下一拍才进入主体归属边界。" },
+      "hold": { "minSec": 0.6, "reviewFrames": [250, 390, 470, 486] },
+      "audioAnchor": { "kind": "narration", "cue": "二十年后，法国车手德比斯驾驶 ZXMOTO 820RR，在 WorldSSP 葡萄牙站连赢两场。" }
+    }
+  ]
+}

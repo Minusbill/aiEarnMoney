@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.2",
+  "generatedAt": "2026-08-14T04:20:39.977Z",
+  "input": {
+    "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/assets/peer-official/deeprobotics-x30-safe-0.15-2.75-hold.mp4",
+    "sha256": "d265d126f806ecef6bde19022a076e30af3d00affa8d0b210b5e53e4e07baab4",
+    "durationSec": 3.4,
+    "averageFrameRate": "30/1",
+    "sampledFrames": 102
+  },
+  "threshold": {
+    "ydif": 18,
+    "units": "8-bit luma average absolute frame difference",
+    "localSample": {
+      "width": 160,
+      "height": 90,
+      "severePixelDelta": 48,
+      "changedAreaRatio": 0.08,
+      "brightOrDarkAreaRatio": 0.025
+    },
+    "pulseReturnWindowSec": 1
+  },
+  "candidates": [
+    {
+      "startFrame": 82,
+      "endFrame": 82,
+      "startSec": 2.733,
+      "endSec": 2.733,
+      "signals": [
+        "global_luma_delta",
+        "local_changed_area"
+      ],
+      "maxYdif": 48.842,
+      "maxLocalChangedAreaRatio": 0.519,
+      "maxNewBrightAreaRatio": 0.002,
+      "maxNewDarkAreaRatio": 0.001,
+      "classification": "sustained_change",
+      "direction": "brighten",
+      "yavgBefore": 103.718,
+      "yavgAfter": 126.421,
+      "peakDistance": 22.692,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    }
+  ],
+  "status": "review_required",
+  "reviewBoundary": "此扫描同时标记全屏亮度突变与缩小画面中的局部亮/暗块突变，不能把有意场景切换判为通过，也不能证明不存在低对比度闪烁、抖动、叠页或字幕时序问题。每个候选必须由人工结合全分辨率帧和镜头配方判定；未知或无叙事意义的瞬时脉冲不得进入候选成片。"
+}

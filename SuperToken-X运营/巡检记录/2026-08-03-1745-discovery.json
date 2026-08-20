@@ -1,0 +1,1149 @@
+{
+  "collectedAt": "2026-08-03T09:48:13.036Z",
+  "source": "apidance-twitter-posts",
+  "pools": {
+    "account_recent": [],
+    "robots": [
+      {
+        "id": "2084214665622769925",
+        "url": "https://x.com/saitarou000/status/2084214665622769925",
+        "handle": "saitarou000",
+        "authorName": "月姫",
+        "verified": false,
+        "text": "ROBOT魂 『機動警察パトレイバー EZY』 ＜SIDE LABOR＞ イングラム・プラス（AV-98Plus）2号機\n\nhttps://t.co/MFsblddsyv\n\n楽天ブックスにて予約開始です #PR　\n\n14,300円（税込） 送料無料",
+        "createdAt": "Mon Aug 03 09:47:53 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2084214600916984141",
+        "url": "https://x.com/ScottLucas_EA/status/2084214600916984141",
+        "handle": "ScottLucas_EA",
+        "authorName": "Scott Lucas",
+        "verified": false,
+        "text": "Countdown to @TiceRichard resigning his seat and standing in a by-election against the Ghost of Screaming Lord Sutch and FUBAR The Incredible Dancing Robot\n\n#ReformPLC #ReformPartyShambles #Corruption",
+        "createdAt": "Mon Aug 03 09:47:38 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 23
+        },
+        "media": []
+      },
+      {
+        "id": "2084213808139038837",
+        "url": "https://x.com/Telegraph/status/2084213808139038837",
+        "handle": "Telegraph",
+        "authorName": "The Telegraph",
+        "verified": true,
+        "text": "BREAKING: Richard Tice is under investigation by the parliamentary standards tsar for allegedly failing to declare a financial interest.\n\nDaniel Greenberg, the standards commissioner, has launched an investigation into the Reform UK deputy leader. ⤵️\n\nhttps://t.co/tLogJcmJTc https://t.co/27Gvkzx4Ap",
+        "createdAt": "Mon Aug 03 09:44:29 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 2,
+          "retweets": 3,
+          "likes": 7,
+          "quotes": 1,
+          "views": 1881
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOydabGWsAE5qE6.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214600547827754",
+        "url": "https://x.com/TAMPICTG87/status/2084214600547827754",
+        "handle": "TAMPICTG87",
+        "authorName": "Tampic",
+        "verified": true,
+        "text": "\"KOSPI's August Opener Turns Red After Epic Surge: Defense‑Oriented Trading Amid Semiconductor Profit‑Taking and Regulatory Emergency Actions\"\n\nOn August 3, the KOSPI closed at 6,257.45 points, down 5.13% on the day, with an intraday low of 6,223.29. The KOSDAQ rose 2.44% against the trend and triggered a buy Sidecar, halting program trading for 5 minutes. Heavyweight stocks Samsung Electronics fell 8.76% to KRW 239,500, and SK Hynix fell 8.79% to KRW 1,567,000; the two memory giants together dragged the KOSPI down by approximately 330 points. Fund flows exhibited a classic \"foreigners + institutions selling, retail buying\" structure: on the KOSPI, foreigners net sold about KRW 2.84 trillion, institutions net sold about KRW 1.95 trillion, and individuals net bought about KRW 4.65 trillion (different data sources show foreigners net selling KRW 3.87 trillion and institutions KRW 2.66 trillion – the discrepancy stems from spot vs. futures‑inclusive accounting). This move represents concentrated profit‑taking following KOSPI's historic surge of 17.91% on July 31 (Samsung Electronics +26.81%, SK Hynix limit‑up +30%, foreigners net bought a record KRW 7.2 trillion in a single day), and is not driven by new negative fundamental catalysts.\n\nThe root of the volatility lies in leveraged capital's \"bipolar\" switching. On July 28, the KOSPI plunged 10.84%; on July 29, it plunged again and triggered circuit breakers for two consecutive days, with the cumulative decline for July reaching 22.2% – the largest monthly drop since October 2008. This was followed by a violent rebound on July 31, fueled by foreign short covering, ETF mechanical rebalancing, and SK Group Chairman Chey Tae‑won's KRW 4.8 billion stake increase in SK Hynix. The August 3 decline is essentially the reverse release of the same leveraged chain – highly crowded positions in AI semiconductor heavyweights have created a \"surge‑plunge\" high‑volatility pattern. On the regulatory front, the Financial Services Commission (FSC), together with the Financial Supervisory Service (FSS), is drafting amendments to the *Financial Investment Services and Capital Markets Act*, aiming to introduce \"emergency action authority\" that would allow the temporary reduction of single‑stock leveraged ETF multiples from 2× to 1.5× or 1× in emergency situations without requiring a beneficiary meeting resolution. Meanwhile, the Presidential Office's Policy Chief, Kim Yong‑beom, faces criminal charges for \"hastily introducing leveraged ETFs.\" Macro data such as USD/KRW closing at 1,429.8 (won weakened by 5.8 won) and the KTB 2s10s curve steepening by 3.4bp [could not be verified]. The Bank of Korea purchased refined gold bars domestically for the first time in 13 years to diversify foreign reserves; as of end‑June, foreign reserves stood at $427.36 billion, including $4.79 billion in gold.\n\nThe trading logic for the next session must be built on a \"defensive + scenario‑confirmation\" basis. The biggest risk is that Samsung Electronics and SK Hynix together account for over 50% of the KOSPI weight, meaning a one‑way move in the semiconductor sector could drag the entire index down another 3‑5%. Key triggers to watch: overnight SOX futures, the direction of pre‑market foreign net flows, and whether USD/KRW opens above 1,435 or below 1,420. The original report's eight‑item trading checklist (short KOSPI 200 futures, long USD/KRW, buy VKOSPI calls, short Samsung Electronics, short 10‑year KTB futures, etc.) is directionally coherent, but has two blind spots: first, while KOSDAQ biotech/robotics stocks do have a high probability of pulling back the day after a Sidecar trigger, foreigners were still net sellers of KOSDAQ to the tune of KRW 209.4 billion, casting doubt on the sustainability of the rotation; second, VKOSPI IV at 35.5% and KOSPI's year‑to‑date volatility of 63% [could not be verified], meaning the cost‑control assumptions for option strategies lack a verifiable anchor. It is recommended to replace the original report's certain‑fire trade executions with a more conservative framework: \"stay in cash until Seoul time 10:00, wait for pre‑market foreign flow data to confirm before making directional decisions.\"\n\n**#KOSPI #KOSDAQ #SamsungElectronics #SKHynix #ForeignNetSelling #Sidecar #LeveragedETF #Deleveraging #CircuitBreaker #SemiconductorCycle #HBM #AICapex #USDKRW #BankofKorea #GoldReserves #ForexReserveDiversification #KTB #YieldCurve #VKOSPI #KimchiPremium #Bitcoin #Upbit #NorthKoreaRisk #NATO #EmergencyRegulatoryAuthority #FSC #FSS #FinancialInvestmentServicesandCapitalMarketsAct #RetailBuying #InstitutionalSelling #ProfitTaking #SectorRotation #KOSPI200 #KOSDAQ150**\n\n---\n\n**[Commentary]:** The report's factual description of the August 3 Korea market – \"semiconductor profit‑taking + KOSDAQ rotation\" – and its coherent linkage to the July 31 epic rebound are largely accurate. Core data points such as KOSPI closing at 6,257.45 down 5.13%, the twin memory giants falling nearly 9%, and KOSDAQ triggering Sidecar are all supported by authoritative sources including *Yicai* and *Securities Times*, placing the credibility at above‑average levels. The main value lies in clearly explaining the \"surge‑plunge\" leveraged chain and identifying the regulatory variable of the FSC's emergency authority. However, the report has three shortcomings: First, precise flow figures such as foreigners net selling KRW 2.84 trillion and institutions net selling KRW 1.95 trillion are only broadly corroborated by \"foreigners were the largest net sellers,\" and the mixing of spot vs. futures data scopes is not fully disclosed. Second, key micro‑data such as USD/KRW, KTB yields, VKOSPI, kimchi premium, and CDS could not be verified, yet are directly used to design trigger conditions. Third, the eight‑item trading checklist is presented with too much certainty, lacking transparency on sample descriptions, statistical windows, and stop‑loss assumptions. Under the \"surge‑plunge\" high‑volatility regime, the risk‑reward of such definitive trade orders is inferior to scenario‑based defense. Decision implications: the report's directional view (bearish on KOSPI + bearish on KRW) is reasonable, but execution should be downgraded to \"enter in batches after pre‑market foreign flow data is confirmed,\" avoiding chasing orders during the 09:00‑10:00 liquidity vacuum. The memory chip price cycle, AI capex guidance, and subsequent Micron/Nvidia earnings will be the ultimate judges of the medium‑term direction, not intraday fund flows.",
+        "createdAt": "Mon Aug 03 09:47:38 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 2
+        },
+        "media": []
+      },
+      {
+        "id": "2084214293021774117",
+        "url": "https://x.com/TAMPICTG87/status/2084214293021774117",
+        "handle": "TAMPICTG87",
+        "authorName": "Tampic",
+        "verified": true,
+        "text": "【1. Korea Market Closing Summary & Core Drivers】\n\n**Closing Summary**\n\n| Index | Close | Change | % Change | Intraday High/Low |\n|-------|-------|--------|----------|-------------------|\n| KOSPI | 6,257.45 | -338.00 | **-5.12%** | High 6,358.27 / Low 6,223.29 |\n| KOSDAQ | 737.35 | +17.59 | **+2.44%** | Buy SIDECAR triggered intraday |\n\n**Fund Flows (KOSPI):** Foreigners net sold KRW 2.84 trillion, institutions net sold KRW 1.95 trillion, individuals net bought KRW 4.65 trillion. Some reports show foreigners net selling KRW 3.87 trillion and institutions KRW 2.66 trillion – the difference stems from data scope (spot vs. including futures). **Using the conservative estimate:** foreigners + institutions combined net selling ≈ KRW 4.8 trillion.\n\n**KOSDAQ Fund Flows:** Foreigners net sold KRW 209.4 billion, institutions net bought KRW 166.9 billion, individuals net bought KRW 33.6 billion.\n\n**Dominant Narrative:** After KOSPI's historic surge of 17.91% on July 31 (Samsung +26.81%, SK Hynix +29.95%), foreigners and institutions took profits on semiconductor-heavy stocks, triggering a large-scale rotation from main-board semiconductors into KOSDAQ biotech and robotics. A buy SIDECAR (program trading halt for 5 minutes) was triggered on KOSDAQ during the session.\n\n**Weighted Stock Contributions:** Samsung Electronics -8.76% closing at KRW 239,500; SK Hynix -8.79% closing at KRW 1,567,000. The two semiconductor heavyweights together dragged KOSPI down by approximately 330 points. LG Energy Solution -3.66%, Samsung Biologics -4.18%; Hyundai Motor +1.29%, Samsung Electro-Mechanics +3.42% closed in the green against the trend.\n\n---\n\n### 【2. Semiconductor & Tech Hardware Supply Chain Deep Dive】\n\n**Memory Twin Giants:**\n- Samsung Electronics: -8.76% (KRW 239,500), gapped down at open with no effective rebound all day\n- SK Hynix: -8.79% (KRW 1,567,000), down over 9% intraday at one point\n- Decline Attribution: Pure profit-taking after the previous day's 29.95% surge, **no negative fundamental catalyst**\n\n**Equipment & Materials Mapping:** Tokyo Electron (Japan) declined on yen intervention, but Korean equipment makers SEMES and Wonik IPS had no independent negative news. The Philadelphia Semiconductor Index (SOX) futures showed no clear rebound signal during Korean trading hours.\n\n**Post-Market Catalyst:** U.S. semiconductor earnings are densely packed this week; AI infrastructure investment guidance will determine the near-term direction for Samsung/SK Hynix. TrendForce/DramExchange **had no post-market price updates that day**.\n\n---\n\n### 【3. Asia-Pacific Market Linkage & Local Sentiment】\n\n| Market | Close | % Change | Core Driver |\n|--------|-------|----------|-------------|\n| Nikkei 225 | 63,754.90 | **-0.94%** | U.S.-Japan joint intervention strengthened yen, pressuring exporters |\n| Shanghai Composite | 3,809.66 | -0.59% | Semiconductors/memory chips led declines |\n| Hang Seng | 26,009.40 | **+0.48%** | Northbound net inflow of HK$11 billion ended 7-day outflow streak |\n\n**KRW/JPY Cross:** After the rare three‑way (U.S.-Japan-Korea) coordinated FX intervention, the won and yen strengthened in tandem. JPY/KRW appreciation puts marginal pressure on Korean export competitiveness.\n\n**Korea 5‑Year CDS:** Search results **did not disclose** precise data for the day. Prior high was 149bp (July 24), to be confirmed at next day's open.\n\n---\n\n### 【4. FX, Fund Flows & Macro】\n\n**USD/KRW:** Closed at 1,429.8 won, up +5.8 won from the previous day (won depreciation). Intraday range: opened 1,435.7 → low 1,425 → closed 1,429.8. DXY index at 99.72 (-0.19%).\n\n**NDF Post-Market:** Search results **did not provide** precise 1‑month NDF quotes. Against the backdrop of U.S.-Japan joint intervention, the NDF market is expected to point toward the 1,420-1,430 range.\n\n**Central Bank/Government Moves:** Korea coordinated FX intervention in step with the U.S. and Japan. The Bank of Korea resumed gold purchases (first time in 13 years), aiming to diversify foreign reserves.\n\n**KTB Yields (Close):**\n\n| Tenor | Close (%) | Change (bp) |\n|-------|-----------|-------------|\n| 1‑Year | 3.358 | -0.7 |\n| 2‑Year | 3.619 | -3.1 |\n| 3‑Year | 3.742 | -1.6 |\n| 10‑Year | 4.264 | **+0.3** |\n\n**Curve Steepened** (2s10s widened by 3.4bp), reflecting rising long‑end inflation/growth expectations vs. short‑end decline due to intervention liquidity. Foreigners continued net buying in the bond market.\n\n---\n\n### 【5. Crypto Focus (KRW Market)】\n\n**BTC/KRW (Upbit):** Approximately KRW 90.5 million, slightly down from the previous day. Global comparable price around $62,700-63,000.\n\n**Kimchi Premium:** Approximately **-0.74%** (negative premium / reverse kimchi premium) – Korean BTC price is below the global average, reflecting **weak retail sentiment**, contrasting with KOSDAQ's surge.\n\n**Regulatory Updates:** Search results **found no** major FSC virtual asset policy announcements on the day.\n\n---\n\n### 【6. Geopolitics & Next‑Day Risk Outlook**\n\n**Korean Peninsula:**\n- Ministry of National Defense imposed a \"duty exclusion\" measure on the 1st Army Corps commander, involving negligence in live‑round loading in the DMZ and misidentifying a U.S. drone as an unidentified object\n- Three agencies including the Defense Counterintelligence Command were formally established, replacing the former Defense Security Command\n- North Korea, via state media, accused NATO of conducting \"reckless war drills\" around the Korean Peninsula\n\n**U.S.-China Tech War:** Search results **found no** new chip sanctions announced that day.\n\n**Pre‑Seoul 08:00 (August 4) Watch:**\n- Overnight U.S. SOX futures and NVDA/AMD post‑market moves\n- U.S. ISM Manufacturing PMI (if released that evening)\n- Korea Ministry of Economy and Finance 2‑year KTB auction (KRW 3.3 trillion)\n\n---\n\n### 【7. Key Technical Levels & Sentiment Review】\n\n**KOSPI 200:** Previous close 1,046, expected to close around 993 following KOSPI's sharp drop of ~5% for the day. **Key Support:** 6,200 (intraday low of 6,223 already tested); **Key Resistance:** 6,400-6,500.\n\n**KOSDAQ 150:** Buy SIDECAR triggered (futures +6.41% trigger). **Support:** 700; **Resistance:** 750-760.\n\n**VKOSPI (Korea VIX):** August ATM option IV averaged 35.5%, down 6 percentage points from the prior day, but absolute level remains above the 95th percentile historically. KOSPI's YTD volatility stands at 63%, exceeding Bitcoin's 48%.\n\n**PCR & Sentiment:** KOSPI market had 455 advancing vs. 419 declining stocks. Total turnover vs. 5‑day average – search results **did not provide** precise comparative data.\n\n**Microstructure:** Samsung Electronics VWAP around KRW 242,000 (close 239,500 – close below VWAP indicates selling pressure dominated all day); bid‑ask spreads widened significantly on the plunge day.\n\n---\n\n### 【8. In‑Depth Multi‑Dimensional Analysis of Key Stocks】\n\n**Selected Instrument (Auto‑picked): Samsung Electronics (005930.KS) – Largest weighted stock by volume/decline on the day**\n\n**Business Model:** Global leader in memory chips (DRAM/NAND) and smartphones, also operating foundry, displays, and home appliances. Revenue is highly dependent on semiconductor cycles.\n\n**Moat Assessment (8/10):** Oligopoly in DRAM/NAND (together with SK Hynix and Micron controlling 95%+ of global market), significant cost advantages, and a top‑5 global brand. Weaknesses: highly cyclical, foundry business lags behind TSMC.\n\n**Financial Health:** Benefiting from explosive AI memory demand in 2025-2026, with HBM3E/4E products in short supply. However, persistently high capex weighs on free cash flow. **Latest Earnings:** Search results **did not provide** specific Q2 2026 data.\n\n**Valuation:** After a 26.81% surge the previous day, it retraced 8.76% today to close at KRW 239,500. Trailing P/E around 10‑12x (industry average 15x), **appears undervalued on the surface but cyclical peak risk warrants caution**.\n\n**Risk Ranking:** ① Memory chip price cycle reversal (most dangerous) ② AI capex slowdown ③ Escalation of U.S.-China tech sanctions ④ FX risk (won appreciation hurts exports) ⑤ Geopolitics (least dangerous).\n\n**Growth Potential:** AI/HBM demand CAGR of 30%+ expected for 2026-2028, but traditional DRAM/NAND growth is slowing. TAM expansion depends on sustainability of AI infrastructure investment.\n\n**Bull/Bear Debate:**\n- **Bulls:** HBM exclusive supply to Nvidia and AMD; structural AI memory demand growth; the prior day's surge confirmed a bottom, and today's pullback is a healthy profit‑taking.\n- **Bears:** KOSPI is overly concentrated in a single weight (Samsung + SK Hynix account for 50%+ of the index); global semiconductor inventory cycles may turn by end‑2026; persistent large‑scale foreign selling is a warning signal.\n\n**Investment Conclusion:** Short‑term (1 month) **neutral to bearish** – today's high‑volume decline requires waiting for foreign selling exhaustion and SOX stabilization signals. Long‑term (1 year+) **hold** – structural AI memory demand remains intact. Key catalysts: Micron/Nvidia earnings, HBM pricing trends.\n\n---\n\n### 【9. Three Scenario Plans for the Next Trading Day】\n\n**Scenario 1: Continued Rebound (KOSPI recovers 6,400)**\n- Trigger: Overnight SOX futures up >2% + foreigners turn net buyers pre‑market + USD/KRW opens below 1,420\n- Action: Long KOSPI 200 futures, stop 6,200, target 6,500; long SK Hynix call spread\n- Avoid: Chasing KOSDAQ biotech stocks that already surged (SIDECAR often followed by pullbacks)\n\n**Scenario 2: Range‑Bound Consolidation (KOSPI 6,200‑6,400)**\n- Trigger: Mixed overnight U.S. moves + balanced foreign flows + VKOSPI steady around 35%\n- Action: Stand aside and wait for directional confirmation; short VKOSPI (volatility mean reversion)\n- Avoid: Heavy directional positions; chasing breakouts or panic selling in low liquidity\n\n**Scenario 3: Downside or Breakdown (KOSPI breaks below 6,200)**\n- Trigger: Overnight SOX futures down >2% + foreigners net sell >KRW 500bn pre‑market + USD/KRW breaks above 1,440\n- Action: Short KOSPI 200 futures, stop 6,350, target 6,000; buy VKOSPI calls (hedge against panic)\n- Avoid: Bottom‑fishing semiconductor weights against the trend (downward momentum not exhausted); adding leverage in KOSDAQ\n\n---\n\n### 【10. Next‑Day Trading Action Checklist】\n\n1. **Long USD/KRW** (bearish on KRW): Trigger USD/KRW breaks above 1,435, stop 1,420, target 1,450. Logic: diminishing marginal effect of U.S.-Japan intervention; importer settlement demand supports USD. Validity: Seoul time August 4, 09:00‑15:30.\n\n2. **Short KOSPI 200 Futures:** Trigger KOSPI opens below 6,200 and foreigners net sell >KRW 300bn pre‑market, stop 6,350, target 6,000. Logic: semiconductor profit‑taking inertia not exhausted. Validity: Full day August 4.\n\n3. **Buy VKOSPI Call Options** (panic hedge): IV at 35% remains historically elevated but down 6 ppts. Trigger to buy when KOSPI futures break below 6,150, cost control with IV ≤38%. Validity: August 4‑11.\n\n4. **Short Samsung Electronics:** Trigger breaks below KRW 235,000 (today's low), stop KRW 248,000, target KRW 220,000. Logic: persistent foreign selling + no near‑term catalysts. Validity: August 4.\n\n5. **Long KOSDAQ 150 Futures** (only under Scenario 1): Trigger KOSPI rebounds above 6,350 and KOSDAQ maintains strength, stop 720, target 770. Validity: August 4.\n\n6. **Short 10‑Year KTB Futures** (long yields): Trigger 10‑year KTB yield breaks below 4.20%, stop 4.10%, target 4.40%. Logic: curve steepening + supply pressure ahead of auction. Validity: August 4‑6.\n\n7. **Buy SK Hynix Bearish Put Spread:** Trigger breaks below KRW 1,500,000, strikes 1,400,000/1,300,000, cost‑controlled. Logic: prime target for concentrated foreign selling. Validity: August 4‑11.\n\n8. **Long Gold (KRW‑denominated):** Trigger USD/KRW breaks above 1,440 and geopolitical risks escalate (escalation of North Korea NATO rhetoric), stop $1,420/oz, target $1,480. Validity: August 4.\n\n---\n\n### 【11. Next‑Day Must‑Watch Turning Points】\n\n| Turning Point | Current Status | Trigger Signal | Impact on KOSPI | Impact on Trading Plan |\n|---------------|----------------|----------------|-----------------|--------------------------|\n| Overnight SOX Futures | Unconfirmed | Up/down >2% | Determines semiconductor open | Core trigger for Scenarios 1/3 |\n| USD/KRW Open | 1,429.8 | Breaks 1,435 or below 1,420 | Leading indicator for foreign flows | Triggers FX/index directional trades |\n| Foreign Pre‑Market Net Flow | Net sell KRW 2.8T today | Turns net buy or continues net sell >KRW 300bn | Directly determines KOSPI direction | Core condition for all directional trades |\n| VKOSPI Open IV | 35.5% | Breaks above 40% or below 30% | Confirms volatility direction | Adjust option strategies |\n| 10‑Year KTB | 4.264% | Breaks 4.30% or below 4.15% | Macro sentiment / foreign bond flows | Triggers bond futures trades |\n| Upbit Kimchi Premium | -0.74% (negative) | Turns positive or falls further to -2% | Retail sentiment gauge | Risk appetite judgment |\n| North Korea NATO Rhetoric | Condemned NATO drills | Missile test or military action | Geopolitical discount widens | Triggers gold/risk‑off trades |\n| U.S.-Japan Intervention Follow‑up | Joint intervention done | Further Japanese statements | JPY/KRW cross | Export stock trading logic |\n| China A50 Futures | Unconfirmed | Up/down >1% | Sentiment for export‑sensitive sectors | Aids scenario judgment |\n| KTB 2‑Year Auction | Planned KRW 3.3T | Bid‑cover <3 or >5 | Bond supply/demand / rate expectations | Confirms bond trade direction |\n\n---\n\n### 【12. Final Execution Conclusion】\n\n1. **Next Day Main Strategy: Defensive bias** – After today's 5.12% plunge, the market is in a \"surge‑plunge\" high‑volatility mode. Prioritize watching overnight SOX and foreign pre‑market flows before deciding direction.\n\n2. **Biggest Risk: Continued foreign selling of semiconductor weights** – Samsung + SK Hynix account for >50% of KOSPI; a collapse in this single sector could drag the entire index down another 3‑5%.\n\n3. **Most Worth Trading:** **Short KOSPI futures + Long USD/KRW** (same directional view: bearish KRW equities + bearish KRW) with the best risk/reward; reverse if SOX stabilizes.\n\n4. **Most Worth Avoiding:** **Chasing KOSDAQ biotech/robotics** – post‑SIDECAR pullback probability is high, and foreigners are still net selling KOSDAQ.\n\n5. **If You Can Only Do One Thing:** **Stay in cash and wait until Seoul time 10:00** for foreign pre‑market data (released around 09:30‑10:00) to confirm before making directional decisions.\n\n---\n\n**#KOSPI #KOSDAQ #삼성전자 #SK하이닉스 #USDKRW #외국인 #수급 #반도체 #VKOSPI #NDF #한국은행 #자동차 #2차전지 #네이버 #카카오 #가상자산 #김치프리미엄 #원화 #채권 #CDS #북한리스크 #반도체수출 #美SOX #SIDECAR #KTB경매**",
+        "createdAt": "Mon Aug 03 09:46:24 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 14
+        },
+        "media": []
+      },
+      {
+        "id": "2084214236897849368",
+        "url": "https://x.com/thekerai/status/2084214236897849368",
+        "handle": "thekerai",
+        "authorName": "thekerrobotics",
+        "verified": false,
+        "text": "building thekerrobotics\n\na daily field guide to every robot being built right now.\nhumanoids, drones, arms, research. hand-curated.\n\nevery day, a new one walks in.\n\n→ https://t.co/hCKi51C1Kp",
+        "createdAt": "Mon Aug 03 09:46:11 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 2
+        },
+        "media": []
+      },
+      {
+        "id": "2084214176654758265",
+        "url": "https://x.com/AtriumCopia/status/2084214176654758265",
+        "handle": "AtriumCopia",
+        "authorName": "Arduous",
+        "verified": true,
+        "text": "This is a robot-telephone call from Atrium Copia(or), @POTUS \nWe more promptly need you at pause beep, Walmart(such and such road), @ beep, 1pm Eastern, Please note if there is Inclement weather or anything obstructing your path please return home and notify local authorities if something was obstructing a roadway or state pedestrian through-ways. If you are sick or feel unsafe traveling to a work site, please notify Atrium Copia(or) by dialing 7 now. We will attempt again in one hour to reach you if you do not dial 7 nor 0 for potential emergency services. A response is not needed. Thank You.\n\n@timkaine",
+        "createdAt": "Mon Aug 03 09:45:57 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 1
+        },
+        "media": []
+      },
+      {
+        "id": "2084214107545243687",
+        "url": "https://x.com/StrasBourgeoi67/status/2084214107545243687",
+        "handle": "StrasBourgeoi67",
+        "authorName": "Provençal le gaulois",
+        "verified": true,
+        "text": "Vous avez déjà vu un robot en burn out ?",
+        "createdAt": "Mon Aug 03 09:45:40 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 9
+        },
+        "media": []
+      },
+      {
+        "id": "2084186504927035516",
+        "url": "https://x.com/Chris_OH58D/status/2084186504927035516",
+        "handle": "Chris_OH58D",
+        "authorName": "Chris_'OH-58D/F-14'-SIMP 🇩🇪🇩🇰🇨🇭🎗️",
+        "verified": true,
+        "text": "I feel him.  https://t.co/G9GyQ5UGQY",
+        "createdAt": "Mon Aug 03 07:55:59 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 6,
+          "retweets": 1,
+          "likes": 32,
+          "quotes": 2,
+          "views": 636
+        },
+        "media": [
+          {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2083728846894084096/img/LNBKl-mX2jijkeGV.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214037013729520",
+        "url": "https://x.com/Rent0j/status/2084214037013729520",
+        "handle": "Rent0j",
+        "authorName": "Rent",
+        "verified": true,
+        "text": "EVERYONE KEEPS CALLING THIS \"MAN VS MACHINE.\"\n\nThat framing missed the actual story.\n\nA human plays this with nerves. With a bad line call still stuck in his head. With a body that's tired by the third set.\n\nThe robot hits the same first serve on point 200 that it hit on point 1.\n\nNo adrenaline dip. No double fault because the crowd got loud. No injury it's quietly playing through.\n\nThe human brings feel for the moment.\n\nThe machine brings the exact same shot, whether anyone's watching or not.\n\nOne of those you can coach. The other you just have to out-execute.",
+        "createdAt": "Mon Aug 03 09:45:23 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 1,
+          "quotes": 0,
+          "views": 6
+        },
+        "media": [
+          {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2084213964112564225/img/b9nyqYOqTprWJTVy.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2083905865682157819",
+        "url": "https://x.com/Shred_0x/status/2083905865682157819",
+        "handle": "Shred_0x",
+        "authorName": "Shredder",
+        "verified": true,
+        "text": "⚠️ EVERYONE KEEPS CALLING THIS \"MAN VS MACHINE.\"\n\nThat framing already lost.\n\nYou're watching a human go up against a system that doesn't accumulate fatigue, doesn't carry yesterday's injury into today's round, and doesn't have a contract that expires.\n\nThe human brings experience. The machine brings consistency at scale.\n\nOne of those compounds. The other doesn't.",
+        "createdAt": "Sun Aug 02 13:20:50 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 190,
+          "retweets": 363,
+          "likes": 1414,
+          "quotes": 61,
+          "views": 1230856
+        },
+        "media": [
+          {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2083905849668374528/img/g_M3o1IUtx5rCgmB.jpg"
+          }
+        ]
+      }
+    ],
+    "ai": [
+      {
+        "id": "2084214715618632104",
+        "url": "https://x.com/StatMechanics/status/2084214715618632104",
+        "handle": "StatMechanics",
+        "authorName": "Statistical Mechanics Papers",
+        "verified": false,
+        "text": "Disorder induced time crystal in athermal random field Ising model with non-reciprocal interactions\n\nAldrin B E, Sumedha\nhttps://t.co/1WOVDrVO3t [𝚌𝚘𝚗𝚍-𝚖𝚊𝚝.𝚜𝚝𝚊𝚝-𝚖𝚎𝚌𝚑] https://t.co/BR6QdFZXAx",
+        "createdAt": "Mon Aug 03 09:48:05 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOyePSdWgAAyO4i.png"
+          }
+        ]
+      },
+      {
+        "id": "2084214715459207436",
+        "url": "https://x.com/violencetodie/status/2084214715459207436",
+        "handle": "violencetodie",
+        "authorName": "lore",
+        "verified": false,
+        "text": "aí eu sempre achei que no inicio de the cure tem uma referência muito clara a the smashing pumpkins!!! meus mundos colidindo",
+        "createdAt": "Mon Aug 03 09:48:05 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2083546165388136757",
+        "url": "https://x.com/BuzzingPop/status/2083546165388136757",
+        "handle": "BuzzingPop",
+        "authorName": "Buzzing Pop",
+        "verified": true,
+        "text": "Olivia Rodrigo surprises Lollapalooza crowd by joining Smashing Pumpkins for “Thirty-Three.” https://t.co/E9Jw532iJe",
+        "createdAt": "Sat Aug 01 13:31:30 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 23,
+          "retweets": 341,
+          "likes": 5451,
+          "quotes": 95,
+          "views": 2488685
+        },
+        "media": [
+          {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2083546004888993793/img/NMow9JbIJdIcPYps.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214710480859591",
+        "url": "https://x.com/PrincesssOfCups/status/2084214710480859591",
+        "handle": "PrincesssOfCups",
+        "authorName": "🇮🇳Geet 🇮🇳",
+        "verified": false,
+        "text": "@rapidoapp_ @RapidoCares\nAlmost everyweek I'm facing harassment from your drivers arguments, attempts to take longer routes, demands for extra Money, N rude behavior. Your support didnt even respond aftr asking to wait for an agent. Is Our safety and support no longer a priority? https://t.co/f5KcZDQtyx",
+        "createdAt": "Mon Aug 03 09:48:04 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOyeOrobEAA7PDg.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214701555437914",
+        "url": "https://x.com/abhishekbhalani/status/2084214701555437914",
+        "handle": "abhishekbhalani",
+        "authorName": "Abhishek",
+        "verified": false,
+        "text": "Everyone talks about Transformers.\n\nAlmost nobody explains how AI knows word order.\n\n🔹 Positional Encoding\n🔹 Sin/Cos Waves\n🔹 RoPE\n🔹 Interactive Playground\n🚀 Part 3 is now live.\n#AIEngineering #LLM #GenerativeAI\n\nhttps://t.co/fLBz6ODpXL",
+        "createdAt": "Mon Aug 03 09:48:02 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 1,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2084214694383095979",
+        "url": "https://x.com/129_1Tuk1/status/2084214694383095979",
+        "handle": "129_1Tuk1",
+        "authorName": "129",
+        "verified": false,
+        "text": "AIが大発狂がやばすぎる https://t.co/SgWRkGFKHg @YouTubeより\nAIをここまで狂わせられるのさすがしゅうって感じ。\nあと字幕の違和感",
+        "createdAt": "Mon Aug 03 09:48:00 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2084214693950820864",
+        "url": "https://x.com/cryptobits72/status/2084214693950820864",
+        "handle": "cryptobits72",
+        "authorName": "CryptoBits",
+        "verified": true,
+        "text": "Pushing for Health Intelligence and Data Ownership\n\nSleepagotchi is developing a model that significantly departs from past practices where data generators were often overlooked.\n\nTo address this, @sleepagotchi is constructing an AI-powered intelligence and utility layer for wellness, with users maintaining full control.\n\nSleepagotchi aims to empower users with a clear understanding of their data and its potential for long-term value creation.\n\nThe SLEEP token underpins several key functionalities.\n\nSleepagotchi is designed to evolve from a sleep tracker into a comprehensive wellness and health intelligence platform",
+        "createdAt": "Mon Aug 03 09:48:00 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOyeNiSWQAE-bmJ.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214692709339486",
+        "url": "https://x.com/polydao/status/2084214692709339486",
+        "handle": "polydao",
+        "authorName": "Mr. Buzzoni",
+        "verified": true,
+        "text": "THIS GUY TURNS HERMES AGENT'S HARNESS AND CLAUDE-POWERED LOOP ENGINEERING INTO SOMETHING YOU ACTUALLY GET\n\nthe full harness diagram is on screen by 1:02\n\nbut the line that makes it stick lands at 3:06 - the base model is the horse, the harness is what keeps it pointed at the goal instead of running wherever it wants\n\n4:18 is where the loop shows up\n\nhow Hermes decides on its own to open a terminal, hit the browser, or hand a task off to a sub-agent running Claude CLI\n\nstay for 9:32 - three memory layers, laid out clean:\n\n> skills.md - how to act\n> memory.md - facts about you\n> state.db - the raw history\n\nby 11:05 you're watching the agent write its own skill file mid-conversation\n\n13:09 is where it gets real. a cron bug. skills that try to save themselves twice\n\nand at 15:24 he lands on the part nobody says out loud - memory is the moat, not the loop\n\nwatch it 👇",
+        "createdAt": "Mon Aug 03 09:48:00 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": [
+          {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2084102698702413824/img/eYuvCN9B7z0-7Rbb.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2083061585858158636",
+        "url": "https://x.com/polydao/status/2083061585858158636",
+        "handle": "polydao",
+        "authorName": "Mr. Buzzoni",
+        "verified": true,
+        "text": "https://t.co/mGAa1zICki",
+        "createdAt": "Fri Jul 31 05:25:58 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 10,
+          "retweets": 23,
+          "likes": 176,
+          "quotes": 18,
+          "views": 314761
+        },
+        "media": []
+      },
+      {
+        "id": "2084214692537311499",
+        "url": "https://x.com/nusagain/status/2084214692537311499",
+        "handle": "nusagain",
+        "authorName": "NUS",
+        "verified": true,
+        "text": "GPT-5.6 Luna just landed in OpenCode Go. ⚡\n\nYou can now use OpenAI’s latest model directly inside OpenCode Go.\n\nMore model choice for developers. More competition for AI coding agents.",
+        "createdAt": "Mon Aug 03 09:48:00 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2083646156211396933",
+        "url": "https://x.com/opencode/status/2083646156211396933",
+        "handle": "opencode",
+        "authorName": "OpenCode",
+        "verified": true,
+        "text": "GPT 5.6 Luna is now available in OpenCode Go",
+        "createdAt": "Sat Aug 01 20:08:50 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 83,
+          "retweets": 116,
+          "likes": 4024,
+          "quotes": 30,
+          "views": 251191
+        },
+        "media": []
+      },
+      {
+        "id": "2084214692021727412",
+        "url": "https://x.com/weiht/status/2084214692021727412",
+        "handle": "weiht",
+        "authorName": "Haitao Wei",
+        "verified": false,
+        "text": "制作一个婴儿语到汉语的翻译agent。",
+        "createdAt": "Mon Aug 03 09:48:00 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2084171661499338822",
+        "url": "https://x.com/tualatrix/status/2084171661499338822",
+        "handle": "tualatrix",
+        "authorName": "图拉鼎",
+        "verified": true,
+        "text": "刚刚午睡，又被娃的嚎啕大哭给提前中断，问了下 Grok 为啥婴儿醒来大多都会大哭一场。看来也算是一种「起床气」。https://t.co/iSFFURD3g9",
+        "createdAt": "Mon Aug 03 06:57:00 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 11,
+          "retweets": 0,
+          "likes": 2,
+          "quotes": 1,
+          "views": 3086
+        },
+        "media": []
+      },
+      {
+        "id": "2084214691459449031",
+        "url": "https://x.com/bonduelleioat/status/2084214691459449031",
+        "handle": "bonduelleioat",
+        "authorName": "bonduelle",
+        "verified": true,
+        "text": "While most snail farmers only sell the meat, someone is already teaching Claude Code how to make money from the shells too.\n\nSnail shells aren’t waste. \n\nThey can account for up to 40% of a market-ready snail’s weight and are composed of around 95% calcium carbonate. \n\nWhat many farms throw away today could become another profitable product tomorrow.\n\nNow imagine Claude Code analyzing production data every day, forecasting shell output, identifying the best time to process or sell it, and helping you find the highest-value buyers.\n\nThat’s how a farm stops relying on a single revenue stream and becomes a true zero-waste business where every kilogram creates value.\n\nIn a few years, farms generating hundreds of thousands of euros from their core products could be adding tens of thousands of euros in extra revenue simply by monetizing what everyone else still treats as waste.\n\nThe next big AI business might not come out of Silicon Valley.\n\nIt might come from a snail farm.",
+        "createdAt": "Mon Aug 03 09:47:59 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": [
+          {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2084214669850411008/img/L29H3qmpikje26EO.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2078486968292311534",
+        "url": "https://x.com/bonduelleioat/status/2078486968292311534",
+        "handle": "bonduelleioat",
+        "authorName": "bonduelle",
+        "verified": true,
+        "text": "https://t.co/SwpLoq3MHp",
+        "createdAt": "Sat Jul 18 14:28:04 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 3,
+          "retweets": 0,
+          "likes": 26,
+          "quotes": 2,
+          "views": 10730
+        },
+        "media": []
+      },
+      {
+        "id": "2084214689148387807",
+        "url": "https://x.com/ThatOddGuyDave/status/2084214689148387807",
+        "handle": "ThatOddGuyDave",
+        "authorName": "Dave",
+        "verified": false,
+        "text": "Genuinely feel like this SF6 patch is AI generated. They ran out of shit to buff but then decided to buff shit anyways, and now you get the most nonsensical of buffs, while some things are in extremely dire need of nerfs.",
+        "createdAt": "Mon Aug 03 09:47:59 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 1
+        },
+        "media": []
+      },
+      {
+        "id": "2084214688234021082",
+        "url": "https://x.com/stefanatli/status/2084214688234021082",
+        "handle": "stefanatli",
+        "authorName": "Stefán Berg",
+        "verified": false,
+        "text": "Hi @sama 👋\n\nI’m an AI educator from Iceland and host the AI Club Podcast. Over 3,000 people have attended my AI workshops, and I’d love to interview you for a 30–45 minute episode about the future of AI and what smaller countries like Iceland can learn from this moment.",
+        "createdAt": "Mon Aug 03 09:47:59 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2084214687298888150",
+        "url": "https://x.com/misakihotar/status/2084214687298888150",
+        "handle": "misakihotar",
+        "authorName": "岬ほたる@virtual girl",
+        "verified": true,
+        "text": "2022年のAI生成だとドロの塊みたいだった人体が、2026年だと、ちゃんと人間に見える。すっごいですねえ💦 https://t.co/3RaNzQxHAd",
+        "createdAt": "Mon Aug 03 09:47:58 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOyeNdbaIAEhgb9.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOyeNdebMAANqjI.jpg"
+          }
+        ]
+      }
+    ],
+    "science": [
+      {
+        "id": "2084214695045570605",
+        "url": "https://x.com/COF_papers/status/2084214695045570605",
+        "handle": "COF_papers",
+        "authorName": "COF_Papers",
+        "verified": false,
+        "text": "Electrified CO2 uptake in quinone-based covalent organic frameworks https://t.co/cTT2SA9ndW",
+        "createdAt": "Mon Aug 03 09:48:00 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 2
+        },
+        "media": []
+      },
+      {
+        "id": "2084214685965095156",
+        "url": "https://x.com/AmiLee2210/status/2084214685965095156",
+        "handle": "AmiLee2210",
+        "authorName": "⟬⟭ Meow’s left bicep ꉆꃔ",
+        "verified": false,
+        "text": "Send proof my good friend, for research purposes",
+        "createdAt": "Mon Aug 03 09:47:58 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2084214680697147492",
+        "url": "https://x.com/kmuofficial_/status/2084214680697147492",
+        "handle": "kmuofficial_",
+        "authorName": "Khyber Medical University",
+        "verified": false,
+        "text": "Advance your academic and research journey with Khyber Medical University. Applications are now open for PhD in Public Health and PhD in Dental Public Health under the Institute of Public Health &amp; Social Sciences (IPH&amp;SS).\n\nApply now: https://t.co/j5makKkqb5 https://t.co/x5E5haGBkM",
+        "createdAt": "Mon Aug 03 09:47:57 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 7
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOyeMgebEAAIVvO.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214679677681945",
+        "url": "https://x.com/OptimoResearch/status/2084214679677681945",
+        "handle": "OptimoResearch",
+        "authorName": "Optimo Research",
+        "verified": false,
+        "text": "Peloton Minerals $PMCCF has been active in the field at its North Elko Lithium Project in Nevada.\n\nAssays and a final geophysical report are due this summer.\n\nOur write-up 👇\nhttps://t.co/N2pXCaKRdf\n\nDisclosure: Peloton is a corporate client of Optimo.\n\n#markets #investing",
+        "createdAt": "Mon Aug 03 09:47:57 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 1
+        },
+        "media": []
+      },
+      {
+        "id": "2084214663768637919",
+        "url": "https://x.com/Hapi12334223/status/2084214663768637919",
+        "handle": "Hapi12334223",
+        "authorName": "Essayiste Anonyme",
+        "verified": true,
+        "text": "https://t.co/jaQqZxZznU",
+        "createdAt": "Mon Aug 03 09:47:53 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2084214636874703128",
+        "url": "https://x.com/jydstek_concept/status/2084214636874703128",
+        "handle": "jydstek_concept",
+        "authorName": "JYDSTEK CONCEPT",
+        "verified": false,
+        "text": "A glass elevator does more than move people between floors it transforms every ride into an experience.\nIt opens up your space, floods it with natural light, creates a lasting first impression, and adds a premium touch that visitors remember long after they leave. https://t.co/PDmSuFNaIg",
+        "createdAt": "Mon Aug 03 09:47:46 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 1,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": [
+          {
+            "type": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2084214577215000576/img/gY5yAVEDFetjC0qM.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214631074058584",
+        "url": "https://x.com/Eze1cyber/status/2084214631074058584",
+        "handle": "Eze1cyber",
+        "authorName": "Eze Daniel",
+        "verified": true,
+        "text": "One day , one beginner will also find this very useful on this space and will be grateful.\nIf you can’t teach what you claim to know to a novice and they understand it perfectly, you don’t know it well enough yet..\n\nquerySelector() = “Give me the first one that matches what I called”\n\nquerySelectorAll() = “Give me every one that matches what I called”",
+        "createdAt": "Mon Aug 03 09:47:45 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2084214629035553233",
+        "url": "https://x.com/T_H_GOD/status/2084214629035553233",
+        "handle": "T_H_GOD",
+        "authorName": "Doggo Warre",
+        "verified": true,
+        "text": "$WYVERN On BAGS is bundled, manipulated GARBAGE \n\nDO NOT BUY. Simple research can save your pockets! https://t.co/15lXyxsQsY",
+        "createdAt": "Mon Aug 03 09:47:45 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 1
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOyeKOFXsAAwxbK.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214623302230196",
+        "url": "https://x.com/sokzsno/status/2084214623302230196",
+        "handle": "sokzsno",
+        "authorName": "汐風順",
+        "verified": true,
+        "text": "【Space Invaders Extreme】20231023_1 #スペースインベーダー https://t.co/9gfoUGm1KA @YouTubeより",
+        "createdAt": "Mon Aug 03 09:47:43 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 1
+        },
+        "media": []
+      },
+      {
+        "id": "2084214617941697012",
+        "url": "https://x.com/SunbirdAI/status/2084214617941697012",
+        "handle": "SunbirdAI",
+        "authorName": "SunbirdAI",
+        "verified": true,
+        "text": "Proud to partner with RENU  to advance AI-driven research, education, and digital transformation across Uganda. The partnership aims to make AI more accessible and inclusive across the country's research and education sector.\n\nWe're looking forward to what this collaboration makes possible.\n\n#AIForSocialGood",
+        "createdAt": "Mon Aug 03 09:47:42 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 8
+        },
+        "media": []
+      },
+      {
+        "id": "2084149645530280212",
+        "url": "https://x.com/RENU_256/status/2084149645530280212",
+        "handle": "RENU_256",
+        "authorName": "RENU",
+        "verified": true,
+        "text": "RENU and @SunbirdAI Partner to Bring AI-Powered Tools for African Languages to Uganda's Schools and Universities\n\nImagine a future where students learn and communities access digital services in the languages they know best.\n\nThat future begins with this partnership.\n\nRENU and Sunbird AI have signed a Memorandum of Understanding (MoU) to explore how AI can become more accessible, inclusive and impactful through African language technologies. By bringing together RENU's nationwide digital infrastructure and Sunbird AI's expertise in AI-powered tools for African languages, the partnership will help create new opportunities for research, education and innovation across Uganda.\n\nAs one of East Africa's leading AI research organisations, Sunbird AI pioneered a new approach to expanding coverage of African languages in Large Language Models, and is best known for its flagship product, Sunflower, a localized multilingual Large Language Model that supports over 30 Ugandan languages.\n\nBecause the future of AI should not only be intelligent. It should understand us too.\n\nDiscover what this partnership means for Uganda's research and education community.\n\n🔗 Read the full press release: https://t.co/tBTRlIgChJ \n\n@Educ_SportsUg @UCC_Official @UNDP @Refugees @STIsecretariat @MoICT_Ug @ISOC_Foundation",
+        "createdAt": "Mon Aug 03 05:29:31 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 2,
+          "likes": 8,
+          "quotes": 0,
+          "views": 167
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOxiXVQWEAAvhN4.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOxiXVQW4AA-Ac_.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214615970648347",
+        "url": "https://x.com/TiaLiani5/status/2084214615970648347",
+        "handle": "TiaLiani5",
+        "authorName": "Muscaria🍄Open Comms🍄",
+        "verified": false,
+        "text": "I really like 💋's cover of vocalo songs. I think the mature voice she has is kinda rare to find in the vocaloid/utaite space. I'm happy when she posted any covers overall tho😁",
+        "createdAt": "Mon Aug 03 09:47:41 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 33
+        },
+        "media": []
+      }
+    ],
+    "market_mechanism": [
+      {
+        "id": "2084214672316838076",
+        "url": "https://x.com/Cryptoguru64/status/2084214672316838076",
+        "handle": "Cryptoguru64",
+        "authorName": "CRYPTO GURU",
+        "verified": true,
+        "text": "🚀 𝗜𝗻 𝗙𝗮𝘀𝘁 𝗠𝗮𝗿𝗸𝗲𝘁𝘀, 𝗧𝗵𝗲 𝗥𝗶𝗴𝗵𝘁 𝗧𝗼𝗼𝗹𝘀 𝗠𝗮𝘁𝘁𝗲𝗿\n\nCrypto markets never stand still.\n\nNew narratives emerge, liquidity shifts, and opportunities can appear quickly. While no exchange can guarantee success, having access to a platform with a broad range of trading and earning features can help traders navigate changing market conditions more effectively.\n\nThat's where @HTX_Global continues to expand its ecosystem.\n\n📈 𝗕𝗨𝗜𝗟𝗧 𝗙𝗢𝗥 𝗔𝗖𝗧𝗜𝗩𝗘 𝗠𝗔𝗥𝗞𝗘𝗧𝗦\n\nHTX offers users access to:\n\n✅ Spot and futures trading.\n\n✅ New asset listings.\n\n✅ Staking and earning products.\n\n✅ Campaigns and promotional events.\n\n✅ A growing ecosystem designed for both newer and experienced traders.\n\nAs the platform evolves, users have more ways to participate across different areas of the digital asset market.\n\n🌍 𝗪𝗛𝗬 𝗣𝗥𝗘𝗣𝗔𝗥𝗔𝗧𝗜𝗢𝗡 𝗠𝗔𝗧𝗧𝗘𝗥𝗦\n\nEvery market cycle rewards preparation differently.\n\nSuccessful traders often focus on:\n\nBuilding knowledge.\n\nManaging risk.\n\nFollowing market developments.\n\nUsing tools that fit their strategy.\n\nRemaining disciplined during periods of volatility.\n\nThe next opportunity may belong to those who are ready—not simply those who arrive first.\n\n💡 𝗧𝗛𝗘 𝗕𝗜𝗚𝗚𝗘𝗥 𝗣𝗜𝗖𝗧𝗨𝗥𝗘\n\nAs digital assets continue gaining broader adoption, exchanges that emphasize liquidity, product development, and user experience are likely to remain important parts of the ecosystem.\n\nMarkets will continue to evolve.\n\nPreparation, discipline, and continuous learning remain valuable regardless of market direction.\n\n🚀 Explore the HTX ecosystem:\n\nhttps://t.co/SLukIPVg5t\n\nFollow 👉 @HTX_Global\n\n@justinsuntron @HTX_Global #HTXNOVAPLUS @Ceee333_ @HTX_Molly",
+        "createdAt": "Mon Aug 03 09:47:55 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 5
+        },
+        "media": []
+      },
+      {
+        "id": "2079136732688105790",
+        "url": "https://x.com/HTX_Global/status/2079136732688105790",
+        "handle": "HTX_Global",
+        "authorName": "HTX",
+        "verified": true,
+        "text": "🚀 Trade top U.S. assets with $0 fees.\n\nInvite friends to HTX Futures &amp; earn together:\n🪂 Both get 10 USDT per successful referral\n🪂 100 users win 3–88 USDT daily\n🪂 New users unlock a 255 USDT Welcome Pack\n\nTrade $SPCX &amp; $NVDA for $0!\n\n Register NOW: https://t.co/MqzasV0WUf https://t.co/n1nRHJULow",
+        "createdAt": "Mon Jul 20 09:30:00 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 27,
+          "retweets": 13,
+          "likes": 62,
+          "quotes": 8,
+          "views": 21281
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HNp_fDmbYAA8VLw.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214668831162526",
+        "url": "https://x.com/PhilipForexCom/status/2084214668831162526",
+        "handle": "PhilipForexCom",
+        "authorName": "Philip Paps",
+        "verified": true,
+        "text": "Earnings diese Woche:\nMontag: Berkshire Hathaway, Palantir, Snapchat\nDienstag: SPACEX, AMD, Caterpillar, Merck&Co, McDonald's, Booking, Pfizer, Spotify, Electonic Arts, Pinterest.\nMittwoch: Eli Lilly, Novo Nordisk, SanDisk, WesternDigital, Infineon, Shopify Inc, Uber Tech, Ebay, IONQ.\nDonnerstag: Sony, Cloudflare, Airbnbm Rheinmetall, Fiserv, D Wave Quantum, Rigetti Computing.\nFreitag: Take-Two.\n\nSPANNEND!",
+        "createdAt": "Mon Aug 03 09:47:54 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2084214646035120409",
+        "url": "https://x.com/sahluwalia032/status/2084214646035120409",
+        "handle": "sahluwalia032",
+        "authorName": "Sandeep Singh Ahluwalia",
+        "verified": true,
+        "text": "After years of logging off at 3:20 I instinctively was about to do the same today before remembering that the market now closes later. Sometimes it feels like the Indian market regulator introduces changes just for the sake of doing so. Fragmented closing timings add more confusion than it adds value.",
+        "createdAt": "Mon Aug 03 09:47:49 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 24
+        },
+        "media": []
+      },
+      {
+        "id": "2084214641446752742",
+        "url": "https://x.com/Crocodile_Wait/status/2084214641446752742",
+        "handle": "Crocodile_Wait",
+        "authorName": "Gsyguy",
+        "verified": false,
+        "text": "wait so now I can trade Tesla at 3am on a crypto exchange using perps?? the line between tradfi and crypto is basically gone lol. wild that perps became the bridge nobody saw coming. anyone actually using these yet?",
+        "createdAt": "Mon Aug 03 09:47:48 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 0
+        },
+        "media": []
+      },
+      {
+        "id": "2084214607707545929",
+        "url": "https://x.com/MikaelXeeland/status/2084214607707545929",
+        "handle": "MikaelXeeland",
+        "authorName": "Mikael 🎙️",
+        "verified": true,
+        "text": "Record 5-week tech fund inflows highlight how the AI narrative still dominates capital allocation - even after volatility spikes and selective profit-taking earlier in the summer.\n\nThis is not a one-week curiosity. Earlier in the cycle we saw extreme swings (record ~$19.2B weekly inflow, followed by large outflows, then another near-record $14.3B), with the 4-week average previously hitting highs around $9B. By late July the cumulative 4-week tech inflow had already reached an all-time $52.8B; folding in the subsequent week (tech funds took ~$4.9B, their strongest since early July) pushes the 5-week total to a new high. \n\nMeanwhile broader U.S. equity funds flipped positive again (~$11.8B net for the week ended July 29) after prior outflows, with large-caps and tech leading.\n\nThis is rational positioning for continued AI infrastructure spend and earnings momentum more than pure FOMO - yet the scale of the 5-week surge raises the bar for delivery. \n\nSource: Bank of America Flow Show H/T:\n@themarketear",
+        "createdAt": "Mon Aug 03 09:47:39 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 3
+        },
+        "media": []
+      },
+      {
+        "id": "2084214600547827754",
+        "url": "https://x.com/TAMPICTG87/status/2084214600547827754",
+        "handle": "TAMPICTG87",
+        "authorName": "Tampic",
+        "verified": true,
+        "text": "\"KOSPI's August Opener Turns Red After Epic Surge: Defense‑Oriented Trading Amid Semiconductor Profit‑Taking and Regulatory Emergency Actions\"\n\nOn August 3, the KOSPI closed at 6,257.45 points, down 5.13% on the day, with an intraday low of 6,223.29. The KOSDAQ rose 2.44% against the trend and triggered a buy Sidecar, halting program trading for 5 minutes. Heavyweight stocks Samsung Electronics fell 8.76% to KRW 239,500, and SK Hynix fell 8.79% to KRW 1,567,000; the two memory giants together dragged the KOSPI down by approximately 330 points. Fund flows exhibited a classic \"foreigners + institutions selling, retail buying\" structure: on the KOSPI, foreigners net sold about KRW 2.84 trillion, institutions net sold about KRW 1.95 trillion, and individuals net bought about KRW 4.65 trillion (different data sources show foreigners net selling KRW 3.87 trillion and institutions KRW 2.66 trillion – the discrepancy stems from spot vs. futures‑inclusive accounting). This move represents concentrated profit‑taking following KOSPI's historic surge of 17.91% on July 31 (Samsung Electronics +26.81%, SK Hynix limit‑up +30%, foreigners net bought a record KRW 7.2 trillion in a single day), and is not driven by new negative fundamental catalysts.\n\nThe root of the volatility lies in leveraged capital's \"bipolar\" switching. On July 28, the KOSPI plunged 10.84%; on July 29, it plunged again and triggered circuit breakers for two consecutive days, with the cumulative decline for July reaching 22.2% – the largest monthly drop since October 2008. This was followed by a violent rebound on July 31, fueled by foreign short covering, ETF mechanical rebalancing, and SK Group Chairman Chey Tae‑won's KRW 4.8 billion stake increase in SK Hynix. The August 3 decline is essentially the reverse release of the same leveraged chain – highly crowded positions in AI semiconductor heavyweights have created a \"surge‑plunge\" high‑volatility pattern. On the regulatory front, the Financial Services Commission (FSC), together with the Financial Supervisory Service (FSS), is drafting amendments to the *Financial Investment Services and Capital Markets Act*, aiming to introduce \"emergency action authority\" that would allow the temporary reduction of single‑stock leveraged ETF multiples from 2× to 1.5× or 1× in emergency situations without requiring a beneficiary meeting resolution. Meanwhile, the Presidential Office's Policy Chief, Kim Yong‑beom, faces criminal charges for \"hastily introducing leveraged ETFs.\" Macro data such as USD/KRW closing at 1,429.8 (won weakened by 5.8 won) and the KTB 2s10s curve steepening by 3.4bp [could not be verified]. The Bank of Korea purchased refined gold bars domestically for the first time in 13 years to diversify foreign reserves; as of end‑June, foreign reserves stood at $427.36 billion, including $4.79 billion in gold.\n\nThe trading logic for the next session must be built on a \"defensive + scenario‑confirmation\" basis. The biggest risk is that Samsung Electronics and SK Hynix together account for over 50% of the KOSPI weight, meaning a one‑way move in the semiconductor sector could drag the entire index down another 3‑5%. Key triggers to watch: overnight SOX futures, the direction of pre‑market foreign net flows, and whether USD/KRW opens above 1,435 or below 1,420. The original report's eight‑item trading checklist (short KOSPI 200 futures, long USD/KRW, buy VKOSPI calls, short Samsung Electronics, short 10‑year KTB futures, etc.) is directionally coherent, but has two blind spots: first, while KOSDAQ biotech/robotics stocks do have a high probability of pulling back the day after a Sidecar trigger, foreigners were still net sellers of KOSDAQ to the tune of KRW 209.4 billion, casting doubt on the sustainability of the rotation; second, VKOSPI IV at 35.5% and KOSPI's year‑to‑date volatility of 63% [could not be verified], meaning the cost‑control assumptions for option strategies lack a verifiable anchor. It is recommended to replace the original report's certain‑fire trade executions with a more conservative framework: \"stay in cash until Seoul time 10:00, wait for pre‑market foreign flow data to confirm before making directional decisions.\"\n\n**#KOSPI #KOSDAQ #SamsungElectronics #SKHynix #ForeignNetSelling #Sidecar #LeveragedETF #Deleveraging #CircuitBreaker #SemiconductorCycle #HBM #AICapex #USDKRW #BankofKorea #GoldReserves #ForexReserveDiversification #KTB #YieldCurve #VKOSPI #KimchiPremium #Bitcoin #Upbit #NorthKoreaRisk #NATO #EmergencyRegulatoryAuthority #FSC #FSS #FinancialInvestmentServicesandCapitalMarketsAct #RetailBuying #InstitutionalSelling #ProfitTaking #SectorRotation #KOSPI200 #KOSDAQ150**\n\n---\n\n**[Commentary]:** The report's factual description of the August 3 Korea market – \"semiconductor profit‑taking + KOSDAQ rotation\" – and its coherent linkage to the July 31 epic rebound are largely accurate. Core data points such as KOSPI closing at 6,257.45 down 5.13%, the twin memory giants falling nearly 9%, and KOSDAQ triggering Sidecar are all supported by authoritative sources including *Yicai* and *Securities Times*, placing the credibility at above‑average levels. The main value lies in clearly explaining the \"surge‑plunge\" leveraged chain and identifying the regulatory variable of the FSC's emergency authority. However, the report has three shortcomings: First, precise flow figures such as foreigners net selling KRW 2.84 trillion and institutions net selling KRW 1.95 trillion are only broadly corroborated by \"foreigners were the largest net sellers,\" and the mixing of spot vs. futures data scopes is not fully disclosed. Second, key micro‑data such as USD/KRW, KTB yields, VKOSPI, kimchi premium, and CDS could not be verified, yet are directly used to design trigger conditions. Third, the eight‑item trading checklist is presented with too much certainty, lacking transparency on sample descriptions, statistical windows, and stop‑loss assumptions. Under the \"surge‑plunge\" high‑volatility regime, the risk‑reward of such definitive trade orders is inferior to scenario‑based defense. Decision implications: the report's directional view (bearish on KOSPI + bearish on KRW) is reasonable, but execution should be downgraded to \"enter in batches after pre‑market foreign flow data is confirmed,\" avoiding chasing orders during the 09:00‑10:00 liquidity vacuum. The memory chip price cycle, AI capex guidance, and subsequent Micron/Nvidia earnings will be the ultimate judges of the medium‑term direction, not intraday fund flows.",
+        "createdAt": "Mon Aug 03 09:47:38 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 2
+        },
+        "media": []
+      },
+      {
+        "id": "2084214580582957567",
+        "url": "https://x.com/Sharemarketinf/status/2084214580582957567",
+        "handle": "Sharemarketinf",
+        "authorName": "ShareMarket InfoMania",
+        "verified": true,
+        "text": "🏠 Butterfly Gandhimathi Appliances Q1 FY27: Healthy YoY Growth 📈\n\n💰 Net Profit: ₹9 Cr\n• ▲39% YoY\n• ▼22% QoQ\n\n📈 Revenue: ₹214 Cr\n• ▲14% YoY\n• ▼2% QoQ\n\n⚙️ EBITDA: ₹15 Cr\n• ▲19% YoY\n• ▼23% QoQ\n\n📊 EBITDA Margin: 7.1%\n• vs 6.8% YoY\n• vs 8.9% QoQ\n\n🟢 Impact: Positive. Strong YoY growth in revenue, EBITDA and profit, along with modest margin expansion, reflects improved operating performance despite sequential softness.\n\n#ButterflyGandhimathi #Q1FY27 #Earnings #ConsumerDurables #HomeAppliances #StockMarket #IndianStocks 🏠📊",
+        "createdAt": "Mon Aug 03 09:47:33 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 71
+        },
+        "media": []
+      },
+      {
+        "id": "2084214576300830818",
+        "url": "https://x.com/centrumgalaxc/status/2084214576300830818",
+        "handle": "centrumgalaxc",
+        "authorName": "Centrum GalaxC",
+        "verified": true,
+        "text": "🔹 The government plans to ease the foreign exchange earning requirement for services supplied by SEZ units to the Domestic Tariff Area (DTA).\n\n🔹 The proposal, likely to be placed before the Cabinet, aims to simplify rules and improve ease of doing business for SEZ service providers.\n\nDisclaimer: https://t.co/IsQwoysm9i\nSource: The Economic Times\n\n#CentrumGalaxC #SEZ #Forex #TradePolicy #Exports #IndiaEconomy #BusinessNews",
+        "createdAt": "Mon Aug 03 09:47:32 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 2
+        },
+        "media": []
+      },
+      {
+        "id": "2084214566444261703",
+        "url": "https://x.com/Abracad14471804/status/2084214566444261703",
+        "handle": "Abracad14471804",
+        "authorName": "ShunaChan",
+        "verified": false,
+        "text": "I was restricted when trying to exchange materials for the Venus/Nabel Set pot,  Because after next Tuesday's update, it will no longer be available for exchange. I opened it and sold to shop, I played completely manually without using any scripts or third-party software",
+        "createdAt": "Mon Aug 03 09:47:30 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 3
+        },
+        "media": []
+      },
+      {
+        "id": "2084214555211653301",
+        "url": "https://x.com/cheeleong1977/status/2084214555211653301",
+        "handle": "cheeleong1977",
+        "authorName": "leong",
+        "verified": true,
+        "text": "This community is joining forces to vote $WOJAK onto an exchange.\n\nAll of us has a stake in this outcome.\n\nOne community vote settles so much.\n\nContribute yours earlier than the cutoff.\n\nTr\n\nhttps://t.co/fBH7gCD4B0",
+        "createdAt": "Mon Aug 03 09:47:27 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 1
+        },
+        "media": []
+      },
+      {
+        "id": "2084214547905188286",
+        "url": "https://x.com/CryptoBankz_65/status/2084214547905188286",
+        "handle": "CryptoBankz_65",
+        "authorName": "CrypBankz📈⛓️",
+        "verified": true,
+        "text": "$NVDA earnings on August 26 will be one of the biggest catalysts for AI infrastructure.\n\nA strong report will reinforce:\n• Blackwell and Rubin demand\n• Data center revenue growth\n• Rising AI CapEx trends\n• Continued customer spending from Microsoft, Meta, Amazon, Google, and other hyperscalers\n\nIf those remain intact, the bullish case for $NBIS becomes even stronger 🔥🔥",
+        "createdAt": "Mon Aug 03 09:47:25 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 17
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOyeEv8XgAAR-Wa.jpg"
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOyeFPJXQAAS3YX.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2084214544746832277",
+        "url": "https://x.com/GLE_ECU/status/2084214544746832277",
+        "handle": "GLE_ECU",
+        "authorName": "Gran Logia de los AA. LL. y AA. MM. del Ecuador",
+        "verified": false,
+        "text": "⚡️ Frong scoop volume is climbing with $FRONG trading action.\n$hood\n\n@RobinhoodApp network\n\nCA: 0x6245e67affa44a23077f0ea7f981a8dc743a0c47\n\n📢 Vote at the link to back the exchange listing\nhttps://t.co/buHx3Ko3wx",
+        "createdAt": "Mon Aug 03 09:47:24 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 10
+        },
+        "media": []
+      },
+      {
+        "id": "2084214541584339397",
+        "url": "https://x.com/algotradingdesk/status/2084214541584339397",
+        "handle": "algotradingdesk",
+        "authorName": "Manish Malhotra",
+        "verified": true,
+        "text": "🇩🇰\n\n🚨 Stock to Watch | $DANSKE\nAugust 3, 2026 | Reuters\n\nDanske Bank ($DANSKE) is emerging as one of Europe's strongest banking turnaround stories as higher-quality lending, disciplined cost control, wealth management growth and capital returns continue to drive improving profitability.\nThe latest H1 2026 results exceeded expectations, with net profit rising 16%, supported by resilient net interest income, lower impairments and continued strength in fee-generating businesses. The bank also announced another significant capital distribution to shareholders.\n\nKey catalysts:\n🏦 Strong momentum in Corporate Banking, Wealth Management and Business Customers continues to diversify earnings beyond traditional lending.\n💰 Danske announced an additional share buyback programme, reinforcing management's confidence in capital generation and balance-sheet strength.\n📈 Falling credit losses and improving customer activity provide further support for earnings despite gradually declining interest rates.\n\nStrong operating momentum:\n• H1 2026 Net Profit: +16% YoY\n• Return on Equity: Above 13%\n• Strong CET1 Capital Ratio comfortably above regulatory requirements\n• Low loan impairment charges\n• Continued growth in fee income\n• Additional share buyback announced.\n\nWhy investors are watching:\n• Danske has transformed into a well-capitalised, high-return Nordic bank with improving operational efficiency and disciplined risk management.\n• Strong capital generation supports a combination of dividends and share buybacks, making shareholder returns a key investment driver.\n• Management continues investing in digital banking, AI and automation, helping improve productivity while maintaining tight cost control.\nThe bigger picture?\nDanske Bank is evolving from a post-restructuring recovery story into a high-quality Nordic banking + wealth management + digital financial services platform. With strong capital ratios, improving profitability and attractive shareholder returns, the company is well positioned even as European interest rates gradually normalize.\nCan $DANSKE sustain double-digit returns on equity as interest rates decline, or will continued fee-income growth and disciplined capital allocation drive the next phase of long-term shareholder returns?\n\nSources: Reuters | Danske Bank H1 2026 Results | Danske Bank Investor Relations\n#DanskeBank #Banking #NordicStocks #EuropeanStocks #StockMarket",
+        "createdAt": "Mon Aug 03 09:47:24 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 37
+        },
+        "media": []
+      },
+      {
+        "id": "2084214514204000476",
+        "url": "https://x.com/EmmanuelInvest/status/2084214514204000476",
+        "handle": "EmmanuelInvest",
+        "authorName": "Emmanuel – Big Tech & AI Investor",
+        "verified": true,
+        "text": "🚨 $8058 / MSBHY (Mitsubishi Corp) Q1 Earnings  \nNet income surges 47%…  \nbig beat across the board 👀  \n📊 KEY METRICS (Q1)  \n🔹 Net Income: ¥298.52B (+47% YoY) 🟢  \n🔹 vs Estimate: Beat (Est. ¥247.58B) 🟢  \n🔹 Net Sales: ¥5.18T (+23% YoY) 🟢  \n🔹 vs Estimate: Beat (Est. ¥4.32T) 🟢  \n\n👉 Core takeaway:  \nStrong top- and bottom-line beat driven by diversified sogo shosha model  \n📈 GROWTH ENGINE (CORE STORY)  \n🟢 Diversified global trading portfolio (Fuels, Metals, Machinery, Chemicals, Living Essentials, etc.)  \n🟢 Energy Transformation (EX) & Digital Transformation (DX) investments  \n🟢 “Value-Added Cyclical Growth Model” under Corporate Strategy 2027  \n👉 This is:  \nclassic Japanese trading company (sogo shosha) leverage play  \n\n🚀 STRATEGIC DIRECTION  \n🟢 Focus on sustainable growth via EX & DX  \n🟢 Progressive dividend policy + flexible share buybacks  \n🟢 Targeting ~40% payout ratio  \n\n👉 Impact:  \nShareholder returns remain a priority alongside growth investments  \n\n⚡ WHAT’S HAPPENING?  \n• Mitsubishi delivering powerful earnings momentum  \n• Broad-based strength across business groups  \n• Guidance remains steady and aligned with street  \n\n👉 This is:  \nhigh-quality, resilient trading conglomerate performance  \n📅 FY2027 GUIDANCE (HELD / IN LINE)  \n🔹 Net Income: ¥1.10T (vs Est. ¥1.11T) 🟢  \n🔹 Dividend: ¥125.00 (slightly above Est. ¥124.14) 🟢\n  \n👉 Important:  \nOutlook steady despite commodity volatility and global uncertainty  \n🧠 WHAT’S ACTUALLY WORKING  \n🟢 Massive 47% net income surge  \n🟢 Double-digit sales growth (+23%)  \n🟢 Clear beats vs consensus  \n🟢 Strong diversified earnings base  \n🟢 Commitment to shareholder returns  \n⚠️ WEAK SPOTS / CONTEXT  \n🔻 Commodity price sensitivity remains  \n🔻 Global macroeconomic uncertainty  \n🔻 Smart Scores show moderate growth/resilience/momentum (overall ~2.4–2.6)  \n👉 Still:  \nnot a pure high-growth story — more a stable, cash-generative giant  \n\n🧠 MARKET SIGNAL  \n👉 This is a high-quality Japanese trading house (sogo shosha)  \n• Diversified  \n• Cash generative  \n• Shareholder-friendly  \n• Cyclical but resilient  \n\n🔥 BULL vs BEAR  \n🟢 Bull Case  \n• Continued strength in core segments  \n• EX/DX investments pay off  \n• Dividend growth + buybacks support returns  \n• Commodity tailwinds persist  \n\n🔴 Bear Case  \n• Commodity prices reverse  \n• Global slowdown hits trading volumes  \n• Growth scores remain modest  \n• Valuation already reflects quality \n \n💭 CONCLUSION  \nMitsubishi Corp just posted an impressive Q1 with a 47% profit jump and clear beats…  \n👉 this remains a solid, diversified trading giant with steady guidance and shareholder focus  \n👀 KEY QUESTION  \nCan Mitsubishi sustain this earnings momentum while successfully scaling its Energy & Digital Transformation initiatives?",
+        "createdAt": "Mon Aug 03 09:47:17 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 0,
+          "retweets": 0,
+          "likes": 0,
+          "quotes": 0,
+          "views": 17
+        },
+        "media": []
+      },
+      {
+        "id": "2083188934742258109",
+        "url": "https://x.com/eWhispers/status/2083188934742258109",
+        "handle": "eWhispers",
+        "authorName": "Earnings Whispers",
+        "verified": true,
+        "text": "#earnings for the week of August 3, 2026\n\nhttps://t.co/My2Eq16qS8\n\n$SNDK $PLTR $AMD $SPCX $LLY $COP $ANET $QBTS $WDC $APP $OKLO $SHOP $PFE $ALAB $CAT $DDOG $UBER $ELF $CELH $TTMI $STRL $RDW $ZETA $AXON $MELI $DIS $BYND $DKNG $DIBS $OPEN $UUUU $VST $BKNG $TXG $ABNB $FSLY $RIOT $AAOI $RGTI $HIMX $CENX $ALB $MCD $HUT $W $INOD $CLX $BROS $KTOS",
+        "createdAt": "Fri Jul 31 13:52:00 +0000 2026",
+        "isReply": false,
+        "metrics": {
+          "replies": 12,
+          "retweets": 338,
+          "likes": 1144,
+          "quotes": 109,
+          "views": 378362
+        },
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HOj4GVhW0AERIiI.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "failures": {
+    "account_recent": {
+      "status": 404,
+      "message": "Request failed with status code 404"
+    }
+  }
+}

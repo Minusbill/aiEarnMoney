@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T00:44:00.000Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Mitsubishi-Electric-卫星产能/post.md",
+    "sha256": "bf74bc822da61ea20d5bca21231700f486819f8bb3e73d4a585dea07408717ef"
+  },
+  "content": {
+    "kind": "quote-post",
+    "title": "三菱电机拟提升大型卫星产能",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "ec3ab8e17a25f6e19d3352283fac85545089fe555a0a7b204537f7712a5311c1",
+    "body_start_sentinel": "提高发射频率，卡住的不只是一枚火箭。",
+    "body_end_sentinel": "具体产量、时间表和订单都还没有公开。这不是一款新卫星发布，但卫星能不能持续造出来，决定了更频繁的发射能否变成持续的在轨能力。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/NikkeiAsia/status/2087330740824391970",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-12T00:42:52.101Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

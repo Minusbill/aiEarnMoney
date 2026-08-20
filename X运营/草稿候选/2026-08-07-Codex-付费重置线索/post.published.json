@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085513753848852692",
+  "body_text": "Ananth 称，他在 OpenAI 的公开结账配置和 ChatGPT 网页资源中发现了 Codex 的付费重置线索：额度用完后或可直接购买重置。目前尚未上线。",
+  "verifiedAt": "2026-08-06T23:50:51.194Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-17T10:09:47+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-17-Anthropic-Claude文本水印/post.md",
+    "sha256": "d979c919b0c0302b439cf79b2ef66ac5161d554ace6730a442f00c4649b8201f"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Anthropic：Claude 文本水印 FAQ",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "c8c12005aadb49f84fba8feab70e1ee470a966623d7520c108733712f73eddc5",
+    "body_start_sentinel": "Anthropic 的文本水印，不是把肉眼看不见的字符塞进输出里。",
+    "body_end_sentinel": "FAQ：https://www.anthropic.com/news/claude-text-watermark",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "x.observed.json body_text does not match post.md"
+      },
+      {
+        "gate": "record_schema",
+        "detail": "ERROR: ENOENT: no such file or directory, stat '/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-17-Anthropic-Claude文本水印/发布记录.md' Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/X运营/运营系统/record_schema.mjs check /Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-17-Ant"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-17T02:15:11.084Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-02T23:22:47+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-北京AGI-Bar-Token/X正文.md",
+    "sha256": "4bca344e168dac041d4d2db5da171eb882fe629f7676438d5caf02cff6fd5064"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "北京一家酒吧，开始送 DeepSeek Token",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "e3e7e9dc3e4ab8dc41fb408282521bac50af9514b14f4d6db16089328d677df9",
+    "body_start_sentinel": "北京一家酒吧，开始把 DeepSeek Token 当成到店权益了。",
+    "body_end_sentinel": "有意思的是，Token 正在变成实体空间的会员权益。对 AI 场子来说，送调用额度可能比送饮料更精准；能否长期成立，还得看并发、限速和成本。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

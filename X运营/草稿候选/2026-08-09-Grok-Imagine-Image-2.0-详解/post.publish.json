@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-09T14:16:14+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/post.md",
+    "sha256": "686e30ba550a0f4d1a4541b3e9f8b12c29288a38bbde1aeb4a87c33a81022805"
+  },
+  "content": {
+    "kind": "report",
+    "title": "Grok Image 2.0 到底更新了什么？5 张官方演示看懂 Quality Mode",
+    "summary": "：Grok Image 2.0 把重点放到局部编辑、参考图和素材交付。本文按官方演示拆解功能，再对照 Speed Mode、Arena 快照与 xAI API 文档。",
+    "body_heading": "X正文",
+    "body_sha256": "c8bfa2b882bb16dc234bd0c235e35f6672ea2e628ef2f51884967d49f6672b78",
+    "body_start_sentinel": "这次 Grok Imagine Image 2.0 的变化，入口里就能看见：Quality Mode 把 Image 2.0 放在新路径，Speed Mode 继续保留旧模型。",
+    "body_end_sentinel": "- 信息截止：2026-08-09（Asia/Shanghai）",
+    "sections": [],
+    "expected_image_count": 10,
+    "images": [
+      {
+        "index": 1,
+        "alt": "Grok 官方 X 帖中的 Image 2.0 产品示例：产品图与文字排版",
+        "source": "images/04-grok-official-x-example.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/images/04-grok-official-x-example.jpg",
+        "exists": true,
+        "sha256": "6d036a5279af99cf718d2d3052c80e159ed8e4bb7f4541bc49f9c160e1529ea7"
+      },
+      {
+        "index": 2,
+        "alt": "Image 2.0 功能矩阵：官方声明与对应工作",
+        "source": "images/09-feature-matrix.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/images/09-feature-matrix.png",
+        "exists": true,
+        "sha256": "2a0bb1de026e41f49b0230d8f07301df7e05156036a7987ed4942f23d6f291e5"
+      },
+      {
+        "index": 3,
+        "alt": "Image 2.0 从上传到交付的功能流程",
+        "source": "images/01-workflow.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/images/01-workflow.png",
+        "exists": true,
+        "sha256": "3cde8bfccdfae46c12b4262e6f170c168a335dfab7f2ea77f18c1d1cbd0ed875"
+      },
+      {
+        "index": 4,
+        "alt": "Grok 官网 Smart Resize 功能示例",
+        "source": "images/05-smart-resize-official.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/images/05-smart-resize-official.jpg",
+        "exists": true,
+        "sha256": "471a94bc95c85775c97e775be83180cc0f82c22cfe9534456ea8cf1f6ee4d2ff"
+      },
+      {
+        "index": 5,
+        "alt": "Grok 官网背景移除功能示例",
+        "source": "images/06-background-removal-official.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/images/06-background-removal-official.jpg",
+        "exists": true,
+        "sha256": "bc6c204c54dfea175a8c95753160b6e56d5cb21d89a72ffac7b7425961e62199"
+      },
+      {
+        "index": 6,
+        "alt": "Grok 官网电商图片功能示例",
+        "source": "images/07-ecommerce-official.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/images/07-ecommerce-official.jpg",
+        "exists": true,
+        "sha256": "d88a28065e68df89a0e5ea6c6c37c2349341fd00e8623f7ee86240372dce665b"
+      },
+      {
+        "index": 7,
+        "alt": "Grok 官网编辑海报功能示例",
+        "source": "images/08-editorial-poster-official.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/images/08-editorial-poster-official.jpg",
+        "exists": true,
+        "sha256": "faa73a67bdbad9024c1216f2c70beefb0322a352657b4cfcbfeb66ca00e308c0"
+      },
+      {
+        "index": 8,
+        "alt": "Quality Mode 与 Speed Mode 模式对照表",
+        "source": "images/02-mode-compare.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/images/02-mode-compare.png",
+        "exists": true,
+        "sha256": "39943aa6aca05c4597128a7bb18cef6aa07f431c9afe1e4dd24634da331de5f2"
+      },
+      {
+        "index": 9,
+        "alt": "Arena 公开排名数据卡：图像编辑第 2，文生图第 3",
+        "source": "images/03-arena-data.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/images/03-arena-data.png",
+        "exists": true,
+        "sha256": "a270d151b6ad79548480871a94136a96a7111890be9de80e528a7a1e2814b0a8"
+      },
+      {
+        "index": 10,
+        "alt": "xAI API 价格与速率表",
+        "source": "images/10-api-pricing.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解/images/10-api-pricing.png",
+        "exists": true,
+        "sha256": "30443bdfad19eb5f79c9babfb7b571a7debfb3eba89b85426e1710b443926fa9"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-09T06:38:39.255Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

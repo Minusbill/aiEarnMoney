@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-18T20:11:57+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-14-张雪与张雪机车-人物介绍/production-docs/x-post.md",
+    "sha256": "8f983c229e8cde929394f39d319def80ea41c8fa2e4d97c271b766f051387948"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "张雪：把热爱造进世界赛场",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "46b1ce0e7ffa737197cc537db458d76f4e9f3f342f59862aced45728e2e17bc2",
+    "body_start_sentinel": "2006 年，张雪还在争取被车队看见的机会。\n\n二十年后，法国车手 Valentin Debise 驾驶 ZXMOTO 820RR，在 WorldSSP 葡萄牙站赢下两场分站。\n\n从修车、凯越，到在重庆重新造车。这支视频把张雪和张雪机车的二十年，放回一条时间线上讲清楚。",
+    "body_end_sentinel": "2006 年，张雪还在争取被车队看见的机会。\n\n二十年后，法国车手 Valentin Debise 驾驶 ZXMOTO 820RR，在 WorldSSP 葡萄牙站赢下两场分站。\n\n从修车、凯越，到在重庆重新造车。这支视频把张雪和张雪机车的二十年，放回一条时间线上讲清楚。",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "张雪人物介绍片",
+        "source": "../final/video.mp4",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-14-张雪与张雪机车-人物介绍/final/video.mp4",
+        "exists": true,
+        "sha256": "c1952e88c12cfc1cd367908bbbc187f3e27b53a490ecc313e425e85ea048c3e9"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

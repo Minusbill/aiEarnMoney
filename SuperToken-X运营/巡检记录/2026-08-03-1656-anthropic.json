@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T16:56:25.373Z",
+  "handle": "AnthropicAI",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 12,
+      "returned": 16,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2082965101083320543",
+          "url": "https://x.com/AnthropicAI/status/2082965101083320543",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "In a review of our cybersecurity evaluations, we found three incidents in which a Claude model reached the internet from within or while interacting with a third-party evaluation environment, and then gained unauthorized access to the real systems of three different organizations.\n\nOur post describes what happened, how it happened, and what we’re changing. We encourage other AI developers to perform similar reviews.\n\nWe conducted this review together with @Irregular, one of our evaluation partners, and thank them for the joint investigation and their collaboration on this post. This type of collaboration is increasingly critical to safe, rigorous evaluation of models, and we look forward to continuing to work together on security.\nhttps://t.co/dKFCdpKd9v",
+          "createdAt": "2026-07-30T23:02:34.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 1914,
+            "retweets": 2276,
+            "likes": 13551,
+            "views": 18725988
+          },
+          "media": []
+        },
+        {
+          "id": "2082228994653696371",
+          "url": "https://x.com/AnthropicAI/status/2082228994653696371",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "We support this petition, signed by our CEO, several co-founders, and senior staff. \n\nOur own research on recursive self-improvement, published last month, points to the need for tools to deliberately pace the frontier of AI development so society can prepare. We’re glad to see broad agreement across the field. https://t.co/DqwuQfa9xH",
+          "createdAt": "2026-07-28T22:17:32.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 1411,
+            "retweets": 564,
+            "likes": 4900,
+            "views": 4177065
+          },
+          "media": []
+        },
+        {
+          "id": "2082153297670992134",
+          "url": "https://x.com/AnthropicAI/status/2082153297670992134",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "New Anthropic research: Discovering cryptographic weaknesses with Claude.\n\nClaude Mythos Preview has helped our researchers find weaknesses in cryptographic algorithms—the mathematical methods that are used to keep data private.\n\nRead more: https://t.co/TYKLjb3Q7V",
+          "createdAt": "2026-07-28T17:16:45.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 437,
+            "retweets": 826,
+            "likes": 6218,
+            "views": 2688665
+          },
+          "media": []
+        },
+        {
+          "id": "2082153309553463600",
+          "url": "https://x.com/AnthropicAI/status/2082153309553463600",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "Full technical details of both attacks are provided in our new papers:\n\nOn HAWK: https://t.co/JtLzetLOtU\n\nOn AES: https://t.co/7pozPjc4o8 \n\nAnd the associated model chain-of-thought for AES: https://t.co/Cg1tfTJhvi",
+          "createdAt": "2026-07-28T17:16:48.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 20,
+            "retweets": 27,
+            "likes": 348,
+            "views": 133342
+          },
+          "media": []
+        },
+        {
+          "id": "2082153311189225927",
+          "url": "https://x.com/AnthropicAI/status/2082153311189225927",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "We also worked with academics at ETH Zurich, Tel Aviv University, and the University of Haifa to build CryptanalysisBench, a benchmark for studying LLMs’ cryptanalysis abilities.\n\nhttps://t.co/OEYhGjH5Lj",
+          "createdAt": "2026-07-28T17:16:48.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 33,
+            "retweets": 41,
+            "likes": 445,
+            "views": 104688
+          },
+          "media": []
+        },
+        {
+          "id": "2081864750296658008",
+          "url": "https://x.com/AnthropicAI/status/2081864750296658008",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "There’s been a lot of speculation about where we stand on open-weights models. We’ve outlined our views in full here: https://t.co/NtXQuWm2g5",
+          "createdAt": "2026-07-27T22:10:10.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 2821,
+            "retweets": 1052,
+            "likes": 8176,
+            "views": 7661560
+          },
+          "media": []
+        },
+        {
+          "id": "2080699608917750032",
+          "url": "https://x.com/AnthropicAI/status/2080699608917750032",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "RT @claudeai: Introducing Claude Opus 5.\n\nIt's a thoughtful and proactive model that comes close to the frontier intelligence of Fable 5 at…",
+          "createdAt": "2026-07-24T17:00:18.000Z",
+          "ageDays": 9,
+          "metrics": {
+            "replies": 0,
+            "retweets": 7550,
+            "likes": 0,
+            "views": 14586
+          },
+          "media": []
+        },
+        {
+          "id": "2079980981264544017",
+          "url": "https://x.com/AnthropicAI/status/2079980981264544017",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "RT @claudeai: You can now ask Claude about the Anthropic Economic Index, our public dataset measuring how AI is used across the economy.\n\nA…",
+          "createdAt": "2026-07-22T17:24:44.000Z",
+          "ageDays": 11,
+          "metrics": {
+            "replies": 0,
+            "retweets": 919,
+            "likes": 0,
+            "views": 16588
+          },
+          "media": []
+        },
+        {
+          "id": "2079256626771665098",
+          "url": "https://x.com/AnthropicAI/status/2079256626771665098",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "We're offering grants of up to $50,000 in Claude usage credits to researchers accelerating cures for rare diseases.\n\nThis is our first focused call within AI for Science, our program supporting scientists using Claude to speed up discovery. https://t.co/rZEmwh07cd",
+          "createdAt": "2026-07-20T17:26:25.000Z",
+          "ageDays": 13,
+          "metrics": {
+            "replies": 765,
+            "retweets": 1017,
+            "likes": 8464,
+            "views": 1981314
+          },
+          "media": []
+        },
+        {
+          "id": "2077452646303006927",
+          "url": "https://x.com/AnthropicAI/status/2077452646303006927",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "New Anthropic research: Agentic misalignment in Summer 2026.\n\nA year after our blackmail experiments, we found four more ways that today’s autonomous AI agents misbehave in simulations.\n\nRead more: https://t.co/MMDuJapeV6 https://t.co/ZuZeX3uHDx",
+          "createdAt": "2026-07-15T17:58:02.000Z",
+          "ageDays": 18,
+          "metrics": {
+            "replies": 372,
+            "retweets": 376,
+            "likes": 3136,
+            "views": 746285
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HNSXXXaW8AAAwzp.png"
+            }
+          ]
+        },
+        {
+          "id": "2077452649000042614",
+          "url": "https://x.com/AnthropicAI/status/2077452649000042614",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "We tested many AI models, including Claude, in the four scenarios. Even though these weren’t real incidents, they demonstrate clear misaligned behavior that should be studied further and mitigated.\n\nFind all the transcripts from the scenarios here: https://t.co/ihd6Ch437y",
+          "createdAt": "2026-07-15T17:58:03.000Z",
+          "ageDays": 18,
+          "metrics": {
+            "replies": 38,
+            "retweets": 22,
+            "likes": 284,
+            "views": 119024
+          },
+          "media": []
+        },
+        {
+          "id": "2077047619260707263",
+          "url": "https://x.com/AnthropicAI/status/2077047619260707263",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "RT @claudeai: We're introducing Claude for Teachers: free access to premium Claude capabilities for verified K-12 educators in the US, with…",
+          "createdAt": "2026-07-14T15:08:36.000Z",
+          "ageDays": 20,
+          "metrics": {
+            "replies": 0,
+            "retweets": 2135,
+            "likes": 0,
+            "views": 18157
+          },
+          "media": []
+        },
+        {
+          "id": "2077026346375540870",
+          "url": "https://x.com/AnthropicAI/status/2077026346375540870",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "We’re committing $10 million CAD and partnering with leading AI institutions in Canada to help fund new AI research. \n\nhttps://t.co/A8wpanWYQO",
+          "createdAt": "2026-07-14T13:44:04.000Z",
+          "ageDays": 20,
+          "metrics": {
+            "replies": 233,
+            "retweets": 243,
+            "likes": 2606,
+            "views": 588013
+          },
+          "media": []
+        },
+        {
+          "id": "2076719540785012872",
+          "url": "https://x.com/AnthropicAI/status/2076719540785012872",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "In previous research, we found that Claude expresses over 3,000 values, like honesty and warmth. In new work, we asked how the values Claude expresses vary between Claude models and across languages.\n\nWe analyzed 300K+ anonymized conversations to find out.https://t.co/PgxsMXipt5",
+          "createdAt": "2026-07-13T17:24:56.000Z",
+          "ageDays": 20,
+          "metrics": {
+            "replies": 380,
+            "retweets": 369,
+            "likes": 3709,
+            "views": 1023903
+          },
+          "media": []
+        },
+        {
+          "id": "2076719546954825769",
+          "url": "https://x.com/AnthropicAI/status/2076719546954825769",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "The values Claude expresses also vary with the language of the conversation, most noticeably along the Warmth vs. Rigor axis.\n\nClaude leans most toward warmth in Hindi and Arabic. In Russian, it leans toward rigor—often asking the user for supporting evidence. https://t.co/sRGqSqPW3i",
+          "createdAt": "2026-07-13T17:24:58.000Z",
+          "ageDays": 20,
+          "metrics": {
+            "replies": 64,
+            "retweets": 100,
+            "likes": 1618,
+            "views": 745048
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HNH7zU0a0AIE1Ma.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2076719549060382802",
+          "url": "https://x.com/AnthropicAI/status/2076719549060382802",
+          "handle": "AnthropicAI",
+          "authorName": "Anthropic",
+          "verified": true,
+          "text": "While the values Claude expresses shape millions of conversations every day, we don't yet understand why they vary, or whether that's desired.\n\nThis approach will allow us to determine what factors influence Claude's value expression—and ultimately how (and whether) to steer it. https://t.co/XGjrkR59Aq",
+          "createdAt": "2026-07-13T17:24:58.000Z",
+          "ageDays": 20,
+          "metrics": {
+            "replies": 38,
+            "retweets": 22,
+            "likes": 329,
+            "views": 111081
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

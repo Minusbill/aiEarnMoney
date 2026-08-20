@@ -1,0 +1,14 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "长上下文推理，开始从 GPU 的活变成内存架构题了。\n\nSK hynix 和 Marvell 推出 CMM-Ax。公司称，这套 CXL 内存处理方案在长上下文 LLM 推理中，吞吐最高可达纯 GPU 系统的 5.5 倍。\n\n具体模型、上下文长度和测试配置还没公开，先别把它当通用加速比。但长上下文的瓶颈，确实正在往内存搬。",
+  "quoted_post_url": "https://x.com/SKhynix/status/2084621476691689852",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

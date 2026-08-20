@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "status": "skipped",
+  "policy": "relative_to_shot_start",
+  "bgm": null,
+  "events": [],
+  "notes": "本片无人造音效。需要音效时把 status 改为 active，并为每个事件填写相对帧、文件、动作和许可证。"
+}

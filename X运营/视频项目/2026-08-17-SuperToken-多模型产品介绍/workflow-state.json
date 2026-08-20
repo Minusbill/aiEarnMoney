@@ -1,0 +1,712 @@
+{
+  "schemaVersion": "1.0",
+  "generatedBy": "video-gate.mjs",
+  "runbook": {
+    "id": "ke-pu-koubo-runbook",
+    "version": "2.9.9"
+  },
+  "checkedAt": "2026-08-17T18:36:32.946Z",
+  "currentContiguousStep": 6,
+  "productionReadyThroughStep": 6,
+  "steps": [
+    {
+      "id": 0,
+      "name": "选题闸门",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/framework.json",
+        "production-docs/type-study.md"
+      ],
+      "validation": [
+        {
+          "id": "framework-signatures",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/framework.json"
+          ]
+        },
+        {
+          "id": "content-contract",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/framework.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/type-study.md"
+          ]
+        },
+        {
+          "id": "duration-contract",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/framework.json"
+          ]
+        },
+        {
+          "id": "comparison-contract",
+          "ok": true,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "运动主命题",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/motion-thesis.md"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/motion-thesis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "钩子三选一",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/script-review.md",
+        "production-docs/cover.json",
+        "assets/official/supertoken-logo-20260817.png",
+        "assets/concept/supertoken-cover-concept-v2-image2-20260817.png",
+        "assets/cover-video-1920x1080-v7-wordmark-emphasis.png"
+      ],
+      "validation": [
+        {
+          "id": "hook-review",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/script-review.md"
+          ]
+        },
+        {
+          "id": "cover-contract",
+          "ok": true,
+          "message": "",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/cover.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/assets/official/supertoken-logo-20260817.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/assets/concept/supertoken-cover-concept-v2-image2-20260817.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/assets/cover-video-1920x1080-v7-wordmark-emphasis.png"
+          ],
+          "contract": {
+            "schemaVersion": "1.3",
+            "channel": "video",
+            "topicClass": "ai_tool",
+            "headline": "SuperToken一个 Key，接入多家模型",
+            "subtitle": "多模型入口",
+            "layout": {
+              "kind": "product_explainer",
+              "headlineLines": [
+                "SuperToken",
+                "一个 Key，接入多家模型"
+              ],
+              "brandEmphasis": "first_line",
+              "eyebrow": "产品介绍",
+              "theme": "graphite_stage",
+              "centerpiece": "supertoken_token",
+              "safeAreas": {
+                "titleSafeArea": {
+                  "x": 0.07,
+                  "y": 0.25,
+                  "width": 0.34,
+                  "height": 0.37
+                },
+                "factSafeArea": {
+                  "x": 0.43,
+                  "y": 0.29,
+                  "width": 0.28,
+                  "height": 0.39
+                }
+              },
+              "factLabel": "SuperToken 官方标识"
+            },
+            "visualMetaphor": "纯纯在深色展示空间中指向一枚实体 Token；令牌只使用确定性排版的 SuperToken 英文字标，三条克制轨道只解释“一个入口”的编辑关系。封面不展示或仿造产品界面，也不放模型标识。",
+            "verifiedClaims": [
+              {
+                "claim": "SuperToken 官方公开首页将产品描述为一枚令牌可通向多个主流 AI 模型。",
+                "source": "https://supertoken.cc/",
+                "sourceType": "official"
+              },
+              {
+                "claim": "SuperToken 官方公开页面提供 SuperToken 品牌标识。",
+                "source": "https://supertoken.cc/",
+                "sourceType": "official"
+              }
+            ],
+            "characterMode": "chunchun",
+            "officialAssets": [
+              {
+                "file": "assets/official/supertoken-logo-20260817.png",
+                "source": "https://supertoken.cc/logo.png",
+                "role": "SuperToken 官方公开品牌标识",
+                "fit": "contain",
+                "evidenceRole": "factual_subject",
+                "subjectId": "supertoken-official-brand-mark",
+                "subject": "SuperToken 官方公开品牌标识",
+                "sourceAuthenticity": "official_public",
+                "depictsClaimedObject": true,
+                "placeholder": false,
+                "fileSha256": "32132a307cad98d7f93b0384de87411f087bb34c148c932dcd5eea92101cbec3"
+              }
+            ],
+            "conceptAssets": [
+              {
+                "id": "chunchun-graphite-product-stage-image2",
+                "file": "assets/concept/supertoken-cover-concept-v2-image2-20260817.png",
+                "role": "Image2 生成的无字纯纯与展示空间概念层，不是产品或界面事实证据",
+                "evidenceRole": "nonfactual_concept",
+                "subject": "纯纯AI chibi 主持人与深色编辑展示空间",
+                "sourceAuthenticity": "generated",
+                "depictsClaimedObject": false,
+                "containsNamedFactualSubject": false,
+                "placeholder": false,
+                "fileSha256": "15d4fdd3499840879c929c97d03cad3f23f5219dc2a485dbe018ea53c484509d"
+              }
+            ],
+            "evidenceBoundary": "纯纯只承担频道主持人与识别；中心 Token 的材质、轨道、英文字标和“ONE KEY”均为编辑表达，官方公开品牌素材只用于核验名称拼写。封面不证明完整模型目录、自动路由、最低成本、性能排名、持续可用或官方背书。",
+            "output": {
+              "file": "assets/cover-video-1920x1080-v7-wordmark-emphasis.png",
+              "width": 1920,
+              "height": 1080
+            },
+            "qa": {
+              "sha256": "73e274f4ac6ef050464ae86a6366c7ef0c2a759f6523e3115574189db5234548",
+              "status": "pending_human_review"
+            },
+            "platformVariants": {
+              "youtube_thumbnail_16_9": {
+                "placement": "YouTube 自定义缩略图",
+                "layout": {
+                  "kind": "product_explainer",
+                  "headlineLines": [
+                    "SuperToken",
+                    "一个 Key，接入多家模型"
+                  ],
+                  "brandEmphasis": "first_line",
+                  "eyebrow": "产品介绍",
+                  "theme": "graphite_stage"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "sourceConceptId": "chunchun-graphite-product-stage-image2",
+                  "titleSafeArea": {
+                    "x": 0.07,
+                    "y": 0.25,
+                    "width": 0.43,
+                    "height": 0.34
+                  },
+                  "factSafeArea": {
+                    "x": 0.5,
+                    "y": 0.26,
+                    "width": 0.22,
+                    "height": 0.3
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-youtube-thumbnail-1280x720.png",
+                  "width": 1280,
+                  "height": 720
+                },
+                "qa": {
+                  "sha256": "ed3fce8814e0893918646fa9623b2c7120d1b7d0fb9946193cd9d7c8bfc8a235",
+                  "status": "pending_human_review"
+                }
+              },
+              "x_video_first_frame_16_9": {
+                "placement": "X 视频首帧预览",
+                "layout": {
+                  "kind": "product_explainer",
+                  "headlineLines": [
+                    "SuperToken",
+                    "一个 Key，接入多家模型"
+                  ],
+                  "brandEmphasis": "first_line",
+                  "eyebrow": "产品介绍",
+                  "theme": "graphite_stage"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "sourceConceptId": "chunchun-graphite-product-stage-image2",
+                  "titleSafeArea": {
+                    "x": 0.07,
+                    "y": 0.25,
+                    "width": 0.43,
+                    "height": 0.34
+                  },
+                  "factSafeArea": {
+                    "x": 0.5,
+                    "y": 0.26,
+                    "width": 0.22,
+                    "height": 0.3
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-x-video-first-frame-1920x1080.png",
+                  "width": 1920,
+                  "height": 1080
+                },
+                "qa": {
+                  "sha256": "42641335ff39ef292e410f0dcfd3fcce4e26da0161694e07de5e04e2e7672c58",
+                  "status": "pending_human_review"
+                }
+              },
+              "bilibili_home_4_3": {
+                "placement": "B站首页推荐封面",
+                "layout": {
+                  "kind": "product_explainer",
+                  "headlineLines": [
+                    "SuperToken",
+                    "一个 Key，",
+                    "接入多家模型"
+                  ],
+                  "brandEmphasis": "first_line",
+                  "eyebrow": "产品介绍",
+                  "theme": "graphite_stage"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "sourceConceptId": "chunchun-graphite-product-stage-image2",
+                  "titleSafeArea": {
+                    "x": 0.07,
+                    "y": 0.18,
+                    "width": 0.5,
+                    "height": 0.44
+                  },
+                  "factSafeArea": {
+                    "x": 0.58,
+                    "y": 0.28,
+                    "width": 0.24,
+                    "height": 0.28
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-bilibili-home-1440x1080.png",
+                  "width": 1440,
+                  "height": 1080
+                },
+                "qa": {
+                  "sha256": "833caf55d1af99b43f2823abf8f48b566ca5bc3531f3a424a2eead4089d5d2b2",
+                  "status": "pending_human_review"
+                }
+              },
+              "bilibili_profile_16_9": {
+                "placement": "B站个人空间封面",
+                "layout": {
+                  "kind": "product_explainer",
+                  "headlineLines": [
+                    "SuperToken",
+                    "一个 Key，接入多家模型"
+                  ],
+                  "brandEmphasis": "first_line",
+                  "eyebrow": "产品介绍",
+                  "theme": "graphite_stage"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "sourceConceptId": "chunchun-graphite-product-stage-image2",
+                  "titleSafeArea": {
+                    "x": 0.07,
+                    "y": 0.25,
+                    "width": 0.43,
+                    "height": 0.34
+                  },
+                  "factSafeArea": {
+                    "x": 0.5,
+                    "y": 0.26,
+                    "width": 0.22,
+                    "height": 0.3
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-bilibili-profile-1920x1080.png",
+                  "width": 1920,
+                  "height": 1080
+                },
+                "qa": {
+                  "sha256": "8218a94cc07aace566a657121db9d50ac8e3e82c5edb93692153e1e65962d344",
+                  "status": "pending_human_review"
+                }
+              },
+              "douyin_vertical_3_4": {
+                "placement": "抖音竖封面",
+                "layout": {
+                  "kind": "product_explainer",
+                  "headlineLines": [
+                    "SuperToken",
+                    "一个 Key，",
+                    "接入多家模型"
+                  ],
+                  "brandEmphasis": "first_line",
+                  "eyebrow": "产品介绍",
+                  "theme": "graphite_stage"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "sourceConceptId": "chunchun-graphite-product-stage-image2",
+                  "titleSafeArea": {
+                    "x": 0.07,
+                    "y": 0.12,
+                    "width": 0.86,
+                    "height": 0.2
+                  },
+                  "factSafeArea": {
+                    "x": 0.07,
+                    "y": 0.35,
+                    "width": 0.46,
+                    "height": 0.13
+                  },
+                  "subjectSafeArea": {
+                    "x": 0.1,
+                    "y": 0.53,
+                    "width": 0.83,
+                    "height": 0.43
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-douyin-vertical-1080x1440.png",
+                  "width": 1080,
+                  "height": 1440
+                },
+                "qa": {
+                  "sha256": "30982a6ffb325c64f9d6bdc786a3e12f62793a0e31b7781f6f6462a692c9c207",
+                  "status": "pending_human_review"
+                }
+              },
+              "wechat_channels_vertical_preview_9_16": {
+                "placement": "视频号竖版正片首帧预览候选",
+                "layout": {
+                  "kind": "product_explainer",
+                  "headlineLines": [
+                    "SuperToken",
+                    "一个 Key，",
+                    "接入多家模型"
+                  ],
+                  "brandEmphasis": "first_line",
+                  "eyebrow": "产品介绍",
+                  "theme": "graphite_stage"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "sourceConceptId": "chunchun-graphite-product-stage-image2",
+                  "titleSafeArea": {
+                    "x": 0.07,
+                    "y": 0.12,
+                    "width": 0.86,
+                    "height": 0.18
+                  },
+                  "factSafeArea": {
+                    "x": 0.07,
+                    "y": 0.32,
+                    "width": 0.46,
+                    "height": 0.11
+                  },
+                  "subjectSafeArea": {
+                    "x": 0.1,
+                    "y": 0.48,
+                    "width": 0.83,
+                    "height": 0.47
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-wechat-channels-vertical-1080x1920.png",
+                  "width": 1080,
+                  "height": 1920
+                },
+                "qa": {
+                  "sha256": "b9f4bd66ff463cfd4a4301e035cc9b4283b44cf2d9a13ee1a16f390fef7216d0",
+                  "status": "pending_human_review"
+                }
+              },
+              "xiaohongshu_feed_preview_3_4": {
+                "placement": "小红书信息流预览候选",
+                "layout": {
+                  "kind": "product_explainer",
+                  "headlineLines": [
+                    "SuperToken",
+                    "一个 Key，",
+                    "接入多家模型"
+                  ],
+                  "brandEmphasis": "first_line",
+                  "eyebrow": "产品介绍",
+                  "theme": "graphite_stage"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "sourceConceptId": "chunchun-graphite-product-stage-image2",
+                  "titleSafeArea": {
+                    "x": 0.07,
+                    "y": 0.12,
+                    "width": 0.86,
+                    "height": 0.2
+                  },
+                  "factSafeArea": {
+                    "x": 0.07,
+                    "y": 0.35,
+                    "width": 0.46,
+                    "height": 0.13
+                  },
+                  "subjectSafeArea": {
+                    "x": 0.1,
+                    "y": 0.53,
+                    "width": 0.83,
+                    "height": 0.43
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-xiaohongshu-preview-1080x1440.png",
+                  "width": 1080,
+                  "height": 1440
+                },
+                "qa": {
+                  "sha256": "3aa791aebbf00626a6bc22ace7c680e3cf80aa30123b6991931687f131d526f8",
+                  "status": "pending_human_review"
+                }
+              }
+            }
+          },
+          "target": {
+            "profile": "video",
+            "definition": {
+              "channel": "video",
+              "width": 1920,
+              "height": 1080,
+              "shape": "landscape",
+              "placement": "横版视频首帧",
+              "variant": false
+            },
+            "isVariant": false,
+            "variant": null,
+            "output": {
+              "file": "assets/cover-video-1920x1080-v7-wordmark-emphasis.png",
+              "width": 1920,
+              "height": 1080
+            },
+            "layout": {
+              "kind": "product_explainer",
+              "headlineLines": [
+                "SuperToken",
+                "一个 Key，接入多家模型"
+              ],
+              "brandEmphasis": "first_line",
+              "eyebrow": "产品介绍",
+              "theme": "graphite_stage",
+              "centerpiece": "supertoken_token",
+              "safeAreas": {
+                "titleSafeArea": {
+                  "x": 0.07,
+                  "y": 0.25,
+                  "width": 0.34,
+                  "height": 0.37
+                },
+                "factSafeArea": {
+                  "x": 0.43,
+                  "y": 0.29,
+                  "width": 0.28,
+                  "height": 0.39
+                }
+              },
+              "factLabel": "SuperToken 官方标识"
+            },
+            "qa": {
+              "sha256": "73e274f4ac6ef050464ae86a6366c7ef0c2a759f6523e3115574189db5234548",
+              "status": "pending_human_review"
+            },
+            "recomposition": null,
+            "placement": "横版视频首帧"
+          },
+          "profile": "video"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "逐字稿",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/script.md",
+        "production-docs/script-review.md",
+        "production-docs/narration.json",
+        "production-docs/narration.txt"
+      ],
+      "validation": [
+        {
+          "id": "script-beats",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/script.md",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/narration.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/narration.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "连续节拍图",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/beat-map.md"
+      ],
+      "validation": [
+        {
+          "id": "beat-map",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/beat-map.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "代表段试片",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/pilot/shot-recipes.json",
+        "production-docs/pilot/timeline.json",
+        "production-docs/pilot/pilot-plan.md",
+        "production-docs/pilot/pilot-notes.md",
+        "production-docs/pilot/pilot-review.json",
+        "final/pilot-v6-work-modes-v3/supertoken-pilot-v6-work-modes-v3.mp4",
+        "final/pilot-v6-work-modes-v3/qa.json",
+        "final/pilot-v6-work-modes-v3/visual-flash-scan.json"
+      ],
+      "validation": [
+        {
+          "id": "shot-recipe-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/pilot/shot-recipes.json"
+          ]
+        },
+        {
+          "id": "pilot-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/pilot/pilot-review.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/final/pilot-v6-work-modes-v3/supertoken-pilot-v6-work-modes-v3.mp4",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/final/pilot-v6-work-modes-v3/qa.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/final/pilot-v6-work-modes-v3/visual-flash-scan.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "全片画面与采集",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/scene-plan.md",
+        "production-docs/asset-manifest.md",
+        "production-docs/reference-study.json"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/scene-plan.md",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/asset-manifest.md"
+          ]
+        },
+        {
+          "id": "ui-capture-proof",
+          "ok": true,
+          "evidence": []
+        },
+        {
+          "id": "reference-study-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/reference-study.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "单轨TTS与对齐",
+      "status": "failed",
+      "missing": [
+        "镜头 shot-00-cover-token 的素材来源合同或 SHA 不匹配: production-docs/cover.json"
+      ],
+      "evidence": [
+        "production-docs/narration.json",
+        "production-docs/narration.txt",
+        "production-docs/timeline.json",
+        "production-docs/shot-recipes.json",
+        "audio/narration.mp3",
+        "audio/tts-review.json"
+      ],
+      "validation": [
+        {
+          "id": "shot-recipe-proof",
+          "ok": false,
+          "message": "镜头 shot-00-cover-token 的素材来源合同或 SHA 不匹配: production-docs/cover.json"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "SFX/BGM可选",
+      "status": "skipped",
+      "missing": [],
+      "evidence": [
+        "production-docs/sfx-map.json"
+      ],
+      "validation": [
+        {
+          "id": "sfx-map",
+          "ok": true,
+          "status": "skipped",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-17-SuperToken-多模型产品介绍/production-docs/sfx-map.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "六道终审 + 平台封面预检",
+      "status": "failed",
+      "missing": [
+        "final/video.mp4",
+        "final/qa.json"
+      ],
+      "evidence": [
+        "production-docs/frame-review.md",
+        "production-docs/final-review.json"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "发布后复盘",
+      "status": "failed",
+      "missing": [
+        "文本为空、占位或过短: production-docs/failure-entry.md"
+      ],
+      "evidence": [
+        "production-docs/failure-entry.md"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": false,
+          "message": "文本为空、占位或过短: production-docs/failure-entry.md"
+        }
+      ]
+    }
+  ]
+}

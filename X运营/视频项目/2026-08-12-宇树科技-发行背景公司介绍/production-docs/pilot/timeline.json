@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0",
+  "title": "宇树科技发行背景公司介绍 - 代表段",
+  "audioFile": "audio/pilot-narration-xiaohe-e-normalized.wav",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "renderer": "remotion:UnitreeIssuerPilot",
+  "timingSource": {
+    "audioManifest": "production-docs/pilot/narration.json",
+    "sourceTtsAudio": "audio/auditions/unitree-pilot-xiaohe-directed.mp3",
+    "sourceTtsSha256": "d017d44f98b7859f689d51a8d5a63c51a02e54ef2154c5475a07e4a6d67713f6",
+    "mastering": "渲染使用用户选中的 E（xiaohe2）试听原轨的线性响度母带；不变更音色、速度、停顿、文本或时长。原始试听音频继续作为选声和表演意图证据。",
+    "durationSec": 15.552,
+    "audioSha256": "0a7d6f806fa820537970fd19454b25eca05def6bf5ba8b1d038c992f438b8a72",
+    "gainOnlyMaster": {
+      "file": "audio/pilot-narration-xiaohe-e-normalized.wav",
+      "sha256": "0a7d6f806fa820537970fd19454b25eca05def6bf5ba8b1d038c992f438b8a72",
+      "integratedLufs": -16.0,
+      "truePeakDbfs": -1.1,
+      "processingBoundary": "linearity gain only; no time stretch, voice replacement, pitch shift, pause edit, text edit, or speed change"
+    }
+  },
+  "transition": {
+    "type": "cut",
+    "durationSec": 0,
+    "reason": "每次切换只在上一证据对象已不可读时发生；对象连续由 issuer-line 与 product-line 承担，而不叠两张可读页面。"
+  },
+  "beats": [
+    {
+      "id": "pilot-01-chunchun-question",
+      "startSec": 0,
+      "endSec": 3.36,
+      "caption": "你可能因翻跟头视频认识宇树。",
+      "captionTheme": "light",
+      "captionBottom": 54,
+      "sourceStatus": "纯纯AI 16:9 首帧；右侧为无字讲解者概念层，左下 G1 为宇树官网公开产品事实窗口。",
+      "visual": {
+        "kind": "image",
+        "src": "assets/cover-video-1920x1080.png",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pilot-02-filing-question",
+      "startSec": 3.36,
+      "endSec": 8.28,
+      "caption": "公开发行材料摆到面前：它是什么公司？",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "上交所公开披露的宇树科技招股意向书首页；只说明公开披露阶段和公司主体，不表示已挂牌或已上市。",
+      "visual": {
+        "kind": "image",
+        "src": "assets/prospectus-first-page.png",
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "pilot-03-product-lines",
+      "startSec": 8.28,
+      "endSec": 13.34,
+      "caption": "招股书答案：不只做人形，还卖四足和组件。",
+      "captionTheme": "dark",
+      "captionBottom": 54,
+      "sourceStatus": "B2、G1 均为宇树官网公开画面；机器人组件由招股书产品分类标注为编辑关系图，不暗示具体性能。",
+      "visual": {
+        "kind": "image",
+        "src": "assets/official-b2-industry.jpg",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pilot-04-revenue-preview",
+      "startSec": 13.34,
+      "endSec": 15.552,
+      "caption": "我们从这页文件，拆开看。",
+      "captionTheme": "light",
+      "captionPlacement": "chart_header_right",
+      "sourceStatus": "纯纯AI按招股书产品收入表绘制的 2025 年主营业务收入结构图；不构成估值、预测或交易建议。",
+      "visual": {
+        "kind": "image",
+        "src": "assets/editorial-2025-revenue-mix.png",
+        "fit": "contain"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.3",
+  "verdict": "pending",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "video": "final/pilot/pilot.mp4",
+  "qaFile": "final/pilot/qa.json",
+  "videoSha256": "",
+  "visualFlashReview": {
+    "reportFile": "final/pilot/visual-flash-scan.json",
+    "reportSha256": "",
+    "videoSha256": "",
+    "sustainedChanges": [],
+    "sustainedChangeTemplate": {
+      "startFrame": 0,
+      "endFrame": 0,
+      "midpointFrame": 0,
+      "status": "pending",
+      "narrativeReason": "",
+      "handoffMechanism": "",
+      "reviewer": "",
+      "reviewedAt": ""
+    }
+  },
+  "checks": {
+    "hook_question_plus_visible_object": { "status": "pending", "timecode": "", "note": "" },
+    "at_least_two_non_entrance_state_changes": { "status": "pending", "timecode": "", "note": "" },
+    "one_main_motion_per_shot": { "status": "pending", "timecode": "", "note": "" },
+    "readable_type_and_no_english_midword_break": { "status": "pending", "timecode": "", "note": "" },
+    "human_voice_not_obvious_reading": { "status": "pending", "timecode": "", "note": "" },
+    "evidence_sourced_in_pilot": { "status": "pending", "timecode": "", "note": "" }
+  }
+}

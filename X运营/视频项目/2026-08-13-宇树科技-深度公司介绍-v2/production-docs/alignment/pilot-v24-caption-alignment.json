@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0",
+  "status": "machine_aligned_pending_human_review",
+  "method": "whisper.cpp small zh sentence groups on the v2.4 fixed-gain master, then prepend exact 2.000 seconds of PCM silence; authoritative captions split the verified script inside merged ASR groups without using ASR text",
+  "source": {
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "rawAudioFile": "audio/pilot-narration-v2.4-xiaohe.mp3",
+    "rawAudioSha256": "0d222869aa6b74451886d8250803f7cd49b1de34076b1c1ad72c037ae82bb6c0",
+    "masterAudioFile": "audio/pilot-narration-v2.4-xiaohe-master.wav",
+    "masterAudioSha256": "41d0a6db8ee2d81ccbc08076f1e99043b6288fa61bf99056869d8665c721711c",
+    "masterDurationSec": 24.048,
+    "referenceAudioFile": "audio/pilot-narration-v2.4-xiaohe-timeline.wav",
+    "referenceAudioSha256": "a121ad09c61f33dd14ac05b4740f2f7423c852975c2aaa88657dc5fd4f1104fa",
+    "referenceDurationSec": 26.048,
+    "openingSilenceSec": 2,
+    "asrArtifact": "production-docs/alignment/pilot-v24-whisper-small.json",
+    "asrModel": "/Users/bill/.cache/chunchunai-video/whisper/ggml-small.bin",
+    "asrModelSha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b"
+  },
+  "audioProcessing": {
+    "operation": "decode v2.4 MP3 to mono PCM WAV, apply fixed +3.7 dB linear gain, then prepend 2.000 seconds of mono PCM silence",
+    "forbiddenOperationsApplied": [],
+    "timeStretch": false,
+    "pitchShift": false,
+    "pauseEdit": false,
+    "limiter": false
+  },
+  "asrSentenceGroups": [
+    { "rawStartSec": 0, "rawEndSec": 3.9, "timelineStartSec": 2, "timelineEndSec": 5.9, "use": "s1" },
+    { "rawStartSec": 3.9, "rawEndSec": 5.9, "timelineStartSec": 5.9, "timelineEndSec": 7.9, "use": "s2" },
+    { "rawStartSec": 5.9, "rawEndSec": 9.2, "timelineStartSec": 7.9, "timelineEndSec": 11.2, "use": "s3" },
+    { "rawStartSec": 9.2, "rawEndSec": 13.4, "timelineStartSec": 11.2, "timelineEndSec": 15.4, "use": "s4+s5; visual sentence boundary is editorial and must be human checked" },
+    { "rawStartSec": 13.4, "rawEndSec": 17.3, "timelineStartSec": 15.4, "timelineEndSec": 19.3, "use": "s6+s7; visual sentence boundary is editorial and must be human checked" },
+    { "rawStartSec": 17.3, "rawEndSec": 20.4, "timelineStartSec": 19.3, "timelineEndSec": 22.4, "use": "s8" },
+    { "rawStartSec": 20.4, "rawEndSec": 23.9, "timelineStartSec": 22.4, "timelineEndSec": 25.9, "use": "s9; final 0.148 seconds remains tail/final hold" }
+  ],
+  "captions": [
+    { "id": "s1", "authoritativeText": "2025 年春晚，把宇树推到了全国观众面前。", "timelineStartSec": 2, "timelineEndSec": 5.9 },
+    { "id": "s2", "authoritativeText": "可它真的只会跳秧歌吗？", "timelineStartSec": 5.9, "timelineEndSec": 7.9 },
+    { "id": "s3", "authoritativeText": "那一夜，机器人跳舞成了最醒目的画面。", "timelineStartSec": 7.9, "timelineEndSec": 11.2 },
+    { "id": "s4", "authoritativeText": "跳舞这个标签太亮。", "timelineStartSec": 11.2, "timelineEndSec": 12.95 },
+    { "id": "s5", "authoritativeText": "公司本身反而更容易看不清。", "timelineStartSec": 12.95, "timelineEndSec": 15.4 },
+    { "id": "s6", "authoritativeText": "今天先按下暂停。", "timelineStartSec": 15.4, "timelineEndSec": 17.04 },
+    { "id": "s7", "authoritativeText": "宇树究竟是一家什么公司？", "timelineStartSec": 17.04, "timelineEndSec": 19.3 },
+    { "id": "s8", "authoritativeText": "答案先从两种真实产品形态开始看。", "timelineStartSec": 19.3, "timelineEndSec": 22.4 },
+    { "id": "s9", "authoritativeText": "G1 人形机器人，和 Go2 四足机器人。", "timelineStartSec": 22.4, "timelineEndSec": 26.048 }
+  ],
+  "knownAsrLimit": "Whisper 将“宇树、秧歌、G1、Go2”等专名或型号误识别。ASR 文本不进入字幕；它只提供句群时间定位。s4/s5 与 s6/s7 的句内视觉切点由审核稿和实际语义设定，需和成片一起人工确认。",
+  "humanChecksRequired": [
+    "确认 00:02.00 首句进入自然，没有第一帧立即发声。",
+    "确认 00:05.90、00:07.90、00:11.20、00:12.95、00:15.40、00:17.04、00:19.30、00:22.40 的字幕切换均不抢读、不滞后。",
+    "确认 00:22.40 后 G1 与 Go2 的型号标签不重叠，00:25.20–00:26.048 的 Go2 末态稳定，不出现卡半屏或抖动。"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0",
+  "timingAuthority": "production-docs/pilot/timeline.json",
+  "methodBoundary": "代表段只验证一镜一效、真实素材、语义焦点、共享产品对象接力、确定性页面运镜与停留；不等同于全片视觉能力或真人口播通过。纯纯概念层不承担产品事实，所有产品事实均回指宇树公开官网页面。",
+  "shots": [
+    {
+      "id": "pilot-shot-01-cover-question",
+      "timelineBeatId": "pilot-01-cover-question",
+      "renderer": "remotion:UnitreeMotionPilot",
+      "narrativeAction": "提出“宇树科技是什么公司”的问题，并让观众先看见首帧中的宇树官网 Go2 事实小窗。",
+      "mainMotion": "semantic-focus-on-official-evidence-window",
+      "sourceAssets": [{ "file": "assets/cover-video-1920x1080.png", "kind": "deterministic_cover", "source": "https://www.unitree.com/go2", "rightsBoundary": "纯纯是本项目编辑概念层；左下官网 Go2 小窗仅作公开页面编辑性引用，不证明产品能力或公司背书。" }],
+      "startState": "首帧完整可读：标题、纯纯全身和左下 Go2 官网事实小窗均在安全区内。",
+      "endState": "问题字幕与事实小窗保持完整，至旁白问句后的自然停顿结束。",
+      "camera": { "kind": "static", "vector": "无运镜；仅用高亮框把标题问题与左下官网 Go2 证据窗关联，避免整页装饰动画。" },
+      "sharedObjectIds": ["unitree-go2"],
+      "transitionOut": { "mechanism": "causal_cut", "reason": "问句结束后切入两种官网产品的编辑对照；不把概念层与真实网页半透明叠化。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [105] },
+      "audioAnchor": { "kind": "narration", "cue": "“宇树科技，到底是一家什么公司？”问句落点。" }
+    },
+    {
+      "id": "pilot-shot-02-product-pair",
+      "timelineBeatId": "pilot-02-product-pair",
+      "renderer": "remotion:UnitreeMotionPilot",
+      "narrativeAction": "把官网公开的 Go2 与 G1 并列建立，让“这是一家什么公司”的回答先落在两个可见产品形态上。",
+      "mainMotion": "reticle-lock-on-go2",
+      "sourceAssets": [
+        { "file": "motion-runtime/public/unitree-pilot-go2-strip.png", "kind": "deterministic_crop_of_official_capture", "source": "https://www.unitree.com/go2", "rightsBoundary": "由同日无认证 Go2 公开全页截图确定性裁切缩放为左侧证据面板；只证明官网公开呈现，不证明性能、价格或长期可靠性。" },
+        { "file": "motion-runtime/public/unitree-pilot-g1.png", "kind": "official_public_page_capture", "source": "https://www.unitree.com/g1", "rightsBoundary": "无认证公开网页截图的编辑性引用；仅用于并列说明 G1 的公开产品呈现。" }
+      ],
+      "startState": "Go2 与 G1 两个公开产品页面均已并列、完整建立，产品机身可辨认。",
+      "endState": "相机轻微向两种形态的中间关系推进；两侧机身仍保持可辨认。",
+      "camera": { "kind": "static-evidence-wall", "vector": "两个证据面板保持不动；四角取景框按 reticle-lock-on 的飞入、收缩、过冲、回稳参数锁定 Go2。" },
+      "sharedObjectIds": ["unitree-go2", "unitree-g1"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "unitree-g1", "reason": "下一句逐一命名两种形态时保留同一双栏证据墙，只把同一焦点框从 Go2 接力到 G1。" },
+      "hold": { "minSec": 0.45, "reviewFrames": [215] },
+      "audioAnchor": { "kind": "narration", "cue": "“官网公开的两种机器人，先给出一个答案”句群结束的自然气口。" }
+    },
+    {
+      "id": "pilot-shot-03-g1-form-switch",
+      "timelineBeatId": "pilot-03-g1-form-switch",
+      "renderer": "remotion:UnitreeMotionPilot",
+      "narrativeAction": "在旁白明确念出“Go2”和“G1”时，保留同一双栏证据墙，把焦点从左侧 Go2 接力到右侧 G1。",
+      "mainMotion": "semantic-focus-relay",
+      "sourceAssets": [
+        { "file": "motion-runtime/public/unitree-pilot-go2-strip.png", "kind": "deterministic_crop_of_official_capture", "source": "https://www.unitree.com/go2", "rightsBoundary": "沿用上一镜的 Go2 公开页面证据面板，仅作为焦点接力起点；不新增产品事实。" },
+        { "file": "motion-runtime/public/unitree-pilot-g1.png", "kind": "official_public_page_capture", "source": "https://www.unitree.com/g1", "rightsBoundary": "无认证公开网页截图的编辑性引用；只证明 2026-08-12 采集时 G1 的官网呈现，不证明通用自主、真实部署或安全认证。" }
+      ],
+      "startState": "Go2 与 G1 双栏保持完整，焦点框仍锁在左侧 Go2。",
+      "endState": "焦点框已横向抵达右侧 G1；移动中旧标签卸载，G1 标签在落定后恢复，字幕保持在底部安全区。",
+      "camera": { "kind": "focus-relay", "vector": "同一四角焦点框从 Go2 横向接力到 G1；标签在移动中间卸载，抵达 G1 后才重新命名。" },
+      "sharedObjectIds": ["unitree-go2", "unitree-g1"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "unitree-go2", "reason": "下一句回到 Go2 时保留双栏左侧同一个 Go2 页面对象，并从原槽位连续扩大为全屏；G1、标题和旧焦点在接缝帧卸载。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [320] },
+      "audioAnchor": { "kind": "narration", "cue": "“四足的 Go2，和人形的 G1”中“G1”落点。" }
+    },
+    {
+      "id": "pilot-shot-04-go2-public-scroll",
+      "timelineBeatId": "pilot-04-go2-public-scroll",
+      "renderer": "remotion:UnitreeMotionPilot",
+      "narrativeAction": "回到 Go2 时，让上一镜中的真实 Go2 页面面板扩大为全屏，再在同一公开页面纹理内平滑滚动并落稳。",
+      "mainMotion": "shared-go2-expand-then-deterministic-page-scroll",
+      "sourceAssets": [
+        { "file": "ui-capture/unitree-go2-fullpage-v2-2026-08-12/full.png", "kind": "official_public_fullpage_capture", "source": "https://www.unitree.com/go2", "rightsBoundary": "同日无认证公开全页截图；只证明采集时官网公开呈现。主镜头由真实纹理做确定性滚动，不伪造点击或机器人任务结果。" },
+        { "file": "motion-runtime/public/unitree-pilot-go2-strip.png", "kind": "deterministic_crop_of_official_capture", "source": "https://www.unitree.com/go2", "rightsBoundary": "由同日公开全页截图顶部 2800 CSS 像素确定性裁切缩放，仅用于稳定的 PageCam 式纵向运镜；不新增产品事实。" }
+      ],
+      "startState": "上一镜左侧 Go2 官网面板保持可辨认并开始扩大，不经过加载白屏。",
+      "endState": "网页完整落在 Go2 黑底正面产品区；标题与机器人主体完整，底部不露下一段白场，并稳定停住。",
+      "camera": { "kind": "deterministic-page-camera", "vector": "Go2 面板先从并列槽位扩大为全屏，再由 y=0 缓动至 y=1050；使用固定整帧整数位置，无浏览器加载、滚轮采样或尾帧克隆。" },
+      "sharedObjectIds": ["unitree-go2", "unitree-navigation"],
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "旁白转向 G1 的产品线结论，必须回到独立的 G1 官网全貌；不把不同产品页面伪装成 Morph。" },
+      "hold": { "minSec": 0.7, "reviewFrames": [461] },
+      "audioAnchor": { "kind": "narration", "cue": "“先看 Go2，宇树公开的四足产品”句群结束后的自然气口。" }
+    },
+    {
+      "id": "pilot-shot-05-g1-product-line",
+      "timelineBeatId": "pilot-05-g1-product-line",
+      "renderer": "remotion:UnitreeMotionPilot",
+      "narrativeAction": "用稳定的 G1 官网全貌收束到“人形也在公开产品线中”，不外推到具体任务能力。",
+      "mainMotion": "causal-wipe-and-reticle-lock",
+      "sourceAssets": [{ "file": "ui-capture/unitree-g1-2026-08-12/full.png", "kind": "official_public_page_capture", "source": "https://www.unitree.com/g1", "rightsBoundary": "无认证公开网页截图的编辑性引用；只证明 2026-08-12 采集时 G1 的公开产品呈现，不构成性能或商业化验证。" }],
+      "startState": "先让上一镜 Go2 页面退至深色中性舞台；G1 只在 Go2 不再可读的第 7 帧后开始从左向右建立。",
+      "endState": "G1 与“人形机器人放进产品线”的字幕完整停住至音频结束。",
+      "camera": { "kind": "staged-causal-wipe", "vector": "Go2 先在 0–6 帧淡至深色舞台，G1 再从第 7 帧起左向右因果擦入；焦点框锁定机身后完全静止至结束。" },
+      "sharedObjectIds": ["unitree-g1"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段在产品线结论处结束，保留静止画面给人工审阅。" },
+      "hold": { "minSec": 0.36, "reviewFrames": [576] },
+      "audioAnchor": { "kind": "narration", "cue": "“再看 G1，宇树也把人形机器人放进产品线”收束。" }
+    }
+  ]
+}

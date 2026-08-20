@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "Bill-纯纯的爸爸",
+  "mode": "publish",
+  "title": "AI虚拟角色报价25.8万，成交了吗？",
+  "body_file": "post.md",
+  "images": [
+    {
+      "path": "images/01-peach-user-provided.png",
+      "origin": "user-provided-authorized",
+      "label": "方桃子原图，用户授权本次笔记使用"
+    },
+    {
+      "path": "images/02-public-price-signal.png",
+      "origin": "original",
+      "label": "纯纯AI｜原创制图"
+    },
+    {
+      "path": "images/03-news-signal.png",
+      "origin": "original",
+      "label": "纯纯AI｜原创制图"
+    },
+    {
+      "path": "images/04-value-chain.png",
+      "origin": "original",
+      "label": "纯纯AI｜原创制图"
+    },
+    {
+      "path": "images/05-checklist.png",
+      "origin": "original",
+      "label": "纯纯AI｜原创制图"
+    }
+  ],
+  "sources": [
+    "https://finance.sina.com.cn/stock/wbstock/2026-08-04/doc-inimcpii4136181.shtml",
+    "https://lmtw.com/mzw/content/detail/id/256861/keyword_id/-1",
+    "https://www.douyin.com/video/7655687108572482831"
+  ],
+  "claim_boundary": "Publicly discussed price tiers only; no verified orders, clients, conversion, repeat purchases, or industry-average claim.",
+  "state": "published_by_user",
+  "published_at_observed": "2026-08-04T16:43:14+08:00",
+  "public_url": null,
+  "publication_note": "用户在小红书创作服务平台手动发布；当前只确认发布完成，未取得公开笔记 URL。",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_path_in_body": false,
+  "base64_in_body": false
+}

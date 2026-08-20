@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v8r4_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v8r4-kove",
+    "delivery": "凯越与达喀尔有路程感，但团队归因必须说清。完赛结果克制落下。",
+    "emphasisPhrases": [
+      "和合伙人共同创立",
+      "三辆赛车都抵达终点",
+      "团队也要跟上去"
+    ],
+    "pausePolicy": "2017、2023 和完赛结果分句；最后一句不加速。",
+    "contextTexts": [
+      "凯越与达喀尔有路程感，但团队归因必须说清。完赛结果克制落下。",
+      "需要自然强调的词语：和合伙人共同创立、三辆赛车都抵达终点、团队也要跟上去。",
+      "停顿策略：2017、2023 和完赛结果分句；最后一句不加速。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v8r4-voice-c.txt",
+  "sourceTextSha256": "b6515df0ae4f85b1e37c23638530c629219e27d92d8e3357dc6c927e5b17e848",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "cd7d22a9022156c3770ce7f7fa7871a4b45858b072f467f593d5c090518efe63",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v8r4-voice-c.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "ae7ae0b1c4b459851e6ddc6ec13b94d8d1a1e4d60964f53a686d8634ee4bba31"
+  },
+  "measured": {
+    "durationSec": 15.456,
+    "sha256": "ba837571863da3b304f59dcb8c298ca692412da7e48355055236207bdcc68afb",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T18:24:32.986Z",
+  "ttsChars": 79,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "b6515df0ae4f85b1e37c23638530c629219e27d92d8e3357dc6c927e5b17e848",
+    "reconstructedTextSha256": "b6515df0ae4f85b1e37c23638530c629219e27d92d8e3357dc6c927e5b17e848",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 79,
+      "sourceSegmentSha256": "b6515df0ae4f85b1e37c23638530c629219e27d92d8e3357dc6c927e5b17e848",
+      "requestChars": 79,
+      "requestText": "2017 年，他和合伙人共同创立凯越机车。2023 年，凯越第一次参加达喀尔，三辆赛车都抵达终点。长距离比赛会把每个环节拉到极限：车要跑下去，团队也要跟上去。",
+      "requestTextSha256": "b6515df0ae4f85b1e37c23638530c629219e27d92d8e3357dc6c927e5b17e848",
+      "ttsChars": 79,
+      "sectionId": "zhangxue-v8r4-kove"
+    }
+  ]
+}

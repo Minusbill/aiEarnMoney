@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.2",
+  "title": "",
+  "audioFile": "audio/narration.mp3",
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "authoritativeText": "production-docs/narration.txt",
+    "sourceRole": "reviewed_narration",
+    "captionsFile": "production-docs/captions.json",
+    "asr": {
+      "role": "timing_only",
+      "file": ""
+    }
+  },
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "transition": { "type": "wipeleft", "durationSec": 0.45 },
+  "beats": [
+    {
+      "id": "beat-01",
+      "startSec": 0,
+      "endSec": 0,
+      "caption": "",
+      "sourceStatus": "",
+      "visual": { "kind": "image", "src": "assets/beat-01.png", "fit": "contain" }
+    }
+  ]
+}

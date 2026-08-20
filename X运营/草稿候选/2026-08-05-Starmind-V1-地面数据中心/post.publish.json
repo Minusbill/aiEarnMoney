@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T15:08:19+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-Starmind-V1-地面数据中心/post.md",
+    "sha256": "4320f703a2001a94f483979c3d62feadb10e57a2b1b086dcb0add2a9c835a18f"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "957c39ef48fcdbb6572d1dd2d1adfcb4bc01d9f3effe8938c89577ff59a6a70c",
+    "body_start_sentinel": "太空算力，可能先在地面跑一遍。",
+    "body_end_sentinel": "目前能确认的是这条公开表述；部署时间、机柜规格和“效率提升”的测量口径都没有公开。原帖：https://x.com/elonmusk/status/2084733538591486349",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.853Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

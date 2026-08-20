@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T20:37:50.319Z",
+  "handle": "MiniMax_AI",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 8,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084106804032872591",
+          "url": "https://x.com/MiniMax_AI/status/2084106804032872591",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "MiniMax-H3 Is Now Publicly Available\nhttps://t.co/x24nyGoKt8 https://t.co/oJXDeOTQvZ",
+          "createdAt": "2026-08-03T02:39:17.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 156,
+            "retweets": 428,
+            "likes": 3159,
+            "views": 680329
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084105994301501440/vid/avc1/3840x2160/Jy9nKetdgRzlb8fe.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084331139595186530",
+          "url": "https://x.com/MiniMax_AI/status/2084331139595186530",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "RT @RenLeanna: People who know me well know that both @Hailuo_AI and @MiniMax_AI have been my treasures since day one (especially Hailuo)!…",
+          "createdAt": "2026-08-03T17:30:43.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 3,
+            "likes": 0,
+            "views": 800
+          },
+          "media": []
+        },
+        {
+          "id": "2084186617116504464",
+          "url": "https://x.com/MiniMax_AI/status/2084186617116504464",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "cheers to all the snowballs",
+          "createdAt": "2026-08-03T07:56:26.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 5,
+            "retweets": 1,
+            "likes": 91,
+            "views": 14508
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084183812964282675",
+            "url": "https://x.com/RenLeanna/status/2084183812964282675",
+            "handle": "RenLeanna",
+            "authorName": "Leanna Ren",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2077378379725287424/LYanFv99_normal.jpg",
+            "verified": true,
+            "text": "H3 is the first model to reach sd-level quality and, most importantly, it’s open weights. \n\nPersonally I think this is one of the biggest steps forward for both the ecosystem and the tech as a whole.\n\nFrom today on, we won’t be the only ones here for sure.",
+            "createdAt": "2026-08-03T07:45:17.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 12,
+              "retweets": 5,
+              "likes": 148,
+              "views": 22828
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084115117281853549",
+          "url": "https://x.com/MiniMax_AI/status/2084115117281853549",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "The weights are here. The nodes are native. The rest is up to your graph. 👀 H3 is in @ComfyUI on Day 0!!\n\none model, five workflows, endless ways to wire it. 😌\n\n#MiniMaxH3 #OpenWeights",
+          "createdAt": "2026-08-03T03:12:19.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 26,
+            "retweets": 34,
+            "likes": 869,
+            "views": 76457
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084110113078751465",
+            "url": "https://x.com/ComfyUI/status/2084110113078751465",
+            "handle": "ComfyUI",
+            "authorName": "ComfyUI",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2047708517570887680/vasvAmZR_normal.jpg",
+            "verified": true,
+            "text": "MiniMax H3 is native in ComfyUI, day zero with the weights.\n\nModel highlights:\n\n→ Text-to-video, prompt only\n\n→ Image-to-video\n\n→ First-and-last-frame -  control the opening frame, the closing frame, or both\n\n→ Reference-to-video - carry a subject, a motion, or a voice through the clip\n\n→ In-place editing - modify a shot you already have instead of regenerating it\n\nThe capability @MiniMax_AI leads with is multimodal context understanding, and it's what collapses those five tasks into one model.\n\nH3 takes images, audio, and video together and resolves them against a prompt that explains how they relate.\n\nDownload the workflows & learn more in our blog 👇",
+            "createdAt": "2026-08-03T02:52:26.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 43,
+              "retweets": 76,
+              "likes": 1662,
+              "views": 136033
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2084110051984465920/vid/avc1/1280x720/FzQnu1X0hfPaQIOi.mp4?tag=14"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084113653524209777",
+          "url": "https://x.com/MiniMax_AI/status/2084113653524209777",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "Open weights are step one. Making them easy to serve is step two. H3 now has Day 0 support in @vllm_project's vLLM-Omni, complete with an OpenAI-compatible video endpoint.\n\nHuge thanks to the vLLM team for bringing H3 into the open inference stack. ⚡\n\n#MiniMaxH3 #OpenWeights",
+          "createdAt": "2026-08-03T03:06:30.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 36,
+            "retweets": 17,
+            "likes": 1341,
+            "views": 72901
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084109135688401316",
+            "url": "https://x.com/vllm_project/status/2084109135688401316",
+            "handle": "vllm_project",
+            "authorName": "vLLM",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1774187681746182144/N_5NJ8B1_normal.jpg",
+            "verified": true,
+            "text": "🎉 Congrats to @MiniMax_AI on releasing the open weights for MiniMax H3! Day-0 support in vLLM-Omni! \n\nOne model reads text, images, video, and audio as a single context and returns video with native stereo audio. Text-to-video, first/last-frame, and multi-reference generation, 4 to 15 seconds at up to 2K and 24 FPS. The MP4 comes back with H.264 video and a synchronized stereo track already muxed in.\n\nIt serves over the OpenAI-compatible /v1/videos endpoint, synchronous or async with job polling.\n\n🔊 The video ⬇️ was made with H3, served on vLLM-Omni.",
+            "createdAt": "2026-08-03T02:48:33.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 16,
+              "retweets": 33,
+              "likes": 575,
+              "views": 81233
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2084107388425318401/vid/avc1/1280x720/mAeW6V725Z1i0OTg.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084112746615115865",
+          "url": "https://x.com/MiniMax_AI/status/2084112746615115865",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "H3 now has Day 0 support in @lmsysorg -- local, customizable, and ready to build on across @NVIDIAAI and @AMD hardware. \n\n#MiniMaxH3 #OpenWeights",
+          "createdAt": "2026-08-03T03:02:54.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 14,
+            "retweets": 14,
+            "likes": 666,
+            "views": 68322
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084110114022396018",
+            "url": "https://x.com/lmsysorg/status/2084110114022396018",
+            "handle": "lmsysorg",
+            "authorName": "LMSYS Org",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1823251762243121152/0cgIY6yc_normal.jpg",
+            "verified": true,
+            "text": "@MiniMax_AI H3 is live in SGLang Diffusion, with day-0 serving support 🎬  \n\nThis open model matches Seedance 2.0 at 1/3 the cost, or $0 if you run it locally on 2x 5090 or 1 RTX 6000.\n\nWith SGLang Diffusion, you can build visual concepts, motion design, e-commerce creatives, precise video edits, animation and stylized visuals, all locally on your own machine. No API bill, no waitlist.  \n\nH3 takes text, image, video and audio in a single context, and generates 5-15s clips at native 2K, 24fps with native stereo audio. \n\nSGLang Diffusion also runs on @NVIDIAAI Blackwell and Hopper, and @AMD MI355X / MI300X.  \n\nLet's create something with MiniMax H3 👇",
+            "createdAt": "2026-08-03T02:52:26.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 17,
+              "retweets": 16,
+              "likes": 323,
+              "views": 70752
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2084109591584088064/vid/avc1/1920x1080/fiKyq6B7ne_PtkKz.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084110949141848301",
+          "url": "https://x.com/MiniMax_AI/status/2084110949141848301",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "The weights are open, and @fal's got them ready to build with Day 0 🙌\n\nThis is bigger than access to H3. Builders can study it, customize it, deploy it, take it further with production infra behind them. \n\n#MiniMaxH3 #OpenWeights",
+          "createdAt": "2026-08-03T02:55:45.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 13,
+            "retweets": 18,
+            "likes": 1180,
+            "views": 63638
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084108980402401287",
+            "url": "https://x.com/fal/status/2084108980402401287",
+            "handle": "fal",
+            "authorName": "fal",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1836456388937285632/OFsq77aX_normal.jpg",
+            "verified": false,
+            "text": "MiniMax H3 open weights are live on fal, day 0. https://t.co/A9tmEeKlkF",
+            "createdAt": "2026-08-03T02:47:56.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 22,
+              "retweets": 33,
+              "likes": 788,
+              "views": 91262
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/ext_tw_video/2084108876899643392/pu/vid/avc1/1280x720/3V6bhWCbvV0TvV2z.mp4?tag=12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083792570543681664",
+          "url": "https://x.com/MiniMax_AI/status/2083792570543681664",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "open weights soon",
+          "createdAt": "2026-08-02T05:50:38.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 63,
+            "retweets": 41,
+            "likes": 893,
+            "views": 85747
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083632263766675484",
+            "url": "https://x.com/BLVCKLIGHTai/status/2083632263766675484",
+            "handle": "BLVCKLIGHTai",
+            "authorName": "𝔹𝕃𝕍ℂ𝕂𝕃!𝔾ℍ𝕋",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2022761330051289088/8WKUNLP0_normal.jpg",
+            "verified": true,
+            "text": "I’m seeing way better videos coming from H3 than 2.5 on the timeline. And more of them. \n\nI think cost is a big part of it, plus the speed of inference, and custom audio uploads working as intended. \n\nMy thesis holds still that at a certain point unless you are actually fixing the pressure points creatives have with your tools, cost and speed are going to win. \n\nUnlimited generations are NOT a pipe team. It all comes down to hourly costs divided by users. At some point if you can scale you’ll run at a surplus and can run unlimited.",
+            "createdAt": "2026-08-01T19:13:38.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 24,
+              "retweets": 11,
+              "likes": 191,
+              "views": 105839
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2083598315502064104",
+          "url": "https://x.com/MiniMax_AI/status/2083598315502064104",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "RT @magnific: MiniMax H3 syncs voice to lips natively, per character, in one generation\n\nThis 4-shot scene took one prompt and kept everyth…",
+          "createdAt": "2026-08-01T16:58:44.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 18,
+            "likes": 0,
+            "views": 1008
+          },
+          "media": []
+        },
+        {
+          "id": "2083436133095178445",
+          "url": "https://x.com/MiniMax_AI/status/2083436133095178445",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "RT @RenLeanna: Hiii~ 😏",
+          "createdAt": "2026-08-01T06:14:17.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 1,
+            "likes": 0,
+            "views": 1068
+          },
+          "media": []
+        },
+        {
+          "id": "2083430223920705700",
+          "url": "https://x.com/MiniMax_AI/status/2083430223920705700",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "MiniMax H3: An open model breaking the boundaries between tasks and modalities",
+          "createdAt": "2026-08-01T05:50:48.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 11,
+            "retweets": 8,
+            "likes": 302,
+            "views": 25456
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083428921945780612",
+            "url": "https://x.com/RenLeanna/status/2083428921945780612",
+            "handle": "RenLeanna",
+            "authorName": "Leanna Ren",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2077378379725287424/LYanFv99_normal.jpg",
+            "verified": true,
+            "text": "This exactly echoes our training methodology: language/image/video/audio are all deeply interconnected modalities of human experience. And multimodal intelligence should be grounded in language which is a generalizable and scalable computational system.\n\nReally, really appreciate you digging this up!🙌",
+            "createdAt": "2026-08-01T05:45:37.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 8,
+              "retweets": 3,
+              "likes": 253,
+              "views": 42711
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2083373860796153869",
+          "url": "https://x.com/MiniMax_AI/status/2083373860796153869",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "For the first time, an open video model sits at the same table as the closed frontier. That was the point of H3 - one model across tasks and modalities, priced for production, and in a few days, open for anyone to build on. \n\nBenchmarks are the snapshot. The ecosystem is the story. 🩵",
+          "createdAt": "2026-08-01T02:06:50.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 18,
+            "retweets": 22,
+            "likes": 445,
+            "views": 29451
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083262338514456661",
+            "url": "https://x.com/MTSlive/status/2083262338514456661",
+            "handle": "MTSlive",
+            "authorName": "MTS",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2057947669281263616/aovpVL4b_normal.jpg",
+            "verified": false,
+            "text": "SITUATION EXPLAINED: MiniMax released H3 with open weights, and it's already #1 in video editing.\n\n• Priced at $7.80 per minute of 2K video, against Seedance 2.0 at $22.45 and Kling 3.0 at $20.16\n• It ranks #1 on Artificial Analysis for video editing, #2 for text-to-video behind Gemini Omni Flash, and #3 for image-to-video\n• H3 takes text, images, video, and audio in a single context and generates 5-15 second clips at native 2K, 24fps, with native stereo audio\n• MiniMax is releasing the weights under its Community License within days, which would make it the strongest open-weights video model by a wide margin\n• It launched the same week ByteDance rolled out Seedance 2.5, which now generates 30-second 4K video from a single prompt\n• Seedance 2.5's face consistency across a full 30 seconds is the visible jump, earlier models drifted into a different face partway through\n• Voices are still the obvious tell, the video reads as real long before the audio does\n• Smaller labs building purpose-built video models are now beating frontier labs at this specific task\n\n@theojaffee: \"This is gonna be one of the biggest examples of things that people are gonna do with these models, historical simulations, basically. Nostalgia videos for zoomers.\"",
+            "createdAt": "2026-07-31T18:43:41.000Z",
+            "ageDays": 3,
+            "metrics": {
+              "replies": 6,
+              "retweets": 8,
+              "likes": 287,
+              "views": 54642
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083262027674660864/vid/avc1/1280x720/EMZn5UsGgAbkZlRQ.mp4?tag=14"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083370134144758075",
+          "url": "https://x.com/MiniMax_AI/status/2083370134144758075",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "Robotics is one of the use cases we're most excited about for MiniMax H3. Open weights mean the embodied AI community can build data engines, world models, and policies on top of it without asking permission.\n\nResearchers working on embodied AI: our DMs are open. Happy to support your work and always open to collabs.🩵🫶",
+          "createdAt": "2026-08-01T01:52:01.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 10,
+            "retweets": 11,
+            "likes": 208,
+            "views": 18714
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083119567664971993",
+            "url": "https://x.com/chris_j_paxton/status/2083119567664971993",
+            "handle": "chris_j_paxton",
+            "authorName": "Chris Paxton",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1330994153518411777/2LfHg9GF_normal.jpg",
+            "verified": true,
+            "text": "The new Minimax H3 open-source video generation model looks like it will have great potential for robotics. Lots of robotics advances have been driven by improvements in broader AI and the current interest in world models is letting video gen drive progress quickly",
+            "createdAt": "2026-07-31T09:16:22.000Z",
+            "ageDays": 3,
+            "metrics": {
+              "replies": 9,
+              "retweets": 11,
+              "likes": 299,
+              "views": 35901
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2083361675605086664",
+          "url": "https://x.com/MiniMax_AI/status/2083361675605086664",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "RT @FactoryAI: Join us August 6th for an evening of Open Source with @MiniMax_AI, @Kimi_Moonshot, @baseten, @modal, and other builders.\n\nWe…",
+          "createdAt": "2026-08-01T01:18:25.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 6,
+            "likes": 0,
+            "views": 917
+          },
+          "media": []
+        },
+        {
+          "id": "2083289753097818315",
+          "url": "https://x.com/MiniMax_AI/status/2083289753097818315",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "Thanks for the love @ComfyUI team 🙌 \nMore canvas, more custom nodes, more workflows\nand soon, open weights so you can build whatever wild graph you want. 🧑‍🎨✨",
+          "createdAt": "2026-07-31T20:32:37.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 9,
+            "retweets": 10,
+            "likes": 508,
+            "views": 35939
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083071877891682784",
+            "url": "https://x.com/ComfyUI/status/2083071877891682784",
+            "handle": "ComfyUI",
+            "authorName": "ComfyUI",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2047708517570887680/vasvAmZR_normal.jpg",
+            "verified": true,
+            "text": "MiniMax H3 is now available in ComfyUI via Partner Nodes.\n\n→ Multimodal I/O: T2V, First/Last Frame, Omni Reference\n\n→ Native stereo audio on every clip \n\n→Up to 2K, 5-15s at 24 FPS\n\n→ Edit characters, scenes, dialogue, and voice in place\n\nAPI access is live today. Native open-weight support is coming soon.",
+            "createdAt": "2026-07-31T06:06:51.000Z",
+            "ageDays": 3,
+            "metrics": {
+              "replies": 32,
+              "retweets": 32,
+              "likes": 403,
+              "views": 42661
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083065132910063616/vid/avc1/1600x900/DSvAR6KBp7lauLqB.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083286328570265877",
+          "url": "https://x.com/MiniMax_AI/status/2083286328570265877",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "Ring ring ring… your images are calling 🫨\nThey want motion. They want sound. They want H3.\n\nNow live on @openart_ai in 2K, with open weights coming soon",
+          "createdAt": "2026-07-31T20:19:00.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 7,
+            "retweets": 4,
+            "likes": 296,
+            "views": 22752
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083271389751243021",
+            "url": "https://x.com/openart_ai/status/2083271389751243021",
+            "handle": "openart_ai",
+            "authorName": "OpenArt",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1917348318826389504/5vx77e9X_normal.jpg",
+            "verified": true,
+            "text": "MiniMax H3 is live on OpenArt 🔊 @MiniMax_AI \n\n• 2K video with native audio built right in\n• 5 to 15 second clips\n• Text, image, and audio to video\n• Start frame, end frame, and reference image support\n• Wonder users get unlimited H3 until August 05. Terms & conditions apply.\n\nTry it now: https://t.co/DWLJ3i8LNS",
+            "createdAt": "2026-07-31T19:19:39.000Z",
+            "ageDays": 3,
+            "metrics": {
+              "replies": 14,
+              "retweets": 13,
+              "likes": 134,
+              "views": 21396
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083268509577129984/vid/avc1/1920x1080/cd9zkqoDSr3mPVa4.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083245146108579951",
+          "url": "https://x.com/MiniMax_AI/status/2083245146108579951",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "RT @PixVerse_: MiniMax H3 is now live on PixVerse! @Hailuo_AI\n\n2K video, native audio, and multimodal references in one workflow\n\nMembers c…",
+          "createdAt": "2026-07-31T17:35:22.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 135,
+            "likes": 0,
+            "views": 1058
+          },
+          "media": []
+        },
+        {
+          "id": "2083229901331874046",
+          "url": "https://x.com/MiniMax_AI/status/2083229901331874046",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "From a single clip to finished content with sound, characters, and creative intent intact.\n\nMiniMax H3 is now live on @LeonardoAi. Open weights coming soon, giving creators even more freedom to adapt H3 to their own brands, characters, and workflows.\n\nHuge thanks for the Day 0 support 💜",
+          "createdAt": "2026-07-31T16:34:47.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 9,
+            "retweets": 5,
+            "likes": 531,
+            "views": 41725
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083142947978047937",
+            "url": "https://x.com/LeonardoAi/status/2083142947978047937",
+            "handle": "LeonardoAi",
+            "authorName": "Leonardo.Ai",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2024157284331622400/ogvOcWzi_normal.jpg",
+            "verified": true,
+            "text": "MiniMax H3 is on Leonardo.\n\nMost video models give you a clip. H3 gives you the clip and the soundtrack — with your character and voice locked in from refs. Expect:\n\n- Commercial-grade quality across ads, e-commerce, gaming & UI\n- Best value in its class\n- One lightweight model, fully multimodal\n\nBuilt for one-shot finished content: brand teasers, product videos, fashion films, talking characters",
+            "createdAt": "2026-07-31T10:49:16.000Z",
+            "ageDays": 3,
+            "metrics": {
+              "replies": 8,
+              "retweets": 6,
+              "likes": 494,
+              "views": 60700
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083142884044210176/vid/avc1/1280x720/jbclj65-p3DIkmo_.mp4?tag=14"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083222275701240298",
+          "url": "https://x.com/MiniMax_AI/status/2083222275701240298",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "The best models become more valuable when ambitious teams build on them 🦾💪\nThrilled to see H3 live on @argildotai. \nOpen weights are coming soon... \n\n#MiniMaxH3",
+          "createdAt": "2026-07-31T16:04:29.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 6,
+            "retweets": 5,
+            "likes": 173,
+            "views": 22663
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083180918051688753",
+            "url": "https://x.com/brivael/status/2083180918051688753",
+            "handle": "brivael",
+            "authorName": "Brivael Le Pogam",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2057241969403834368/PFPm3cxd_normal.jpg",
+            "verified": true,
+            "text": "Introducing MiniMax H3 on @argildotai \n\nSome days, the future decides to accelerate.\n\nTwo days ago, we launched the new version of Argil.\n\nToday, I’m extremely happy to announce our  partnership with @MiniMax_AI: H3 is live in Argil.\n\nWe tested it internally. The quality is really solid. An intelligence that reads text, images, video and audio as one language. That captures creative intent at a glance and already delivers production-ready content.\n\nMiniMax H3 will soon be open source. And that’s a real game changer.\n\nFor the occasion, Golden Ticket: 40% off Pro & Business yearly during MiniMax Hive until tonight.\n\nComment \"argil\"\n\nI’ll send you the code in DM.\n\nTo those who create: the field just got wider.\n\nLink 👇",
+            "createdAt": "2026-07-31T13:20:09.000Z",
+            "ageDays": 3,
+            "metrics": {
+              "replies": 4,
+              "retweets": 2,
+              "likes": 17,
+              "views": 23675
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083178898477441024/vid/avc1/2560x1440/ewT1p_bjsPFrx7y5.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083219473558065165",
+          "url": "https://x.com/MiniMax_AI/status/2083219473558065165",
+          "handle": "MiniMax_AI",
+          "authorName": "MiniMax (official)",
+          "verified": false,
+          "text": "Big thanks @runware for being with us since Day 0 🙌\nMore power for builders today, open weights for the community soon.\n\n#MiniMaxH3",
+          "createdAt": "2026-07-31T15:53:21.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 5,
+            "retweets": 4,
+            "likes": 325,
+            "views": 30481
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2083072858675155277",
+            "url": "https://x.com/runware/status/2083072858675155277",
+            "handle": "runware",
+            "authorName": "Runware",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2055214734400425984/LvzRrlgb_normal.jpg",
+            "verified": true,
+            "text": "MiniMax H3 is now on Runware 🎬\n\n- New open-weights flagship video model from MiniMax\n- Native synced audio, generated in the same pass as the video\n- Multi-reference conditioning keeps subjects and scene identity consistent across shots\n- Extend existing clips or audio segments https://t.co/Lww5oj6UBd",
+            "createdAt": "2026-07-31T06:10:45.000Z",
+            "ageDays": 3,
+            "metrics": {
+              "replies": 8,
+              "retweets": 1,
+              "likes": 205,
+              "views": 22575
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083072665166782464/vid/avc1/1920x1080/GFhLG-Mv17KbyAhK.mp4"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

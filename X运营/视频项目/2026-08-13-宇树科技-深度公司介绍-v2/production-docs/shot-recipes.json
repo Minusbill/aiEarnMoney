@@ -1,0 +1,1977 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/timeline.json",
+  "status": "candidate_full_contract_pending_human_voice_and_pilot_review",
+  "methodBoundary": "本批仅把 B 原轨的 29 个审核稿段落绑定到真实静态官网图、公开页面、学校页、交易所原始页和已登记的数据图；它不替代代表段创作签收，也不授权渲染全片。动态网页/官方视频只有在各自文件、扫描报告、使用区间和稳定出入场全部绑定后才可加入具体实现。",
+  "shots": [
+    {
+      "id": "shot-01-spring-gala-question",
+      "timelineBeatId": "beat-01-stage-question",
+      "renderer": "remotion_planned",
+      "narrativeAction": "先以纯纯与 Unitree G1、Go2 的项目封面建立频道和产品范围，再以不透明承接进入 H1 春晚回顾，将“跳舞”收束为认知入口而非公司全貌。",
+      "mainMotion": "still-to-labeled-event-node",
+      "factualSubjects": [
+        {
+          "id": "unitree-2025-spring-gala-performance",
+          "label": "2025 年春晚宇树机器人连续表演",
+          "assetFile": "assets/official-video/cgtn-unitree-2025-spring-gala-safe-hold-v1.mp4"
+        },
+        {
+          "id": "unitree-g1-opening-action",
+          "label": "Unitree G1 官网公开动作",
+          "assetFile": "assets/official-video/g1-learning.mp4"
+        },
+        {
+          "id": "unitree-g1-opening-context",
+          "label": "Unitree G1 官网产品图",
+          "assetFile": "assets/official-g1-hero-original.jpg"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/cover-video-1920x1080.png",
+          "kind": "deterministic_cover_with_separated_concept_and_fact_layers",
+          "evidenceRole": "editorial_explanation",
+          "subject": "纯纯主持人、标题与 Unitree G1、Go2 真实产品主体的确定性封面排版",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "f8b81c379ca7ab6c91dfe4db31fecade8ce9b477169eb97a82e162fe0686b486",
+          "source": "production-docs/cover.json",
+          "sourceContract": "production-docs/cover.json",
+          "sourceContractSha256": "4d7b27f07ac866592854ca385f422d3bf6702afbb4079f4c4243079d8097d4e2",
+          "rightsBoundary": "纯纯只承担品牌主持人；G1 与 Go2 的真实产品素材、概念层和事实边界见 cover.json。封面不证明春晚现场、产品性能、客户交付或公司背书。"
+        },
+        {
+          "file": "assets/official-video/cgtn-unitree-2025-spring-gala-safe-hold-v1.mp4",
+          "kind": "named_media_event_video_safe_derived",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-2025-spring-gala-performance",
+          "subject": "2025 年春晚宇树机器人连续表演",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "d0b152105c5153e90179fbbcaa37bbd074b70fa7ba72bd3f0429163a44c35393",
+          "source": "https://www.youtube.com/watch?v=Fw_dSNxhhY4",
+          "sourceNote": "CGTN 认证频道；页面发布日期 2025-01-28，标题为 Tradition meets tech: Unitree robots dance at Spring Festival Gala。",
+          "rightsBoundary": "仅建立 2025 年春晚舞台上的宇树机器人表演这一认知入口；不由节目镜头证明具体型号、客户交付、产品性能、市场份额或所有观众的认知路径。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/source-qa/cgtn-unitree-2025-spring-gala-safe-hold-v1-visual-flash-scan.json",
+            "reportSha256": "c4188120a9b28902f4b016e98313c69f4e9fa44649e9ffbcb952a9f13b3a7e10",
+            "sourceSha256": "d0b152105c5153e90179fbbcaa37bbd074b70fa7ba72bd3f0429163a44c35393",
+            "usedRange": { "startSec": 0, "endSec": 3.88 },
+            "entryStrategy": "opaque_bridge",
+            "entryStrategyNote": "春晚片段以不透明节目窗口进入；低清来源不全屏放大，标题与来源位于左侧独立区域。",
+            "exitStrategy": "hold_then_cut",
+            "exitStrategyNote": "72.0–75.2 秒为单一镜头，末态在同一派生文件内保持 0.68 秒；随后硬切到 G1 官网动作，禁止把节目机器人与 G1 叠读或 Morph。",
+            "sustainedChanges": [],
+            "humanReview": "pending"
+          }
+        },
+        {
+          "file": "assets/official-video/g1-learning.mp4",
+          "kind": "official_product_video",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-g1-opening-action",
+          "subject": "Unitree G1 人形机器人官网公开动作",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "50c7396cac40c59d3ca6b83a3262261e015831409dd23ae92160e2abc93f08e1",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "只证明官网公开动作展示；开场只使用首段连续动作，不外推客户交付或第三方性能。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/pilot-product/source-qa/g1-learning-product-v40-visual-flash-scan.json",
+            "reportSha256": "fa15baa7db8e089a7c1b6eff049be4840a29245571e5def0878845b205d42ed1",
+            "sourceSha256": "50c7396cac40c59d3ca6b83a3262261e015831409dd23ae92160e2abc93f08e1",
+            "usedRange": { "startSec": 0, "endSec": 6.2 },
+            "entryStrategy": "opaque_bridge",
+            "entryStrategyNote": "2025 春晚节目窗口在完整不透明状态下退出后，G1 从源片首段连续动作进入；不把节目镜头与 G1 叠读或混同型号。",
+            "exitStrategy": "hold_then_cut",
+            "exitStrategyNote": "在源片首个镜位变化前结束动作，再硬切到同型号官网静态图，不运行时冻结或跨源叠加。",
+            "sustainedChanges": [],
+            "humanReview": "pending"
+          }
+        },
+        {
+          "file": "assets/official-g1-hero-original.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-g1-opening-context",
+          "subject": "Unitree G1 人形机器人官网产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3c00dbc254aadbd3b713d41c586d35dbd306e5c06f61c63f941e07b6cfeceaf7",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "只承接同型号产品身份，不从官网图推断价格、客户部署或性能。"
+        }
+      ],
+      "startState": "项目封面完整显示：标题在左，纯纯品牌主持人、G1 与 Go2 真实产品主体在右，所有主体均未裁切。",
+      "endState": "G1 首段官网动作在镜位变化前结束，随后同型号官网图与问题卡稳定可读；春晚节目对象未被伪装成 G1。",
+      "camera": {
+        "kind": "hard-cut-event-to-product",
+        "vector": "先停留项目封面约 1.8 秒，以不透明切换进入 2025 春晚单镜头并在同一文件末态停住，再完整不透明切入 G1 短动作，最后硬切到同型号官网图；不做抖动或交叉淡化。"
+      },
+      "sharedObjectIds": [],
+      "transitionOut": {
+        "mechanism": "hard_cut_evidence",
+        "reason": "H1 只完成认知入口，下一镜改用独立的 G1 产品证据建立公司范围。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          1356
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "00:00.000–00:45.200：春晚标签、公司问题、经营边界。"
+      }
+    },
+    {
+      "id": "shot-02-company-scope",
+      "timelineBeatId": "beat-02-three-questions",
+      "renderer": "remotion_planned",
+      "narrativeAction": "用真实 G1 产品对象建立人形、四足和组件的公司业务范围，并单列模型收入尚未兑现。",
+      "mainMotion": "product-axis-expands",
+      "factualSubjects": [
+        {
+          "id": "unitree-g1",
+          "label": "Unitree G1 人形机器人官网产品图",
+          "assetFile": "assets/official-g1-hero-original.jpg"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/official-g1-hero-original.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-g1",
+          "subject": "Unitree G1 人形机器人官网产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3c00dbc254aadbd3b713d41c586d35dbd306e5c06f61c63f941e07b6cfeceaf7",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "官网图只承担 G1 真实产品呈现；模型研发与收入边界由旁白明确，不由图像推断。"
+        }
+      ],
+      "startState": "G1 官网真实主体完整可见，编辑能力轴尚未展开。",
+      "endState": "人形、四足和组件三个编辑节点落稳，模型收入仍标为未兑现。",
+      "camera": {
+        "kind": "lateral_track",
+        "vector": "从 G1 正面主体向右侧能力轴短距离平移，末态保持静止可读。"
+      },
+      "sharedObjectIds": [],
+      "transitionOut": {
+        "mechanism": "hard_cut_evidence",
+        "reason": "公司范围页已完整退出，再硬切到独立型号动作；不伪造不存在的产品共享变形。"
+      },
+      "hold": {
+        "minSec": 0.7,
+        "reviewFrames": [
+          2004
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "00:45.200–01:06.800：公司范围和具身模型收入边界。"
+      }
+    },
+    {
+      "id": "shot-03-product-triad",
+      "timelineBeatId": "beat-03-products",
+      "renderer": "remotion_planned",
+      "narrativeAction": "按旁白顺序用 G1、Go2、B2 的官网公开动作和对应产品页建立对象；动作只说明官网展示，不代替客户交付或性能排名。",
+      "mainMotion": "product-action-to-product-page",
+      "factualSubjects": [
+        { "id": "unitree-g1-action", "label": "Unitree G1 官网公开动作", "assetFile": "assets/official-video/g1-learning.mp4" },
+        { "id": "unitree-go2-action", "label": "Unitree Go2 官网公开跳跃动作", "assetFile": "assets/official-video/go2-shot-a-safe-hold.mp4" },
+        { "id": "unitree-go2-product-page", "label": "Unitree Go2 官网公开首屏", "assetFile": "ui-capture/unitree-go2-2026-08-13/full.png" },
+        { "id": "unitree-b2-product-page", "label": "Unitree B2 官网公开首屏", "assetFile": "ui-capture/unitree-b2-2026-08-13/full.png" },
+        { "id": "unitree-b2-action", "label": "Unitree B2 官网公开楼梯演示", "assetFile": "assets/official-video/b2-stairs-action-safe-v2.mp4" }
+      ],
+      "sourceAssets": [
+        { "file": "assets/official-video/g1-learning.mp4", "kind": "official_product_video", "evidenceRole": "factual_subject", "subjectId": "unitree-g1-action", "subject": "Unitree G1 人形机器人官网公开动作", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "50c7396cac40c59d3ca6b83a3262261e015831409dd23ae92160e2abc93f08e1", "source": "https://www.unitree.com/g1", "rightsBoundary": "仅证明官网公开动作展示，不证明客户交付、第三方性能或复购。", "visualFlashSource": { "reportFile": "production-docs/pilot-product/source-qa/g1-learning-product-v40-visual-flash-scan.json", "reportSha256": "fa15baa7db8e089a7c1b6eff049be4840a29245571e5def0878845b205d42ed1", "sourceSha256": "50c7396cac40c59d3ca6b83a3262261e015831409dd23ae92160e2abc93f08e1", "usedRange": { "startSec": 0, "endSec": 2.733333 }, "entryStrategy": "opaque_bridge", "entryStrategyNote": "从上一段已完整退出的产品范围页硬切进入源片首段连续动作，不叠加页面与视频。", "exitStrategy": "trim_before_unsafe_frame", "exitStrategyNote": "在首个源片镜位变化前结束，再硬切到 Go2 的独立官方动作。", "sustainedChanges": [], "humanReview": "pending" } },
+        { "file": "assets/official-video/go2-shot-a-safe-hold.mp4", "kind": "official_product_video_safe_derived", "evidenceRole": "factual_subject", "subjectId": "unitree-go2-action", "subject": "Unitree Go2 官网公开跳跃动作", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "de14e82b00cce313bb16a6ac32656a7d7cb4b43fc5d028e3ecfd51e9c2d01496", "source": "https://www.unitree.com/go2", "rightsBoundary": "仅证明官网公开的单镜头跳跃动作，不外推越障能力、客户任务或工业验收。", "visualFlashSource": { "reportFile": "production-docs/pilot/source-qa/go2-shot-a-safe-hold-visual-flash-scan.json", "reportSha256": "75d2349723e2d8eb8d374ed0ccbc94f27755626e0f4d940907092099c303d3db", "sourceSha256": "de14e82b00cce313bb16a6ac32656a7d7cb4b43fc5d028e3ecfd51e9c2d01496", "usedRange": { "startSec": 0, "endSec": 2.733333 }, "entryStrategy": "direct_safe_range", "entryStrategyNote": "安全派生从已扫描的连续动作首帧开始，作为独立产品状态完整进入。", "exitStrategy": "hold_then_cut", "exitStrategyNote": "安全派生在同源稳定末态结束后，硬切到对应 Go2 官方产品页，不叠读两种状态。", "sustainedChanges": [], "humanReview": "pending" } },
+        { "file": "ui-capture/unitree-go2-2026-08-13/full.png", "kind": "official_public_ui_capture_still", "evidenceRole": "factual_subject", "subjectId": "unitree-go2-product-page", "subject": "Unitree Go2 官网公开首屏", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "7972303a336bba30e7101394a77bf11562bd878ee8cf82c23f5a137880d00d3e", "source": "https://www.unitree.com/go2", "rightsBoundary": "只证明官网首屏可见的价格和 Go2 App 下载入口，不延伸为成交价格、销量或用户规模。" },
+        { "file": "ui-capture/unitree-b2-2026-08-13/full.png", "kind": "official_public_ui_capture_still", "evidenceRole": "factual_subject", "subjectId": "unitree-b2-product-page", "subject": "Unitree B2 官网公开首屏", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "4616f32e541d5d4817d43b701f60349c528dfe71ba80a12bfd6ee8d61e6b40bd", "source": "https://www.unitree.com/b2", "rightsBoundary": "只证明官网首屏可见的 Industry Application 定位与 B2 App 下载入口，不推断实际交付、行业份额或性能。" },
+        { "file": "assets/official-video/b2-stairs-action-safe-v2.mp4", "kind": "official_product_video_safe_derived", "evidenceRole": "factual_subject", "subjectId": "unitree-b2-action", "subject": "Unitree B2 官网公开楼梯演示", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "7ae71a84f6b1ace61e99a924f87a1b3ba978e15243ecfd2b264d85b5149054c8", "source": "https://www.unitree.com/b2；derived from assets/official-video/b2-stairs-conclusion-safe-hold-v2.mp4 (SHA-256 f523a9db234c62f7677e4001b664390b7d8df0bbaa5d1ff3a8677fda3c70dcb3)", "rightsBoundary": "保留工作人员和牵引线；不补造自主性、视角或动作，也不替代客户任务证据。", "visualFlashSource": { "reportFile": "production-docs/pilot-product/source-qa/b2-stairs-action-safe-v2-visual-flash-scan.json", "reportSha256": "8b1df188725d3e369b7cd86b83f9d2e7a98834b7b9e0be757bca9fda24f59d19", "sourceSha256": "7ae71a84f6b1ace61e99a924f87a1b3ba978e15243ecfd2b264d85b5149054c8", "usedRange": { "startSec": 0, "endSec": 4.8 }, "entryStrategy": "direct_safe_range", "entryStrategyNote": "二次安全派生已从原片的连续楼梯段起帧，首帧不含加载、黑白闪或镜位切换。", "exitStrategy": "hold_then_cut", "exitStrategyNote": "同一安全派生持续到末态后再硬切到 B2 官方产品图，避免运行时跨源冻结和叠读。", "sustainedChanges": [], "humanReview": "pending" } }
+      ],
+      "startState": "G1 官网公开动作先完整建立，标题和字幕不遮挡主体。",
+      "endState": "B2 动作在同一安全派生内完整播放后，再以官网产品图停住供阅读；下一镜才不透明切到收入结构。",
+      "camera": { "kind": "hard-cut-object-to-page", "vector": "G1 动作、Go2 动作、Go2 官网页、B2 官网页、B2 动作和 B2 官网图依次硬切；每个状态先建立再切换。" },
+      "sharedObjectIds": [],
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "产品对象已建立，下一镜转入不同性质的收入数据，禁止把动作和数据页叠读。" },
+      "hold": { "minSec": 0.8, "reviewFrames": [ 1485 ] },
+      "audioAnchor": { "kind": "narration", "cue": "00:26.400–00:49.360：G1、Go2、B2 的产品定位、官网页和动作展示。" }
+    },
+    {
+      "id": "shot-05-revenue-mix",
+      "timelineBeatId": "beat-04-revenue-mix",
+      "renderer": "remotion_planned",
+      "narrativeAction": "先展示主营收入构成原表，再以原创图解释人形收入占比和客户结构边界。",
+      "mainMotion": "primary-record-to-revenue-split",
+      "factualSubjects": [
+        {
+          "id": "unitree-revenue-mix",
+          "label": "2023 至 2025 年产品主营收入构成",
+          "assetFile": "assets/source-pages/prospectus-p107-product-revenue-mix.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p107-product-revenue-mix.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-revenue-mix",
+          "subject": "宇树各产品主营收入构成原始披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "d92a6d5bf07020849fee377219eb52a496bd28d10c0a78002dd79f2a57aee2b3",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "主营收入与总营收、销量和出货不混用，客户集中度不外推复购。"
+        },
+        {
+          "file": "assets/charts/chart-revenue-mix-2025.png",
+          "kind": "editorial_data_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "依据产品主营收入披露制作的 2025 年收入结构图",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "71068ecf5f4e9dfd862af2f5a01c3593e129a8ff2aeb0be45c5a3b3561d99121",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "原创制图保留时期、单位和来源，不能替代原表或推断客户复购。"
+        }
+      ],
+      "startState": "产品收入原表完整建立，局部数字尚未被编辑图遮盖。",
+      "endState": "收入结构图与客户集中度边界可读，原表已完全退出。",
+      "camera": {
+        "kind": "source_to_diagram",
+        "vector": "原表先停稳，随后由不透明证据台承接到收入结构图，禁止半透明叠读。"
+      },
+      "sharedObjectIds": [],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "经营结构问题已经收束，创始人章节改用独立的学校和披露材料开始。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          5163
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "02:20.100–02:52.100：收入构成、境外收入和客户集中度。"
+      }
+    },
+    {
+  "id": "shot-06-founder-education",
+  "timelineBeatId": "beat-07-founder-xdog",
+  "renderer": "remotion_planned",
+  "narrativeAction": "先用带身份标识的真实王兴兴画面建立人物，再从浙江理工和上海大学的学校原始页核对教育经历、毕业年份和 XDog，不先给人物性格判断。",
+  "mainMotion": "source-page-to-timeline-entry",
+  "factualSubjects": [
+    {
+      "id": "wang-xingxing-identity-frame",
+      "label": "王兴兴的具名身份画面",
+      "assetFile": "assets/founder/wang-xingxing-cctv-zstu.jpg"
+    },
+    {
+      "id": "wang-zstu-record",
+      "label": "王兴兴浙江理工大学校友材料",
+          "assetFile": "assets/founder-derived/f02-zstu-full-display-1024w.png"
+        },
+        {
+          "id": "wang-shu-record",
+          "label": "王兴兴上海大学校友与 XDog 材料",
+          "assetFile": "assets/founder-derived/f01-shu-full-display-1024w.png"
+        }
+  ],
+  "sourceAssets": [
+    {
+      "file": "assets/founder/wang-xingxing-cctv-zstu.jpg",
+      "kind": "named_person_identity_frame",
+      "evidenceRole": "factual_subject",
+      "subjectId": "wang-xingxing-identity-frame",
+      "subject": "王兴兴的具名身份画面",
+      "sourceAuthenticity": "official_public",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "edd6e41df36d2bac217e83589c5e889cc8a209e66c0278a776c06ee98b543754",
+      "source": "https://alumni.zstu.edu.cn/info/1093/3057.htm",
+      "sourceNote": "浙江理工大学校友页面嵌入的 CCTV 画面；画面下三分之一直接标注王兴兴姓名与宇树科技身份。",
+      "rightsBoundary": "仅以保留原画面身份标识的短时编辑性引用建立人物身份；不从肖像推断学历、控制权、性格、能力或经营结果。学历和控制权仍分别由学校材料与上交所原始披露证明。"
+    },
+    {
+      "file": "assets/founder-derived/f02-zstu-full-display-1024w.png",
+          "kind": "official_page_display_derivative",
+          "evidenceRole": "factual_subject",
+          "subjectId": "wang-zstu-record",
+          "subject": "王兴兴浙江理工大学 2013 届机械电子工程材料",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fabadb7428df6ab5d2adc5f44f48f18ab91f21ca208d94b2691021f2c3f619ab",
+          "source": "https://alumni.zstu.edu.cn/info/1093/3057.htm",
+          "rightsBoundary": "等比显示派生不裁切、重绘或补全，原始学校页仍为事实锚点。"
+        },
+        {
+          "file": "assets/founder-derived/f01-shu-full-display-1024w.png",
+          "kind": "official_page_display_derivative",
+          "evidenceRole": "factual_subject",
+          "subjectId": "wang-shu-record",
+          "subject": "王兴兴上海大学硕士和 XDog 学校材料",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "d68d21778fe4e7f66db409c58cdd676a707cfd03bace9347d582a3db3e9c71eb",
+          "source": "https://alumni.shu.edu.cn/info/1018/3152.htm",
+          "rightsBoundary": "等比显示派生保留学校页上下文，人物和 XDog 不外推性格或动机。"
+        }
+      ],
+  "startState": "带姓名与身份标识的王兴兴真实画面完整建立，人物、字幕和原有身份栏均不被遮挡。",
+      "endState": "上海大学学校页中的硕士、2016 年和 XDog 原始材料稳定可读。",
+      "camera": {
+        "kind": "page_focus",
+        "vector": "先停完整页，再一次局部聚焦；两份学校页之间用不透明桥接，不同时可读。"
+      },
+      "sharedObjectIds": [
+        "founder-timeline"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "founder-timeline",
+        "reason": "学校材料在不可读后交给同一条编辑日期线，避免页面与时间线叠读。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          5901
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "02:52.100–03:16.700：学历、毕业、XDog 与 2016 年创业。"
+      }
+    },
+    {
+      "id": "shot-07-technology-path",
+      "timelineBeatId": "beat-07-founder-xdog",
+      "renderer": "remotion_planned",
+      "narrativeAction": "把学校原始材料中的早期四足作品收束为编辑技术路径，不把因果关系伪装成一手结论。",
+      "mainMotion": "date-line-extends",
+      "factualSubjects": [
+        {
+          "id": "xdog-school-record",
+          "label": "学校页面中的 XDog 原始材料",
+          "assetFile": "assets/founder-derived/f01-shu-xdog-region.png"
+        },
+        {
+          "id": "unitree-establishment-record",
+          "label": "宇树有限于 2016 年 8 月设立的上交所披露页",
+          "assetFile": "assets/founder/unitree-prospectus-establishment-p046.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/founder-derived/f01-shu-xdog-region.png",
+          "kind": "official_page_crop",
+          "evidenceRole": "factual_subject",
+          "subjectId": "xdog-school-record",
+          "subject": "上海大学校友页中的 XDog 原始材料",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "e9d139385ee350a44f2fc094330c7794ff16a03e549079662a2042284c8751e9",
+          "source": "https://alumni.shu.edu.cn/info/1018/3152.htm",
+          "rightsBoundary": "确定性裁切仅用于聚焦学校页内容，电驱四足到人形是编辑关系梳理。"
+        },
+        {
+          "file": "assets/founder/xdog-shu.png",
+          "kind": "official_school_published_product_photo",
+          "evidenceRole": "factual_subject",
+          "subject": "王兴兴读研期间开发的四足机器人 XDog",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "7f63034ea7f1cee192618d3e71d8790e67780e60e8d9b4c14f3b7f7abf3de706",
+          "source": "https://alumni.shu.edu.cn/info/1018/3152.htm",
+          "rightsBoundary": "源文件自带透明背景，只显示学校公开材料中的 XDog 真实外观；不称为宇树当前在售型号或三维模型。"
+        },
+        {
+          "file": "assets/founder/unitree-prospectus-establishment-p046.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-establishment-record",
+          "subject": "宇树有限于 2016-08-26 在杭州设立的上交所原始披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "4860645d424cb7e70c2b937c8fb4b9ec1656c65497edc6a48facd064603073c0",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "只证明设立日期与登记地，不由此推断团队规模、产品成熟度或后续经营。"
+        }
+      ],
+      "startState": "XDog 原始区域完整可读，编辑日期线尚未建立。",
+      "endState": "日期线连接早期四足与后续人形，关系标为编辑解释而非原文结论。",
+      "camera": {
+        "kind": "horizontal_extend",
+        "vector": "从 XDog 原始区域向右延展一条日期线，末态停止，不制造产品 Morph。"
+      },
+      "sharedObjectIds": [
+        "founder-timeline"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "founder-timeline",
+        "reason": "同一条日期线继续承接当前职务和控制权，人物材料不重新入场。"
+      },
+      "hold": {
+        "minSec": 0.6,
+        "reviewFrames": [
+          6147
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "03:16.700–03:24.900：电驱四足能力扩展到人形的编辑关系。"
+      }
+    },
+    {
+      "id": "shot-08-founder-control",
+      "timelineBeatId": "beat-07-founder-xdog",
+      "renderer": "remotion_planned",
+      "narrativeAction": "用招股书原页锁定董事长、总经理、CTO 与发行前表决权结构，收住不作经营预测。",
+      "mainMotion": "timeline-to-primary-record-lock",
+      "factualSubjects": [
+        {
+          "id": "wang-control",
+          "label": "王兴兴职务与发行前表决权结构",
+          "assetFile": "assets/source-pages/prospectus-p065-founder-control.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p065-founder-control.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "wang-control",
+          "subject": "王兴兴当前职务和发行前表决权结构",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "7f523c682605fb340788dbc147ae437100bbe2c2592bd1e69ed619d465005799",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "只陈述招股书披露时点的履历和权利结构，不推断未来经营结果。"
+        }
+      ],
+      "startState": "编辑日期线已建立，招股书页仍被不透明证据台遮住。",
+      "endState": "三项职务与发行前控制权在原始页上下文中稳定可读。",
+      "camera": {
+        "kind": "record_lock",
+        "vector": "日期线先完全退出，再在原始披露页上局部框选，镜头停住供阅读。"
+      },
+      "sharedObjectIds": [
+        "founder-timeline"
+      ],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "人物与控制权章节已经由原始页收束，增长章节另起量价数据的可读状态。"
+      },
+      "hold": {
+        "minSec": 0.9,
+        "reviewFrames": [
+          6546
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "03:24.900–03:38.200：三项职务、近七成表决权与边界。"
+      }
+    },
+    {
+      "id": "shot-09-quadruped-volume-price",
+      "timelineBeatId": "beat-05-quadruped-volume-price",
+      "renderer": "remotion_planned",
+      "narrativeAction": "先给产品收入原始资料，再让四足销量上升和平均售价下降在同一量价图中落稳。",
+      "mainMotion": "dual-metric-spread",
+      "factualSubjects": [
+        {
+          "id": "product-revenue-record",
+          "label": "宇树产品收入构成原始披露",
+          "assetFile": "assets/source-pages/prospectus-p107-product-revenue-mix.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p107-product-revenue-mix.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "product-revenue-record",
+          "subject": "宇树产品收入构成原始披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "d92a6d5bf07020849fee377219eb52a496bd28d10c0a78002dd79f2a57aee2b3",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "原始披露只作量价图的事实依据，平均售价不等于同款连续降价。"
+        },
+    {
+      "file": "assets/charts/chart-volume-price-2023-2025.png",
+      "kind": "editorial_data_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "基于招股书制作的四足和人形量价关系图",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "e0e79314684441046220f4d4ffeebb7dd9358694c8bf1d7b6662a3dd091f0ea7",
+      "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+      "rightsBoundary": "原创图明确区分销量、出货和产品组合平均售价，不能替代原始页。"
+    },
+    {
+      "file": "assets/derived/volume-price-stage-v2-safe-hold.mp4",
+      "kind": "derived_editorial_data_motion",
+      "evidenceRole": "editorial_explanation",
+      "subject": "2023–2025 年四足销量与产品组合平均售价的动态空间表达",
+      "sourceAuthenticity": "editorial",
+      "depictsClaimedObject": false,
+      "placeholder": false,
+      "fileSha256": "885f56b72d115360394a70096732783848ed04ac570db2a52b45d2d34e086764",
+      "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+      "derivation": "由 V02 量价派生文件（afa3c2e45da49d198e87898acf98c498cd115e8182b87eeb3c1d3fcc78ec5190）在同一视频内复制稳定末帧 82 帧，使其精确覆盖 855 帧章节时长；数值仍只来自 D19/D20。",
+      "rightsBoundary": "3D 只表达数值量级和时间推进，不代表机器人、真实场景或额外产品性能；旧字幕已从派生视频移除，正式文字只由 captions.json 提供。",
+      "sourceFileSha256": "afa3c2e45da49d198e87898acf98c498cd115e8182b87eeb3c1d3fcc78ec5190",
+      "visualFlashReport": "production-docs/source-qa/volume-price-stage-v2-safe-hold-visual-flash-scan.json",
+      "visualFlashReportSha256": "623dd703e63bbbdac5687916a7847f2f03645c85c85e3077dd7952dcf82af903",
+      "visualFlashSource": {
+        "reportFile": "production-docs/source-qa/volume-price-stage-v2-safe-hold-visual-flash-scan.json",
+        "sourceSha256": "885f56b72d115360394a70096732783848ed04ac570db2a52b45d2d34e086764",
+        "reportSha256": "623dd703e63bbbdac5687916a7847f2f03645c85c85e3077dd7952dcf82af903",
+        "usedRange": { "startSec": 0, "endSec": 28.5 },
+        "entryStrategy": "opaque_bridge",
+        "entryStrategyNote": "量价图从首帧完整进入；收入结构与量价图之间使用不透明信息桥，不叠加两套可读状态。",
+        "exitStrategy": "hold_then_cut",
+        "exitStrategyNote": "原量价动画结束后在同一派生文件内保持 82 帧稳定末态；后续人形销量页再通过不透明信息桥切换，不运行时跨解码源冻结。",
+        "sustainedChanges": []
+      }
+    }
+      ],
+      "startState": "原始披露页完整可读，量价图尚未建立。",
+      "endState": "四足销量和均价两条量尺均在带单位的图中落稳。",
+      "camera": {
+        "kind": "chart_reveal",
+        "vector": "从原始页不透明切至数据图，先出现销量量尺，再出现均价量尺。"
+      },
+      "transitionOut": {
+        "mechanism": "opaque_bridge",
+        "reason": "四足量价与人形销量/出货是不同口径，量价图完整停留后以不透明信息桥切换，不把坐标轴伪装成可连续的同一对象。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          7266
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "03:38.200–04:02.200：四足销量、均价与增长解释。"
+      }
+    },
+    {
+      "id": "shot-10-humanoid-shipments",
+      "timelineBeatId": "beat-06-humanoid-shipments",
+      "renderer": "remotion_planned",
+      "narrativeAction": "在原始页中区分 H1、G1、销量和出货量，避免将组合变化讲成单一型号降价。",
+      "mainMotion": "model-change-to-shipment-fork",
+      "factualSubjects": [
+        {
+          "id": "humanoid-margin-record",
+          "label": "H1、G1 产品组合与毛利率披露",
+          "assetFile": "assets/source-pages/prospectus-p212-product-margin-context.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p212-product-margin-context.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "humanoid-margin-record",
+          "subject": "H1、G1 产品组合和价格变化原始披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "99b061c72030809f55e89ff727e4250375602591a26aad41d5e20be2975d7d76",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "组合平均售价不等于任何单一型号连续降价，出货不能视作已确认销量。"
+        }
+      ],
+      "startState": "量价坐标轴保留，H1 与 G1 的原始说明尚未同时被编辑标签覆盖。",
+      "endState": "5,215 台销量和 5,511 台出货量分成两条明确路径。",
+      "camera": {
+        "kind": "fork_focus",
+        "vector": "先在 H1/G1 原始材料建立，再沿同一坐标轴分流到销量和出货标签。"
+      },
+      "sharedObjectIds": [
+        "volume-price-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "volume-price-axis",
+        "reason": "量价与产品组合仍是下一镜的同一解释对象，保持坐标轴连续。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          8232
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "04:02.200–04:34.400：H1、G1、5,215 台销量和 5,511 台出货。"
+      }
+    },
+    {
+      "id": "shot-11-product-mix-growth",
+      "timelineBeatId": "beat-05-quadruped-volume-price",
+      "renderer": "remotion_planned",
+      "narrativeAction": "用产品组合原始说明解释均价、成本和竞争三项条件，不把关联写成单一确定原因。",
+      "mainMotion": "mix-to-revenue-lift",
+      "factualSubjects": [
+        {
+          "id": "product-mix-record",
+          "label": "H1 与 G1 产品组合原始说明",
+          "assetFile": "assets/source-pages/prospectus-p212-product-margin-context.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p212-product-margin-context.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "product-mix-record",
+          "subject": "产品组合、成本和竞争压力的招股书说明",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "99b061c72030809f55e89ff727e4250375602591a26aad41d5e20be2975d7d76",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "只解释披露中的组合和价格因素，不承诺销量或毛利率继续变化。"
+        }
+      ],
+      "startState": "量价轴的销量和出货分流已稳定可读。",
+      "endState": "H1/G1 组合变化与人形收入增长在原始说明边界中停住。",
+      "camera": {
+        "kind": "axis_to_record",
+        "vector": "沿同一量价轴收束后切入原始说明页，局部聚焦不遮住来源。"
+      },
+      "sharedObjectIds": [
+        "volume-price-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "增长发动机讲完后转入经营质量，量价图必须完全退出再出现财务原始页。"
+      },
+      "hold": {
+        "minSec": 0.7,
+        "reviewFrames": [
+          8883
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "04:34.400–04:56.100：产品组合、成本、竞争与人形收入。"
+      }
+    },
+    {
+      "id": "shot-12-operating-2025",
+      "timelineBeatId": "beat-08-operating-quality",
+      "renderer": "remotion_planned",
+      "narrativeAction": "先给 2025 财务原页，再拆出收入、毛利、现金流和研发四项不同口径。",
+      "mainMotion": "financial-metric-split",
+      "factualSubjects": [
+        {
+          "id": "unitree-financial-2025",
+          "label": "宇树 2025 年财务亮点原始披露",
+          "assetFile": "assets/source-pages/prospectus-p035-financial-highlights.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p035-financial-highlights.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-financial-2025",
+          "subject": "2025 年收入、利润、现金流和研发原始披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "89a2ee9b0daded3330080290ef3f86726f65fdca593f0547a6e5315f68a592ff",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "经营现金流不等于自由现金流，所有数字保留 2025 年和原始页口径。"
+        },
+        {
+          "file": "assets/charts/chart-operating-quality-2025.png",
+          "kind": "editorial_data_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "依据 2025 财务披露制作的经营质量关系图",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "347b0610868da9659009e829cfd916270eba97f880babe74dfa23fdc744e2596",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "原创图说明指标关系，不能取代原始财务披露或预测下一年度。"
+        }
+      ],
+      "startState": "完整财务原页先建立，编辑数字尚未覆盖页面。",
+      "endState": "收入、毛利、现金流和研发四层在原创图中分开且可读。",
+      "camera": {
+        "kind": "record_to_metric_split",
+        "vector": "原页停住后由不透明证据台进入关系图，数字按口径逐层展开。"
+      },
+      "sharedObjectIds": [
+        "operating-metrics"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "operating-metrics",
+        "reason": "同一财务口径继续解释股份支付，避免重新搭建一套数字墙。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          9462
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "04:56.100–05:15.400：2025 收入、毛利、现金流和研发。"
+      }
+    },
+    {
+      "id": "shot-13-share-payment",
+      "timelineBeatId": "beat-08-operating-quality",
+      "renderer": "remotion_planned",
+      "narrativeAction": "在同一财务原页中解释归母、扣非与股份支付，禁止把非现金理解成没有经济成本。",
+      "mainMotion": "primary-record-reticle-lock",
+      "factualSubjects": [
+        {
+          "id": "share-payment-record",
+          "label": "股份支付与利润口径原始披露",
+          "assetFile": "assets/source-pages/prospectus-p035-financial-highlights.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p035-financial-highlights.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "share-payment-record",
+          "subject": "归母利润、扣非利润和股份支付原始披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "89a2ee9b0daded3330080290ef3f86726f65fdca593f0547a6e5315f68a592ff",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "股份支付不涉及当期现金流出，不等于没有经济成本；不做利润预测。"
+        }
+      ],
+      "startState": "经营质量关系图保持单一可读状态，原始页在深色承接后再出现。",
+      "endState": "股份支付解释和三种利润/现金口径落稳，页面无其他数字叠读。",
+      "camera": {
+        "kind": "reticle_focus",
+        "vector": "在完整原始页建立后一次框选股份支付文字，结束后静止供阅读。"
+      },
+      "sharedObjectIds": [
+        "operating-metrics"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "operating-metrics",
+        "reason": "同一经营指标接入 2026Q1 变化，读者不需在不同图表间重新找分母。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          10152
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "05:15.400–05:38.400：归母、扣非、股份支付和现金流。"
+      }
+    },
+    {
+      "id": "shot-14-q1-pressure",
+      "timelineBeatId": "beat-08-operating-quality",
+      "renderer": "remotion_planned",
+      "narrativeAction": "用经审阅一季度原页建立收入增长、扣非和现金承压的同期关系，不推全年。",
+      "mainMotion": "q1-opposed-arrows",
+      "factualSubjects": [
+        {
+          "id": "unitree-q1",
+          "label": "宇树 2026 年一季度经审阅更新",
+          "assetFile": "assets/source-pages/prospectus-p037-q1-update.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p037-q1-update.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-q1",
+          "subject": "2026 年一季度收入、利润和经营现金流更新",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "e17d2e0bfc40383ab966322db86a5d579b0bb71a8eeff8dc44612edb0b574414",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "单季数据及公司归因不外推全年，经营现金流仍不等于自由现金流。"
+        },
+        {
+          "file": "assets/charts/chart-operating-quality-2025.png",
+          "kind": "editorial_data_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "与一季度更新并列的经营质量关系背景",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "347b0610868da9659009e829cfd916270eba97f880babe74dfa23fdc744e2596",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "原创图只解释口径关系，不把单季度箭头变成全年预测。"
+        }
+      ],
+      "startState": "一季度原页完整建立，2025 图表已退出。",
+      "endState": "收入上行与扣非/现金承压在统一时点和单位下落稳。",
+      "camera": {
+        "kind": "record_to-opposed-metrics",
+        "vector": "原页经不透明承接进入上下两组箭头，末态保留来源和时点。"
+      },
+      "sharedObjectIds": [
+        "operating-metrics"
+      ],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "经营质量在一季度边界收住，同行比较必须重新建立同期间、同样本的原始表。"
+      },
+      "hold": {
+        "minSec": 0.9,
+        "reviewFrames": [
+          11226
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "05:38.400–06:14.200：2026Q1 压力、公司归因和观察边界。"
+      }
+    },
+    {
+      "id": "shot-15-peer-revenue",
+      "timelineBeatId": "beat-09-domestic-peers",
+      "renderer": "remotion_planned",
+      "narrativeAction": "先用五家公司各自的官网产品素材建立对象，再在招股书列示的同期间表格中建立营收位置，不加综合排名。",
+      "mainMotion": "product-register-to-peer-revenue-positioning",
+      "factualSubjects": [
+        {
+          "id": "peer-operating-table",
+          "label": "五家机器人公司 2025 年经营对比表",
+          "assetFile": "assets/source-pages/prospectus-p140-peers-operating-table.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p140-peers-operating-table.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "peer-operating-table",
+          "subject": "五家公司 2025 年营收和扣非经营表",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9dd953ef26df6ef0f3d407929331080030fd71b93e591c07123c265785745c3d",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "五家公司是招股书样本，不构成全行业、国家或技术排名。"
+        },
+        {
+          "file": "assets/charts/chart-china-peers-2025.png",
+          "kind": "editorial_data_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "依据五家公司经营表制作的收入位置图",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "e242abbc0bdf7b22d9475d5f635e0459acfc1cf894ddb26ecea60849581faac7",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "原创图保留同期间经营样本边界，不发放技术或国家排名。"
+        },
+        {
+          "file": "assets/peer-official/ubtech-walker-s-official.webp",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "优必选 Walker S",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "539f395701d22bb2819f5f4fb1b4a441bb456afa288d9e1da1ff81f007c16aa5",
+          "source": "https://www.ubtrobot.com/cn/humanoid/products/walker-s",
+          "rightsBoundary": "只建立官网公开的工业人形产品形态。"
+        },
+        {
+          "file": "assets/official-g1-hero-original.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree G1 人形机器人",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3c00dbc254aadbd3b713d41c586d35dbd306e5c06f61c63f941e07b6cfeceaf7",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "缩略图仅用于识别宇树的公开产品形态。"
+        },
+        {
+          "file": "assets/peer-official/dobot-cra-safe-1.10-4.70.mp4",
+          "kind": "official_product_video_safe_derivative",
+          "evidenceRole": "factual_subject",
+          "subject": "越疆 CRA 系列协作机械臂官网公开演示",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "00804f271f12a00ffd79ee0ec7159820c8922bd29590d72aa12389b91db9efa4",
+          "source": "https://www.dobot.cn/products/cra-series/cra.html",
+          "rightsBoundary": "只证明官网公开的协作机械臂产品形态，不比较任务效果或产品优劣。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/pilot-peer/rebuild-v2/source-qa/dobot-cra-safe-visual-flash-scan.json",
+            "reportSha256": "bfc3983cb129d308a3b66e5e50f9a7e77bff49b884a5667b2e21b4a97851edfe",
+            "sourceSha256": "00804f271f12a00ffd79ee0ec7159820c8922bd29590d72aa12389b91db9efa4",
+            "usedRange": { "startSec": 0, "endSec": 3.033333 },
+            "entryStrategy": "direct_safe_range",
+            "entryStrategyNote": "CRA 安全派生从已扫描的稳定首帧开始，直接切入独立公司产品镜头。",
+            "exitStrategy": "hold_then_cut",
+            "exitStrategyNote": "安全片段在稳定末态停留后直接切入 X30 官网产品图，不叠加两套可读状态。",
+            "sustainedChanges": [],
+            "humanReview": "pending"
+          }
+        },
+        {
+          "file": "assets/peer-official/deeprobotics-x30-safe-0.15-2.60-hold-v2.mp4",
+          "kind": "official_product_video_safe_derivative",
+          "evidenceRole": "factual_subject",
+          "subject": "云深处绝影 X30 官网公开越障演示",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3f3c31aed3d03408ad30b3a8ef76f2e08d83978aac99ef7d11d319d342fb2f88",
+          "source": "https://www.deeprobotics.cn/robot/index/product3.html",
+          "rightsBoundary": "只证明官网公开的单一连续越障演示和行业级四足产品形态，不把短演示改写成第三方性能、客户交付或产品排名。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/peer-source-qa/deeprobotics-x30-safe-0.15-2.60-hold-v2-visual-flash-scan.json",
+            "reportSha256": "ae4f2bf5d3e34e61c3e268d1be09b9e68dccb450edf5c8d027e66958bd9264bb",
+            "sourceSha256": "3f3c31aed3d03408ad30b3a8ef76f2e08d83978aac99ef7d11d319d342fb2f88",
+            "usedRange": { "startSec": 0, "endSec": 4.1 },
+            "entryStrategy": "direct_safe_range",
+            "entryStrategyNote": "4:3 官方视频完整置于 16:9 安全框，避免裁掉机器人主体。",
+            "exitStrategy": "hold_then_cut",
+            "exitStrategyNote": "越障动作结束后，在同一派生文件内复制稳定末帧至 4.5 秒，再不透明切入下一家产品。",
+            "sustainedChanges": [],
+            "humanReview": "pending"
+          }
+        },
+        {
+          "file": "assets/peer-official/leju-kuavo-5-official.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "乐聚 KUAVO 5 / 5-W",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "beb1b42efd1c3bb49bd00d131c8244c251daa6f4d9a79c35870d9fda2877996b",
+          "source": "https://www.lejurobot.cn/zh/products/kuavo-5",
+          "rightsBoundary": "只证明官网公开的双足与轮式人形形态，不推断量产规模、交付或性能。"
+        }
+      ],
+      "startState": "优必选、越疆、云深处和乐聚的官网产品形态依次建立，宇树以官网 G1 缩略图与经营图中的同一公司身份对应。",
+      "endState": "营收位置落稳，所有公司仍保留样本边界。",
+      "camera": {
+        "kind": "table_to-plot",
+        "vector": "原表先停住，再用不透明证据台进入营收位置图。"
+      },
+      "sharedObjectIds": [
+        "peer-operating-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "peer-operating-axis",
+        "reason": "同一组公司继续解释扣非净利率，保持公司身份和年份不变。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          11703
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "06:14.200–06:30.100：五家公司营收位置。"
+      }
+    },
+    {
+      "id": "shot-16-peer-profit",
+      "timelineBeatId": "beat-09-domestic-peers",
+      "renderer": "remotion_planned",
+      "narrativeAction": "在同一家公司样本上只展开扣非净利率和综合毛利率，不将经营结果说成技术胜负。",
+      "mainMotion": "peer-profit-layer",
+      "factualSubjects": [
+        {
+          "id": "peer-profit-table",
+          "label": "五家机器人公司扣非净利率原始表",
+          "assetFile": "assets/source-pages/prospectus-p140-peers-operating-table.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p140-peers-operating-table.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "peer-profit-table",
+          "subject": "五家公司 2025 年扣非净利率原始披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9dd953ef26df6ef0f3d407929331080030fd71b93e591c07123c265785745c3d",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "只比较表中同期间经营数字，不由利润率推断技术路线优劣。"
+        },
+        {
+          "file": "assets/charts/chart-china-peers-2025.png",
+          "kind": "editorial_data_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "依据同期间经营表制作的扣非净利率关系图",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "e242abbc0bdf7b22d9475d5f635e0459acfc1cf894ddb26ecea60849581faac7",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "编辑图不增加排行、预测或公司外的样本。"
+        }
+      ],
+      "startState": "五家公司营收位置已经稳定，产品范围标签仍可见。",
+      "endState": "扣非净利率和毛利率关系落稳，未出现奖牌或胜负标签。",
+      "camera": {
+        "kind": "axis_layer",
+        "vector": "沿既有同期间坐标轴加入利润层，停止后保留来源。"
+      },
+      "sharedObjectIds": [
+        "peer-operating-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "peer-operating-axis",
+        "reason": "公司样本不变，下一镜只补产品范围和可比性边界。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          12165
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "06:30.100–06:45.500：扣非净利率和综合毛利率差异。"
+      }
+    },
+    {
+      "id": "shot-17-peer-scope",
+      "timelineBeatId": "beat-09-domestic-peers",
+      "renderer": "remotion_planned",
+      "narrativeAction": "让五家公司的产品范围常驻，明确经营可比不等于技术总排名。",
+      "mainMotion": "scope-label-lock",
+      "factualSubjects": [
+        {
+          "id": "peer-scope-table",
+          "label": "五家机器人公司产品范围与经营表",
+          "assetFile": "assets/source-pages/prospectus-p140-peers-operating-table.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p140-peers-operating-table.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "peer-scope-table",
+          "subject": "五家公司产品范围和经营样本原始披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9dd953ef26df6ef0f3d407929331080030fd71b93e591c07123c265785745c3d",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "产品范围用于解释可比性，不代表全行业格局或技术排名。"
+        }
+      ],
+      "startState": "同期间经营坐标轴可读，范围标签尚未全部出现。",
+      "endState": "每家公司范围标签完整，结论锁在经营样本边界内。",
+      "camera": {
+        "kind": "label_lock",
+        "vector": "在同一坐标轴上依次锁定产品范围标签，不移动公司点位。"
+      },
+      "sharedObjectIds": [
+        "peer-operating-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "中国经营样本到此收束，海外章节改用各公司独立公开页面，不混成一张财务表。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          12789
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "06:45.500–07:06.300：产品范围、经营结果与技术可比边界。"
+      }
+    },
+    {
+      "id": "shot-18-overseas-tesla-atlas",
+      "timelineBeatId": "beat-10-overseas-routes",
+      "renderer": "remotion:UnitreeOverseasRoutesPilotV1",
+      "narrativeAction": "先以 Atlas、Optimus、Figure 的官方真实对象建立海外公开路线，再按旁白落到 Atlas 与 Optimus；不把路线展示扩写成经营比较。",
+      "mainMotion": "route-axis-first-focus",
+      "factualSubjects": [
+        {
+          "id": "tesla-optimus",
+          "label": "Tesla Optimus 官方 AI 页面产品图",
+          "assetFile": "assets/overseas-official/tesla-optimus-ai-20260815.avif"
+        },
+        {
+          "id": "atlas",
+          "label": "Boston Dynamics Atlas 公开产品页",
+          "assetFile": "ui-capture/atlas-2026-08-13/full.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/overseas-official/tesla-optimus-ai-20260815.avif",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subjectId": "tesla-optimus",
+          "subject": "Tesla Optimus 官方 AI 页面产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "1e9068961be2dc474b30491b23d7d942ea7e62ecc046ed5abe1143777fc0fb4c",
+          "source": "https://www.tesla.com/AI",
+          "rightsBoundary": "只建立 Optimus 公开路线；不证明商业化、客户结果、收入、利润或出货。"
+        },
+        {
+          "file": "ui-capture/atlas-2026-08-13/full.png",
+          "kind": "official_public_page_capture",
+          "evidenceRole": "factual_subject",
+          "subjectId": "atlas",
+          "subject": "Boston Dynamics Atlas 公开产品页",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "cef81c336f0be225f6035542c92eec95c35d72182d19bacf7b3b4c97c2f580e2",
+          "source": "https://bostondynamics.com/products/atlas/",
+          "rightsBoundary": "只用于公开路线和任务呈现，不等同客户部署、收入或出货数据。"
+        }
+      ],
+      "startState": "三家官方真实对象按公司独立可见；总览与后续单对象镜头均不叠压。",
+      "endState": "Atlas 与 Optimus 的公开任务路线在编辑任务轴上可读。",
+      "camera": {
+        "kind": "page_to-route-axis",
+        "vector": "每张真实对象页先轻收镜并停住，再经硬切或不透明桥接进入下一状态。"
+      },
+      "sharedObjectIds": [
+        "global-route-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "global-route-axis",
+        "reason": "同一任务轴继续承接 Figure 与宇树，不建立不存在的同口径财务比较。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          13629
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "04:07.175–04:22.075：海外路线总览，以及 Atlas、Optimus 的公开路线。"
+      }
+    },
+    {
+      "id": "shot-19-overseas-figure-unitree",
+      "timelineBeatId": "beat-10-overseas-routes",
+      "renderer": "remotion:UnitreeOverseasRoutesPilotV1",
+      "narrativeAction": "用 Figure 03 官方产品图和宇树已披露硬件事实区分路线展示与经营证据密度。",
+      "mainMotion": "route-axis-second-focus",
+      "factualSubjects": [
+        {
+          "id": "figure",
+          "label": "Figure 03 官方产品图",
+          "assetFile": "assets/overseas-official/figure-03-official-20260815.jpg"
+        },
+        {
+          "id": "unitree-g1-overseas-axis",
+          "label": "Unitree G1 官网产品图",
+          "assetFile": "assets/official-g1-hero-original.jpg"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/overseas-official/figure-03-official-20260815.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subjectId": "figure",
+          "subject": "Figure 03 官方产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9456f460d7ecc286ea39105036e12f306807c7d62b0a48f7c90ccf013397666e",
+          "source": "https://www.figure.ai/figure",
+          "rightsBoundary": "官方产品图只证明公开路线陈述，不替代客户结果或机器人业务财务。"
+        },
+        {
+          "file": "assets/official-g1-hero-original.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-g1-overseas-axis",
+          "subject": "Unitree G1 人形机器人官网产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3c00dbc254aadbd3b713d41c586d35dbd306e5c06f61c63f941e07b6cfeceaf7",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "只建立宇树已披露硬件路线，不把 G1 冒充为海外公司的产品或经营证据。"
+        }
+      ],
+      "startState": "Figure 03 官方产品图独立建立，前三家产品图未在同帧叠压。",
+      "endState": "Figure 与 Unitree 的公开路线在任务轴上分别可读。",
+      "camera": {
+        "kind": "route_axis_focus",
+        "vector": "从 Figure 页面经不透明承接进入任务轴，随后逐行建立宇树与海外路线。"
+      },
+      "sharedObjectIds": [
+        "global-route-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "global-route-axis",
+        "reason": "路线轴保持不变，下一镜以“不做经营排名”明确收束比较范围。"
+      },
+      "hold": {
+        "minSec": 0.7,
+        "reviewFrames": [
+          14199
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "04:22.075–04:25.475：Figure 路线与 Unitree 公开硬件路线。"
+      }
+    },
+    {
+      "id": "shot-20-overseas-no-ranking",
+      "timelineBeatId": "beat-10-overseas-routes",
+      "renderer": "remotion:UnitreeOverseasRoutesPilotV1",
+      "narrativeAction": "让任务轴停在“路线可比、机器人财务不可排榜”的明确边界，不补未知数字。",
+      "mainMotion": "comparison-boundary-lock",
+      "factualSubjects": [
+        {
+          "id": "tesla-optimus-boundary",
+          "label": "Tesla Optimus 官方图缩略对象",
+          "assetFile": "assets/overseas-official/tesla-optimus-ai-20260815.avif"
+        },
+        {
+          "id": "atlas-boundary",
+          "label": "Boston Dynamics Atlas 公开产品页缩略对象",
+          "assetFile": "ui-capture/atlas-2026-08-13/full.png"
+        },
+        {
+          "id": "figure-boundary",
+          "label": "Figure 03 官方产品图缩略对象",
+          "assetFile": "assets/overseas-official/figure-03-official-20260815.jpg"
+        },
+        {
+          "id": "unitree-g1-boundary",
+          "label": "Unitree G1 官网产品图缩略对象",
+          "assetFile": "assets/official-g1-hero-original.jpg"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/overseas-official/tesla-optimus-ai-20260815.avif",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subjectId": "tesla-optimus-boundary",
+          "subject": "Tesla Optimus 官方 AI 页面产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "1e9068961be2dc474b30491b23d7d942ea7e62ecc046ed5abe1143777fc0fb4c",
+          "source": "https://www.tesla.com/AI",
+          "rightsBoundary": "缩略图只建立 Optimus 事实对象，不承担经营比较。"
+        },
+        {
+          "file": "ui-capture/atlas-2026-08-13/full.png",
+          "kind": "official_public_page_context",
+          "evidenceRole": "factual_subject",
+          "subjectId": "atlas-boundary",
+          "subject": "Atlas 公开路线页面作为比较边界的事实背景",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "cef81c336f0be225f6035542c92eec95c35d72182d19bacf7b3b4c97c2f580e2",
+          "source": "https://bostondynamics.com/products/atlas/",
+          "rightsBoundary": "页面只建立 Atlas 事实对象与路线背景，不替代经营数据。"
+        },
+        {
+          "file": "assets/overseas-official/figure-03-official-20260815.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subjectId": "figure-boundary",
+          "subject": "Figure 03 官方产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9456f460d7ecc286ea39105036e12f306807c7d62b0a48f7c90ccf013397666e",
+          "source": "https://www.figure.ai/figure",
+          "rightsBoundary": "官方产品图只建立 Figure 事实对象与路线背景，不替代经营数据。"
+        },
+        {
+          "file": "assets/official-g1-hero-original.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-g1-boundary",
+          "subject": "Unitree G1 人形机器人官网产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3c00dbc254aadbd3b713d41c586d35dbd306e5c06f61c63f941e07b6cfeceaf7",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "缩略图只建立宇树事实对象，不把已披露的公司口径延伸成同口径总榜。"
+        }
+      ],
+      "startState": "四条任务路线已经分开，尚未显示经营比较结论。",
+      "endState": "“缺少一套可与宇树直接并列的机器人业务财务口径”与“不做经营排名”边界稳定可读。",
+      "camera": {
+        "kind": "boundary_lock",
+        "vector": "沿既有任务轴收束到显式比较边界，停止后不再引入新公司页面或未知数字。"
+      },
+      "sharedObjectIds": [
+        "global-route-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "海外路线比较到此终止，行业章节改以机构预测的原始页重新建立口径。"
+      },
+      "hold": {
+        "minSec": 0.7,
+        "reviewFrames": [
+          14520
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "04:25.575–04:31.415：不以不同披露口径做经营排名。"
+      }
+    },
+    {
+      "id": "shot-21-industry-forecast",
+      "timelineBeatId": "beat-11-industry-conditions",
+      "renderer": "remotion_planned",
+      "narrativeAction": "先独立建立四足的人民币预测数据，再以不透明状态切到人形的美元预测数据；原始页只留在证据台账，不进入主画面。",
+      "mainMotion": "unit-separated-forecast-containers",
+      "factualSubjects": [
+        {
+          "id": "humanoid-forecast",
+          "label": "GGII 人形机器人行业预测原始页",
+          "assetFile": "assets/source-pages/prospectus-p125-humanoid-industry.png"
+        },
+        {
+          "id": "quadruped-forecast",
+          "label": "GGII 四足机器人行业预测原始页",
+          "assetFile": "assets/source-pages/prospectus-p119-quadruped-industry.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p125-humanoid-industry.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "humanoid-forecast",
+          "subject": "GGII 人形机器人销量和美元市场规模预测",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "6bd2f4e8330c0ee9ff51751d8fc9a8e2e90aae8208f56d3c63e3ae9304ddea9a",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "第三方机构预测，不是宇树订单、收入目标或估值结论。"
+        },
+        {
+          "file": "assets/source-pages/prospectus-p119-quadruped-industry.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "quadruped-forecast",
+          "subject": "GGII 四足机器人销量和人民币市场规模预测",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "042baf47af04aa29af34aecd1fd45234a44cdc7a0234d4794f36cda9cef400cd",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "预测数值和币种独立呈现，不与人形美元口径相加。"
+        }
+      ],
+      "startState": "海外路线已完全退出，四足市场的 2030 年预测、人民币单位和机构属性完整建立。",
+      "endState": "人形市场的 2030 年预测、美元单位和机构属性单独落稳；四足状态已完全退出。",
+      "camera": {
+        "kind": "separated-data-containers",
+        "vector": "先完整建立四足人民币数据容器，再经不透明承接切到人形美元数据容器；任一时刻只保留一组可读数据。"
+      },
+      "sharedObjectIds": [
+        "industry-condition-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "industry-condition-axis",
+        "reason": "预测数据容器不改变口径，下一镜只从同一底座展开不同兑现条件。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          15387
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "08:04.000–08:32.900：2030 人形与四足预测、币种与订单边界。"
+      }
+    },
+    {
+      "id": "shot-22-industry-conditions",
+      "timelineBeatId": "beat-11-industry-conditions",
+      "renderer": "remotion_planned",
+      "narrativeAction": "从预测容器展开谨慎、中性、积极三条条件链，只给商业化条件，不编精确营收。",
+      "mainMotion": "condition-path-fork",
+      "factualSubjects": [
+        {
+          "id": "industry-forecast-source",
+          "label": "人形机器人行业预测原始材料",
+          "assetFile": "assets/source-pages/prospectus-p125-humanoid-industry.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p125-humanoid-industry.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "industry-forecast-source",
+          "subject": "GGII 人形机器人行业预测的原始材料",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "6bd2f4e8330c0ee9ff51751d8fc9a8e2e90aae8208f56d3c63e3ae9304ddea9a",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "原始预测只作为条件图的事实背景，不承诺公司路径会发生。"
+        },
+        {
+          "file": "assets/charts/chart-industry-conditions-2030.png",
+          "kind": "editorial_condition_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "基于行业预测和编辑条件制作的三条商业化路径",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "5f1cda91a3789a0bff84aa1144afbf4efbad2c9a4932d4f6ec509d415bfb95f3",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "谨慎、中性、积极是编辑情景，只列复购、验收、毛利和准入条件，不给收入或估值预测。"
+        }
+      ],
+      "startState": "预测容器和单位信息保持可读，三条路径尚未出现。",
+      "endState": "三条条件链稳定并列，每条均以条件而非数字结论收束。",
+      "camera": {
+        "kind": "path_fork",
+        "vector": "从同一预测容器向三个方向展开条件链，末态停止以便逐条阅读。"
+      },
+      "sharedObjectIds": [
+        "industry-condition-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "industry-condition-axis",
+        "reason": "同一条件图继续收束公开信息不足，不新增预测指标。"
+      },
+      "hold": {
+        "minSec": 0.9,
+        "reviewFrames": [
+          16530
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "08:32.900–09:11.000：三种商业化情形与共同条件。"
+      }
+    },
+    {
+      "id": "shot-23-industry-limit",
+      "timelineBeatId": "beat-11-industry-conditions",
+      "renderer": "remotion_planned",
+      "narrativeAction": "在同一条件图上收住公开材料不足和天花板高之间的差别，不把预测当结果。",
+      "mainMotion": "condition-boundary-lock",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "assets/charts/chart-industry-conditions-2030.png",
+          "kind": "editorial_condition_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "行业条件图的公开信息不足边界",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "5f1cda91a3789a0bff84aa1144afbf4efbad2c9a4932d4f6ec509d415bfb95f3",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "图中路径为编辑条件，不是宇树订单、收入、目标价或国家排名。"
+        }
+      ],
+      "startState": "三条条件链已经并列建立，结论文字尚未出现。",
+      "endState": "“公开条件仍不足”的边界稳定可读，预测容器留在背景而不被抹去。",
+      "camera": {
+        "kind": "boundary_hold",
+        "vector": "保持条件图构图不变，只锁定边界句并停留。"
+      },
+      "sharedObjectIds": [
+        "industry-condition-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "行业条件到此收束，估值章节必须以融资和发行两份原始文件重新建立时间口径。"
+      },
+      "hold": {
+        "minSec": 0.7,
+        "reviewFrames": [
+          16695
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "09:11.000–09:16.500：公开条件不足与行业天花板边界。"
+      }
+    },
+    {
+      "id": "shot-24-valuation-time-basis",
+      "timelineBeatId": "beat-12-valuation-boundary",
+      "renderer": "remotion_planned",
+      "narrativeAction": "分开建立融资投后估值和发行后估值，先讲时间、股份和流通条件不能互换。",
+      "mainMotion": "valuation-containers-separate",
+      "factualSubjects": [
+        {
+          "id": "financing-valuation",
+          "label": "2025 年融资投后估值原始披露",
+          "assetFile": "assets/source-pages/prospectus-p039-financing-valuation.png"
+        },
+        {
+          "id": "issuance-valuation",
+          "label": "发行价和发行后市值原始公告",
+          "assetFile": "assets/source-pages/issuance-p002-price-and-multiples.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p039-financing-valuation.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "financing-valuation",
+          "subject": "2025 年 6 月融资投后估值披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fd1d3c94d1401caafccdfb2fcd1a0f6e53b8046ac0460ec567fa7bd79df07db3",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "融资投后估值与发行后估值、二级市场成交市值不得互换。"
+        },
+        {
+          "file": "assets/source-pages/issuance-p002-price-and-multiples.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "issuance-valuation",
+          "subject": "150.80 元发行价和发行后约 609.93 亿元市值公告",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "ed8408dd60bb5f5dca9e4e668b522514ba9aed4029c108fcab3769e69def4886",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+          "rightsBoundary": "公告中的上市时市值约不等于已发生的二级市场成交市值。"
+        }
+      ],
+      "startState": "行业条件图完全退出，融资原始页完整建立。",
+      "endState": "127 亿元与约 610 亿元分别置于带时间和股份条件的容器。",
+      "camera": {
+        "kind": "paired-record-separation",
+        "vector": "两份原始页按时间先后建立，经不透明承接进入两个分开的估值容器。"
+      },
+      "sharedObjectIds": [
+        "valuation-containers"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "valuation-containers",
+        "reason": "同一估值容器继续展开 PS 和两种 PE 的分母，防止数字脱离口径。"
+      },
+      "hold": {
+        "minSec": 0.9,
+        "reviewFrames": [
+          17358
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "09:16.500–09:38.600：127 亿元、150.80 元和约 610 亿元的时间边界。"
+      }
+    },
+    {
+      "id": "shot-25-valuation-multiples",
+      "timelineBeatId": "beat-12-valuation-boundary",
+      "renderer": "remotion_planned",
+      "narrativeAction": "从发行公告原页拆出 PS、扣非 PE、归母 PE 和同行部分参照，三个倍数都绑定分母。",
+      "mainMotion": "multiple-denominator-split",
+      "factualSubjects": [
+        {
+          "id": "issuance-multiples",
+          "label": "发行市销率和归母市盈率公告",
+          "assetFile": "assets/source-pages/issuance-p002-price-and-multiples.png"
+        },
+        {
+          "id": "issuance-peer-ps",
+          "label": "扣非市盈率和同行市销率公告",
+          "assetFile": "assets/source-pages/issuance-p007-peer-ps-boundary.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/issuance-p002-price-and-multiples.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "issuance-multiples",
+          "subject": "发行市销率和归母市盈率公告披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "ed8408dd60bb5f5dca9e4e668b522514ba9aed4029c108fcab3769e69def4886",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+          "rightsBoundary": "倍数须和对应收入或利润分母一起阅读，不构成交易建议。"
+        },
+        {
+          "file": "assets/source-pages/issuance-p007-peer-ps-boundary.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "issuance-peer-ps",
+          "subject": "扣非市盈率和优必选、越疆平均市销率公告披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "315025b21223857e4f197a12887f8257f5886b993e73efef0ca41072d3c14ed9",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+          "rightsBoundary": "同行市销率只是公告列示的部分参照，不足以形成交易判断。"
+        },
+        {
+          "file": "assets/charts/chart-valuation-boundary.png",
+          "kind": "editorial_data_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "基于融资和发行资料制作的估值口径边界图",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "197b8343b4d78249829079734bdfb372e6062f65e4be2a3d2b4b38a285066c2c",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+          "rightsBoundary": "原创图不把发行估值表述成已发生的成交市值，也不添加目标价。"
+        }
+      ],
+      "startState": "两种估值容器已经分开，PS 和 PE 尚未同时压在同一数字上。",
+      "endState": "PS、扣非 PE、归母 PE 和同行参照均带分母落稳。",
+      "camera": {
+        "kind": "metric_split",
+        "vector": "在同一估值容器内按分母逐一展开倍数，每项出现后保留阅读时间。"
+      },
+      "sharedObjectIds": [
+        "valuation-containers"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "valuation-containers",
+        "reason": "估值容器继续承接需要兑现的经营条件，避免重新引入无来源数字。"
+      },
+      "hold": {
+        "minSec": 0.9,
+        "reviewFrames": [
+          18261
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "09:38.600–10:08.700：PS、两种 PE、分母和同行部分参照。"
+      }
+    },
+    {
+      "id": "shot-26-valuation-boundary",
+      "timelineBeatId": "beat-12-valuation-boundary",
+      "renderer": "remotion_planned",
+      "narrativeAction": "从发行风险原页回到估值边界，指出持续增长、现金回收和商业收入是待验证条件。",
+      "mainMotion": "valuation-to-observation-conditions",
+      "factualSubjects": [
+        {
+          "id": "issuance-risk-boundary",
+          "label": "发行风险和同行参照原始公告",
+          "assetFile": "assets/source-pages/issuance-p007-peer-ps-boundary.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/issuance-p007-peer-ps-boundary.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "issuance-risk-boundary",
+          "subject": "发行风险与同业参照的公告边界",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "315025b21223857e4f197a12887f8257f5886b993e73efef0ca41072d3c14ed9",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+          "rightsBoundary": "公告边界不构成投资建议，也不把发行阶段资料当作上市后成交数据。"
+        },
+        {
+          "file": "assets/charts/chart-valuation-boundary.png",
+          "kind": "editorial_data_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "估值口径和后续经营条件的编辑关系图",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "197b8343b4d78249829079734bdfb372e6062f65e4be2a3d2b4b38a285066c2c",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-07/688836_20260807_NKM7.pdf",
+          "rightsBoundary": "增长、毛利、现金回收和商业收入是观察条件，不是财务预测或交易建议。"
+        }
+      ],
+      "startState": "PS 和两种 PE 已连同分母可读，风险边界尚未展开。",
+      "endState": "发行不等于成交市值的结论与后续观察条件稳定可读。",
+      "camera": {
+        "kind": "boundary_focus",
+        "vector": "先在公告原页锁定发行边界，再收束到估值条件图，避免任何价格动画。"
+      },
+      "sharedObjectIds": [
+        "valuation-containers"
+      ],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "估值章节已形成边界，结尾改回已披露经营事实和下一期可验证问题。"
+      },
+      "hold": {
+        "minSec": 0.9,
+        "reviewFrames": [
+          19152
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "10:08.700–10:38.400：需要兑现的条件、公告时点和成交市值边界。"
+      }
+    },
+    {
+      "id": "shot-27-conclusion",
+      "timelineBeatId": "beat-13-observation",
+      "renderer": "remotion_planned",
+      "narrativeAction": "回到 2025 原始经营事实，收束为“有规模收入、利润和现金流的产品公司”。",
+      "mainMotion": "evidence-to-conclusion-gather",
+      "factualSubjects": [
+        {
+          "id": "conclusion-financial-record",
+          "label": "宇树 2025 年经营亮点原始披露",
+          "assetFile": "assets/source-pages/prospectus-p035-financial-highlights.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p035-financial-highlights.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "conclusion-financial-record",
+          "subject": "2025 年收入、利润和经营现金流原始披露",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "89a2ee9b0daded3330080290ef3f86726f65fdca593f0547a6e5315f68a592ff",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "结论只陈述已披露 2025 年经营事实，不把发行定价解释成未来结果。"
+        },
+        {
+          "file": "assets/charts/chart-operating-quality-2025.png",
+          "kind": "editorial_data_chart",
+          "evidenceRole": "editorial_explanation",
+          "subject": "基于经营披露制作的结论关系图",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "347b0610868da9659009e829cfd916270eba97f880babe74dfa23fdc744e2596",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "原创关系图只服务结论复述，不能替代完整财务资料。"
+        }
+      ],
+      "startState": "估值边界已完全退出，2025 原始经营页重新建立。",
+      "endState": "产品公司与更难证明阶段两层结论在来源明确的图中落稳。",
+      "camera": {
+        "kind": "gather",
+        "vector": "从原始经营页经不透明承接汇合三个已披露指标，最后停止。"
+      },
+      "sharedObjectIds": [
+        "observation-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "observation-axis",
+        "reason": "结论中的现金流与增长条件直接交给下一镜的观察问题，保持可验证对象连续。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          19479
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "10:38.400–10:49.300：公司事实结论和发行后的证明阶段。"
+      }
+    },
+    {
+      "id": "shot-28-observation-question",
+      "timelineBeatId": "beat-13-observation",
+      "renderer": "remotion_planned",
+      "narrativeAction": "把下一期正式文件要观察的工业复购和现金回收放到单一问题上，不替代为预测数字。",
+      "mainMotion": "observation-question-lock",
+      "factualSubjects": [
+        {
+          "id": "q1-observation-record",
+          "label": "宇树一季度经营现金流更新",
+          "assetFile": "assets/source-pages/prospectus-p037-q1-update.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/source-pages/prospectus-p037-q1-update.png",
+          "kind": "rendered_primary_record_page",
+          "evidenceRole": "factual_subject",
+          "subjectId": "q1-observation-record",
+          "subject": "2026 年一季度经营现金流原始更新",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "e17d2e0bfc40383ab966322db86a5d579b0bb71a8eeff8dc44612edb0b574414",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "rightsBoundary": "一季度数据只是下一期观察的已披露基线，不证明工业客户已复购。"
+        }
+      ],
+      "startState": "结论关系图的现金流指标仍是唯一主要可读对象。",
+      "endState": "“增长能否换回现金”以单一可验证问题停稳，未附交易暗示。",
+      "camera": {
+        "kind": "question_lock",
+        "vector": "沿观察轴从现金流基线聚焦到一个问题，末态保持足够阅读时间。"
+      },
+      "sharedObjectIds": [
+        "observation-axis"
+      ],
+      "transitionOut": {
+        "mechanism": "hard_cut_evidence",
+        "reason": "观察问题已经完整停留，最后的品牌落款不再引入新的事实主张。"
+      },
+      "hold": {
+        "minSec": 1,
+        "reviewFrames": [
+          19707
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "10:49.300–10:56.900：工业复购以后，增长能否继续换回现金。"
+      }
+    },
+    {
+      "id": "shot-29-outro",
+      "timelineBeatId": "beat-13-observation",
+      "renderer": "remotion_planned",
+      "narrativeAction": "以纯纯AI落款结束，保留真实 G1 产品和 B2 官网公开动作作为背景语境，但不让其承担新的事实结论。",
+      "mainMotion": "brand-outro-settle",
+      "factualSubjects": [
+        {
+          "id": "unitree-b2-outro-action",
+          "label": "Unitree B2 官网公开楼梯演示",
+          "assetFile": "assets/official-video/b2-stairs-outro-safe-hold-v4.mp4"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/official-g1-hero-cutout.png",
+          "kind": "official_product_context",
+          "evidenceRole": "evidence_context",
+          "subject": "Unitree G1 作为片尾品牌背景的真实产品上下文",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "1e4e836033c12b8fb7705f05fb58f8cf6d0943852d539d71c97c35c8ddc5eec4",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "透明派生仅移除背景与外边距，不重绘或补全；片尾不新增产品、估值或性能主张。"
+        },
+        {
+          "file": "assets/official-video/b2-stairs-outro-safe-hold-v4.mp4",
+          "kind": "official_product_video_safe_derived",
+          "evidenceRole": "factual_subject",
+          "subjectId": "unitree-b2-outro-action",
+          "subject": "Unitree B2 官网公开楼梯演示",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "7da7d5ee65c73f4a4f34c484311a928cc6aeef9b01732ee333207dd34fb575e6",
+          "source": "https://www.unitree.com/b2；derived from assets/official-video/b2-stairs-action-safe-v3.mp4 (SHA-256 9dda39b66b0fada9fd857024e08fd74041ef13a6ba391c36f07df931490d4b29), with a same-file 25.00s cloned safe ending",
+          "rightsBoundary": "画面保留工作人员和牵引线；只称官网公开楼梯演示，不称为自主楼梯作业、客户任务或第三方性能。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/source-qa/b2-stairs-outro-safe-hold-v4-visual-flash-scan.json",
+            "reportSha256": "8e6157595e7a0a220bd764b4ca71b86c678e2ce6ca867f8e84247c6605fbcb9a",
+            "sourceSha256": "7da7d5ee65c73f4a4f34c484311a928cc6aeef9b01732ee333207dd34fb575e6",
+            "usedRange": { "startSec": 0, "endSec": 30.2 },
+            "entryStrategy": "opaque_bridge",
+            "entryStrategyNote": "观察卡完整退出后再切入同一安全派生，不把结论文字与 B2 动作半透明叠读。",
+            "exitStrategy": "hold_then_cut",
+            "exitStrategyNote": "安全派生在同一文件中延长末态 25.00 秒；成片最后一帧仍读取该连续视频，不运行时冻结、循环或切换到未扫描的独立静帧。",
+            "sustainedChanges": [],
+            "humanReview": "pending"
+          }
+        }
+      ],
+      "startState": "观察问题已停住，产品背景尚未出现。",
+      "endState": "B2 安全动作完整播放到末态，纯纯AI落款和来源边界共同收束，不再运动。",
+      "camera": {
+        "kind": "static_settle",
+        "vector": "品牌落款在固定构图中建立，保持静止直到音频结束。"
+      },
+      "sharedObjectIds": [],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "音频结束，无下一镜；最终交付前仍需全片帧审和平台封面审查。"
+      },
+      "hold": {
+        "minSec": 0.8,
+        "reviewFrames": [
+          11126
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "05:42.600–06:11.880：B2 真实楼梯演示承接片尾观察项。"
+      }
+    }
+  ]
+}

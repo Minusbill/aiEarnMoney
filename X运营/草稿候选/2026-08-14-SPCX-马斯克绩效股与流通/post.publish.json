@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-14T08:16:08+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-SPCX-马斯克绩效股与流通/post.md",
+    "sha256": "4a44923ca2b51606e73bf9802e2a51714179e6289b955a4cac5db818dc3d2db3"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "SPCX：马斯克的 13 亿股，市值过线也拿不到",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "42807c8969f87da98073f997eeadd3fdc4b2bf019ccffc6b1b4820d4f22d9346",
+    "body_start_sentinel": "SPCX 给马斯克的 13.02 亿股奖励，即使市值过线，仍需完成其他条件才会归属。",
+    "body_end_sentinel": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "SPCX 马斯克持股、绩效归属与流通供给信息图",
+        "source": "images/spcx-musk-vesting-float.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-SPCX-马斯克绩效股与流通/images/spcx-musk-vesting-float.png",
+        "exists": true,
+        "sha256": "23fba1311ecb68eb4789227544b956f760fae4f715e0f34e7b45f803245ef0c8"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-14T00:43:45.253Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

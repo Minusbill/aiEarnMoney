@@ -1,0 +1,29 @@
+{
+  "viewport": {
+    "width": 1920,
+    "height": 1080,
+    "deviceScaleFactor": 1
+  },
+  "pages": [
+    {
+      "id": "example",
+      "url": "https://example.com/",
+      "readySelector": "h1",
+      "waitMs": 200,
+      "fullPage": false,
+      "elements": [
+        { "id": "heading", "selector": "h1" }
+      ],
+      "operationClips": [
+        {
+          "id": "scroll-demo",
+          "actions": [
+            { "type": "scrollBy", "x": 0, "y": 320, "waitMs": 200 }
+          ],
+          "tailHoldMs": 300
+        }
+      ]
+    }
+  ],
+  "output": "ui-capture/layout.json"
+}

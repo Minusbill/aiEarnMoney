@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.1",
+  "timelineAuthority": "production-docs/pilot-product/timeline-v30.json",
+  "methodBoundary": "v30 时间线只继续作为已测量的同源火山旁白与字幕时钟；本配方的视觉实现为 v32。采用真实公开网页录制、来源拆分和一镜一效。网页内原始滚动与后期相机不在同一时间持续运动；不存在 G1、Go2、B2 的伪连续现场或生成产品替身。所有网页视频先做无事实改写的稳定帧安全裁切，移除加载白底、内部黑场与无叙事意义的下一段跳切；成片以静态首屏或不透明承接层揭示安全裁切，不能直接暴露原录屏首尾帧。",
+  "implementationAssets": [
+    {
+      "file": "motion-runtime/public/unitree-product-v30/g1-page-scroll-safe-v32.mp4",
+      "fileSha256": "06efd01ac058ab9bebc1cbbe564d03a36e443242fc252919b5412d13a43a02d4",
+      "derivedFrom": "ui-capture/unitree-g1-2026-08-13/operations/g1-product-scroll/operation.mp4",
+      "operation": "从稳定首屏开始的无声安全裁切；移除录屏加载白底和后续无关跳切，不重绘页面或产品像素。"
+    },
+    {
+      "file": "motion-runtime/public/unitree-product-v30/go2-page-scroll-safe-v32.mp4",
+      "fileSha256": "8209d131dfdf8ace37ef3c4e35f316c625bf74f4906b6305f78325839b545272",
+      "derivedFrom": "ui-capture/unitree-go2-2026-08-13/operations/go2-product-scroll/operation.mp4",
+      "operation": "只保留稳定 Go2 首屏；移除加载白底及末尾进入下一段的白底跳切，不重绘页面或产品像素。"
+    },
+    {
+      "file": "motion-runtime/public/unitree-product-v30/b2-page-scroll-safe-v32.mp4",
+      "fileSha256": "e5eff2ac761f811699c9a53b8d72796db059d7ea2def239d91b2d53479fdac70",
+      "derivedFrom": "ui-capture/unitree-b2-2026-08-13/operations/b2-product-scroll/operation.mp4",
+      "operation": "只保留稳定 B2 跑动区间；移除页内黑场和下一场景硬切，不重绘页面或产品像素。"
+    }
+  ],
+  "shots": [
+    {
+      "id": "v32-shot-01-g1-web-browse",
+      "timelineBeatIds": ["product-01-g1-public-page"],
+      "renderer": "remotion:UnitreeProductEvidencePilotV32",
+      "narrativeAction": "先让观众看见 Unitree 官网上的 G1 全貌，再看一次受控向下浏览。",
+      "mainMotion": "native-public-page-scroll-then-hold",
+      "factualSubjects": [{ "id": "unitree-g1", "label": "Unitree G1 人形机器人产品页", "assetFile": "ui-capture/unitree-g1-2026-08-13/operations/g1-product-scroll/operation.mp4" }],
+      "sourceAssets": [{ "file": "ui-capture/unitree-g1-2026-08-13/operations/g1-product-scroll/operation.mp4", "kind": "public_ui_operation", "evidenceRole": "factual_subject", "subject": "Unitree G1 公开产品页与 G1 产品主体", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "d23bfa6fb7fa20e355d4f27edf606beaff3bf95ce15481ae1e06650ee0c03734", "source": "https://www.unitree.com/g1", "rightsBoundary": "公开、无登录页面的编辑性引用；录制只说明该页面在采集时的公开状态。" }],
+      "startState": "G1 官网首屏加载完成，产品主体和 Unitree 页眉完整可见。",
+      "endState": "稳定网页源区间结束并冻结在可读状态，编辑层不再做缩放或平移。",
+      "camera": { "kind": "locked-to-native-page", "vector": "0–约 1.6 秒为官网首屏；之后只播放一次源网页纵向滚动。源网页运动时，后期相机固定。" },
+      "sharedObjectIds": ["g1-page-chrome", "g1-product"],
+      "transitionOut": { "mechanism": "line-carry-hard-coverage", "sharedObjectId": "g1-product", "reason": "来自官网首屏分隔线的编辑线条完整遮住网页，再打开 G1 事实参数板；不叠两套可读页面。" },
+      "hold": { "minSec": 0.55, "reviewFrames": [20, 62, 94] },
+      "audioAnchor": { "kind": "narration", "cue": "0.40–3.64『我们挑三台最容易看出差异的产品。』" }
+    },
+    {
+      "id": "v32-shot-02-g1-evidence-board",
+      "timelineBeatIds": ["product-02-g1-product-position", "product-03-g1-price", "product-04-g1-dimensions"],
+      "renderer": "remotion:UnitreeProductEvidencePilotV32",
+      "narrativeAction": "把 G1 的网页实物、人民币基础版报价与尺寸重量清楚拆到各自来源层。",
+      "mainMotion": "line-carry-board-open-and-metric-lock",
+      "factualSubjects": [{ "id": "unitree-g1", "label": "Unitree G1 人形机器人", "assetFile": "ui-capture/unitree-g1-2026-08-13/full.png" }, { "id": "g1-product-parameters", "label": "G1 起售价与尺寸重量的招股书披露", "assetFile": "assets/source-pages/prospectus-p101-g1-product-parameters.png" }],
+      "sourceAssets": [
+        { "file": "ui-capture/unitree-g1-2026-08-13/full.png", "kind": "official_public_page_capture", "evidenceRole": "factual_subject", "subject": "Unitree G1 公开产品页及 G1 产品主体", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "a970862f22ab90db590d6d12a60773c9f72878fa54772c8d4d0dad7d1678913f", "source": "https://www.unitree.com/g1", "rightsBoundary": "网页中的美元标价保留为网页事实，编辑层不将其转换为人民币。" },
+        { "file": "assets/source-pages/prospectus-p136-g1-go2-price-context.png", "kind": "rendered_primary_record_page", "evidenceRole": "factual_subject", "subject": "G1 基础版 8.5 万元与 Go2 Air 万元以内起售价的招股书上下文", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "639d5a6fbf415f032c2edd214fe51717a567f13314af544b5a65bbd634b29906", "source": "assets/unitree-prospectus-20260731.pdf", "rightsBoundary": "原始披露 PDF 第 136 页的确定性渲染；局部只用于确认这两条价格措辞。" }
+        ,{ "file": "assets/source-pages/prospectus-p101-g1-product-parameters.png", "kind": "rendered_primary_record_page", "evidenceRole": "factual_subject", "subject": "G1 身高约 132cm、体重约 35kg 的招股书参数表", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "f05828195dab04b9936997b1e95e378c380479a7a99e75924c23883daca61d63", "source": "assets/unitree-prospectus-20260731.pdf", "rightsBoundary": "原始披露 PDF 第 101 页的确定性渲染；只引用 G1 行，参数随配置变化。" }
+      ],
+      "startState": "网页已经被不透明编辑线覆盖，画面中没有半透明双页面。",
+      "endState": "左侧 G1 实物稳定可见；右侧『8.5 万元 / 约 1.32 米 / 约 35 公斤』分别锁定，并常驻来源说明。",
+      "camera": { "kind": "orthographic-evidence-board", "vector": "只让一条来自网页分隔线的路径展开为信息板；数字到位后静止，不持续推拉产品或 PDF。" },
+      "sharedObjectIds": ["g1-product", "product-evidence-line"],
+      "transitionOut": { "mechanism": "opaque-model-axis-cut", "reason": "G1 与 Go2 是不同产品，使用不透明章节切换，明确中断而不做 Morph。13.40 秒的亮度差来自章节边界，上一镜在同一深色底内先被完整遮住，再揭示 Go2；中点帧 402。" },
+      "hold": { "minSec": 0.85, "reviewFrames": [140, 206, 330, 390] },
+      "audioAnchor": { "kind": "narration", "cue": "3.64–13.40：G1 中型、8.5 万元、约 1.32 米/35 公斤。" }
+    },
+    {
+      "id": "v32-shot-03-go2-web-browse",
+      "timelineBeatIds": ["product-05-go2-public-page", "product-06-go2-air-price"],
+      "renderer": "remotion:UnitreeProductEvidencePilotV32",
+      "narrativeAction": "用 Go2 公开页面建立消费/科研产品形态，并把 Air 人民币价格明确标为招股书来源。",
+      "mainMotion": "native-public-page-scroll-then-hold",
+      "factualSubjects": [{ "id": "unitree-go2", "label": "Unitree Go2 四足机器人产品页", "assetFile": "ui-capture/unitree-go2-2026-08-13/operations/go2-product-scroll/operation.mp4" }, { "id": "go2-air-price", "label": "Go2 Air 起售价的招股书披露", "assetFile": "assets/unitree-prospectus-20260731.pdf" }],
+      "sourceAssets": [
+        { "file": "ui-capture/unitree-go2-2026-08-13/operations/go2-product-scroll/operation.mp4", "kind": "public_ui_operation", "evidenceRole": "factual_subject", "subject": "Unitree Go2 公开产品页与 Go2 产品主体", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "514bac363d9714bfcb069c7eb9c66ceed23d00e2527acbc5389643a668b3143d", "source": "https://www.unitree.com/go2", "rightsBoundary": "公开、无登录页面的编辑性引用；页面美元价不作为本镜人民币事实来源。" },
+        { "file": "assets/unitree-prospectus-20260731.pdf", "kind": "exchange_filing", "evidenceRole": "factual_subject", "subject": "Go2 Air 起售价万元以内与消费/科研定位", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "e4853787132a0030649ffe4ca6608b281e59aed0d6e3d0fe8667cfb1cdcff01f", "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf", "rightsBoundary": "Go2 Air 起售价万元以内来自招股书成本控制段；消费/科研定位来自其四足机器人产品说明。" }
+      ],
+      "startState": "Go2 官网首屏加载完成，真实产品主体与页眉完整可见。",
+      "endState": "稳定 Go2 首屏安全裁切结束并冻结；招股书来源的价格标签静止在安全区，不覆盖官网价格文字。",
+      "camera": { "kind": "locked-to-native-page", "vector": "原网页纵向滚动为唯一主体运动；来源标签不追随页面、不对页面加额外相机运动。" },
+      "sharedObjectIds": ["go2-page-chrome", "go2-product"],
+      "transitionOut": { "mechanism": "opaque-rail-cut", "reason": "Go2 与 B2 为不同产品，用被标注为产品轴的完整不透明竖线切换。18.63 秒的亮度差是 B2 章节建立：先由深色底承接，随后揭示 B2；中点帧 559。" },
+      "hold": { "minSec": 0.6, "reviewFrames": [438, 490, 540] },
+      "audioAnchor": { "kind": "narration", "cue": "13.40–18.64：Go2 消费/科研定位与 Air 起售价。" }
+    },
+    {
+      "id": "v32-shot-04-b2-web-browse",
+      "timelineBeatIds": ["product-07-b2-public-page", "product-08-b2-payload"],
+      "renderer": "remotion:UnitreeProductEvidencePilotV32",
+      "narrativeAction": "从 B2 官方首屏进入公开网页内的跑动状态，建立行业级四足的可见产品对象。",
+      "mainMotion": "native-public-page-scroll-then-hold",
+      "factualSubjects": [{ "id": "unitree-b2", "label": "Unitree B2 四足机器人产品页", "assetFile": "ui-capture/unitree-b2-2026-08-13/operations/b2-product-scroll/operation.mp4" }, { "id": "b2-payload", "label": "B2 持续行走负载的招股书披露", "assetFile": "assets/source-pages/prospectus-p103-b2-product-parameters.png" }],
+      "sourceAssets": [
+        { "file": "ui-capture/unitree-b2-2026-08-13/operations/b2-product-scroll/operation.mp4", "kind": "public_ui_operation", "evidenceRole": "factual_subject", "subject": "Unitree B2 公开产品页与 B2 产品主体", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "64273d4adfbd5afba2017e8819c1a38fa14f775f9c292ccf9697a28444c9f90e", "source": "https://www.unitree.com/b2", "rightsBoundary": "公开、无登录页面的编辑性引用；网页内跑动状态不代表客户已验收。" },
+        { "file": "assets/source-pages/prospectus-p103-b2-product-parameters.png", "kind": "rendered_primary_record_page", "evidenceRole": "factual_subject", "subject": "B2 持续行走负载超过 40kg 与 IP68 的招股书参数表", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "5cc319e871b1378d66aaca348270c54e7ba34e879507f1579ce95a1bd3dd30dc", "source": "assets/unitree-prospectus-20260731.pdf", "rightsBoundary": "B2 行与 B2-W 行分别存在；本镜只引用 B2 行。" }
+      ],
+      "startState": "B2 官网首屏加载完成，B2 实物与网站信息完整可见。",
+      "endState": "稳定 B2 跑动安全裁切结束并冻结；超过 40kg 标签说明来源且不写成第三方成绩。",
+      "camera": { "kind": "locked-to-native-page", "vector": "原网页滚动是唯一画面运动；参数标签在网页到达终态后再出现，后期相机固定。" },
+      "sharedObjectIds": ["b2-page-chrome", "b2-product", "b2-parameter-source"],
+      "transitionOut": { "mechanism": "opaque-scan-to-primary-record", "sharedObjectId": "b2-parameter-source", "reason": "网页末态先保留在画面内；不透明深色遮罩和青色扫描线覆盖后，原始表格自左向右出现。任何浅色纸张底、标题或可读表格都不得早于原始表格证据出现，且不与网页文字叠压。20.13 秒的 B2 官网稳定态转入深色承接层（扫描 604–605；中点 604）；20.40 秒开始由同一承接层揭示 B2 真实跑动状态（扫描 612–615；中点 612）。25.93 秒先保持 B2 末态，再由不透明深色遮罩接住（扫描 778；中点 778）；26.07–26.20 秒遮罩完成暗化，尚不露出纸张（扫描 782–786；中点 784）；26.63 秒才在深色证据台内显出原始表格的局部亮区（扫描 799；中点 799）。" },
+      "hold": { "minSec": 0.72, "reviewFrames": [620, 676, 742, 776, 778, 780, 782, 786, 792, 810] },
+      "audioAnchor": { "kind": "narration", "cue": "18.64–25.92：B2 行业场景与持续行走负载。" }
+    },
+    {
+      "id": "v32-shot-05-b2-primary-record-and-boundary",
+      "timelineBeatIds": ["product-09-b2-ip68-primary-record", "product-10-parameter-boundary", "product-11-position-not-proof", "product-12-external-validation"],
+      "renderer": "remotion:UnitreeProductEvidencePilotV32",
+      "narrativeAction": "把 B2 原始参数表锁定到 B2 行，然后收束为参数能说明定位、却仍需外部验证的边界。",
+      "mainMotion": "reticle-lock-to-boundary-line",
+      "factualSubjects": [{ "id": "unitree-b2", "label": "Unitree B2 四足机器人", "assetFile": "assets/official-b2-industry.jpg" }, { "id": "b2-product-parameters", "label": "B2 参数表", "assetFile": "assets/source-pages/prospectus-p103-b2-product-parameters.png" }],
+      "sourceAssets": [
+        { "file": "assets/official-b2-industry.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "Unitree B2 四足机器人", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "541cabe7590e736e93fa2e6018117d3ab1806adf17ea3e6c797b0a30f2393c36", "source": "https://www.unitree.com/b2", "rightsBoundary": "官网公开产品实拍的编辑性引用；不证明具体客户任务结果。" },
+        { "file": "assets/source-pages/prospectus-p103-b2-product-parameters.png", "kind": "rendered_primary_record_page", "evidenceRole": "factual_subject", "subject": "B2 参数表中的持续行走负载超过 40kg 和 IP68", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "5cc319e871b1378d66aaca348270c54e7ba34e879507f1579ce95a1bd3dd30dc", "source": "assets/unitree-prospectus-20260731.pdf", "rightsBoundary": "只框选 B2 行，保持 B2-W 的 IP67 不混入。" },
+        { "file": "ui-capture/unitree-g1-2026-08-13/full.png", "kind": "official_public_page_capture", "evidenceRole": "factual_subject", "subject": "Unitree G1 公开产品页", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "a970862f22ab90db590d6d12a60773c9f72878fa54772c8d4d0dad7d1678913f", "source": "https://www.unitree.com/g1", "rightsBoundary": "最终产品定位卡中的真实网页缩略事实对象。" },
+        { "file": "ui-capture/unitree-go2-2026-08-13/full.png", "kind": "official_public_page_capture", "evidenceRole": "factual_subject", "subject": "Unitree Go2 公开产品页", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "7972303a336bba30e7101394a77bf11562bd878ee8cf82c23f5a137880d00d3e", "source": "https://www.unitree.com/go2", "rightsBoundary": "最终产品定位卡中的真实网页缩略事实对象。" },
+        { "file": "ui-capture/unitree-b2-2026-08-13/full.png", "kind": "official_public_page_capture", "evidenceRole": "factual_subject", "subject": "Unitree B2 公开产品页", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "4616f32e541d5d4817d43b701f60349c528dfe71ba80a12bfd6ee8d61e6b40bd", "source": "https://www.unitree.com/b2", "rightsBoundary": "最终产品定位卡中的真实网页缩略事实对象。" }
+      ],
+      "startState": "B2 官网安全裁切末态先被不透明遮罩完全接住；原始招股书表格在深色证据台中先于标题和说明从左向右可见，随后完整表格可读，尚未出现局部框选。",
+      "endState": "三张真实官网产品页缩略卡落稳；『公司参数可看定位』与『第三方测试 / 客户运行记录』两层边界同时清晰，但不伪造未知数据。",
+      "camera": { "kind": "static-primary-record-to-editorial-boundary", "vector": "准星一次锁住 B2 行，再由同一底线伸展为边界关系；PDF 保持深色证据台中的有限窗口，不建立整页白底；产品图和文字不半透明交叉。" },
+      "sharedObjectIds": ["b2-parameter-source", "product-evidence-line"],
+      "transitionOut": { "mechanism": "chapter_boundary", "reason": "代表段以稳定的验证边界结束，下一章节另起事实主对象。28.57 秒从浅色参数证据台返回深色边界页时，上一证据台先被不透明深色层覆盖，再建立边界关系；中点帧 857。" },
+      "hold": { "minSec": 1.0, "reviewFrames": [810, 860, 930, 1080, 1182] },
+      "audioAnchor": { "kind": "narration", "cue": "25.92–39.80：IP68、配置边界、第三方测试和客户运行记录。" }
+    }
+  ]
+}

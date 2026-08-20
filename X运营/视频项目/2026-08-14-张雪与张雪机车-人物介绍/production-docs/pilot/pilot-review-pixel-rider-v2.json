@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.3",
+  "verdict": "review_required",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "scope": "pixel_rider_v2_only",
+  "scopeBoundary": "这只是一段 31.147 秒的内部候选，不能替代正式声音选择、全片时间轴、完整母版、第三方素材授权或六道终审。",
+  "video": "final/pilot/pixel-rider-v2/candidate.mp4",
+  "videoSha256": "ac60b3f89b95b1c20bdfa96dd284560b612e670f3c207f6f5db974db6759b914",
+  "qaFile": "final/pilot/pixel-rider-v2/qa.json",
+  "motionReview": {
+    "reportFile": "final/pilot/pixel-rider-v2/motion-review/motion-review.json",
+    "reportSha256": "37ab4125eb40456bb234093edcb1e4563e3676571e120c5b480479399633d2a4",
+    "videoSha256": "ac60b3f89b95b1c20bdfa96dd284560b612e670f3c207f6f5db974db6759b914",
+    "reviewStatus": "pending_human_review"
+  },
+  "machineEvidence": {
+    "mediaQa": "pass",
+    "visualFlashScan": "pass_no_threshold_events_still_needs_human_review",
+    "videoDurationSec": 31.147,
+    "audioDurationSec": 31.08,
+    "renderTailSec": 0.067
+  },
+  "checks": {
+    "horizontal_route_and_2006_anchor": {
+      "status": "pending",
+      "timecode": "00:00-00:23",
+      "note": "确认 2006 是第一日期锚点，主道路保持水平，不出现镜头或道路抖动。"
+    },
+    "age_stages_and_small_vehicle_progression": {
+      "status": "pending",
+      "timecode": "00:00-00:23",
+      "note": "确认六个年龄层与通用车能读出连续成长，且人物、车辆不会盖住节点、信息面板或字幕。"
+    },
+    "concept_and_fact_boundary": {
+      "status": "pending",
+      "timecode": "00:00-00:31",
+      "note": "确认概念车未被误读为张雪真实历史车辆；2026 资料窗清楚写出 Debise 驾驶 820RR。"
+    },
+    "captions_are_white_and_safe": {
+      "status": "pending",
+      "timecode": "00:00-00:31",
+      "note": "确认白色字幕跟随临时旁白，路线段与资料窗段均未遮挡信息。"
+    },
+    "worldssp_window_hierarchy": {
+      "status": "pending",
+      "timecode": "00:24-00:31",
+      "note": "确认赛事资料窗只在终点后成为主画面，低色度图片不压过车手、车型和事实归属。"
+    },
+    "no_unintentional_jitter_or_readable_overlap": {
+      "status": "pending",
+      "timecode": "00:00-00:31",
+      "note": "确认小幅步伐属于角色运动，画面、道路、字幕和资料窗不产生可感知抖动或两套可读状态重叠。"
+    }
+  }
+}

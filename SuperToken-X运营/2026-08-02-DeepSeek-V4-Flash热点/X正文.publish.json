@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-02T22:58:37+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-DeepSeek-V4-Flash热点/X正文.md",
+    "sha256": "6da91d9d09bcb72cbd0fb2bf89d7d24e7a99c75bae40da0a44a79fd8bba2ed5f"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "DeepSeek V4-Flash：别只看 82.7",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "1fd59e60d6a1bd797a92cc7a79e17a325e1a9ace4975880a5d76d882ac89e2ec",
+    "body_start_sentinel": "这条值得注意，但别只看 82.7。",
+    "body_end_sentinel": "看分数，也要把测试系统一起看。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

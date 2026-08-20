@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "timingStatus": "candidate_token_timing_alignment",
+  "authoritativeText": "production-docs/pilot-branch-v8/narration.txt",
+  "sourceDerivation": "连续摘自 production-docs/narration.txt；显示文字不使用 ASR 转录。Whisper large-v3 的 token 时间只用于定位句群开口和收尾，错识别的姓名与品牌名不进入显示文字。每条字幕在实际开口后约 0.12 秒进入，并在句末保留短暂阅读余量。",
+  "timingEvidence": {
+    "role": "timing_only",
+    "file": "production-docs/pilot-branch-v8/alignment/whisper-large-v3-token-timing.json",
+    "fileSha256": "f028560fe1495dab2826eb9f16a9c8539c7331790e4be98c00f12f5b177b9231",
+    "model": "whisper.cpp large-v3",
+    "audioSha256": "12eb6a593d03184da774231aeed0660bb92b0cb7054be5709f71d9b51174a691"
+  },
+  "segments": [
+    { "startSec": 0.12, "endSec": 2.9, "text": "2023 年，量化业务仍在运行。" },
+    { "startSec": 2.96, "endSec": 5.2, "text": "梁文锋决定再往前走一步。" },
+    { "startSec": 5.26, "endSec": 6.48, "text": "他在采访里说，" },
+    { "startSec": 6.54, "endSec": 8.78, "text": "团队独立建立了一家新公司，" },
+    { "startSec": 8.84, "endSec": 10.58, "text": "名字叫深度求索，" },
+    { "startSec": 10.64, "endSec": 12.36, "text": "幻方是出资方之一。" },
+    { "startSec": 12.42, "endSec": 15.2, "text": "新公司没有先追一款容易变现的应用。" },
+    { "startSec": 15.26, "endSec": 16.48, "text": "目标很直接：" },
+    { "startSec": 16.54, "endSec": 18.14, "text": "“做研究，做探索。”" }
+  ]
+}

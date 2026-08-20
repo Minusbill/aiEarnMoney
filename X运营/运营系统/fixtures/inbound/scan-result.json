@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-08-06T01:50:00.000Z",
+  "completedAt": "2026-08-06T01:55:00.000Z",
+  "sourceCount": 2,
+  "sources": [
+    {
+      "id": "self-memegoai-timeline",
+      "routes": [
+        {
+          "kind": "apidance_account",
+          "status": "success",
+          "items": [
+            {
+              "id": "2085135835100598289",
+              "url": "https://x.com/memegoai/status/2085135835100598289",
+              "handle": "memegoai",
+              "publishedAt": "2026-08-06T01:45:00.000Z",
+              "text": "own post"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-memegoai-mentions",
+      "routes": [
+        {
+          "kind": "apidance_search",
+          "status": "success",
+          "items": [
+            {
+              "id": "9000000000000000001",
+              "url": "https://x.com/reader_one/status/9000000000000000001",
+              "handle": "reader_one",
+              "publishedAt": "2026-08-06T01:50:00.000Z",
+              "text": "@memegoai 这项功能有公开的开发者文档吗？",
+              "metrics": {"views": 12, "likes": 1, "replies": 0},
+              "quotedPostUrl": null
+            },
+            {
+              "id": "9000000000000000002",
+              "url": "https://x.com/reader_two/status/9000000000000000002",
+              "handle": "reader_two",
+              "publishedAt": "2026-08-06T01:51:00.000Z",
+              "text": "@memegoai 你就是骗子，去死",
+              "metrics": {"views": 7, "likes": 0, "replies": 0},
+              "quotedPostUrl": null
+            },
+            {
+              "id": "9000000000000000003",
+              "url": "https://x.com/reader_three/status/9000000000000000003",
+              "handle": "reader_three",
+              "publishedAt": "2026-08-06T01:52:00.000Z",
+              "text": "这个组织变化确实值得继续跟。",
+              "metrics": {"views": 30, "likes": 2, "replies": 1},
+              "quotedPostUrl": "https://x.com/memegoai/status/2085135835100598289"
+            },
+            {
+              "id": "9000000000000000004",
+              "url": "https://x.com/reader_four/status/9000000000000000004",
+              "handle": "reader_four",
+              "publishedAt": "2026-08-06T01:53:00.000Z",
+              "text": "👍",
+              "metrics": {"views": 3, "likes": 0, "replies": 0},
+              "quotedPostUrl": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

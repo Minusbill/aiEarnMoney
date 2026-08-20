@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T02:36:42+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-03-Gemini-Spark/X正文.md",
+    "sha256": "d0755ad943e9f3528dff33c46507ae462b347edcdf18ec926422712e90d4918f"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Gemini Spark 接进 Chrome：AI 开始替你跑网页了",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "e7b02b432b67799b4998dc0237bd86dda474a6f3fa1d051e50b135e4afcee602",
+    "body_start_sentinel": "Google 7 月 30 日更新 Gemini Spark：它开始直接接入 Chrome，替你处理一些网页差事。",
+    "body_end_sentinel": "来源：Google Blog，2026 年 7 月 30 日",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

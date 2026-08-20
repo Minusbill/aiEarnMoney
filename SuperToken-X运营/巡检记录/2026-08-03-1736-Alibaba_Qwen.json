@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T17:36:59.795Z",
+  "handle": "Alibaba_Qwen",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 10,
+      "returned": 18,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084100707423289643",
+          "url": "https://x.com/Alibaba_Qwen/status/2084100707423289643",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "📢Meet Qwen3.8-Max — our most capable model to date. \n\nNext week, the open weights of Qwen3.8-Max will be released, and Qwen3.8-27B is also going open-weights to meet you all!🎉\n\nQwen3.8-Max, a new bar for coding and cowork at 2.4T parameters:\n\n- Autonomous coding: 10+ days of self-evolving development, from empty folder to production without hand-holding, complete project trace in the GitHub：https://t.co/iVHZWQoeSo\n- Real work, real results: Production-quality deliverables across hundreds of professions.\n- Long-horizon mastery: System-level autonomous planning with closed-loop adaptive learning, driving 500+ turns of chip design optimization and 365 days of e-commerce strategy.\n- Native multimodal intelligence: Vision isn't just input — it's a continuous feedback loop for planning, execution, and self-correction.\n\n💰Pricing:\nInput: $2.0 / M tokens\nOutput: $6.0 / M tokens\nImplicit Caching: $0.25 / M tokens\n\nStart building with Qwen3.8-Max! 🚀\n\n📖 Blog: https://t.co/iwjmQxLBof\n✅ Qwen Studio: https://t.co/4V2pFvDovG\n⚡ API: https://t.co/gAGqaLQGbN",
+          "createdAt": "2026-08-03T02:15:04.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 1020,
+            "retweets": 2443,
+            "likes": 19669,
+            "views": 4698438
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw1F2ebgAAkpJJ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084280439909589230",
+          "url": "https://x.com/Alibaba_Qwen/status/2084280439909589230",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "Ask anything, anonymously. Qwen3.8-Max has landed on Venice. Give it a try!",
+          "createdAt": "2026-08-03T14:09:15.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 33,
+            "retweets": 31,
+            "likes": 543,
+            "views": 40857
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084217793814122931",
+            "url": "https://x.com/AskVenice/status/2084217793814122931",
+            "handle": "AskVenice",
+            "authorName": "Venice",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2063006544615120896/yzx4UbK7_normal.png",
+            "verified": true,
+            "text": "Qwen 3.8 Max from @Alibaba_Qwen is now available on Venice, anonymously. https://t.co/xWWNivhzvt",
+            "createdAt": "2026-08-03T10:00:19.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 14,
+              "retweets": 17,
+              "likes": 192,
+              "views": 61497
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2084217740596768768/vid/avc1/1080x1080/tze0EHjEaCK467-P.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084210646737100983",
+          "url": "https://x.com/Alibaba_Qwen/status/2084210646737100983",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "Live in Command Code!🎉",
+          "createdAt": "2026-08-03T09:31:55.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 36,
+            "retweets": 13,
+            "likes": 468,
+            "views": 42640
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084118731240689752",
+            "url": "https://x.com/CommandCodeAI/status/2084118731240689752",
+            "handle": "CommandCodeAI",
+            "authorName": "Command Code",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1998144361754767360/U0TMx3h8_normal.jpg",
+            "verified": false,
+            "text": "Qwen 3.8 Max is now live in Command Code Go. \n\n… and it's going open weight!!\n\nmost importantly, next week open-weights of Qwen3.8-Max and Qwen3.8-27B will be released!\n\n🔹 2.4T params MoE flagship\n🔹 Input: $2 Output: $6 \n🔹 Cache: $0.25 / M tokens\n\n3.8 is 20% cheaper than 3.7",
+            "createdAt": "2026-08-03T03:26:41.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 15,
+              "retweets": 8,
+              "likes": 222,
+              "views": 54629
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084210175838470430",
+          "url": "https://x.com/Alibaba_Qwen/status/2084210175838470430",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "Let's Go!🚀",
+          "createdAt": "2026-08-03T09:30:03.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 40,
+            "retweets": 29,
+            "likes": 1385,
+            "views": 71591
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084178151731610071",
+            "url": "https://x.com/opencode/status/2084178151731610071",
+            "handle": "opencode",
+            "authorName": "OpenCode",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1973794620233433088/nBn75BTm_normal.png",
+            "verified": true,
+            "text": "Qwen3.8 Max is now available in OpenCode Go",
+            "createdAt": "2026-08-03T07:22:48.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 119,
+              "retweets": 106,
+              "likes": 3041,
+              "views": 254495
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084165441254285561",
+          "url": "https://x.com/Alibaba_Qwen/status/2084165441254285561",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "Appreciate it! Now let's understand the world through the eyes of Qwen3.8. 🥳",
+          "createdAt": "2026-08-03T06:32:17.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 77,
+            "retweets": 97,
+            "likes": 1627,
+            "views": 89821
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084108711665270942",
+            "url": "https://x.com/arena/status/2084108711665270942",
+            "handle": "arena",
+            "authorName": "Arena.ai",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2017015061454438400/iNKfXZ_I_normal.jpg",
+            "verified": true,
+            "text": "Qwen3.8-Max ranks #2 in Vision Arena scoring 1,305.\n\nSecond only to Claude Fable 5 (High) which has only a 13pt lead. https://t.co/UFHKnBGrkR",
+            "createdAt": "2026-08-03T02:46:52.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 15,
+              "retweets": 33,
+              "likes": 324,
+              "views": 125069
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOw9Tr4bAAAN2dE.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084161181321982200",
+          "url": "https://x.com/Alibaba_Qwen/status/2084161181321982200",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "Thanks for the recognition. We'll keep building! 🚀",
+          "createdAt": "2026-08-03T06:15:22.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 50,
+            "retweets": 47,
+            "likes": 1105,
+            "views": 57311
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084108703729615026",
+            "url": "https://x.com/arena/status/2084108703729615026",
+            "handle": "arena",
+            "authorName": "Arena.ai",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2017015061454438400/iNKfXZ_I_normal.jpg",
+            "verified": true,
+            "text": "Big news: Qwen3.8-Max by @Alibaba_Qwen just landed at #4 on the Frontend Code Arena leaderboard with a score of 1,668!\n\nWith 1,668 points, Qwen3.8-Max is trailing only Claude Opus 5 (Max) with 1,705 pts and Kimi K3 (Max) with 1,676 pts, on par with Claude Opus 5 (High) with 1669 pts.\n\nIt also ranks high across all domains:\n#2 in Consumer Product\n#3 in Brand & Marketing, Reference-based design, Gaming, and Content Creation Tools\n#4 in Data & Analytics\n#5 Simulations\n\nDig into the thread for more details and to see how it also performs on real-world tasks in the Text Arena.\n\nCongrats to @Alibaba_Qwen on this huge release!",
+            "createdAt": "2026-08-03T02:46:50.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 127,
+              "retweets": 277,
+              "likes": 2934,
+              "views": 637341
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOw9PPBacAA6_Nt.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084117113447575901",
+          "url": "https://x.com/Alibaba_Qwen/status/2084117113447575901",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "🔥Let's talk about Qwen! #AMA",
+          "createdAt": "2026-08-03T03:20:15.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 73,
+            "retweets": 18,
+            "likes": 371,
+            "views": 54201
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084102417885585597",
+            "url": "https://x.com/QwenDevs/status/2084102417885585597",
+            "handle": "QwenDevs",
+            "authorName": "Qwen Developers",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2079037454556987392/zGNYEiMo_normal.jpg",
+            "verified": true,
+            "text": "git init qwen_devs\n\nREADME.md:\nHey 👋 We're the folks from Qwen Foundation Model Team.\nSince we finally have an account...an AMA? https://t.co/o13SxpFWE4",
+            "createdAt": "2026-08-03T02:21:51.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 128,
+              "retweets": 14,
+              "likes": 123,
+              "views": 62178
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOw22UFbgAAxcdP.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084100716118028575",
+          "url": "https://x.com/Alibaba_Qwen/status/2084100716118028575",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "VL Performance https://t.co/gsuM0XTYTY",
+          "createdAt": "2026-08-03T02:15:06.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 6,
+            "retweets": 21,
+            "likes": 488,
+            "views": 106342
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw0Cx8bsAAH2pZ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084114506322714781",
+          "url": "https://x.com/Alibaba_Qwen/status/2084114506322714781",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "VL Performance - English Version https://t.co/95NsmZI1hz",
+          "createdAt": "2026-08-03T03:09:53.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 1,
+            "retweets": 3,
+            "likes": 23,
+            "views": 7050
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxDF2UbAAA7pl3.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084100711886021078",
+          "url": "https://x.com/Alibaba_Qwen/status/2084100711886021078",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "LM Performance https://t.co/zMUpEbIupH",
+          "createdAt": "2026-08-03T02:15:05.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 9,
+            "retweets": 29,
+            "likes": 746,
+            "views": 151218
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOwz-_GakAA-Hje.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084113977236475972",
+          "url": "https://x.com/Alibaba_Qwen/status/2084113977236475972",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "LM Performance - English Version https://t.co/Bi9WefHHLB",
+          "createdAt": "2026-08-03T03:07:47.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 3,
+            "retweets": 2,
+            "likes": 36,
+            "views": 3989
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxCd6XaYAA4GB9.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084111492182659552",
+          "url": "https://x.com/Alibaba_Qwen/status/2084111492182659552",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "🏆 Alibaba hits #2 on the Text Arena. https://t.co/s3YQ70T7zi",
+          "createdAt": "2026-08-03T02:57:55.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 47,
+            "retweets": 54,
+            "likes": 1181,
+            "views": 73426
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw_JpzasAA9yQm.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084103753045872789",
+          "url": "https://x.com/Alibaba_Qwen/status/2084103753045872789",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "Text Arena: https://t.co/FyzZab0cCK https://t.co/0NGPCr5Dkh",
+          "createdAt": "2026-08-03T02:27:10.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 5,
+            "retweets": 6,
+            "likes": 284,
+            "views": 69420
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw5PY-aYAAoLjO.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084100727287505274",
+          "url": "https://x.com/Alibaba_Qwen/status/2084100727287505274",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "Dynamic workflows to quant strategies https://t.co/cGL1EeJdeK",
+          "createdAt": "2026-08-03T02:15:08.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 4,
+            "retweets": 12,
+            "likes": 346,
+            "views": 83613
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084097172015071232/vid/avc1/1920x1080/O5qTjTkZFXxWIArZ.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084100731053953141",
+          "url": "https://x.com/Alibaba_Qwen/status/2084100731053953141",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "Visual agentic intelligence https://t.co/bUhsuYAqzb",
+          "createdAt": "2026-08-03T02:15:09.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 4,
+            "retweets": 22,
+            "likes": 367,
+            "views": 91200
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084097286402150400/vid/avc1/1920x1080/-m0a8fk9tdLg8sLN.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084093402967396594",
+          "url": "https://x.com/Alibaba_Qwen/status/2084093402967396594",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "Meet Qwen3.8-Max: A New Bar for Coding and Cowork. https://t.co/mJaA8vr6xT",
+          "createdAt": "2026-08-03T01:46:02.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 451,
+            "retweets": 1394,
+            "likes": 16066,
+            "views": 4186480
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084093069323104256/vid/avc1/3840x2160/jsdhQtMnfSCXKDzY.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083111834123407825",
+          "url": "https://x.com/Alibaba_Qwen/status/2083111834123407825",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "Introducing Qwen-Audio-3.0-ASR-Flash:\nMore context-aware. Stronger domain-term recognition.\n\n🚀Our latest ASR model upgrades:\n• Context consistency\n• Domain-term recognition\n• Custom hotwords\n• Speech polishing into structured transcripts\n\n⚡️In internal tests:\n• Medical term recall: 95.36%\n• Industrial term recall: 93.24%\n\nQwen-Audio-3.0-ASR-Flash-Streaming：\nhttps://t.co/QqTp4HkknJ\nQwen-Audio-3.0-ASR-Flash-Filetrans: \nhttps://t.co/7llmle4deF\nQwen-Audio-3.0-ASR-Flash: \nhttps://t.co/VxruY0Ruhi",
+          "createdAt": "2026-07-31T08:45:38.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 58,
+            "retweets": 126,
+            "likes": 1550,
+            "views": 110574
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOilKQda4AACP0c.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082299294145708358",
+          "url": "https://x.com/Alibaba_Qwen/status/2082299294145708358",
+          "handle": "Alibaba_Qwen",
+          "authorName": "Qwen",
+          "verified": true,
+          "text": "RT @ArtificialAnlys: Alibaba has released Qwen Audio 3.0 Realtime, with the Plus variant debuting as the new #1 model on the Artificial Ana…",
+          "createdAt": "2026-07-29T02:56:53.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 59,
+            "likes": 0,
+            "views": 3120
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

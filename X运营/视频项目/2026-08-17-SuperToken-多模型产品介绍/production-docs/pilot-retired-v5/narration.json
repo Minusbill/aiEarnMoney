@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration.txt",
+  "audioFile": "audio/auditions/pilot-v5/pilot-narration.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "performance": {
+    "delivery": "自然、成熟、亲近的成年女性科技讲解者。像给坐在身边的人介绍一个有清晰价值的产品：先从模型越来越多的困扰轻轻落地，再带到 SuperToken 的品牌与多模型集中价值，最后让“成本更可控”平稳落下。短结论清楚落下，不用播音腔、朗诵腔、带货腔或逐句重新起势。",
+    "emphasisPhrases": [
+      "SuperToken",
+      "一个平台",
+      "成本更可控"
+    ],
+    "pausePolicy": "“模型多到”后留一次短气口；“SuperToken”完整落字；“一个平台”后自然换气；“成本更可控”前微停，结尾保留 0.6 秒。",
+    "contextTexts": [
+      "自然、成熟、亲近的成年女性科技讲解者。像给坐在身边的人介绍一个有清晰价值的产品：先从模型越来越多的困扰轻轻落地，再带到 SuperToken 的品牌与多模型集中价值，最后让“成本更可控”平稳落下。短结论清楚落下，不用播音腔、朗诵腔、带货腔或逐句重新起势。",
+      "需要自然强调的词语：SuperToken、一个平台、成本更可控。",
+      "停顿策略：“模型多到”后留一次短气口；“SuperToken”完整落字；“一个平台”后自然换气；“成本更可控”前微停，结尾保留 0.6 秒。"
+    ],
+    "sectionId": "supertoken-client-intro-pilot-v5"
+  },
+  "status": "generated_unreviewed",
+  "measured": {
+    "durationSec": 18.624,
+    "sha256": "2dbed73f2db0011213706626e5496bb396089601217bff443b907dae8c9d9941",
+    "codec": "mp3"
+  },
+  "supersedes": {
+    "audioFile": "audio/pilot-narration.mp3",
+    "reason": "旧音频验证的是筛选与计费字段，不适用于客户介绍版的品牌、多模型集中和成本更可控叙事。不得复用。"
+  },
+  "sourceTextSha256": "d4b2b0c6a7dcc9aa186d08572fa1a8e155dfd5d53554841d17a5035dfad81335",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "1469d0be6df38fc891e67f340f925a6c3dfc66b6b8029cf489a59f1f30537991",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "379a2cae11ec8736165a7a7a2122eab3730de50f6b0956356ee504b7303e1f0d"
+  },
+  "generatedAt": "2026-08-17T10:51:19.422Z",
+  "ttsChars": 120,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "d4b2b0c6a7dcc9aa186d08572fa1a8e155dfd5d53554841d17a5035dfad81335",
+    "reconstructedTextSha256": "d4b2b0c6a7dcc9aa186d08572fa1a8e155dfd5d53554841d17a5035dfad81335",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 120,
+      "sourceSegmentSha256": "d4b2b0c6a7dcc9aa186d08572fa1a8e155dfd5d53554841d17a5035dfad81335",
+      "requestChars": 120,
+      "requestText": "AI 工具越来越多。\n\n麻烦不是少一个模型。\n\n而是模型多到，\n\n不知道该从哪里开始用。\n\n写代码、做图、做视频。\n\n每种任务，都可能换一次入口。\n\nSuperToken，\n\n把多家模型集中到一个平台。\n\n选择更贴近任务，\n\n成本才更可控。",
+      "requestTextSha256": "d4b2b0c6a7dcc9aa186d08572fa1a8e155dfd5d53554841d17a5035dfad81335",
+      "ttsChars": 120,
+      "sectionId": "supertoken-client-intro-pilot-v5"
+    }
+  ]
+}

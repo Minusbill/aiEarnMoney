@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0",
+  "source": "http://czifi.org/newsinfo/8048360.html",
+  "sourceType": "primary_interview_text",
+  "subject": "梁文锋 2023 年对深度求索主体关系与研究目标的表述",
+  "claimLedger": ["C10", "C12"],
+  "visualUse": "自有排版的短引和关系标签；不展示转载页面、不使用采访视频或同期声。",
+  "verifiedStatements": [
+    "团队独立建立了一家新公司，名字叫深度求索；幻方是出资方之一，前期提供工程师和算力。",
+    "不做垂类和应用，而是做研究，做探索。"
+  ],
+  "evidenceBoundary": "短引只证明访谈中的主体关系和研究目标，不证明幻方停业、整体资源转移、模型成果由梁文锋个人完成或研究已经商业成功。"
+}

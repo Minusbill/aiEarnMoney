@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "一个挺实用的开源项目刚在 Hacker News 出现：Mu，想把“日常互联网”直接做成 Agent 的工具箱。\n\n仓库 README 写明，它把新闻、搜索、邮件、市场、天气、视频、地点、图片、文件、日历等 67 个工具，放到一个 MCP endpoint 里；可以直接连接 https://micro.mu/mcp，也能自托管成一个 Go 二进制。项目采用 AGPL-3.0。\n\n我觉得它有意思的点不只是工具多，而是把搜索、存储、邮件这类有副作用的能力放进同一套授权边界里。对做 Agent 的人来说，下一步要看的其实是：权限、审计和成本控制能不能跟上。\n\n项目：https://github.com/micro/mu\n\n来源：Mu 官方仓库 README 与 GitHub 页面；工具数量和能力以当前版本为准。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T19:16:11.110Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-X-ForYou算法开源/post.md",
+    "sha256": "ac0e5bf3a6a1d8ba7ff26236fc34884736778febc219b596ff522d308ecfbfbd"
+  },
+  "content": {
+    "kind": "quote-post",
+    "title": "X 更新 For You 推荐算法开源仓库",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "81a9d986fcd9061d33df17ce79df00e869cd6da71970920395a29ef0c5552fb3",
+    "body_start_sentinel": "X 开始把“为什么这条会被少推”变成可查的东西。",
+    "body_end_sentinel": "配套的 Under the Hood 工具会展示账号和帖文上可能限制曝光的标签汇总。它不会解释每一次曝光决定，仓库也没有公开所有生产服务、数据和线上配置；但“限流”至少开始有代码和标签可供审计了。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/XOpenSource/status/2087951962004230428",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-13T19:21:19.249Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

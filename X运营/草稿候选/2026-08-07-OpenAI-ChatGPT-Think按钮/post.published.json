@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085456127052099621",
+  "body_text": "ChatGPT 免费版和 Go 现在也能自己点 Think 了。\n\n复杂问题需要多想一会儿时，不必只交给自动路由；用户可以手动决定。",
+  "verifiedAt": "2026-08-06T20:01:15.327Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

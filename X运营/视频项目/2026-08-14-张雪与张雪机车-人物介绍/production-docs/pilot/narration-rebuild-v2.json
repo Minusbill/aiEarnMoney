@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "person_story_rebuild_pilot_only",
+  "status": "generated_unreviewed",
+  "audioFile": "audio/pilot/person-story-rebuild-v2-xiaohe2.mp3",
+  "sourceText": "production-docs/pilot/narration-rebuild-v2.txt",
+  "sourceBoundary": "这段只验证中段人物传记的节奏、事实对象建立和画面承接。它不替代逐字稿的正式单轨、同稿盲听或最终声线选择。",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "performance": {
+    "delivery": "成熟、克制、有行动感的成年女性讲解。讲述事实链时平稳清楚，年份与人名读准，不用新闻腔、鸡汤腔或逐句拔高。",
+    "emphasisPhrases": [
+      "共同创立",
+      "三辆赛车全部完赛",
+      "重庆",
+      "法国车手德比斯",
+      "连赢两场"
+    ],
+    "pausePolicy": "每个年份节点之间留简短自然气口；第四句中的车手、车型和赛果按信息块读清；结尾落稳，不拖尾。",
+    "sectionId": "zhangxue-person-story-pilot-rebuild-v2",
+    "contextTexts": [
+      "成熟、克制、有行动感的成年女性讲解。讲述事实链时平稳清楚，年份与人名读准，不用新闻腔、鸡汤腔或逐句拔高。",
+      "需要自然强调的词语：共同创立、三辆赛车全部完赛、重庆、法国车手德比斯、连赢两场。",
+      "停顿策略：每个年份节点之间留简短自然气口；第四句中的车手、车型和赛果按信息块读清；结尾落稳，不拖尾。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceTextSha256": "5f645ba79fd0e9f66a343ef648f63f4d837cfc537da13a8455de2305b2929b25",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "4dfbb8890a5a494187f95fbe93acc8a4bc027a124570f7461351a4140263e044",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "a53c7b4f688c373d191683abe5ef8a6f4a5cf291b77f238fad839212922c2510"
+  },
+  "measured": {
+    "durationSec": 19.248,
+    "sha256": "ddcae6d219281a75621d996a4f55f3f696cf47f0e082a263409ee6542a022445",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T09:25:06.064Z",
+  "ttsChars": 103,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "5f645ba79fd0e9f66a343ef648f63f4d837cfc537da13a8455de2305b2929b25",
+    "reconstructedTextSha256": "5f645ba79fd0e9f66a343ef648f63f4d837cfc537da13a8455de2305b2929b25",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 103,
+      "sourceSegmentSha256": "5f645ba79fd0e9f66a343ef648f63f4d837cfc537da13a8455de2305b2929b25",
+      "requestChars": 103,
+      "requestText": "2017 年，他和合伙人共同创立凯越机车。\n\n2023 年，凯越第一次参加达喀尔，三辆赛车全部完赛。\n\n2024 年，他在重庆创立张雪机车。\n\n不到两年，法国车手德比斯驾驶 820RR，在葡萄牙站连赢两场。",
+      "requestTextSha256": "5f645ba79fd0e9f66a343ef648f63f4d837cfc537da13a8455de2305b2929b25",
+      "ttsChars": 103,
+      "sectionId": "zhangxue-person-story-pilot-rebuild-v2"
+    }
+  ]
+}

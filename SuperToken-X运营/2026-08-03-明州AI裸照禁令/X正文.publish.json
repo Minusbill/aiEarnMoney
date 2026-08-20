@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T04:49:07+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-03-明州AI裸照禁令/X正文.md",
+    "sha256": "bf286afe4c8763766bb67af822f87cf56f12129d348f3e39736f6ed2f065a142"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "明州“AI裸照”禁令先执行：xAI没能按下暂停键",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "b5fa8295ad36499ee507f1f16a082789ce788b824c9091132ec80dad0ea9672a",
+    "body_start_sentinel": "明尼苏达州针对“AI 裸照”应用的禁令，已经先执行了。",
+    "body_end_sentinel": "来源：TechCrunch，援引美国联邦地区法院裁定；诉讼后续与法律最终范围仍待继续审理",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

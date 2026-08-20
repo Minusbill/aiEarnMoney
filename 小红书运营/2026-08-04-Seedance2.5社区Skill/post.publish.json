@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "Bill-纯纯的爸爸",
+  "mode": "publish",
+  "title": "不会写即梦提示词，可以先看这个开源 Skill",
+  "body_file": "post.md",
+  "images": [
+    {
+      "path": "images/01-cover.png",
+      "origin": "original",
+      "label": "纯纯AI｜原创制图"
+    }
+  ],
+  "sources": [
+    "https://github.com/allenGKC/Seedance-2.5",
+    "https://x.com/cnyzgkc/status/2084288243965857886"
+  ],
+  "claim_boundary": "Community project only; no official endorsement or end-to-end performance claim.",
+  "state": "published",
+  "editor_check": {
+    "checked_at": "2026-08-04T20:30:00+08:00",
+    "result": "blocked",
+    "reason": "Xiaohongshu creator portal presented SMS login; no account session available."
+  },
+  "published_at": "2026-08-04T20:45:00+08:00",
+  "published_by": "user_manual_submit",
+  "public_url": null,
+  "public_url_note": "Creator portal returned published=true; a public note URL was not supplied or observed."
+}

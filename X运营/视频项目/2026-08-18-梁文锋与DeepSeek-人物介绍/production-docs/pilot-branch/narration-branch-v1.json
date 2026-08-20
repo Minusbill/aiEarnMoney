@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "仅供代表段验证 2023 年的组织与资源选择；不是正式旁白、正式选声或盲听候选。文本由 production-docs/narration.txt 的 03 章压缩，未引入新事实。",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot-branch/narration-branch-v1.txt",
+  "sourceDerivation": "fact-preserving-condensed-pilot-from-production-docs/narration.txt#03@2026-08-19",
+  "audioFile": "audio/pilot/liangwenfeng-branch-v1-xiaohe2.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "performance": {
+    "delivery": "自然、成熟、有耐心的成年女性人物讲解者。这不是新闻播报，而是把一个已经有量化基础的人为何再成立新公司的选择讲清楚。第一句平静落地；“独立建立”“幻方是出资方之一”“工程师和算力”说得清楚但不加重戏；“做研究，做探索”前后留出思考空间；尾句收住，不朗诵、不煽情、不用整段同一速度。",
+    "emphasisPhrases": [
+      "独立建立",
+      "深度求索",
+      "幻方是出资方之一",
+      "工程师和算力",
+      "做研究，做探索"
+    ],
+    "pausePolicy": "每个段落之间自然换气；主体关系句后短停；引语前后稍长停顿；最后一句结束后至少保留半秒稳定画面。",
+    "pitchRatio": 1,
+    "sectionId": "liangwenfeng-2023-branch-pilot-v1",
+    "contextTexts": [
+      "自然、成熟、有耐心的成年女性人物讲解者。这不是新闻播报，而是把一个已经有量化基础的人为何再成立新公司的选择讲清楚。第一句平静落地；“独立建立”“幻方是出资方之一”“工程师和算力”说得清楚但不加重戏；“做研究，做探索”前后留出思考空间；尾句收住，不朗诵、不煽情、不用整段同一速度。",
+      "需要自然强调的词语：独立建立、深度求索、幻方是出资方之一、工程师和算力、做研究，做探索。",
+      "停顿策略：每个段落之间自然换气；主体关系句后短停；引语前后稍长停顿；最后一句结束后至少保留半秒稳定画面。"
+    ]
+  },
+  "status": "pilot_human_reviewed_not_final_candidate",
+  "sourceTextSha256": "d74116fa7f98df21f3c15296c2b6bc29013755060dd2cc19b8a576e195b5b1cd",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "5f2323c32e9c5d0cc5ca1080a15437b795dfdab2f40d60d42eacc8936efd96df",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "e7b62b044463ff1458da35b9085baf7f6436d6d9c6abab2d203703fdece60368"
+  },
+  "measured": {
+    "durationSec": 17.592,
+    "sha256": "3aabe54ce88a26c4c4d77970920452c0a87435842dc849a5d50a3e6babdf36d9",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-19T01:30:32.700Z",
+  "ttsChars": 88,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "d74116fa7f98df21f3c15296c2b6bc29013755060dd2cc19b8a576e195b5b1cd",
+    "reconstructedTextSha256": "d74116fa7f98df21f3c15296c2b6bc29013755060dd2cc19b8a576e195b5b1cd",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 88,
+      "sourceSegmentSha256": "d74116fa7f98df21f3c15296c2b6bc29013755060dd2cc19b8a576e195b5b1cd",
+      "requestChars": 88,
+      "requestText": "2023 年，梁文锋决定再往前走一步。\n\n团队独立建立了深度求索。幻方是出资方之一，前期提供工程师和算力。\n\n新公司没有先追一款容易变现的应用。目标很直接：“做研究，做探索。”",
+      "requestTextSha256": "d74116fa7f98df21f3c15296c2b6bc29013755060dd2cc19b8a576e195b5b1cd",
+      "ttsChars": 88,
+      "sectionId": "liangwenfeng-2023-branch-pilot-v1"
+    }
+  ]
+}

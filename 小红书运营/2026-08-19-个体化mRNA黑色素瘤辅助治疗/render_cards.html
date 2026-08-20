@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>个体化 mRNA 黑色素瘤辅助治疗</title>
+  <style>
+    :root { --ink:#17313d; --muted:#61737b; --mint:#dbf3ed; --coral:#f56d59; --gold:#f2c14e; --line:#b9d7d2; --paper:#fcfffe; }
+    * { box-sizing:border-box; }
+    html, body { margin:0; width:1080px; height:1440px; overflow:hidden; background:var(--paper); font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif; color:var(--ink); }
+    .card { position:relative; width:1080px; height:1440px; overflow:hidden; background:var(--paper); }
+    .bar { position:absolute; left:72px; top:66px; display:flex; align-items:center; gap:18px; font-size:25px; font-weight:800; color:var(--muted); }
+    .index { padding:12px 18px; border-radius:12px; color:#fff; background:var(--coral); }
+    .kicker { letter-spacing:0; }
+    .title { position:absolute; left:72px; right:72px; font-size:76px; line-height:1.22; font-weight:800; }
+    .sub { position:absolute; left:76px; right:76px; font-size:30px; line-height:1.55; color:var(--muted); }
+    .watermark { position:absolute; right:72px; bottom:54px; font-size:23px; font-weight:700; color:var(--muted); }
+    .source { position:absolute; left:72px; right:72px; bottom:94px; font-size:22px; line-height:1.45; color:var(--muted); }
+    .pill { display:inline-flex; align-items:center; border-radius:999px; padding:13px 20px; font-size:27px; font-weight:800; }
+    .check { color:#126d5c; background:#ddf5ef; }
+    .cross { color:#a33c34; background:#ffe5df; }
+    .cardbox { border:2px solid var(--line); border-radius:20px; background:#fff; }
+    .rule { height:3px; background:var(--line); }
+    .screen { position:absolute; left:72px; width:936px; overflow:hidden; border:2px solid #b9cac7; border-radius:18px; background:#fff; box-shadow:0 16px 0 rgba(23,49,61,.08); }
+    .screen img { display:block; width:100%; height:auto; }
+    .caption { position:absolute; left:72px; right:72px; color:var(--muted); font-size:27px; line-height:1.5; }
+
+    #cover { background:#eefaf7; }
+    #cover .mint-panel { position:absolute; width:720px; height:720px; right:-250px; top:230px; border-radius:50%; background:#c9eee4; }
+    #cover .ring { position:absolute; width:410px; height:410px; right:56px; top:360px; border:28px solid #fff; border-radius:50%; box-shadow:0 0 0 28px #d1f2ea; }
+    #cover .cell { position:absolute; width:96px; height:96px; border-radius:50%; background:#f56d59; border:12px solid #fff; box-shadow:0 12px 0 rgba(23,49,61,.11); }
+    #cover .cell.a { right:258px; top:505px; } #cover .cell.b { right:114px; top:574px; background:#f2c14e; } #cover .cell.c { right:215px; top:686px; background:#4aa892; }
+    #cover .line { position:absolute; width:220px; height:6px; right:178px; top:612px; background:#17313d; transform:rotate(31deg); transform-origin:left center; }
+    #cover .title { top:202px; width:695px; font-size:78px; line-height:1.16; }
+    #cover .sub { top:510px; width:600px; font-size:33px; color:#385461; }
+    #cover .lower { position:absolute; left:72px; right:72px; top:1040px; padding:38px 40px; border-radius:22px; background:#fff; border:2px solid #b8ded5; font-size:34px; font-weight:800; line-height:1.45; }
+    #cover .lower span { color:var(--coral); }
+
+    #who .title { top:188px; font-size:71px; }
+    #who .sub { top:372px; }
+    #who .columns { position:absolute; left:72px; right:72px; top:492px; display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    #who .column { min-height:465px; padding:38px 34px; }
+    #who .column h2 { margin:0 0 26px; font-size:42px; }
+    #who ul { margin:0; padding:0; list-style:none; }
+    #who li { margin:20px 0; padding-left:42px; position:relative; font-size:31px; line-height:1.4; }
+    #who li::before { position:absolute; left:0; font-weight:900; }
+    #who .yes li::before { content:"✓"; color:#16806b; } #who .no li::before { content:"×"; color:#bc4a40; font-size:38px; line-height:.95; }
+    #who .trial-note { position:absolute; left:72px; right:72px; top:1040px; padding:32px 34px; border-radius:18px; background:#eff6ff; border-left:10px solid #476b9e; font-size:29px; line-height:1.55; }
+
+    #pathway { background:#f9fffd; }
+    #pathway .title { top:188px; font-size:66px; line-height:1.18; }
+    #pathway .sub { top:370px; }
+    #pathway .steps { position:absolute; left:104px; right:104px; top:506px; }
+    #pathway .step { position:relative; min-height:144px; padding:23px 30px 22px 142px; border:2px solid var(--line); border-radius:20px; background:#fff; margin-bottom:22px; }
+    #pathway .dot { position:absolute; left:30px; top:31px; width:74px; height:74px; border-radius:50%; display:grid; place-items:center; color:#fff; background:#217d70; font-size:33px; font-weight:900; }
+    #pathway .step h2 { margin:0 0 6px; font-size:33px; line-height:1.25; }
+    #pathway .step p { margin:0; color:var(--muted); font-size:27px; line-height:1.45; }
+    #pathway .steps .step:not(:last-child)::after { content:"↓"; position:absolute; left:20px; bottom:-35px; font-size:32px; color:#217d70; font-weight:900; }
+    #pathway .bottom-note { position:absolute; left:104px; right:104px; top:1182px; padding:22px 28px; font-size:28px; line-height:1.45; color:#3a5058; background:#fff2d1; border-radius:16px; }
+
+    #result .title { top:188px; font-size:69px; }
+    #result .topline { position:absolute; left:72px; right:72px; top:390px; padding:28px 34px; border-radius:18px; font-size:29px; line-height:1.48; color:#34535d; background:#e6f5f1; }
+    #result .metric-row { position:absolute; left:72px; right:72px; top:590px; display:grid; grid-template-columns:1fr 1fr; gap:26px; }
+    #result .metric { min-height:250px; padding:34px 30px; border-radius:20px; background:#fff; border:2px solid var(--line); }
+    #result .metric strong { display:block; margin-bottom:18px; color:#1a7e6b; font-size:64px; }
+    #result .metric p { margin:0; font-size:28px; line-height:1.45; color:#38525a; }
+    #result .unknown { position:absolute; left:72px; right:72px; top:930px; padding:34px; background:#fff2ef; border-radius:20px; border:2px solid #f2b3a8; }
+    #result .unknown h2 { margin:0 0 18px; font-size:40px; color:#af4539; }
+    #result .unknown p { margin:0; font-size:30px; line-height:1.55; }
+
+    #announcement { background:#f8fffd; }
+    #announcement .title, #registry .title { top:188px; font-size:61px; }
+    #announcement .sub, #registry .sub { top:344px; font-size:28px; }
+    #announcement .screen { top:455px; height:527px; }
+    #announcement .caption { top:1040px; }
+    #announcement .quote { position:absolute; left:72px; right:72px; top:1148px; padding:20px 28px; background:#eaf7f3; border-radius:16px; font-size:27px; line-height:1.45; }
+
+    #registry { background:#f8fbff; }
+    #registry .screen { top:455px; height:527px; }
+    #registry .caption { top:1040px; }
+    #registry .quote { position:absolute; left:72px; right:72px; top:1148px; padding:20px 28px; background:#edf4ff; border-radius:16px; font-size:27px; line-height:1.45; }
+  </style>
+</head>
+<body>
+  <main id="cover" class="card">
+    <div class="bar"><span class="index">01 / 06</span><span class="kicker">Merck × Moderna · Phase 3</span></div>
+    <div class="mint-panel"></div><div class="ring"></div><div class="line"></div><i class="cell a"></i><i class="cell b"></i><i class="cell c"></i>
+    <h1 class="title">mRNA 癌症疫苗<br>三期阳性<br>能治癌吗？</h1>
+    <p class="sub">正式名称是 intismeran autogene，一项个体化 mRNA 新抗原候选疗法。</p>
+    <div class="lower">它服务于<span>黑色素瘤术后</span>、复发风险仍高的人群。不是给健康人打的常规防癌针。</div>
+    <p class="source">研究：INTerpath-001｜公司于 2026-08-19 公布顶线结果</p><div class="watermark">纯纯AI｜原创制图</div>
+  </main>
+
+  <main id="who" class="card">
+    <div class="bar"><span class="index">02 / 06</span><span class="kicker">先把适用对象讲清</span></div>
+    <h1 class="title">它面向谁？<br>又不代表什么？</h1>
+    <p class="sub">这里的“预防”，指的是术后降低复发或远处转移风险。</p>
+    <section class="columns">
+      <div class="column cardbox yes"><h2>试验研究的人群</h2><ul><li>已确诊黑色素瘤</li><li>已完成手术切除</li><li>仍有较高复发风险</li></ul></div>
+      <div class="column cardbox no"><h2>不能据此推出</h2><ul><li>健康人可接种防癌</li><li>所有癌种都有效</li><li>已经获批可常规使用</li></ul></div>
+    </section>
+    <div class="trial-note"><b>这项三期试验的范围：</b>已完全切除的 IIB–IV 期皮肤黑色素瘤成人；具体是否适合，仍要由治疗团队按患者条件判断。</div>
+    <p class="source">来源：ClinicalTrials.gov，NCT05933577（研究对象与设计）</p><div class="watermark">纯纯AI｜原创制图</div>
+  </main>
+
+  <main id="pathway" class="card">
+    <div class="bar"><span class="index">03 / 06</span><span class="kicker">一份疗法，按患者肿瘤定制</span></div>
+    <h1 class="title">为什么每位患者<br>都要单独定制？</h1><p class="sub">公司称，疗法从这名患者的肿瘤样本开始设计。</p>
+    <section class="steps">
+      <article class="step"><i class="dot">1</i><h2>取用手术切除后的肿瘤样本</h2><p>寻找这名患者肿瘤中的独特突变。</p></article>
+      <article class="step"><i class="dot">2</i><h2>设计个人的新抗原 mRNA</h2><p>每份疗法可编码最多 34 个新抗原。</p></article>
+      <article class="step"><i class="dot">3</i><h2>与帕博利珠单抗联合</h2><p>mRNA 肌肉注射；Keytruda 按研究方案静脉给药。</p></article>
+      <article class="step"><i class="dot">4</i><h2>帮助免疫系统识别相关癌细胞</h2><p>目标是处理可能残留、肉眼和影像未必可见的风险。</p></article>
+    </section>
+    <div class="bottom-note">术后辅助治疗主要降低复发和远处转移风险。</div>
+    <p class="source">来源：Merck/Moderna 新闻稿中 “About intismeran autogene”</p><div class="watermark">纯纯AI｜原创制图</div>
+  </main>
+
+  <main id="result" class="card">
+    <div class="bar"><span class="index">04 / 06</span><span class="kicker">三期顶线结果：目前知道什么</span></div>
+    <h1 class="title">两个终点达标<br>但完整数据还没来</h1>
+    <p class="topline">公司称，在预设中期分析中，联合方案相较于 Keytruda 单药，在已完全切除的 IIB–IV 期患者里取得有统计学意义、且具有临床意义的改善。</p>
+    <section class="metric-row"><article class="metric"><strong>RFS</strong><p>无复发生存<br>看癌症是否复发、扩散或死亡</p></article><article class="metric"><strong>DMFS</strong><p>无远处转移生存<br>看是否发生远处转移或死亡</p></article></section>
+    <section class="unknown"><h2>这些数还没有公开</h2><p>风险比（HR）、绝对获益、p 值和中位随访时间。研究也在继续观察总生存（OS）。</p></section>
+    <p class="source">来源：Merck/Moderna 公告；上述是公司公布的顶线结果，不替代完整论文或会议数据。</p><div class="watermark">纯纯AI｜原创制图</div>
+  </main>
+
+  <main id="announcement" class="card">
+    <div class="bar"><span class="index">05 / 06</span><span class="kicker">一手证据：公司公告</span></div>
+    <h1 class="title">公告说了“终点达标”<br>也说数据待会议公布</h1>
+    <p class="sub">页面日期：2026-08-19 6:45 am EDT。图为原网页截图，未使用创作者转载图。</p>
+    <div class="screen"><img src="images/source/03-merck-results-boundary.png" alt="Merck 官方公告截图"></div>
+    <p class="caption">公告描述了 RFS 与 DMFS 的改善，也写明公司计划在国际医学会议展示数据，并与监管机构沟通提交事宜。</p>
+    <div class="quote"><b>可用的结论：</b>三期顶线结果为阳性。<b>不能跳过的步骤：</b>完整数据披露、监管审评与后续总生存观察。</div>
+    <p class="source">来源：Merck 官方新闻稿（正文链接见笔记文末）</p><div class="watermark">纯纯AI｜官方页面截图</div>
+  </main>
+
+  <main id="registry" class="card">
+    <div class="bar"><span class="index">06 / 06</span><span class="kicker">一手证据：试验登记</span></div>
+    <h1 class="title">试验登记把它定义为<br>术后辅助治疗研究</h1>
+    <p class="sub">登记号 NCT05933577。图为 NIH ClinicalTrials.gov 的公开研究记录截图。</p>
+    <div class="screen"><img src="images/source/05-clinicaltrials-design-and-enrollment.png" alt="ClinicalTrials.gov 试验设计截图"></div>
+    <p class="caption">这里能核对到：随机、双盲、三期；对照是“安慰剂 + 帕博利珠单抗”；预计登记 1089 人。研究页面当前显示“尚未发布结果”。</p>
+    <div class="quote"><b>所以这条新闻代表什么？</b>个体化 mRNA 疗法跨过了一个重要三期节点。它不等于“癌症已被治愈”，也不等于健康人有了预防黑色素瘤的新疫苗。</div>
+    <p class="source">来源：ClinicalTrials.gov，NCT05933577｜信息核对：2026-08-19</p><div class="watermark">纯纯AI｜官方页面截图</div>
+  </main>
+
+  <script>
+    const frame = new URLSearchParams(location.search).get('frame') || '01';
+    const ids = { '01':'cover', '02':'who', '03':'pathway', '04':'result', '05':'announcement', '06':'registry' };
+    document.querySelectorAll('.card').forEach(card => card.style.display = card.id === ids[frame] ? 'block' : 'none');
+  </script>
+</body>
+</html>

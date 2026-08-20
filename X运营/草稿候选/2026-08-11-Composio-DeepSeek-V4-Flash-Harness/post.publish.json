@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T09:37:22+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Composio-DeepSeek-V4-Flash-Harness/post.md",
+    "sha256": "ca03dd63e0245b1e8f408cd24af3ca696cc7974bc5156082e76487dab09659e3"
+  },
+  "content": {
+    "kind": "quote-post",
+    "title": "Composio：同一模型换 Harness，30 项任务相差 6 次通过",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "24a9fc1e1dc0e4763bfcc79d65f44df504dffffabf1737da938a1366237c309b",
+    "body_start_sentinel": "Composio 这组 30 项测试里，同一个 DeepSeek V4 Flash 换一套 Agent 运行框架，通过数能从 14 个跳到 20 个。",
+    "body_end_sentinel": "以后看 Agent 榜单，模型名后面还得再问一句：套的是什么 harness？",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/composio/status/2086814488162972027",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-11T01:44:49.897Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

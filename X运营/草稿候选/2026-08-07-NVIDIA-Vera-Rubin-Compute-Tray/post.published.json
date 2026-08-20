@@ -1,0 +1,12 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085546581886140517",
+  "body_text": "英伟达把 AI 机柜里的 Compute Tray 做到 1 分钟装配。\n\nVera Rubin NVL72 的这块部件，英伟达称取消了线缆、软管和风扇，并实现全自动装配。\n\n数据中心扩容拼的不只是芯片速度，上架速度和连接复杂度同样重要。量产可靠性与实际交付节奏，官方这条还没有给出。",
+  "verifiedAt": "2026-08-07T02:01:09.064Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

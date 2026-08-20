@@ -1,0 +1,438 @@
+{
+  "schemaVersion": "1.0",
+  "generatedBy": "video-gate.mjs",
+  "runbook": {
+    "id": "ke-pu-koubo-runbook",
+    "version": "2.9.9"
+  },
+  "checkedAt": "2026-08-18T01:04:18.551Z",
+  "currentContiguousStep": 4,
+  "productionReadyThroughStep": 4,
+  "steps": [
+    {
+      "id": 0,
+      "name": "选题闸门",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/framework.json",
+        "production-docs/type-study.md"
+      ],
+      "validation": [
+        {
+          "id": "framework-signatures",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/framework.json"
+          ]
+        },
+        {
+          "id": "content-contract",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/framework.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/type-study.md"
+          ]
+        },
+        {
+          "id": "duration-contract",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/framework.json"
+          ]
+        },
+        {
+          "id": "comparison-contract",
+          "ok": true,
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "运动主命题",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/motion-thesis.md"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/motion-thesis.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "钩子三选一",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/script-review.md",
+        "production-docs/cover.json",
+        "assets/official/supertoken-logo.png",
+        "assets/cover-video-1920x1080-v2.png"
+      ],
+      "validation": [
+        {
+          "id": "hook-review",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/script-review.md"
+          ]
+        },
+        {
+          "id": "cover-contract",
+          "ok": true,
+          "message": "",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/cover.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/assets/official/supertoken-logo.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/assets/cover-video-1920x1080-v2.png"
+          ],
+          "contract": {
+            "schemaVersion": "1.3",
+            "channel": "video",
+            "topicClass": "ai_tool",
+            "brandContract": {
+              "brand": "SuperToken",
+              "brandRole": "official_product_tutorial",
+              "characterMode": "none",
+              "prohibitedBranding": [
+                "纯纯AI",
+                "ChunchunAI"
+              ],
+              "visualRule": "封面只出现 SuperToken 官方字标、官网和本片教程标题；令牌与能力轨道是编辑解释，不是纯纯AI品牌元素。"
+            },
+            "headline": "SuperToken 三类能力，一套入口",
+            "subtitle": "CC-Switch · 生图 · 视频",
+            "layout": {
+              "kind": "product_explainer",
+              "presentation": "card",
+              "theme": "graphite_stage",
+              "brandEmphasis": "first_line",
+              "brandLabel": "SuperToken",
+              "brandMark": false,
+              "headlineLines": [
+                "SuperToken",
+                "三类能力，一套入口"
+              ],
+              "eyebrow": "官方产品 · 全能力实操",
+              "factLabel": "官方品牌名称",
+              "centerpiece": "supertoken_token",
+              "tokenLabel": "KEY",
+              "tokenNote": "CC-SWITCH · IMAGE · VIDEO",
+              "tokenLabels": [
+                "大模型",
+                "生图",
+                "视频"
+              ],
+              "site": "supertoken.cc",
+              "safeAreas": {
+                "titleSafeArea": {
+                  "x": 0.06,
+                  "y": 0.16,
+                  "width": 0.32,
+                  "height": 0.44
+                },
+                "factSafeArea": {
+                  "x": 0.78,
+                  "y": 0.8,
+                  "width": 0.17,
+                  "height": 0.12
+                }
+              }
+            },
+            "visualMetaphor": "一枚编辑令牌从 CC-Switch 分流到大模型，再把图片结果交接给视频任务；关系图是编辑解释，不是官网界面。",
+            "verifiedClaims": [
+              {
+                "claim": "SuperToken 官方公开品牌名称与产品入口可追溯。",
+                "source": "https://supertoken.cc/",
+                "sourceType": "official"
+              },
+              {
+                "claim": "官方文档分别提供大模型工具、图片和视频的接入路径。",
+                "source": "https://docs.supertoken.cc/tools/",
+                "sourceType": "official"
+              }
+            ],
+            "characterMode": "none",
+            "officialAssets": [
+              {
+                "file": "assets/official/supertoken-logo.png",
+                "source": "https://supertoken.cc/logo.png",
+                "role": "SuperToken 官方公开品牌标识",
+                "evidenceRole": "factual_subject",
+                "subjectId": "supertoken-brand",
+                "subject": "SuperToken 官方公开品牌名称与标识",
+                "sourceAuthenticity": "official_public",
+                "depictsClaimedObject": true,
+                "placeholder": false,
+                "fileSha256": "32132a307cad98d7f93b0384de87411f087bb34c148c932dcd5eea92101cbec3",
+                "fit": "contain"
+              }
+            ],
+            "conceptAssets": [],
+            "evidenceBoundary": "封面只表达 SuperToken 的三类能力入口；令牌、轨道和文字是编辑解释，官方品牌来源只用于确认名称。封面不证明完整模型目录、价格、自动路由、性能排名、SLA 或万能 Key。",
+            "output": {
+              "file": "assets/cover-video-1920x1080-v2.png",
+              "width": 1920,
+              "height": 1080
+            },
+            "qa": {
+              "sha256": "1c6d605b2c519093516c40bc568845c58cf4f492d531806453e3edeeecf7a131",
+              "status": "pending_human_review"
+            },
+            "platformVariants": {}
+          },
+          "target": {
+            "profile": "video",
+            "definition": {
+              "channel": "video",
+              "width": 1920,
+              "height": 1080,
+              "shape": "landscape",
+              "placement": "横版视频首帧",
+              "variant": false
+            },
+            "isVariant": false,
+            "variant": null,
+            "output": {
+              "file": "assets/cover-video-1920x1080-v2.png",
+              "width": 1920,
+              "height": 1080
+            },
+            "layout": {
+              "kind": "product_explainer",
+              "presentation": "card",
+              "theme": "graphite_stage",
+              "brandEmphasis": "first_line",
+              "brandLabel": "SuperToken",
+              "brandMark": false,
+              "headlineLines": [
+                "SuperToken",
+                "三类能力，一套入口"
+              ],
+              "eyebrow": "官方产品 · 全能力实操",
+              "factLabel": "官方品牌名称",
+              "centerpiece": "supertoken_token",
+              "tokenLabel": "KEY",
+              "tokenNote": "CC-SWITCH · IMAGE · VIDEO",
+              "tokenLabels": [
+                "大模型",
+                "生图",
+                "视频"
+              ],
+              "site": "supertoken.cc",
+              "safeAreas": {
+                "titleSafeArea": {
+                  "x": 0.06,
+                  "y": 0.16,
+                  "width": 0.32,
+                  "height": 0.44
+                },
+                "factSafeArea": {
+                  "x": 0.78,
+                  "y": 0.8,
+                  "width": 0.17,
+                  "height": 0.12
+                }
+              }
+            },
+            "qa": {
+              "sha256": "1c6d605b2c519093516c40bc568845c58cf4f492d531806453e3edeeecf7a131",
+              "status": "pending_human_review"
+            },
+            "recomposition": null,
+            "placement": "横版视频首帧"
+          },
+          "profile": "video"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "逐字稿",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/script.md",
+        "production-docs/script-review.md",
+        "production-docs/narration.json",
+        "production-docs/narration.txt"
+      ],
+      "validation": [
+        {
+          "id": "script-beats",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/script.md",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/narration.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/narration.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "连续节拍图",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/beat-map.md"
+      ],
+      "validation": [
+        {
+          "id": "beat-map",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/beat-map.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "代表段试片",
+      "status": "failed",
+      "missing": [
+        "人工检查项缺失: one_main_motion_per_shot, readable_type_and_no_english_midword_break, human_voice_not_obvious_reading；人工检查明确否决: hook_question_plus_visible_object, at_least_two_non_entrance_state_changes, evidence_sourced_in_pilot；visualFlashReview 必须逐条且仅处置扫描报告中的持续变化"
+      ],
+      "evidence": [
+        "production-docs/pilot/shot-recipes.json",
+        "production-docs/pilot/timeline.json",
+        "production-docs/pilot/pilot-plan.md",
+        "production-docs/pilot/pilot-notes.md",
+        "production-docs/pilot/pilot-review.json",
+        "final/pilot/pilot.mp4",
+        "final/pilot/qa.json",
+        "final/pilot/visual-flash-scan.json"
+      ],
+      "validation": [
+        {
+          "id": "shot-recipe-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/pilot/shot-recipes.json"
+          ]
+        },
+        {
+          "id": "pilot-proof",
+          "ok": false,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/pilot/pilot-review.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/final/pilot/pilot.mp4",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/final/pilot/qa.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/final/pilot/visual-flash-scan.json"
+          ],
+          "message": "人工检查项缺失: one_main_motion_per_shot, readable_type_and_no_english_midword_break, human_voice_not_obvious_reading；人工检查明确否决: hook_question_plus_visible_object, at_least_two_non_entrance_state_changes, evidence_sourced_in_pilot；visualFlashReview 必须逐条且仅处置扫描报告中的持续变化"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "全片画面与采集",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/scene-plan.md",
+        "production-docs/asset-manifest.md",
+        "production-docs/reference-study.json",
+        "ui-capture/layout.json"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/scene-plan.md",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/asset-manifest.md"
+          ]
+        },
+        {
+          "id": "ui-capture-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/ui-capture/layout.json"
+          ]
+        },
+        {
+          "id": "reference-study-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/reference-study.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "单轨TTS与对齐",
+      "status": "failed",
+      "missing": [
+        "audio/narration.mp3"
+      ],
+      "evidence": [
+        "production-docs/narration.json",
+        "production-docs/narration.txt",
+        "production-docs/timeline.json",
+        "production-docs/shot-recipes.json",
+        "audio/tts-review.json"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "SFX/BGM可选",
+      "status": "skipped",
+      "missing": [],
+      "evidence": [
+        "production-docs/sfx-map.json"
+      ],
+      "validation": [
+        {
+          "id": "sfx-map",
+          "ok": true,
+          "status": "skipped",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/sfx-map.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "六道终审 + 平台封面预检",
+      "status": "failed",
+      "missing": [
+        "final/video.mp4",
+        "final/qa.json"
+      ],
+      "evidence": [
+        "production-docs/frame-review.md",
+        "production-docs/final-review.json"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "发布后复盘",
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/failure-entry.md"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-18-SuperToken-全能力实操教程/production-docs/failure-entry.md"
+          ]
+        }
+      ]
+    }
+  ]
+}

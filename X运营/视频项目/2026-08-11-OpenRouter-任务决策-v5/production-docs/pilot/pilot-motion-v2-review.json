@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "verdict": "pending",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "video": "final/pilot-motion-v2/pilot-motion-v2.mp4",
+  "videoSha256": "5ee1697bbf3f043eee66cc31c3dd7a3820387cb09fdd275d190a2598716f9951",
+  "checks": {
+    "hook_question_plus_visible_object": { "status": "pending", "timecode": "00:00-00:03", "note": "封面承载问题；需真人判断是否建立了问题与可见对象。" },
+    "at_least_two_non_entrance_state_changes": { "status": "pending", "timecode": "00:05-00:16", "note": "关系线逐条绘制、收拢到入口、入口连通产品；需真人判断是否确实服务理解。" },
+    "one_main_motion_per_shot": { "status": "pending", "timecode": "00:03-00:16", "note": "产品页扫描、关系线生长/收拢、入口连通；需真人判断是否有抢戏或抖动。" },
+    "readable_type_and_no_english_midword_break": { "status": "pending", "timecode": "00:03-00:16", "note": "已抽 1920px 与 480px 证据帧；需真人确认实际阅读体验。" },
+    "human_voice_not_obvious_reading": { "status": "pending", "timecode": "00:00-00:16", "note": "火山邻家女孩 2.0，speedRatio -3；技术一致性不等于真人感。" },
+    "evidence_sourced_in_pilot": { "status": "pending", "timecode": "00:00-00:16", "note": "封面合同、公开 Models 页面和编辑分析边界均已记录；需真人确认呈现边界。" }
+  }
+}

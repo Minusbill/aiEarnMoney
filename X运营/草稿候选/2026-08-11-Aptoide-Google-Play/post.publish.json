@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T12:17:41+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Aptoide-Google-Play/post.md",
+    "sha256": "be633047fd4e7d4ef3d300a1c6d5f63f1b2da2a17ba35291a85ee975b07cd8e3"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Google Play 里出现了竞争对手的应用商店",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "b8768fb928ebe79aab0221315dba56eac4ac36a9a20ad09b7c96dd03ff1b71bb",
+    "body_start_sentinel": "Google Play 开始能直接装竞争对手的应用商店了。",
+    "body_end_sentinel": "https://support.google.com/googleplay/android-developer/answer/17117200?hl=en",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-11T04:25:30.082Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

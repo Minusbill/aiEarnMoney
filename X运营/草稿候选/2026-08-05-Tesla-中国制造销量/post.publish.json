@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T00:14:46+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-Tesla-中国制造销量/post.md",
+    "sha256": "2361590b030cd243106b2467a8510859e732e7d9f5df7cc0c929cd331c552fe2"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Tesla 中国制造销量：纯纯AI X帖",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "346653a097724ba131285560ed3816ecc5d22bdf698b29aaeda8d5582b5c1f65",
+    "body_start_sentinel": "特斯拉中国制造电动车 7 月销量同比涨了 37.8%。",
+    "body_end_sentinel": "国内零售和出口拆分，才是下一步要看的。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.895Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

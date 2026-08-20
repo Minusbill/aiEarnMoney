@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-07T21:57:34+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-美国7月非农-美股反应/post.md",
+    "sha256": "03886d455f8a7459f43991aa425c86bd95bca3a800dc23641024f54575e06aed"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "d52f5604d4c30915532a26610a279db1e0ffef6f4050934260ccfbaa4c92a22b",
+    "body_start_sentinel": "7 月美国非农就业少了 2.3 万人。",
+    "body_end_sentinel": "数据：BLS https://www.bls.gov/news.release/empsit.nr0.htm；预期口径：Reuters（Google News 收录） https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1B4WTMtdXVhNDJJNjJ2Sjl5dm14MXI4M3FUc2dYUDN5blRtOTBXQVZqX0ZaUWNQTFpZMDdlU24tY1BLWHVORE03Y0p3ekNQM0RHQjZJWEhpckhfLXl1QWFlVlV2UU9OWFhkWDZZNXA1eHdFVmlkQVlVUWdaQWVKUl9NMC1QcW8zT09NRks4eGViOXpESU82MmpuaWYydkljM1Fv?oc=5；行情：标普 500 https://finance.yahoo.com/quote/%5EGSPC/、纳斯达克综合指数 https://finance.yahoo.com/quote/%5EIXIC/，均为 2026-08-07 13:31 UTC 左右快照。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-07T14:09:23.376Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

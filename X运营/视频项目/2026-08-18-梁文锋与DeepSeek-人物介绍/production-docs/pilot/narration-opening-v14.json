@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "仅供当前逐字稿代表段的叙事、字幕、资料停留与声音节奏审看；不是正式旁白、正式选声或完整片时间轴。",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-opening-v14.txt",
+  "sourceDerivation": "verbatim excerpts from production-docs/narration.txt lines 5, 9, 15 as of 2026-08-19",
+  "audioFile": "audio/pilot/liangwenfeng-opening-v14-xiaohe2.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": 4,
+  "performance": {
+    "delivery": "自然、克制、有好奇心的成年女性科技人物讲解。开头的日期和数字清楚但不播新闻；提到 R1 时轻轻加快，像把一条时间线拨回一周前；“梁文锋”要收住；最后的问题主动减速，在“基础模型”后留下能思考的停顿。不要播音腔、不要激昂喊话、不要整段同一力度。",
+    "emphasisPhrases": [
+      "2025 年 1 月 27 日",
+      "5930 亿美元",
+      "R1",
+      "梁文锋",
+      "基础模型"
+    ],
+    "pausePolicy": "第一句数字落下后短停；第二句前半句较紧，R1 后留半拍；“梁文锋”后换气；最后问句在“基础模型”后自然收住。",
+    "pitchRatio": 0,
+    "sectionId": "liangwenfeng-opening-pilot-v14",
+    "contextTexts": [
+      "自然、克制、有好奇心的成年女性科技人物讲解。开头的日期和数字清楚但不播新闻；提到 R1 时轻轻加快，像把一条时间线拨回一周前；“梁文锋”要收住；最后的问题主动减速，在“基础模型”后留下能思考的停顿。不要播音腔、不要激昂喊话、不要整段同一力度。",
+      "需要自然强调的词语：2025 年 1 月 27 日、5930 亿美元、R1、梁文锋、基础模型。",
+      "停顿策略：第一句数字落下后短停；第二句前半句较紧，R1 后留半拍；“梁文锋”后换气；最后问句在“基础模型”后自然收住。"
+    ]
+  },
+  "status": "generated_unreviewed",
+  "sourceTextSha256": "80a5277a70454c07442af19e3aec53da146b9efd923aed1cfb0c9ed3dc239101",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "e241371d3cdfd3523044067fc61379fb702218a51642800b9085d0b2f088c8c7",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "f051536b56afa30273ceffe2392dcfe2e8054807fa2f3c09cb76bda3da3093bc"
+  },
+  "measured": {
+    "durationSec": 17.376,
+    "sha256": "6da76a37caf0159fd3adc711ce8728cc6eadde090760f61e31d2e1fb4bc4aeee",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-19T05:58:33.172Z",
+  "ttsChars": 109,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "80a5277a70454c07442af19e3aec53da146b9efd923aed1cfb0c9ed3dc239101",
+    "reconstructedTextSha256": "80a5277a70454c07442af19e3aec53da146b9efd923aed1cfb0c9ed3dc239101",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 109,
+      "sourceSegmentSha256": "80a5277a70454c07442af19e3aec53da146b9efd923aed1cfb0c9ed3dc239101",
+      "requestChars": 109,
+      "requestText": "2025 年 1 月 27 日，英伟达一天损失了 5930 亿美元市值，创下华尔街单家公司单日纪录。\n\n一周前，这家杭州公司刚刚发布推理模型 R1。\n\n一个研究机器视觉、后来做量化交易的人，为什么又把资源投进基础模型？",
+      "requestTextSha256": "80a5277a70454c07442af19e3aec53da146b9efd923aed1cfb0c9ed3dc239101",
+      "ttsChars": 109,
+      "sectionId": "liangwenfeng-opening-pilot-v14"
+    }
+  ]
+}

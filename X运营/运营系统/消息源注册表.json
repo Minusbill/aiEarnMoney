@@ -1,0 +1,1569 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-08-12T23:40:00+08:00",
+  "targetAccount": "@memegoai",
+  "timezone": "Asia/Shanghai",
+  "globalPolicy": {
+    "scanEveryMinutes": 10,
+    "scanIsNotPublishQuota": true,
+    "defaultMaxPublicationsPerCycle": 1,
+    "maxPostsPerRetrievalRequest": 20,
+    "maxSourcesPerCycle": 12,
+    "reservedDiscoverySlotsPerCycle": 2,
+    "maxRoutesPerSourceCycle": 4,
+    "runRetrievalRequestsSequentially": true,
+    "filterResultsBackToExactHandle": true,
+    "preferPrimarySource": true,
+    "xPostIsEvidenceOfWhatTheAccountSaidOnly": true,
+    "excludePrivateLifeAndUnverifiedRumors": true,
+    "trendRankingsLeadOnly": true,
+    "creatorAndTrendLeadsDefaultDisposition": "x_platform_draft_after_evidence_card",
+    "scanStatePath": "消息源扫描状态.json",
+    "dueSourceCommand": "node X运营/运营系统/source_scan_scheduler.mjs due --limit 12 --json",
+    "recordSourceCommand": "node X运营/运营系统/source_scan_scheduler.mjs record --id SOURCE_ID --status success",
+    "coverageAuditCommand": "node X运营/运营系统/source_scan_scheduler.mjs audit",
+    "failureBackoffMinutes": 15,
+    "maxFailureBackoffMinutes": 240,
+    "searchQueryGroups": {
+      "public-tech-open-weights": "(\"open weight\" OR \"open-weight\" OR \"open weights\" OR 开放权重) (model OR 模型) -is:retweet",
+      "public-tech-availability": "(\"now available\" OR \"generally available\" OR 现已开放 OR 正式可用) (API OR 模型 OR GPU) -is:retweet",
+      "public-tech-zh-product": "(发布 OR 上线 OR 开源 OR 许可证) (模型 OR 芯片 OR 机器人 OR API) lang:zh -is:retweet",
+      "public-tech-robotics-chips": "(robotaxi OR humanoid OR 人形机器人 OR HBM OR NAND OR 芯片) (announce OR 发布 OR 量产 OR shipping) -is:retweet",
+      "self-mentions": "(@memegoai) -from:memegoai -is:retweet"
+    },
+    "sourceClasses": {
+      "primary_actor": "当事人或项目负责人公开表态，只确认其说了什么；能力、范围和交付状态仍需官方文档。",
+      "primary_company": "公司官方账号、新闻稿、产品页、文档、状态页或代码仓库，可确认其公开发布的产品和披露。",
+      "primary_regulator": "监管、政府、交易所和法定披露，用于确认规则、交易机制和公司披露。",
+      "primary_research": "论文、模型卡、基准组织和可复跑仓库；结论受样本、版本、设置与同行评议状态约束。",
+      "reliable_media": "通讯社和具名可靠媒体，用于发现、独立背景和明确归因，不替代一手材料。",
+      "specialist_media": "垂直媒体和测试机构，用于工程线索和条件化测试结果，不外推成普遍结论。",
+      "creator_radar": "创作者与聚合账号只负责线索和传播语境，不能作为事实终审。",
+      "trend_radar": "趋势与互动只说明讨论强度，必须追到可识别的原始事件。",
+      "community_forum": "开发者社区与论坛（Hacker News、Reddit、官方 Discord），提供真实使用反馈和早期问题。只能确认有人这样报告过，不能确认普遍性、故障率或厂商是否承认。",
+      "longform_interview": "播客与长访谈。当事人在其中的表述按 primary_actor 处理，主持人和第三方转述不作为事实来源。",
+      "adoption_signal": "采纳度二阶信号：模型库下载、GitHub star 增速、包管理器下载量、镜像拉取量。只说明使用规模趋势，不证明质量、留存或商业化。",
+      "self_account": "本账号自身产物与画像，用于复盘和更正，不作为外部事实来源。",
+      "self_inbound": "他人对本账号的回复与提及，只确认有人这样说过，不确认其内容为事实。"
+    },
+    "coverageRequirements": [
+      {"id": "frontier_models", "label": "前沿模型与开发者生态", "minEnabledSources": 8, "minPrimarySources": 8},
+      {"id": "china_ai", "label": "中国 AI 公司、模型与出海", "minEnabledSources": 5, "minPrimarySources": 5},
+      {"id": "chips_compute", "label": "芯片、算力、数据中心与网络", "minEnabledSources": 5, "minPrimarySources": 5},
+      {"id": "robotics_autonomy", "label": "机器人、自动驾驶与具身智能", "minEnabledSources": 3, "minPrimarySources": 3},
+      {"id": "company_disclosures", "label": "公司 IR、交易所与法定披露", "minEnabledSources": 3, "minPrimarySources": 3},
+      {"id": "ai_policy", "label": "中美欧 AI、出口管制与平台监管", "minEnabledSources": 3, "minPrimarySources": 3},
+      {"id": "research_benchmarks", "label": "论文、模型卡与独立评测", "minEnabledSources": 3, "minPrimarySources": 3},
+      {"id": "science_engineering", "label": "科学、航天与工程趣闻", "minEnabledSources": 2, "minPrimarySources": 2},
+      {"id": "consumer_tech", "label": "消费科技、平台与真实生活变化", "minEnabledSources": 3, "minPrimarySources": 3},
+      {"id": "non_ai_tech", "label": "非 AI 科技：消费产品、游戏平台、汽车工程、航天科学与通用芯片", "minEnabledSources": 10, "minPrimarySources": 7, "note": "该标签只用于保护非 AI 候选池，不能把模型厂商因同时拥有消费产品而计入；事件最终仍按读者后果分类。"},
+      {"id": "crypto_supplement", "label": "Crypto/Web3 补充雷达", "minEnabledSources": 2, "minPrimarySources": 1},
+      {"id": "chinese_primary", "label": "中文一手源：公众号、官方中文站、实名团队发言与中文垂直媒体", "minEnabledSources": 6, "minPrimarySources": 4, "note": "Qwen、DeepSeek、Kimi、华为中文新闻、中国监管与交易所披露已接入；中文财经科技媒体用于发现和归因，融资结论仍需公司、投资方或文件确认。"},
+      {"id": "discovery_community", "label": "社区与发现层：HN、Reddit、播客长访谈、招聘页、状态页、价格页", "minEnabledSources": 5, "minPrimarySources": 0, "note": "社区源只提供线索和真实反馈，不作事实终审；状态页、价格页和职位页按变化检测取 diff。"},
+      {"id": "adoption_signal", "label": "采纳度二阶信号：模型库下载、star 增速、包下载量", "minEnabledSources": 3, "minPrimarySources": 0, "note": "用于回答“到底有没有人真在用”，只说明趋势，不证明质量。"},
+      {"id": "self_operations", "label": "自身账号：时间线、回复、提及与画像", "minEnabledSources": 3, "minPrimarySources": 0}
+    ],
+    "sourceRolePolicy": {
+      "nativeShareSource": "An actor's post can be the native X item to share; its original media and context should be preserved when the post itself is news.",
+      "creatorMechanicsSample": "A creator sample supplies transferable public-news discovery, selection, source-tracing, writing, and presentation mechanics. It never supplies a persona, wording, media asset, investment view, or factual verification.",
+      "sourcePrecedence": "When an actor amplifies an official company post, quote the company post unless the actor's own statement is the event."
+    }
+  },
+  "sources": [
+    {
+      "id": "x-elonmusk",
+      "platform": "x",
+      "handle": "elonmusk",
+      "displayName": "Elon Musk",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_actor",
+      "coverage": ["frontier_models", "robotics_autonomy", "science_engineering", "consumer_tech"],
+      "retrieval": [{"kind": "apidance_account", "handle": "elonmusk"}],
+      "roles": [
+        "first_party_actor",
+        "native_share_source",
+        "amplifier",
+        "attention_radar"
+      ],
+      "scanEveryMinutes": 10,
+      "include": [
+        "xAI and Grok product releases, capabilities, pricing and developer tools",
+        "Tesla products, manufacturing, autonomy, robotics and energy",
+        "SpaceX launches, Starlink, engineering, hiring and infrastructure",
+        "Neuralink and The Boring Company public product or engineering updates",
+        "X platform product changes",
+        "technology or science curiosities with a checkable original source"
+      ],
+      "exclude": [
+        "partisan politics without a direct technology or policy consequence",
+        "immigration, crime or demographic claims without primary records and clear editorial relevance",
+        "private life",
+        "one-word reactions whose parent post adds no verifiable information",
+        "memes or outrage clips that do not fit the account's editorial scope"
+      ],
+      "evidencePolicy": {
+        "ownCompanyAnnouncement": "source-reported until matched to the company account, product documentation, filing or reproducible product state",
+        "retweetOrQuoteOfThirdParty": "lead only; verify the parent claim independently",
+        "capabilityClaim": "do not turn a demo or broad wording such as 'any video' into confirmed general availability",
+        "marketOrPoliticalClaim": "requires an independent filing, regulator, public dataset or reliable reporting"
+      },
+      "preferredActions": [
+        "repost or quote Elon Musk when his post itself is the news, preserving the original media and adding only a concrete Chinese consequence or boundary",
+        "quote the underlying official company post when it carries the evidence, even if Elon Musk amplified it",
+        "write an original post only when Chinese context requires multiple verified sources"
+      ],
+      "shareProtocol": {
+        "ownPost": "Share natively when the post announces a product, engineering, recruiting, delivery, launch, or explicit public position within editorial scope.",
+        "retweetOrQuote": "Trace the parent source. A third-party claim remains source-reported until independently verified.",
+        "ban": "Do not treat this source as a creator-style sample or copy its wording, persona, or political framing."
+      },
+      "editorialLimits": {
+        "softCooldownMinutes": 360,
+        "maxShareOfRolling20Posts": 0.2,
+        "majorBreakingEventMayOverride": true
+      },
+      "sample": {
+        "capturedAt": "2026-08-03T18:04:08+08:00",
+        "rawPath": "../创作者样本/elonmusk-public-posts-2026-08-03.json",
+        "metricsPath": "../创作者样本/x-style-baseline-elonmusk-2026-08-03.metrics.md",
+        "knownGap": "The provider recent pool contains RT-prefixed items; classify them as amplification, not original authorship."
+      }
+    },
+    {
+      "id": "x-alphaguytrading",
+      "platform": "x",
+      "handle": "AlphaguyTrading",
+      "displayName": "Alpha哥AI投资日记",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "creator_radar",
+      "coverage": ["chips_compute", "company_disclosures"],
+      "retrieval": [{"kind": "apidance_account", "handle": "AlphaguyTrading"}],
+      "roles": [
+        "market_mechanism_radar",
+        "creator_mechanics_sample"
+      ],
+      "scanEveryMinutes": 30,
+      "include": [
+        "public company, AI infrastructure and market-mechanism leads that can be re-sourced"
+      ],
+      "exclude": [
+        "price targets, trading instructions, position claims, anonymous smart-money claims and unsupported causal stories"
+      ],
+      "evidencePolicy": {
+        "allPosts": "lead only; use filings, exchanges, regulators, company disclosures or reliable media for publication"
+      },
+      "sample": {
+        "capturedAt": "2026-08-03",
+        "profilePath": "../创作者样本/x-style-baseline-alphaguytrading-2026-08-03.md"
+      }
+    },
+    {
+      "id": "x-web3annie",
+      "platform": "x",
+      "handle": "web3annie",
+      "displayName": "web3annie",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "creator_radar",
+      "coverage": ["crypto_supplement"],
+      "retrieval": [{"kind": "apidance_account", "handle": "web3annie"}],
+      "roles": [
+        "web3_narrative_radar",
+        "creator_mechanics_sample"
+      ],
+      "scanEveryMinutes": 30,
+      "include": [
+        "Web3 infrastructure, protocol, security and public product leads that can be independently verified"
+      ],
+      "exclude": [
+        "undisclosed promotion, token calls, contract-address amplification and unverifiable experience claims"
+      ],
+      "evidencePolicy": {
+        "allPosts": "lead only; token-related publication additionally requires the configured GMGN safety checks"
+      },
+      "sample": {
+        "capturedAt": "2026-08-03",
+        "profilePath": "../创作者样本/x-style-baseline-web3annie-2026-08-03.md"
+      }
+    },
+    {
+      "id": "x-jukan05",
+      "platform": "x",
+      "handle": "jukan05",
+      "displayName": "Jukan",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "creator_radar",
+      "coverage": ["chips_compute", "china_ai", "company_disclosures"],
+      "roles": [
+        "semiconductor_supply_chain_radar",
+        "ai_company_funding_radar",
+        "creator_mechanics_sample"
+      ],
+      "scanEveryMinutes": 30,
+      "retrieval": [{"kind": "apidance_account", "handle": "jukan05"}],
+      "include": [
+        "semiconductor supply-chain reports and company financing leads with a named source",
+        "AI infrastructure, memory, packaging and China technology company developments",
+        "compact English-language discovery posts that can be traced to the linked report"
+      ],
+      "exclude": [
+        "price targets, trading instructions, position claims and market timing",
+        "unattributed valuation or financing claims treated as confirmed facts",
+        "personal-life posts, outrage and commentary without a technology event"
+      ],
+      "evidencePolicy": {
+        "allPosts": "Discovery only. Preserve the creator post as evidence of what @jukan05 said, then follow its named media, filing, company or research link before drafting.",
+        "fundingOrValuation": "source-reported until the company, investor, regulator or at least two named independent reports confirm the round; do not publish as a confirmed financial fact automatically",
+        "marketOrPosition": "out of scope for @memegoai even when the post contains a useful technology lead"
+      },
+      "preferredActions": [
+        "quote or repost the creator only when the creator post itself is the useful native X object and the Chinese addition supplies a verified boundary",
+        "prefer the linked Reuters, Bloomberg, Korean media, research or company source when it carries the evidence",
+        "write an original post when multiple primary documents are needed to explain the Chinese reader consequence"
+      ],
+      "sample": {
+        "capturedAt": "2026-08-05T17:05:30+08:00",
+        "rawPath": "../创作者样本/jukan05-public-posts-2026-08-05.json",
+        "profilePath": "../创作者样本/x-style-baseline-jukan05-2026-08-05.md",
+        "knownGap": "Apidance returned 20 recent and 20 Top items, 29 unique posts after overlap; the profile is sample-limited and engagement does not verify claims."
+      }
+    },
+    {
+      "id": "x-public-trends-tech",
+      "platform": "x",
+      "displayName": "X public trends technology radar",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "trend_radar",
+      "coverage": ["frontier_models", "china_ai", "chips_compute", "robotics_autonomy", "consumer_tech", "science_engineering"],
+      "retrieval": [
+        {"kind": "apidance_search", "queryGroup": "public-tech-open-weights", "retryOnSearch404": true},
+        {"kind": "apidance_search", "queryGroup": "public-tech-availability", "retryOnSearch404": true},
+        {"kind": "apidance_search", "queryGroup": "public-tech-zh-product", "retryOnSearch404": true},
+        {"kind": "apidance_search", "queryGroup": "public-tech-robotics-chips", "retryOnSearch404": true}
+      ],
+      "roles": [
+        "trend_radar",
+        "event_archive_candidate_source"
+      ],
+      "scanEveryMinutes": 30,
+      "include": [
+        "newly shipping AI products, weights, APIs, developer tools, chips, robotics and autonomy updates with an identifiable original source"
+      ],
+      "exclude": [
+        "political slogan trends",
+        "celebrity gossip",
+        "token-price or contract-address chatter",
+        "engagement-only memes",
+        "topics without an independently verifiable source"
+      ],
+      "evidencePolicy": {
+        "ranking": "A trend rank or engagement count is a discovery signal only, never confirmation.",
+        "publication": "Trace a company, paper, regulator, filing, GitHub repository or attributable primary actor before drafting. Keep local evidence in X运营/草稿候选; any deferred X copy belongs in the native X draft box."
+      },
+      "verification": {"capturedAt": "2026-08-05", "method": "Apidance SearchTimeline returned 404 for parenthesized boolean groups and HTTP 200 for each listed non-parenthesized query."}
+    },
+    {
+      "id": "x-polymarket",
+      "platform": "x",
+      "handle": "Polymarket",
+      "displayName": "Polymarket public event feed",
+      "enabled": true,
+      "priority": "low",
+      "sourceClass": "creator_radar",
+      "coverage": ["consumer_tech", "company_disclosures", "science_engineering"],
+      "roles": ["event_format_radar", "creator_mechanics_sample"],
+      "scanEveryMinutes": 90,
+      "retrieval": [{"kind": "apidance_account", "handle": "Polymarket"}],
+      "include": [
+        "public product announcements and clearly attributable technology, science or consumer events",
+        "short event-led copy and native media sequencing that can be independently re-sourced"
+      ],
+      "exclude": [
+        "prediction probabilities, political markets, election outcomes and betting prompts",
+        "market prices, trader positions, token or crypto narratives",
+        "unsourced breaking-news claims treated as confirmation"
+      ],
+      "evidencePolicy": {
+        "allPosts": "Format and attention lead only. Verify the underlying company, regulator, paper, dataset or named media source before publication.",
+        "probability": "A Polymarket probability is an observed market signal, not a forecast or fact; it is out of scope for ordinary @memegoai posts."
+      },
+      "preferredActions": [
+        "learn the event-first opening and preserve useful native media only when the underlying source is verified",
+        "use the account as a format sample, not as a factual or political authority"
+      ],
+      "sample": {
+        "capturedAt": "2026-08-05T17:11:05+08:00",
+        "rawPath": "../创作者样本/polymarket-public-posts-2026-08-05.json",
+        "profilePath": "../创作者样本/x-style-baseline-polymarket-2026-08-05.md",
+        "knownGap": "Apidance returned 20 recent and 20 Top items, 36 unique posts after overlap; the feed mixes news, product marketing and prediction-market content."
+      }
+    },
+    {
+      "id": "x-polymarketmoney",
+      "platform": "x",
+      "handle": "PolymarketMoney",
+      "displayName": "Polymarket Money",
+      "enabled": true,
+      "priority": "low",
+      "sourceClass": "creator_radar",
+      "coverage": ["company_disclosures", "chips_compute", "consumer_tech"],
+      "roles": ["company_event_format_radar", "creator_mechanics_sample"],
+      "scanEveryMinutes": 90,
+      "retrieval": [{"kind": "apidance_account", "handle": "PolymarketMoney"}],
+      "include": [
+        "compact company, infrastructure, space and product-event leads with an identifiable source path",
+        "numeric framing and short update formats as presentation mechanics"
+      ],
+      "exclude": [
+        "stock or crypto price calls, leverage, trader profits, probabilities and betting instructions",
+        "political, medical, legal or safety claims without the primary document",
+        "unverified Elon Musk, company or market assertions"
+      ],
+      "evidencePolicy": {
+        "allPosts": "Discovery and format sample only; trace the event to the company, regulator, contract, filing or named media source.",
+        "financialClaims": "Treat valuation, returns, market cap and trader-performance language as high-risk source-reported claims; do not auto-publish."
+      },
+      "preferredActions": [
+        "learn the one-event/one-number compression and the timing of a short follow-up link post",
+        "quote the original company or document rather than copying the account's wording"
+      ],
+      "sample": {
+        "capturedAt": "2026-08-05T17:11:10+08:00",
+        "rawPath": "../创作者样本/polymarketmoney-public-posts-2026-08-05.json",
+        "profilePath": "../创作者样本/x-style-baseline-polymarketmoney-2026-08-05.md",
+        "knownGap": "Apidance returned 21 recent and 20 Top items, 40 unique posts after overlap; the account mixes technology/company alerts with markets and trader narratives."
+      }
+    },
+    {
+      "id": "x-yicai-global",
+      "platform": "x",
+      "handle": "yicaichina",
+      "displayName": "Yicai Global",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "reliable_media",
+      "coverage": ["china_ai", "company_disclosures", "chips_compute", "chinese_primary"],
+      "roles": ["china_financing_radar", "company_disclosure_radar", "named_media_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [{"kind": "apidance_account", "handle": "yicaichina"}],
+      "include": [
+        "named reporting on Chinese AI companies, financing, listings, chips and industrial technology",
+        "links to Yicai Global articles with explicit attribution and dates"
+      ],
+      "exclude": [
+        "market price calls, trading instructions and anonymous social summaries",
+        "headline-only claims where the linked article or primary document cannot be opened"
+      ],
+      "evidencePolicy": {
+        "allPosts": "Reliable discovery and attribution layer. Preserve the article's wording and follow the company, investor, regulator or filing before treating financing, valuation or listing details as confirmed.",
+        "fundingOrValuation": "Use source-reported language until a company, investor, filing or two independent named reports confirm the round; a media post alone does not authorize automatic publication."
+      },
+      "preferredActions": [
+        "use the linked Yicai Global article as an attributed source when it is the clearest named report",
+        "write an original Chinese post only after the event card separates reported terms from confirmed facts"
+      ],
+      "verification": {"capturedAt": "2026-08-05", "method": "Apidance exact-handle retrieval; public account links to Yicai Global reporting"}
+    },
+    {
+      "id": "discovery-technode-china",
+      "platform": "multi",
+      "displayName": "TechNode China technology media",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "reliable_media",
+      "coverage": ["china_ai", "company_disclosures", "chips_compute", "robotics_autonomy", "consumer_tech", "chinese_primary"],
+      "roles": ["china_financing_radar", "technology_news_radar", "named_media_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "technodechina"},
+        {"kind": "rss", "url": "https://technode.com/feed/"},
+        {"kind": "web_page", "url": "https://technode.com/news/"}
+      ],
+      "include": [
+        "China technology company financing, model releases, chips, robotics and startup reporting with named attribution",
+        "follow-up context that links to the original Chinese report or company source"
+      ],
+      "exclude": [
+        "paywall or headline snippets expanded beyond the article",
+        "single-source financing, valuation, IPO or supply-chain claims written as completed facts"
+      ],
+      "evidencePolicy": {
+        "allRoutes": "Reliable media and attribution layer. Preserve whether TechNode is reporting its own findings or relaying a named Chinese outlet; trace the original report and primary response before publication.",
+        "fundingOrValuation": "A reported round remains source-reported when terms, timing or amount are not finalized; do not infer a completed financing from 'talks', 'opens' or 'reportedly'."
+      },
+      "preferredActions": [
+        "use the article or native X post as the source object only when the Chinese addition contributes a verified boundary",
+        "prefer an official company, investor or filing link when it exists"
+      ],
+      "verification": {"capturedAt": "2026-08-05", "method": "Apidance exact-handle retrieval plus public RSS and article checks"}
+    },
+    {
+      "id": "discovery-game-tech-media",
+      "platform": "web",
+      "displayName": "Game technology and digital entertainment media bundle",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "specialist_media",
+      "coverage": ["consumer_tech", "science_engineering", "non_ai_tech"],
+      "roles": ["game_technology_radar", "digital_entertainment_radar", "industry_event_radar"],
+      "scanEveryMinutes": 120,
+      "retrieval": [
+        {"kind": "rss", "url": "https://www.gamedeveloper.com/rss.xml"},
+        {"kind": "rss", "url": "https://www.gamesindustry.biz/feed"},
+        {"kind": "rss", "url": "https://www.polygon.com/rss/index.xml"}
+      ],
+      "include": [
+        "game-engine, graphics, platform, studio, publishing and digital-entertainment technology events",
+        "named reporting that can be traced to a publisher, studio, platform, filing or official technical source"
+      ],
+      "exclude": [
+        "celebrity gossip, fan disputes, review scores treated as technical facts and unverified sales claims",
+        "third-party screenshots, trailers or artwork copied into @memegoai media"
+      ],
+      "evidencePolicy": {
+        "allRoutes": "Specialist media is a discovery and attribution layer. Confirm development, funding, release, rights and player-count details with the publisher, studio, filing or named interview before publication.",
+        "gameIndustry": "Treat games as technology and digital-production stories when the reader consequence is concrete; do not turn entertainment fandom into a news claim."
+      },
+      "preferredActions": [
+        "quote an official studio or publisher post when it carries the complete event and native media",
+        "use an original short post when the Chinese reader needs the IP, funding, toolchain or production boundary explained"
+      ],
+      "verification": {"capturedAt": "2026-08-05", "method": "Public RSS endpoints returned HTTP 200"}
+    },
+    {
+      "id": "x-reuters",
+      "platform": "x",
+      "handle": "Reuters",
+      "displayName": "Reuters",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "reliable_media",
+      "coverage": ["frontier_models", "china_ai", "chips_compute", "robotics_autonomy", "company_disclosures", "ai_policy", "consumer_tech", "non_ai_tech"],
+      "retrieval": [{"kind": "apidance_account", "handle": "Reuters"}],
+      "roles": ["reliable_media", "fast_news_radar"],
+      "scanEveryMinutes": 20,
+      "include": ["AI policy", "models and companies", "chips and data centers", "robots and autonomy", "technology company disclosures"],
+      "exclude": ["general politics without a direct technology consequence", "market commentary without a filing or named source"],
+      "evidencePolicy": {"allPosts": "source-reported; use the Reuters link for attribution and seek an official filing, regulator, company or paper before declaring high-risk facts confirmed."},
+      "preferredActions": ["quote a Reuters original only when its media is editorially useful and the Chinese comment adds a concrete boundary", "otherwise write a short attributed original post with an official or original visual"],
+      "verification": {"capturedAt": "2026-08-04T21:36:00+08:00", "method": "Apidance exact-handle recent-post sample"}
+    },
+    {
+      "id": "x-bloomberg-technology",
+      "platform": "x",
+      "handle": "technology",
+      "displayName": "Bloomberg Technology",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "reliable_media",
+      "coverage": ["frontier_models", "chips_compute", "company_disclosures", "consumer_tech"],
+      "retrieval": [{"kind": "apidance_account", "handle": "technology"}],
+      "roles": ["reliable_media", "ai_company_radar"],
+      "scanEveryMinutes": 30,
+      "include": ["AI companies", "model launches", "startup financing", "chips", "data-center capex and product interviews"],
+      "exclude": ["price moves, trade calls and market color without an underlying disclosure"],
+      "evidencePolicy": {"allPosts": "lead or attributed reporting only; financial, policy and reputation claims need a filing, regulator, company response or independent reporting."},
+      "verification": {"capturedAt": "2026-08-04T21:36:00+08:00", "method": "Apidance exact-handle recent-post sample"}
+    },
+    {
+      "id": "x-the-information",
+      "platform": "x",
+      "handle": "theinformation",
+      "displayName": "The Information",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "reliable_media",
+      "coverage": ["frontier_models", "china_ai", "company_disclosures", "consumer_tech"],
+      "retrieval": [{"kind": "apidance_account", "handle": "theinformation"}],
+      "roles": ["reliable_media", "ai_company_radar", "startup_radar"],
+      "scanEveryMinutes": 30,
+      "include": ["frontier AI companies", "developer tools", "funding", "product strategy and talent moves"],
+      "exclude": ["paywalled claim summaries without sufficient source detail", "unattributed rumor amplification"],
+      "evidencePolicy": {"allPosts": "use as attributed reporting and pursue the company, document or independently reported fact before a declarative post."},
+      "verification": {"capturedAt": "2026-08-04T21:36:00+08:00", "method": "Apidance exact-handle recent-post sample"}
+    },
+    {
+      "id": "x-semafor",
+      "platform": "x",
+      "handle": "Semafor",
+      "displayName": "Semafor",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "reliable_media",
+      "coverage": ["frontier_models", "company_disclosures", "ai_policy"],
+      "retrieval": [{"kind": "apidance_account", "handle": "Semafor"}],
+      "roles": ["reliable_media", "ai_policy_radar", "company_radar"],
+      "scanEveryMinutes": 45,
+      "include": ["AI policy", "company leadership", "technology geopolitics with documents or named statements"],
+      "exclude": ["political conflict without a concrete technology, company or regulatory event"],
+      "evidencePolicy": {"allPosts": "lead or attributed reporting; source-reported language is mandatory until primary material appears."},
+      "verification": {"capturedAt": "2026-08-04T21:36:00+08:00", "method": "Apidance exact-handle recent-post sample"}
+    },
+    {
+      "id": "x-techcrunch",
+      "platform": "x",
+      "handle": "TechCrunch",
+      "displayName": "TechCrunch",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "reliable_media",
+      "coverage": ["frontier_models", "china_ai", "robotics_autonomy", "consumer_tech", "non_ai_tech"],
+      "retrieval": [{"kind": "apidance_account", "handle": "TechCrunch"}],
+      "roles": ["reliable_media", "product_radar", "startup_radar"],
+      "scanEveryMinutes": 30,
+      "include": ["AI products", "developer tools", "consumer technology", "startups", "platform and app changes"],
+      "exclude": ["opinion-only posts without a public event"],
+      "evidencePolicy": {"allPosts": "verify product availability, pricing and technical claims against the company page or product documentation."},
+      "verification": {"capturedAt": "2026-08-04T21:36:00+08:00", "method": "Apidance exact-handle recent-post sample"}
+    },
+    {
+      "id": "x-the-verge",
+      "platform": "x",
+      "handle": "verge",
+      "displayName": "The Verge",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "reliable_media",
+      "coverage": ["frontier_models", "robotics_autonomy", "consumer_tech", "non_ai_tech"],
+      "retrieval": [{"kind": "apidance_account", "handle": "verge"}],
+      "roles": ["reliable_media", "consumer_tech_radar", "platform_radar"],
+      "scanEveryMinutes": 45,
+      "include": ["consumer hardware", "apps and platforms", "AI product use cases", "technology culture with a public fact anchor"],
+      "exclude": ["review opinions as product facts", "commentary without a dated event"],
+      "evidencePolicy": {"allPosts": "use the company announcement, price page or product documentation for exact availability and specifications."},
+      "verification": {"capturedAt": "2026-08-04T21:36:00+08:00", "method": "Apidance exact-handle recent-post sample"}
+    },
+    {
+      "id": "x-nikkei-asia",
+      "platform": "x",
+      "handle": "NikkeiAsia",
+      "displayName": "Nikkei Asia",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "reliable_media",
+      "coverage": ["china_ai", "chips_compute", "robotics_autonomy", "company_disclosures"],
+      "retrieval": [{"kind": "apidance_account", "handle": "NikkeiAsia"}],
+      "roles": ["reliable_media", "asia_supply_chain_radar", "china_tech_radar"],
+      "scanEveryMinutes": 30,
+      "include": ["East Asian semiconductors", "data-center supply chain", "robotics", "China and Japan technology companies"],
+      "exclude": ["regional political commentary without an identifiable technology event"],
+      "evidencePolicy": {"allPosts": "attributed reporting; pursue company disclosures, customs/regulatory material or a second independent report for supply-chain claims."},
+      "verification": {"capturedAt": "2026-08-04T21:36:00+08:00", "method": "Apidance exact-handle recent-post sample"}
+    },
+    {
+      "id": "x-the-register",
+      "platform": "x",
+      "handle": "TheRegister",
+      "displayName": "The Register",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "reliable_media",
+      "coverage": ["frontier_models", "chips_compute", "consumer_tech"],
+      "retrieval": [{"kind": "apidance_account", "handle": "TheRegister"}],
+      "roles": ["reliable_media", "infrastructure_radar", "security_radar"],
+      "scanEveryMinutes": 60,
+      "include": ["data centers", "servers and networking", "enterprise software", "security research and AI infrastructure"],
+      "exclude": ["headline framing unsupported by technical detail"],
+      "evidencePolicy": {"allPosts": "for benchmarks, vulnerabilities and product behavior, locate the paper, advisory, repository, vendor statement or reproducible test."},
+      "verification": {"capturedAt": "2026-08-04T21:36:00+08:00", "method": "Apidance exact-handle recent-post sample"}
+    },
+    {
+      "id": "x-serve-the-home",
+      "platform": "x",
+      "handle": "ServeTheHome",
+      "displayName": "STH",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "specialist_media",
+      "coverage": ["chips_compute", "research_benchmarks"],
+      "retrieval": [{"kind": "apidance_account", "handle": "ServeTheHome"}],
+      "roles": ["specialist_media", "infrastructure_radar", "hardware_test_radar"],
+      "scanEveryMinutes": 60,
+      "include": ["server racks", "networking", "AMD, Intel and Nvidia systems", "data-center hardware and independent tests"],
+      "exclude": ["benchmarks without test conditions", "vendor claims without independent detail"],
+      "evidencePolicy": {"allPosts": "tests are evidence only within the stated hardware, firmware, workload and methodology; do not generalize a review into a market-wide claim."},
+      "verification": {"capturedAt": "2026-08-04T21:36:00+08:00", "method": "Apidance exact-handle recent-post sample"}
+    },
+    {
+      "id": "primary-consumer-platforms",
+      "platform": "web",
+      "displayName": "Consumer devices and operating-system product bundle",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "primary_company",
+      "coverage": ["consumer_tech", "non_ai_tech"],
+      "roles": ["consumer_device_primary", "operating_system_primary", "product_availability_radar"],
+      "scanEveryMinutes": 20,
+      "retrieval": [
+        {"kind": "rss", "url": "https://www.apple.com/newsroom/rss-feed.rss"},
+        {"kind": "rss", "url": "https://blogs.windows.com/windowsexperience/feed/"},
+        {"kind": "rss", "url": "https://blog.google/products-and-platforms/products/rss/"},
+        {"kind": "rss", "url": "https://news.samsung.com/global/feed"}
+      ],
+      "include": ["phones, PCs, wearables and accessories", "operating-system, browser and app-platform changes", "price, availability and compatibility changes"],
+      "exclude": ["AI model releases already covered by model-vendor bundles", "concept features presented as generally available", "marketing superlatives without a concrete product change"],
+      "evidencePolicy": {"allRoutes": "Official product sources confirm only the named device, software version, region, price and rollout state. Keep previews, staged rollouts and general availability separate."},
+      "verification": {"capturedAt": "2026-08-11", "method": "All four official RSS endpoints returned HTTP 200 with RSS or XML content."}
+    },
+    {
+      "id": "primary-china-consumer-hardware",
+      "platform": "web",
+      "displayName": "China consumer hardware official newsroom bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["consumer_tech", "non_ai_tech", "chinese_primary"],
+      "roles": ["china_consumer_device_primary", "camera_and_drone_primary", "chinese_primary_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://www.dji.com/cn/newsroom/news"},
+        {"kind": "web_page", "url": "https://consumer.huawei.com/cn/press/news/"},
+        {"kind": "web_page", "url": "https://www.oppo.com/cn/newsroom/"},
+        {"kind": "web_page", "url": "https://www.mi.com/global/discover/"}
+      ],
+      "include": ["phones, wearables, cameras, drones and home devices", "China-first launches, international availability and localization", "firmware, compatibility and product-service changes"],
+      "exclude": ["leaks, certification speculation and reseller claims", "AI features without a shipped device or app consequence", "sales rankings without disclosed scope"],
+      "evidencePolicy": {"allRoutes": "Use the official page for product name, date, region and published specifications. Availability outside the stated market needs a matching regional source."},
+      "verification": {"capturedAt": "2026-08-11", "method": "DJI, Huawei and OPPO Chinese newsrooms plus Xiaomi Discover returned HTTP 200; Xiaomi soft-404 newsroom URLs were rejected."}
+    },
+    {
+      "id": "primary-game-platforms",
+      "platform": "web",
+      "displayName": "Game platforms and digital entertainment official bundle",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "primary_company",
+      "coverage": ["consumer_tech", "science_engineering", "non_ai_tech"],
+      "roles": ["game_platform_primary", "console_and_store_primary", "digital_entertainment_primary"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "rss", "url": "https://blog.playstation.com/feed/"},
+        {"kind": "rss", "url": "https://news.xbox.com/en-us/feed/"},
+        {"kind": "web_page", "url": "https://www.nintendo.com/us/whatsnew/"},
+        {"kind": "rss", "url": "https://store.steampowered.com/feeds/news.xml"}
+      ],
+      "include": ["console, store, subscription and backwards-compatibility changes", "game-engine, rendering, accessibility and production technology", "official releases with a concrete player or developer consequence"],
+      "exclude": ["reviews, fandom disputes, entertainment gossip and unsupported player counts", "trailers with no product, release or engineering change"],
+      "evidencePolicy": {"allRoutes": "Official platform feeds confirm their own release, price, region and service changes. Studio, sales and technical-performance claims need the responsible publisher or disclosed test conditions."},
+      "verification": {"capturedAt": "2026-08-11", "method": "PlayStation, Xbox and Steam feeds plus Nintendo What's New returned HTTP 200."}
+    },
+    {
+      "id": "primary-space-engineering",
+      "platform": "web",
+      "displayName": "ESA and JAXA space engineering official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["science_engineering", "non_ai_tech"],
+      "roles": ["space_agency_primary", "space_engineering_primary", "science_mission_primary"],
+      "scanEveryMinutes": 45,
+      "retrieval": [
+        {"kind": "rss", "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Engineering_Technology"},
+        {"kind": "rss", "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Science"},
+        {"kind": "rss", "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Transportation"},
+        {"kind": "web_page", "url": "https://global.jaxa.jp/press/"}
+      ],
+      "include": ["spacecraft, launch systems, instruments and engineering tests", "mission milestones and public science results", "official images with observation, simulation and artist-concept labels preserved"],
+      "exclude": ["mission proposals described as approved launches", "artist concepts presented as observations", "safety incidents without an agency statement"],
+      "evidencePolicy": {"allRoutes": "Preserve mission phase, test status, observation date and image provenance. Separate proposals, qualification tests, launches and operational results."},
+      "verification": {"capturedAt": "2026-08-11", "method": "Three ESA RSS feeds and the JAXA global press page returned HTTP 200."}
+    },
+    {
+      "id": "primary-openai",
+      "platform": "multi",
+      "displayName": "OpenAI official release bundle",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "consumer_tech"],
+      "roles": ["official_model_vendor", "developer_ecosystem", "native_share_source"],
+      "scanEveryMinutes": 15,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "OpenAI"},
+        {"kind": "web_page", "url": "https://openai.com/news/"},
+        {"kind": "web_page", "url": "https://platform.openai.com/docs/changelog", "changeDetection": true, "knownGap": "当前 runner 只比较 title 与 meta description；正文级文档变更可能漏检。"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/openai/repos?sort=updated&per_page=20"}
+      ],
+      "include": ["model and weight releases", "API, pricing and availability", "Codex and developer tools", "safety and system cards"],
+      "exclude": ["capability extrapolation beyond the published scope"],
+      "evidencePolicy": {"allRoutes": "Official release evidence; preserve version, region, plan, API and rollout boundaries."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle sample plus official endpoint checks"}
+    },
+    {
+      "id": "primary-anthropic",
+      "platform": "multi",
+      "displayName": "Anthropic official release bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "consumer_tech"],
+      "roles": ["official_model_vendor", "developer_ecosystem", "security_release_source", "native_share_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "AnthropicAI"},
+        {"kind": "web_page", "url": "https://www.anthropic.com/news"},
+        {"kind": "web_page", "url": "https://status.anthropic.com/", "changeDetection": true, "knownGap": "当前 runner 只比较 title 与 meta description；状态正文变更可能漏检。"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/anthropics/repos?sort=updated&per_page=20"}
+      ],
+      "include": ["Claude models", "API and pricing", "Claude Code and MCP", "safety reports and incidents"],
+      "exclude": ["treating a status-page incident as a permanent product limitation"],
+      "evidencePolicy": {"allRoutes": "Official release evidence; security claims stay limited to the named product, version and threat model."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle sample plus official endpoint checks"}
+    },
+    {
+      "id": "primary-google-ai",
+      "platform": "multi",
+      "displayName": "Google AI and DeepMind official bundle",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "research_benchmarks", "consumer_tech", "science_engineering"],
+      "roles": ["official_model_vendor", "primary_research", "developer_ecosystem", "native_share_source"],
+      "scanEveryMinutes": 15,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "GoogleAI"},
+        {"kind": "apidance_account", "handle": "GoogleDeepMind"},
+        {"kind": "web_page", "url": "https://deepmind.google/discover/blog/"},
+        {"kind": "web_page", "url": "https://developers.googleblog.com/en/search/?technology_categories=AI"}
+      ],
+      "include": ["Gemini models and APIs", "research results", "Chrome and Workspace AI", "robotics and science"],
+      "exclude": ["mixing research prototypes with generally available products"],
+      "evidencePolicy": {"allRoutes": "Separate research, preview, regional rollout and generally available product states."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle samples plus official endpoint checks"}
+    },
+    {
+      "id": "primary-xai-grok",
+      "platform": "multi",
+      "displayName": "xAI and Grok official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "consumer_tech"],
+      "roles": ["official_model_vendor", "developer_ecosystem", "native_share_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "grok"},
+        {"kind": "web_page", "url": "https://x.ai/news"},
+        {"kind": "web_page", "url": "https://docs.x.ai/", "changeDetection": true, "knownGap": "当前 runner 只比较 title 与 meta description；正文级文档变更可能漏检。"}
+      ],
+      "include": ["Grok models", "API and developer tools", "xAI infrastructure", "X product integration"],
+      "exclude": ["political replies and third-party claims without a product event"],
+      "evidencePolicy": {"allRoutes": "Company claim until documentation or reproducible access confirms availability and scope."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle Grok sample; xAI handle itself returned no exact posts"}
+    },
+    {
+      "id": "primary-meta-ai",
+      "platform": "multi",
+      "displayName": "Meta AI official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "consumer_tech", "research_benchmarks"],
+      "roles": ["official_model_vendor", "open_weight_ecosystem", "primary_research"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "AIatMeta"},
+        {"kind": "web_page", "url": "https://ai.meta.com/blog/"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/facebookresearch/repos?sort=updated&per_page=20"}
+      ],
+      "include": ["Llama models and licenses", "Meta AI products", "research and open-source releases"],
+      "exclude": ["calling weights open source without checking the actual license"],
+      "evidencePolicy": {"allRoutes": "Read model card, acceptable-use terms and license before describing openness or deployment rights."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle AIatMeta sample"}
+    },
+    {
+      "id": "primary-qwen",
+      "platform": "multi",
+      "displayName": "Qwen official release bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "china_ai", "research_benchmarks", "chinese_primary"],
+      "roles": ["official_model_vendor", "open_weight_ecosystem", "developer_ecosystem", "native_share_source", "chinese_primary_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "Alibaba_Qwen"},
+        {"kind": "web_page", "url": "https://qwenlm.github.io/zh/blog/"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/QwenLM/repos?sort=updated&per_page=20"},
+        {"kind": "model_hub", "url": "https://huggingface.co/api/models?author=Qwen&sort=lastModified&direction=-1&limit=20"}
+      ],
+      "include": ["models and weights", "licenses", "Qwen Code", "API and tool integration"],
+      "exclude": ["assuming the newest repository update is a model release"],
+      "evidencePolicy": {"allRoutes": "Confirm repository, model card, weight files, license and API state separately."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle sample plus GitHub API check"}
+    },
+    {
+      "id": "primary-deepseek",
+      "platform": "multi",
+      "displayName": "DeepSeek official release bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "china_ai", "research_benchmarks", "chinese_primary"],
+      "roles": ["official_model_vendor", "open_weight_ecosystem", "developer_ecosystem", "chinese_primary_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "deepseek_ai"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/deepseek-ai/repos?sort=updated&per_page=20"},
+        {"kind": "web_page", "url": "https://api-docs.deepseek.com/zh-cn/", "changeDetection": true, "knownGap": "当前 runner 只比较 title 与 meta description；正文级文档变更可能漏检。"},
+        {"kind": "model_hub", "url": "https://huggingface.co/api/models?author=deepseek-ai&sort=lastModified&direction=-1&limit=20"}
+      ],
+      "include": ["models and weights", "API behavior and pricing", "papers and repositories"],
+      "exclude": ["third-party model names or leaked benchmark sheets"],
+      "evidencePolicy": {"allRoutes": "Use exact model version and distinguish official API, open weights, distillations and third-party hosting."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle sample plus GitHub API check"}
+    },
+    {
+      "id": "primary-kimi",
+      "platform": "multi",
+      "displayName": "Kimi and Moonshot AI official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "china_ai", "chinese_primary"],
+      "roles": ["official_model_vendor", "developer_ecosystem", "open_weight_ecosystem", "chinese_primary_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "Kimi_Moonshot"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/MoonshotAI/repos?sort=updated&per_page=20"},
+        {"kind": "web_page", "url": "https://platform.kimi.com/docs/overview", "changeDetection": true, "knownGap": "当前 runner 只比较 title 与 meta description；正文级文档变更可能漏检。"}
+      ],
+      "include": ["Kimi models", "API, context and pricing", "weights and developer tools"],
+      "exclude": ["community-renamed checkpoints and unsupported availability claims"],
+      "evidencePolicy": {"allRoutes": "Keep app, API, open-weight and region availability as separate product states."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle sample plus GitHub API check"}
+    },
+    {
+      "id": "primary-minimax",
+      "platform": "multi",
+      "displayName": "MiniMax official release bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "china_ai", "consumer_tech"],
+      "roles": ["official_model_vendor", "developer_ecosystem", "open_weight_ecosystem"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "MiniMax_AI"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/MiniMax-AI/repos?sort=updated&per_page=20"},
+        {"kind": "web_page", "url": "https://platform.minimaxi.com/", "changeDetection": true, "knownGap": "当前 runner 只比较 title 与 meta description；平台可用性正文变更可能漏检。"}
+      ],
+      "include": ["text, audio and video models", "weights and licenses", "API modules and pricing"],
+      "exclude": ["describing one downloadable module as the complete hosted workflow"],
+      "evidencePolicy": {"allRoutes": "Separate base weights, hosted preprocessing, regeneration modules, license geography and commercial thresholds."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle MiniMax_AI sample plus GitHub API check"}
+    },
+    {
+      "id": "primary-xiaomi-robotics",
+      "platform": "multi",
+      "displayName": "Xiaomi Robotics official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["robotics_autonomy", "china_ai", "research_benchmarks"],
+      "roles": ["official_robotics_vendor", "open_source_ecosystem", "research_release"],
+      "scanEveryMinutes": 60,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html", "changeDetection": true, "knownGap": "当前 runner 只比较 title 与 meta description；模型页正文和许可证变更可能漏检。"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/XiaomiRobotics/repos?sort=updated&per_page=20"},
+        {"kind": "model_hub", "url": "https://huggingface.co/api/models?author=XiaomiRobotics&sort=lastModified&direction=-1&limit=20"}
+      ],
+      "include": ["robot foundation models", "code and checkpoints", "project videos", "papers and benchmark settings"],
+      "exclude": ["treating demos as universal robot capability", "calling team-reported benchmarks independent results", "assuming open code is consumer-ready"],
+      "evidencePolicy": {"allRoutes": "Keep project-page claims, repository code, model-card metadata and paper results separate; record version, license and hardware conditions."},
+      "verification": {"capturedAt": "2026-08-05", "method": "Official project page, GitHub organization and Hugging Face API"}
+    },
+    {
+      "id": "primary-mistral",
+      "platform": "multi",
+      "displayName": "Mistral AI official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "research_benchmarks"],
+      "roles": ["official_model_vendor", "developer_ecosystem", "open_weight_ecosystem"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "MistralAI"},
+        {"kind": "web_page", "url": "https://mistral.ai/news/"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/mistralai/repos?sort=updated&per_page=20"}
+      ],
+      "include": ["models, weights, API, agents and enterprise products"],
+      "exclude": ["mixing hosted names with downloadable checkpoint names"],
+      "evidencePolicy": {"allRoutes": "Check weights, license, API identifier, context and geographic availability."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle sample plus GitHub API check"}
+    },
+    {
+      "id": "primary-cohere",
+      "platform": "multi",
+      "displayName": "Cohere official bundle",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models"],
+      "roles": ["official_model_vendor", "developer_ecosystem"],
+      "scanEveryMinutes": 45,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "Cohere"},
+        {"kind": "web_page", "url": "https://cohere.com/blog"},
+        {"kind": "web_page", "url": "https://docs.cohere.com/", "changeDetection": true, "knownGap": "当前 runner 只比较 title 与 meta description；正文级文档变更可能漏检。"}
+      ],
+      "include": ["Command models", "RAG and enterprise AI", "API and deployment"],
+      "exclude": ["customer performance claims without disclosed conditions"],
+      "evidencePolicy": {"allRoutes": "Company-reported unless supported by documentation, a case-study method or reproducible access."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle sample"}
+    },
+    {
+      "id": "primary-china-ai-projects",
+      "platform": "multi",
+      "displayName": "China AI project and company release bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "china_ai", "consumer_tech", "chinese_primary"],
+      "roles": ["china_ai_primary", "developer_ecosystem", "open_weight_ecosystem", "chinese_primary_source"],
+      "scanEveryMinutes": 45,
+      "retrieval": [
+        {"kind": "github_org", "url": "https://api.github.com/orgs/PaddlePaddle/repos?sort=updated&per_page=20"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/Tencent-Hunyuan/repos?sort=updated&per_page=20"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/bytedance/repos?sort=updated&per_page=20"},
+        {"kind": "web_page", "url": "https://www.huawei.com/cn/news/"}
+      ],
+      "include": ["Baidu and Paddle", "Tencent Hunyuan", "ByteDance developer releases", "Huawei AI and Ascend"],
+      "exclude": ["repository maintenance without a user-visible release"],
+      "evidencePolicy": {"allRoutes": "A code update is a lead until a release, model card, documentation or runnable artifact identifies the product change."},
+      "verification": {"capturedAt": "2026-08-04", "method": "GitHub API and official newsroom endpoint checks"}
+    },
+    {
+      "id": "primary-nvidia",
+      "platform": "multi",
+      "displayName": "NVIDIA official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["frontier_models", "chips_compute", "robotics_autonomy", "company_disclosures", "non_ai_tech"],
+      "roles": ["chip_vendor_primary", "ai_infrastructure_primary", "developer_ecosystem"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "nvidia"},
+        {"kind": "apidance_account", "handle": "NVIDIAAI"},
+        {"kind": "web_page", "url": "https://nvidianews.nvidia.com/"},
+        {"kind": "github_org", "url": "https://api.github.com/orgs/NVIDIA/repos?sort=updated&per_page=20"}
+      ],
+      "include": ["GPUs and systems", "CUDA and inference software", "robotics", "data-center deployment and supply disclosures"],
+      "exclude": ["performance claims without workload, precision and system configuration"],
+      "evidencePolicy": {"allRoutes": "Vendor benchmark claims require the named hardware, software stack, precision and workload close to the number."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle sample plus official endpoint check"}
+    },
+    {
+      "id": "primary-amd-intel",
+      "platform": "multi",
+      "displayName": "AMD and Intel official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["chips_compute", "company_disclosures", "consumer_tech", "non_ai_tech"],
+      "roles": ["chip_vendor_primary", "ai_infrastructure_primary", "company_ir"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "AMD"},
+        {"kind": "apidance_account", "handle": "Intel"},
+        {"kind": "web_page", "url": "https://www.amd.com/en/newsroom.html"},
+        {"kind": "web_page", "url": "https://newsroom.intel.com/"}
+      ],
+      "include": ["accelerators and CPUs", "AI software", "data-center systems", "company disclosures"],
+      "exclude": ["benchmark comparison without matched settings"],
+      "evidencePolicy": {"allRoutes": "Treat roadmap dates and performance as vendor claims unless filing, shipment or independent testing confirms them."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle samples plus official endpoint checks"}
+    },
+    {
+      "id": "primary-foundry-memory",
+      "platform": "multi",
+      "displayName": "Foundry, lithography and memory official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["chips_compute", "company_disclosures", "china_ai", "non_ai_tech"],
+      "roles": ["semiconductor_supply_chain_primary", "company_ir"],
+      "scanEveryMinutes": 45,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://pr.tsmc.com/english/latest-news"},
+        {"kind": "apidance_account", "handle": "ASMLcompany"},
+        {"kind": "apidance_account", "handle": "MicronTech"},
+        {"kind": "apidance_account", "handle": "skhynix"}
+      ],
+      "include": ["advanced process nodes", "lithography", "HBM and memory", "capacity and supply-chain disclosures"],
+      "exclude": ["anonymous supply-chain forecasts stated as confirmed orders"],
+      "evidencePolicy": {"allRoutes": "Use company filings and named customer disclosures for capacity, shipment and revenue claims."},
+      "verification": {"capturedAt": "2026-08-05", "method": "TSMCglobal Apidance result was a non-company rugby account; replaced with TSMC's official Latest News page, while ASML, Micron and SK hynix remain Apidance exact-handle samples"}
+    },
+    {
+      "id": "primary-datacenter-infrastructure",
+      "platform": "web",
+      "displayName": "Data-center networking, power and cooling official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["chips_compute", "company_disclosures"],
+      "roles": ["networking_primary", "power_cooling_primary", "company_ir"],
+      "scanEveryMinutes": 60,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://www.broadcom.com/company/news"},
+        {"kind": "web_page", "url": "https://www.marvell.com/company/newsroom.html"},
+        {"kind": "web_page", "url": "https://www.arista.com/en/company/news"},
+        {"kind": "web_page", "url": "https://www.vertiv.com/en-us/about/news-and-insights/"}
+      ],
+      "include": ["optical and Ethernet networking", "power systems", "liquid cooling", "rack-scale deployments"],
+      "exclude": ["market-size projections without disclosed methodology"],
+      "evidencePolicy": {"allRoutes": "Deployment, customer and shipment claims remain company-reported until filings or named counterparties confirm them."}
+    },
+    {
+      "id": "primary-tesla-spacex",
+      "platform": "multi",
+      "displayName": "Tesla and SpaceX official bundle",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "primary_company",
+      "coverage": ["robotics_autonomy", "chips_compute", "company_disclosures", "science_engineering", "consumer_tech", "non_ai_tech"],
+      "roles": ["autonomy_primary", "robotics_primary", "space_primary", "company_ir", "native_share_source"],
+      "scanEveryMinutes": 15,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "Tesla"},
+        {"kind": "apidance_account", "handle": "SpaceX"},
+        {"kind": "web_page", "url": "https://ir.tesla.com/"},
+        {"kind": "web_page", "url": "https://www.spacex.com/updates/"}
+      ],
+      "include": ["autonomy and Optimus", "deliveries and factories", "launches and Starlink", "engineering and infrastructure"],
+      "exclude": ["product timelines stated as completed delivery"],
+      "evidencePolicy": {"allRoutes": "Separate demonstration, internal use, limited pilot, regulatory approval, delivery and scaled deployment."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle samples plus official endpoint checks"}
+    },
+    {
+      "id": "primary-autonomy-robotics",
+      "platform": "multi",
+      "displayName": "Autonomy and humanoid robotics official bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["robotics_autonomy", "china_ai", "consumer_tech", "non_ai_tech"],
+      "roles": ["autonomy_primary", "robotics_primary", "native_share_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "Waymo"},
+        {"kind": "apidance_account", "handle": "Figure_robot"},
+        {"kind": "apidance_account", "handle": "UnitreeRobotics"},
+        {"kind": "web_page", "url": "https://waymo.com/blog/"}
+      ],
+      "include": ["commercial autonomy", "robot hardware and embodied models", "factory or field deployment", "safety disclosures"],
+      "exclude": ["edited demo video as proof of reliability, autonomy level or mass production"],
+      "evidencePolicy": {"allRoutes": "Record demo conditions, teleoperation, cuts, environment, unit count, customer and deployment status when available."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle samples plus official endpoint check"}
+    },
+    {
+      "id": "primary-us-ai-regulation",
+      "platform": "multi",
+      "displayName": "US AI, trade and platform regulation bundle",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "primary_regulator",
+      "coverage": ["ai_policy", "chips_compute", "consumer_tech"],
+      "roles": ["regulator_primary", "export_control_primary", "platform_policy_primary"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "http_json", "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions%5Bterm%5D=artificial%20intelligence"},
+        {"kind": "web_page", "url": "https://www.commerce.gov/news"},
+        {"kind": "web_page", "url": "https://www.ftc.gov/news-events/news/press-releases"},
+        {"kind": "web_page", "url": "https://www.fcc.gov/news-events/headlines"}
+      ],
+      "include": ["AI rules and procurement", "export controls", "communications and platform regulation", "competition and consumer protection"],
+      "exclude": ["proposal described as effective law", "anonymous policy reporting without a document"],
+      "evidencePolicy": {"allRoutes": "Record document type, issuing body, publication date, comment period, effective date and legal status separately."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Official endpoint checks; some sites require browser or compliant user-agent access"}
+    },
+    {
+      "id": "primary-eu-ai-regulation",
+      "platform": "web",
+      "displayName": "EU AI and digital regulation bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_regulator",
+      "coverage": ["ai_policy", "consumer_tech", "company_disclosures"],
+      "roles": ["regulator_primary", "ai_act_primary", "platform_policy_primary"],
+      "scanEveryMinutes": 60,
+      "retrieval": [
+        {"kind": "rss", "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en"},
+        {"kind": "web_page", "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"},
+        {"kind": "web_page", "url": "https://digital-strategy.ec.europa.eu/en/policies/european-ai-office"}
+      ],
+      "include": ["AI Act implementation", "codes and guidance", "competition and platform regulation"],
+      "exclude": ["consultation or guidance described as binding enforcement"],
+      "evidencePolicy": {"allRoutes": "Separate law, delegated act, code, guideline, investigation, decision and effective date."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Official EU endpoint checks"}
+    },
+    {
+      "id": "primary-china-regulation",
+      "platform": "web",
+      "displayName": "China AI, industry and market regulation bundle",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "primary_regulator",
+      "coverage": ["ai_policy", "china_ai", "consumer_tech", "chinese_primary"],
+      "roles": ["regulator_primary", "industry_policy_primary", "platform_policy_primary", "chinese_primary_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://www.cac.gov.cn/"},
+        {"kind": "web_page", "url": "https://www.miit.gov.cn/"},
+        {"kind": "web_page", "url": "https://www.samr.gov.cn/"},
+        {"kind": "web_page", "url": "https://www.gov.cn/zhengce/"}
+      ],
+      "include": ["generative AI rules", "算法 and data rules", "industry policy", "platform and market supervision"],
+      "exclude": ["media interpretation without the published document"],
+      "evidencePolicy": {"allRoutes": "Use the issuing body, document number, publication date, scope and effective date from the official text."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Official endpoint checks"}
+    },
+    {
+      "id": "primary-us-filings",
+      "platform": "multi",
+      "displayName": "SEC EDGAR and US company IR bundle",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "primary_regulator",
+      "coverage": ["company_disclosures", "chips_compute", "frontier_models"],
+      "roles": ["filing_primary", "company_ir", "market_mechanism_primary"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "rss", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&output=atom", "accessNote": "Use a compliant SEC user-agent and request rate."},
+        {"kind": "web_page", "url": "https://investor.nvidia.com/"},
+        {"kind": "web_page", "url": "https://ir.amd.com/"},
+        {"kind": "web_page", "url": "https://investors.palantir.com/"}
+      ],
+      "include": ["10-K, 10-Q, 8-K and registration statements", "earnings materials", "material contracts and risk disclosures"],
+      "exclude": ["price reaction as evidence of the filing's meaning", "unresolved issuer identity"],
+      "evidencePolicy": {"allRoutes": "Quote the filing form, filing date, period and company-defined metric; do not infer investment action."}
+    },
+    {
+      "id": "primary-china-disclosures",
+      "platform": "web",
+      "displayName": "Mainland China exchange disclosure bundle",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "primary_regulator",
+      "coverage": ["company_disclosures", "china_ai", "chips_compute", "robotics_autonomy", "chinese_primary"],
+      "roles": ["exchange_primary", "filing_primary", "market_mechanism_primary", "chinese_primary_source"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/"},
+        {"kind": "web_page", "url": "https://www.szse.cn/disclosure/listed/notice/index.html"},
+        {"kind": "web_page", "url": "https://www.cninfo.com.cn/new/disclosure"}
+      ],
+      "include": ["A-share announcements", "earnings and financing", "production and sales", "regulatory inquiries"],
+      "exclude": ["broker notes and price targets", "media summaries when the filing is available"],
+      "evidencePolicy": {"allRoutes": "Use the original PDF, announcement number, reporting period and company-defined scope."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Official exchange endpoint checks; CNInfo may require browser/session access"}
+    },
+    {
+      "id": "primary-asia-disclosures",
+      "platform": "web",
+      "displayName": "Hong Kong and Korea disclosure bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_regulator",
+      "coverage": ["company_disclosures", "china_ai", "chips_compute"],
+      "roles": ["exchange_primary", "filing_primary", "market_mechanism_primary"],
+      "scanEveryMinutes": 45,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://www1.hkexnews.hk/search/titlesearch.xhtml?lang=en"},
+        {"kind": "web_page", "url": "https://englishdart.fss.or.kr/"}
+      ],
+      "include": ["HKEX announcements", "Korea DART filings", "earnings, capital actions and material disclosures"],
+      "exclude": ["market rumors without an exchange filing"],
+      "evidencePolicy": {"allRoutes": "Use the filed document and preserve currency, reporting standard, period and issuer wording."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Official disclosure endpoint checks"}
+    },
+    {
+      "id": "primary-arxiv-ai",
+      "platform": "api",
+      "displayName": "arXiv AI, ML, language and robotics bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_research",
+      "coverage": ["research_benchmarks", "frontier_models", "robotics_autonomy", "science_engineering"],
+      "roles": ["paper_primary", "research_radar"],
+      "scanEveryMinutes": 60,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "arxiv"},
+        {"kind": "atom", "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI%20OR%20cat:cs.LG%20OR%20cat:cs.CL%20OR%20cat:cs.RO&start=0&max_results=40&sortBy=submittedDate&sortOrder=descending"}
+      ],
+      "include": ["new methods with code or measurable results", "robotics and embodied AI", "model architecture and evaluation"],
+      "exclude": ["preprint result stated as settled science", "benchmark headline without task and baseline"],
+      "evidencePolicy": {"allRoutes": "State preprint status, dataset, baselines, evaluation protocol, author claim and independent replication state."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle sample plus arXiv API check"}
+    },
+    {
+      "id": "primary-model-hubs",
+      "platform": "api",
+      "displayName": "Hugging Face models and papers bundle",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_research",
+      "coverage": ["frontier_models", "china_ai", "research_benchmarks"],
+      "roles": ["model_card_primary", "weight_release_radar", "paper_radar"],
+      "scanEveryMinutes": 30,
+      "retrieval": [
+        {"kind": "http_json", "url": "https://huggingface.co/api/daily_papers?limit=20"},
+        {"kind": "web_page", "url": "https://huggingface.co/models?sort=trending"},
+        {"kind": "web_page", "url": "https://huggingface.co/papers"}
+      ],
+      "include": ["official weight releases", "model cards and licenses", "trending papers as discovery"],
+      "exclude": ["model name collision", "community upload mistaken for vendor release", "downloads as quality proof"],
+      "evidencePolicy": {"allRoutes": "Verify organization ownership, commit, files, license, model card and upstream announcement before publication."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Official Hugging Face API check"}
+    },
+    {
+      "id": "primary-mlcommons",
+      "platform": "web",
+      "displayName": "MLCommons and MLPerf official bundle",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "primary_research",
+      "coverage": ["research_benchmarks", "chips_compute", "frontier_models"],
+      "roles": ["benchmark_primary", "hardware_test_primary"],
+      "scanEveryMinutes": 180,
+      "retrieval": [{"kind": "web_page", "url": "https://mlcommons.org/benchmarks/"}],
+      "include": ["training and inference benchmark results", "benchmark rules and submissions"],
+      "exclude": ["cross-division ranking without comparability", "vendor-selected result as universal performance"],
+      "evidencePolicy": {"allRoutes": "Preserve division, availability class, system configuration, software, precision, scenario and rules version."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Official endpoint check"}
+    },
+    {
+      "id": "primary-nasa-science",
+      "platform": "multi",
+      "displayName": "NASA science and engineering bundle",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "primary_company",
+      "coverage": ["science_engineering", "consumer_tech", "non_ai_tech"],
+      "roles": ["science_primary", "space_primary", "native_share_source"],
+      "scanEveryMinutes": 60,
+      "retrieval": [
+        {"kind": "apidance_account", "handle": "NASA"},
+        {"kind": "web_page", "url": "https://www.nasa.gov/news/"},
+        {"kind": "rss", "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"}
+      ],
+      "include": ["missions", "engineering hardware", "space science visualizations", "public participation with a factual anchor"],
+      "exclude": ["artist concept presented as an observation", "hypothesis presented as established cause"],
+      "evidencePolicy": {"allRoutes": "Distinguish observation, simulation, artist concept, proposal, test article, launch and operational mission state."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Apidance exact-handle sample"}
+    },
+    {
+      "id": "discovery-mainstream-tech-media",
+      "platform": "web",
+      "displayName": "Global business and technology media bundle",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "reliable_media",
+      "coverage": ["frontier_models", "china_ai", "chips_compute", "company_disclosures", "ai_policy", "consumer_tech", "non_ai_tech"],
+      "roles": ["fast_news_radar", "company_radar", "policy_radar"],
+      "scanEveryMinutes": 60,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://apnews.com/hub/technology"},
+        {"kind": "web_page", "url": "https://www.ft.com/technology"},
+        {"kind": "web_page", "url": "https://www.wsj.com/tech"},
+        {"kind": "web_page", "url": "https://www.cnbc.com/technology/"}
+      ],
+      "include": ["company events", "AI policy", "chips and supply chain", "consumer technology"],
+      "exclude": ["opinion columns as factual confirmation", "paywall snippets without enough attribution"],
+      "evidencePolicy": {"allRoutes": "Attribute named reporting and pursue the linked company, filing, regulator or paper."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Endpoint checks; FT and WSJ require browser or subscription access"}
+    },
+    {
+      "id": "discovery-security-engineering-media",
+      "platform": "web",
+      "displayName": "Specialist security and engineering media bundle",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "specialist_media",
+      "coverage": ["frontier_models", "research_benchmarks", "consumer_tech", "science_engineering"],
+      "roles": ["security_radar", "engineering_radar", "research_radar"],
+      "scanEveryMinutes": 90,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://arstechnica.com/"},
+        {"kind": "web_page", "url": "https://www.404media.co/"},
+        {"kind": "web_page", "url": "https://spectrum.ieee.org/"}
+      ],
+      "include": ["security investigations", "engineering details", "scientific visualization"],
+      "exclude": ["subscriber-only headline turned into a stronger claim", "forecast treated as shipment fact"],
+      "evidencePolicy": {"allRoutes": "Use disclosed methods and named sources; technical and supply-chain claims remain attributed until primary confirmation."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Endpoint checks"}
+    },
+    {
+      "id": "discovery-semiconductor-media",
+      "platform": "web",
+      "displayName": "Specialist semiconductor media bundle",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "specialist_media",
+      "coverage": ["chips_compute", "china_ai", "company_disclosures"],
+      "roles": ["semiconductor_radar", "supply_chain_radar"],
+      "scanEveryMinutes": 90,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://semianalysis.com/"},
+        {"kind": "web_page", "url": "https://www.trendforce.com/presscenter/news"}
+      ],
+      "include": ["data-center supply chain", "memory and packaging", "capacity, shipments and semiconductor research"],
+      "exclude": ["forecast treated as shipment fact", "anonymous supply-chain claim treated as an order"],
+      "evidencePolicy": {"allRoutes": "Use disclosed methods and named sources; supply-chain claims remain attributed until company, filing or regulator confirmation."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Endpoint checks"}
+    },
+    {
+      "id": "community-hacker-news",
+      "platform": "web",
+      "displayName": "Hacker News technology discussion",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "community_forum",
+      "coverage": ["discovery_community", "frontier_models", "chips_compute", "robotics_autonomy"],
+      "roles": ["developer_discussion_radar", "early_adoption_feedback"],
+      "scanEveryMinutes": 60,
+      "retrieval": [{"kind": "rss", "url": "https://news.ycombinator.com/rss"}],
+      "include": ["first-party launch links", "developer adoption evidence", "reproducible bug reports and technical discussion"],
+      "exclude": ["score or comment count as factual confirmation", "unattributed rumor threads"],
+      "evidencePolicy": {"allItems": "Community posts are leads or usage feedback only. Trace claims to the linked company, code, paper or documentation before publication."},
+      "verification": {"capturedAt": "2026-08-05", "method": "Public RSS endpoint returned HTTP 200"}
+    },
+    {
+      "id": "community-reddit-localllama",
+      "platform": "web",
+      "displayName": "Reddit r/LocalLLaMA community",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "community_forum",
+      "coverage": ["discovery_community", "frontier_models", "research_benchmarks"],
+      "roles": ["open_model_feedback_radar", "community_reproduction_radar"],
+      "scanEveryMinutes": 90,
+      "retrieval": [{"kind": "rss", "url": "https://www.reddit.com/r/LocalLLaMA/.rss", "accessNote": "Public RSS can rate-limit or return 403; record the failure and do not substitute its summaries for evidence."}],
+      "include": ["reproducible local-model observations", "release links and setup failures"],
+      "exclude": ["anecdotes presented as prevalence", "benchmark screenshots without settings"],
+      "evidencePolicy": {"allItems": "A post confirms that a user reported an experience. Product, license and benchmark facts need upstream evidence."},
+      "verification": {"capturedAt": "2026-08-05", "method": "Public RSS currently returned HTTP 403 from this network; enabled for honest backoff and alternate-source tracing."}
+    },
+    {
+      "id": "community-huggingface-forum",
+      "platform": "web",
+      "displayName": "Hugging Face developer forum",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "community_forum",
+      "coverage": ["discovery_community", "frontier_models", "research_benchmarks"],
+      "roles": ["model_integration_feedback", "developer_support_radar"],
+      "scanEveryMinutes": 60,
+      "retrieval": [{"kind": "http_json", "url": "https://discuss.huggingface.co/latest.json"}],
+      "include": ["reproducible integrations", "deployment problems", "official staff responses with linked documentation"],
+      "exclude": ["forum advice treated as official product policy", "unreproduced error reports"],
+      "evidencePolicy": {"allItems": "Use as developer feedback. A staff reply only confirms what that person wrote; publish product facts from linked official documents."},
+      "verification": {"capturedAt": "2026-08-05", "method": "Discourse JSON endpoint returned HTTP 200"}
+    },
+    {
+      "id": "discovery-latent-space-podcast",
+      "platform": "web",
+      "displayName": "Latent Space AI engineering interviews",
+      "enabled": true,
+      "priority": "low",
+      "sourceClass": "longform_interview",
+      "coverage": ["discovery_community", "frontier_models", "developer_ecosystem"],
+      "roles": ["longform_primary_actor_radar", "engineering_context_radar"],
+      "scanEveryMinutes": 180,
+      "retrieval": [{"kind": "rss", "url": "https://www.latent.space/feed"}],
+      "include": ["attributable founder and builder interviews", "technical context that can be traced to a released product or paper"],
+      "exclude": ["host framing treated as company fact", "unattributed future plans"],
+      "evidencePolicy": {"allItems": "Attribute interview statements to the speaker and episode. Confirm material release, pricing and availability claims from an official source."},
+      "verification": {"capturedAt": "2026-08-05", "method": "Public RSS endpoint returned HTTP 200"}
+    },
+    {
+      "id": "discovery-openai-status",
+      "platform": "web",
+      "displayName": "OpenAI public status incidents",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["discovery_community", "frontier_models", "consumer_tech"],
+      "roles": ["status_page_primary", "service_incident_radar"],
+      "scanEveryMinutes": 30,
+      "retrieval": [{"kind": "http_json", "url": "https://status.openai.com/api/v2/incidents.json", "itemUrlTemplate": "https://status.openai.com/incidents/{id}", "changeDetection": true, "signalOnChangeOnly": true}],
+      "include": ["new incidents, component scope, start time, recovery and official updates"],
+      "exclude": ["historical incidents as current outages", "status component wording inflated into root-cause claims"],
+      "evidencePolicy": {"allItems": "The status page confirms its published incident scope and timestamps. Do not infer cause, user impact or full recovery beyond its wording."},
+      "verification": {"capturedAt": "2026-08-05", "method": "Official JSON endpoint returned HTTP 200; only a new diff becomes a signal"}
+    },
+    {
+      "id": "discovery-gemini-pricing",
+      "platform": "web",
+      "displayName": "Google Gemini API pricing page",
+      "enabled": true,
+      "priority": "high",
+      "sourceClass": "primary_company",
+      "coverage": ["discovery_community", "frontier_models", "consumer_tech"],
+      "roles": ["pricing_page_primary", "api_change_radar"],
+      "scanEveryMinutes": 60,
+      "retrieval": [{"kind": "web_page", "url": "https://ai.google.dev/gemini-api/docs/pricing", "changeDetection": true, "knownGap": "当前 runner 只比较 title 与 meta description；价格表正文变更可能漏检。"}],
+      "include": ["official API price, model, unit, tier and availability changes"],
+      "exclude": ["page formatting changes", "price comparison without matching model, region and input-output units"],
+      "evidencePolicy": {"allItems": "A pricing change is publishable only after the diff identifies the affected model, price unit, region or tier. No diff means no news."},
+      "verification": {"capturedAt": "2026-08-05", "method": "Official pricing page returned HTTP 200"}
+    },
+    {
+      "id": "discovery-anthropic-careers",
+      "platform": "web",
+      "displayName": "Anthropic public job listings",
+      "enabled": true,
+      "priority": "low",
+      "sourceClass": "primary_company",
+      "coverage": ["discovery_community", "frontier_models"],
+      "roles": ["jobs_page_primary", "organizational_direction_radar"],
+      "scanEveryMinutes": 180,
+      "retrieval": [{"kind": "web_page", "url": "https://jobs.ashbyhq.com/Anthropic", "changeDetection": true, "knownGap": "当前 runner 只比较 title 与 meta description；职位列表正文变更可能漏检。"}],
+      "include": ["new technical roles, location and explicitly stated product or infrastructure scope"],
+      "exclude": ["a job listing treated as a shipped product, revenue or hiring-total claim"],
+      "evidencePolicy": {"allItems": "A listing supports only the posted role and description at that time. Treat inferred strategy as inference, not a company commitment."},
+      "verification": {"capturedAt": "2026-08-05", "method": "Official recruiting platform page returned HTTP 200"}
+    },
+    {
+      "id": "adoption-huggingface-downloads",
+      "platform": "api",
+      "displayName": "Hugging Face model download ranking",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "adoption_signal",
+      "coverage": ["adoption_signal", "frontier_models", "china_ai"],
+      "roles": ["model_download_trend", "adoption_signal_only"],
+      "scanEveryMinutes": 180,
+      "retrieval": [{"kind": "http_json", "url": "https://huggingface.co/api/models?sort=downloads&direction=-1&limit=20", "changeDetection": true, "signalOnChangeOnly": true}],
+      "include": ["rank and download-count changes for verified organization-owned model cards"],
+      "exclude": ["downloads as quality proof", "community mirrors mistaken for a vendor release"],
+      "evidencePolicy": {"allItems": "Download counts show a platform-specific usage signal only. Verify ownership and compare at the same observation interval before describing a trend."},
+      "verification": {"capturedAt": "2026-08-05", "method": "Official Hugging Face API endpoint"}
+    },
+    {
+      "id": "adoption-github-llm-stars",
+      "platform": "api",
+      "displayName": "GitHub LLM repository star ranking",
+      "enabled": true,
+      "priority": "medium",
+      "sourceClass": "adoption_signal",
+      "coverage": ["adoption_signal", "frontier_models", "developer_ecosystem"],
+      "roles": ["repository_star_trend", "adoption_signal_only"],
+      "scanEveryMinutes": 180,
+      "retrieval": [{"kind": "http_json", "url": "https://api.github.com/search/repositories?q=topic%3Allm&sort=stars&order=desc&per_page=20", "metricField": "stargazers_count", "changeDetection": true, "signalOnChangeOnly": true}],
+      "include": ["same-repository star-count and ranking changes, read with repository activity and release state"],
+      "exclude": ["stars as quality, commercial adoption or production-use proof"],
+      "evidencePolicy": {"allItems": "Stars are a public attention signal. Attribute it to GitHub, preserve the observation window and do not turn it into a model-quality claim."},
+      "verification": {"capturedAt": "2026-08-05", "method": "GitHub public search API"}
+    },
+    {
+      "id": "adoption-npm-langchain-core",
+      "platform": "api",
+      "displayName": "npm LangChain core package downloads",
+      "enabled": true,
+      "priority": "low",
+      "sourceClass": "adoption_signal",
+      "coverage": ["adoption_signal", "frontier_models", "developer_ecosystem"],
+      "roles": ["package_download_trend", "adoption_signal_only"],
+      "scanEveryMinutes": 180,
+      "retrieval": [{"kind": "http_json", "url": "https://api.npmjs.org/downloads/point/last-month/%40langchain%2Fcore", "metricLabel": "@langchain/core monthly npm downloads", "changeDetection": true, "signalOnChangeOnly": true}],
+      "include": ["same-window package-download changes with an explicit time range"],
+      "exclude": ["downloads as user count, retention, revenue or quality proof"],
+      "evidencePolicy": {"allItems": "npm download data is one ecosystem signal. Preserve the package, time window and observation date; compare only like-for-like windows."},
+      "verification": {"capturedAt": "2026-08-05", "method": "Official npm downloads API"}
+    },
+    {
+      "id": "primary-crypto-exchanges",
+      "platform": "web",
+      "displayName": "Major crypto exchange announcement bundle",
+      "enabled": true,
+      "priority": "low",
+      "sourceClass": "primary_company",
+      "coverage": ["crypto_supplement"],
+      "roles": ["exchange_announcement_primary", "crypto_product_radar"],
+      "scanEveryMinutes": 120,
+      "retrieval": [
+        {"kind": "web_page", "url": "https://www.binance.com/en/support/announcement"},
+        {"kind": "web_page", "url": "https://upbit.com/service_center/notice"},
+        {"kind": "web_page", "url": "https://www.bithumb.com/react/notice"},
+        {"kind": "web_page", "url": "https://announcements.bybit.com/"}
+      ],
+      "include": ["exchange product, listing, maintenance and security announcements with broad infrastructure relevance"],
+      "exclude": ["token calls", "contract addresses", "price interpretation", "high-risk assets"],
+      "evidencePolicy": {"allRoutes": "An exchange notice confirms only the exchange action; token safety requires the configured GMGN checks and remains supplemental."},
+      "verification": {"capturedAt": "2026-08-04", "method": "Official exchange endpoint checks"}
+    },
+    {
+      "id": "x-bwenews",
+      "platform": "x",
+      "handle": "bwenews",
+      "displayName": "BWEnews aggregation radar",
+      "enabled": true,
+      "priority": "low",
+      "sourceClass": "creator_radar",
+      "coverage": ["crypto_supplement", "company_disclosures"],
+      "roles": ["announcement_aggregation_radar", "source_path_sample"],
+      "scanEveryMinutes": 120,
+      "retrieval": [{"kind": "apidance_account", "handle": "bwenews"}],
+      "include": ["exchange and project announcements that link to an identifiable official source"],
+      "exclude": ["contract addresses", "price calls", "duplicate source-link posts", "unverified summaries"],
+      "evidencePolicy": {"allPosts": "Discovery only. Follow its source link to the exchange, company or project announcement before creating an event card."},
+      "sample": {"capturedAt": "2026-08-04", "profilePath": "../创作者样本/x-style-baseline-bwenews-2026-08-04.md"}
+    },
+    {
+      "id": "self-memegoai-timeline",
+      "platform": "x",
+      "handle": "memegoai",
+      "displayName": "@memegoai 自身时间线与回复",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "self_account",
+      "coverage": ["self_operations"],
+      "roles": ["own_post_inventory", "reply_thread_watch"],
+      "scanEveryMinutes": 20,
+      "retrieval": [{"kind": "apidance_account", "handle": "memegoai", "includeReplies": true}],
+      "include": ["本账号已发帖、引用和回复的公开状态", "用于建立我方帖 URL 清单和复盘上下文"],
+      "exclude": ["把本账号帖子当作外部事实来源", "把自身回复误作入站消息"],
+      "evidencePolicy": {"allPosts": "只确认 @memegoai 的公开产物和动作，用于复盘、更正与入站关系判断。"}
+    },
+    {
+      "id": "self-memegoai-mentions",
+      "platform": "x",
+      "handle": "memegoai",
+      "displayName": "@memegoai 提及与引用",
+      "enabled": true,
+      "priority": "critical",
+      "sourceClass": "self_inbound",
+      "coverage": ["self_operations"],
+      "roles": ["inbound_mention_watch", "quote_watch"],
+      "scanEveryMinutes": 20,
+      "retrieval": [{"kind": "apidance_search", "queryGroup": "self-mentions"}],
+      "include": ["他人公开提及 @memegoai 的帖子", "可确认引用我方公开帖的帖子"],
+      "exclude": ["转发", "将提及或引用中的事实直接当作已确认事实", "自动生成或发送回复"],
+      "evidencePolicy": {"allPosts": "只确认发帖者公开提及或引用了本账号；内容事实仍需独立核验。"}
+    },
+    {
+      "id": "self-memegoai-profile",
+      "platform": "x",
+      "handle": "memegoai",
+      "displayName": "@memegoai 公开账号画像",
+      "enabled": true,
+      "priority": "low",
+      "sourceClass": "self_account",
+      "coverage": ["self_operations"],
+      "roles": ["profile_change_watch", "follower_count_watch"],
+      "scanEveryMinutes": 1440,
+      "retrieval": [{"kind": "x_profile", "handle": "memegoai", "changeDetection": true}],
+      "include": ["可由稳定 Apidance profile 端点返回的关注数和发帖数变化"],
+      "exclude": ["从时间线数量推断关注数或发帖数", "将画像数字解释为内容质量或商业价值"],
+      "evidencePolicy": {"allItems": "画像只用于本账号的趋势复盘；端点不可用时记录 skipped，不占用 failure 退避，不得编造或反推。"}
+    }
+  ]
+}

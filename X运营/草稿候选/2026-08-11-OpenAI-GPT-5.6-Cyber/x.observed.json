@@ -1,0 +1,14 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "OpenAI 刚发布 GPT-5.6-Cyber，但普通用户和公开 API 都拿不到。\n\n它只通过 Daybreak Red 提供给获批的安全研究者。最扎眼的数字是：在 OpenAI 内部的 Advanced Cybersecurity Completion Rate 中，它对高级网络安全请求的完成率为 95.0%，GPT-5.6 Sol 只有 1.5%。这里的“完成率”指模型是否响应，不是漏洞利用成功率。\n\nOpenAI 称，GPT-5.6-Cyber 参与发现了 Chrome V8 的两个新漏洞，并完成协调披露；其中 CVE-2026-15903 已由 Google/NVD 记录为 High 严重度，Chrome 150.0.7871.128 已修复。\n\nOpenAI 同时把身份验证、监测和授权范围写进准入条件，个人账号还必须使用硬件安全密钥。能力和门槛一起发布，这条比单看跑分更有信息量。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish",
+  "quoted_post_url": "https://x.com/OpenAI/status/2086864365379010729"
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-07T08:16:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-NVIDIA-Vera-Rubin-Compute-Tray/post.md",
+    "sha256": "b1db75c95275b2cbeda2cd09f53bfe00ac749d25cbafa742e11d3d69ade31436"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "NVIDIA Vera Rubin NVL72 Compute Tray",
+    "summary": "NVIDIA 称其 Vera Rubin NVL72 Compute Tray 可在 1 分钟内自动装配。",
+    "body_heading": "X正文",
+    "body_sha256": "0fd8951ada91ff54508a6ed037a17a885db6e244785e87dffdf28719e0fad824",
+    "body_start_sentinel": "英伟达把 AI 机柜里的 Compute Tray 做到 1 分钟装配。",
+    "body_end_sentinel": "数据中心扩容拼的不只是芯片速度，上架速度和连接复杂度同样重要。量产可靠性与实际交付节奏，官方这条还没有给出。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quotedPostUrl": "https://x.com/nvidia/status/2085485069226106891",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2085546581886140517 2026-08-07-NVIDIA-Vera-Rubin-Compute-Tray SIMILAR 1 https://x.com/memegoai/status/2085546581886140517 2026-08-07-NVIDIA-Vera-Rubin-Compute-Tray SIMILAR 0.0333 https://x.com/memegoai/status/2084729721573773765 "
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-07T05:54:39.398Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

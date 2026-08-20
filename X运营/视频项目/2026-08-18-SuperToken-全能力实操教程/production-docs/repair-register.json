@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "repair-proof@1",
+  "mediaScopes": {
+    "docs_only_pilot": {
+      "mediaFile": "final/pilot/pilot.mp4",
+      "mediaSha256": "c31bd0fb544f6f8a4d0f1780c932c59a4bee2159e27664f9d39332bac035181d"
+    }
+  },
+  "issues": [
+    {
+      "id": "docs-only-pilot-is-not-real-operation",
+      "severity": "major",
+      "status": "in_progress",
+      "scope": "docs_only_pilot",
+      "reportedAt": "2026-08-18",
+      "description": "用户否决旧代表段：它只展示文档网页与编辑镜头，没有真实配置、请求结果或后台核对。",
+      "requiredFix": "新代表段必须绑定脱敏的 provider 状态、实际 Codex 任务结果和同一时间的后台记录；不能以网页、静态 mock 或其他 provider 成功替代。"
+    }
+  ]
+}

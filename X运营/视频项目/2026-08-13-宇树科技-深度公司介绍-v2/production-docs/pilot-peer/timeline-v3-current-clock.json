@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "status": "machine_pass_pending_human_review",
+  "renderer": "remotion:UnitreePeerComparisonPilotV3",
+  "timingAuthority": "production-docs/timeline.json",
+  "sourceBeat": {
+    "id": "beat-09-domestic-peers",
+    "startSec": 188.784,
+    "endSec": 236.953,
+    "sentenceBoundary": "从‘看同行，第一步不是排座次。’开始，到‘技术水平，还要回到任务、客户和产品范围。’结束。"
+  },
+  "durationSec": 48.166667,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "narration": {
+    "file": "audio/narration.mp3",
+    "sha256": "8153d34988e87d55671709439ec46603fd068e4c4f36d954158770c83e8ff3c2",
+    "selection": "188.784s-236.950667s",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "performance": "v5 B single-request",
+    "humanListening": "pending"
+  },
+  "captionContract": {
+    "authoritativeFile": "production-docs/narration.txt",
+    "timingFile": "production-docs/captions.json",
+    "asrRole": "timing_only",
+    "displayRule": "逐字继承审核稿；仅显示层移除每条末尾标点。"
+  },
+  "renderedCandidate": {
+    "file": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate.mp4",
+    "sha256": "7f09c329a4d97900397e57d9ed76787f08154e30284fa2ac481a89f9164e4933",
+    "qaFile": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate-qa.json",
+    "qaSha256": "002901a50de2c58b1ac0d40d17ab19286c6a2ec9828551704448530a89c9d868",
+    "motionReview": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/motion-review/motion-review.json",
+    "motionReviewSha256": "b464492c8bb433c14349741ad23909893e8ab6f4292e5da1e1d6ca5fba333a65",
+    "status": "machine_pass_pending_human_review"
+  },
+  "beats": [
+    { "id": "peer-v5-01-walker", "startFrame": 0, "endFrame": 231, "narrationRange": "188.784-196.469", "purpose": "Walker S 的真实产品形态先建立，承接‘先看产品’。" },
+    { "id": "peer-v5-02-cra", "startFrame": 231, "endFrame": 326, "narrationRange": "196.469-199.643", "purpose": "CRA 的真实协作机械臂形态。" },
+    { "id": "peer-v5-03-x30", "startFrame": 326, "endFrame": 449, "narrationRange": "199.643-203.750", "purpose": "绝影 X30 的真实行业级四足形态。" },
+    { "id": "peer-v5-04-kuavo", "startFrame": 449, "endFrame": 703, "narrationRange": "203.750-212.218", "purpose": "KUAVO 5 / 5-W 保留至‘经营数据不等于技术总榜’结束。" },
+    { "id": "peer-v5-05-operating", "startFrame": 703, "endFrame": 1321, "narrationRange": "212.218-232.811", "purpose": "可比表、营收和扣非净利率依旁白顺序建立；首帧保留优必选产品范围行。" },
+    { "id": "peer-v5-06-boundary", "startFrame": 1321, "endFrame": 1445, "narrationRange": "232.811-236.953", "purpose": "用具体任务、客户与产品范围收束，不将经营结果误读为技术排名。" }
+  ]
+}

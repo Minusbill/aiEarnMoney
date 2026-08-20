@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0",
+  "title": "OpenRouter 统一入口 v6 - selected C performance",
+  "audioFile": "audio/pilot-c-master.wav",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "transition": {
+    "type": "cut",
+    "durationSec": 0
+  },
+  "beats": [
+    {
+      "id": "pilot-c-01-cover",
+      "startSec": 0,
+      "endSec": 2.97,
+      "caption": "模型一多，接入为什么更复杂？",
+      "sourceStatus": "OpenRouter 官方首页公开采集，2026-08-11；封面为编辑排版",
+      "visual": {
+        "kind": "image",
+        "src": "assets/cover-openrouter-v6-v2.png",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pilot-c-02-models-page",
+      "startSec": 2.97,
+      "endSec": 6.258,
+      "caption": "你要处理的，不只是选哪个模型。",
+      "sourceStatus": "OpenRouter Models 公开采集，2026-08-11",
+      "visual": {
+        "kind": "image",
+        "src": "assets/openrouter-models-2026-08-11.png",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pilot-c-03-relationships",
+      "startSec": 6.258,
+      "endSec": 10.459,
+      "caption": "接口、账单，还有故障时的备用路线，都变多了。",
+      "sourceStatus": "本项目编辑分析图；不代表官方系统架构",
+      "visual": {
+        "kind": "image",
+        "src": "assets/route-map-02.png",
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "pilot-c-04-unified-interface",
+      "startSec": 10.459,
+      "endSec": 15.76,
+      "caption": "OpenRouter 把这些关系，先收在一个入口里。",
+      "sourceStatus": "OpenRouter 官网公开定位 + 本项目编辑关系图",
+      "visual": {
+        "kind": "image",
+        "src": "assets/route-map-03.png",
+        "fit": "cover"
+      }
+    }
+  ]
+}

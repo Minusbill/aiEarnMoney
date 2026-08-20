@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">SuperToken Proof Router</title>
+  <desc id="desc">Three evidence routes converge through a central token into one clear output.</desc>
+  <rect width="1024" height="1024" fill="#F3F5F2"/>
+  <g fill="none" stroke="#121715" stroke-width="82" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M211 283H307C388 283 423 352 454 423L489 501"/>
+    <path d="M211 512H456"/>
+    <path d="M211 741H307C388 741 423 672 454 601L489 523"/>
+    <path d="M552 512H813"/>
+  </g>
+  <rect x="435" y="435" width="154" height="154" rx="30" fill="#19C987" stroke="#F3F5F2" stroke-width="22"/>
+  <path d="M478 514L504 540L551 484" fill="none" stroke="#121715" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T17:37:33.666Z",
+  "handle": "huggingface",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 8,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084276266207740037",
+          "url": "https://x.com/huggingface/status/2084276266207740037",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @mervenoyann: if you have a mac/book and don't use llama-macos you're ngmi \n\nthis beautiful piece of widget \n&gt; gets your mac + your desi…",
+          "createdAt": "2026-08-03T13:52:40.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 10,
+            "likes": 0,
+            "views": 2087
+          },
+          "media": []
+        },
+        {
+          "id": "2084105170531778679",
+          "url": "https://x.com/huggingface/status/2084105170531778679",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @multimodalart: MiniMax H3 just dropped on Hugging Face \n\ntext-to-video, image-to-video, reference-to-video - all with audio. powerful 3…",
+          "createdAt": "2026-08-03T02:32:48.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 28,
+            "likes": 0,
+            "views": 2635
+          },
+          "media": []
+        },
+        {
+          "id": "2083204367633510588",
+          "url": "https://x.com/huggingface/status/2083204367633510588",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @victormustar: ok f*ck it: I deployed a free public endpoint for DeepSeek-V4-Flash-0731, today’s release, on Hugging Face Inference Endp…",
+          "createdAt": "2026-07-31T14:53:19.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 89,
+            "likes": 0,
+            "views": 2831
+          },
+          "media": []
+        },
+        {
+          "id": "2083204318581207448",
+          "url": "https://x.com/huggingface/status/2083204318581207448",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @ClementDelangue: We got attacked by secret unreleased proprietary models and defended ourselves with an open model, more precisely the…",
+          "createdAt": "2026-07-31T14:53:08.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 566,
+            "likes": 0,
+            "views": 2304
+          },
+          "media": []
+        },
+        {
+          "id": "2083181815011934574",
+          "url": "https://x.com/huggingface/status/2083181815011934574",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @vanstriendaniel: AI can help make video archives searchable by what actually happens on screen.\n\nI tested that on 370 hours of public-d…",
+          "createdAt": "2026-07-31T13:23:43.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 19,
+            "likes": 0,
+            "views": 2978
+          },
+          "media": []
+        },
+        {
+          "id": "2082892259352003014",
+          "url": "https://x.com/huggingface/status/2082892259352003014",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @mervenoyann: Thinking Machines released Inkling Small (🦖) + NVFP4\n\n12B active 276B total params, the model performs better than larger…",
+          "createdAt": "2026-07-30T18:13:07.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 22,
+            "likes": 0,
+            "views": 2774
+          },
+          "media": []
+        },
+        {
+          "id": "2082890487829000350",
+          "url": "https://x.com/huggingface/status/2082890487829000350",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @thinkymachines: Today, we are releasing Inkling-Small.\n\nInkling-Small achieves comparable performance to Inkling at a quarter of its si…",
+          "createdAt": "2026-07-30T18:06:05.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 439,
+            "likes": 0,
+            "views": 2601
+          },
+          "media": []
+        },
+        {
+          "id": "2082602407884996663",
+          "url": "https://x.com/huggingface/status/2082602407884996663",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @abidlabs: We are super excited to release Trackio Logbooks: the perfect way to capture all of your AI experiments as an optimized stati…",
+          "createdAt": "2026-07-29T23:01:21.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 0,
+            "retweets": 11,
+            "likes": 0,
+            "views": 2738
+          },
+          "media": []
+        },
+        {
+          "id": "2082502249784451163",
+          "url": "https://x.com/huggingface/status/2082502249784451163",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "Pro tip: add in a \"Sign-In with Hugging Face\" OAuth button to your website/app so that community members can easily share their email, create model/dataset repos, store data in Buckets, or even kick off GPU-backed Jobs!\n\nhttps://t.co/JyWISzScRJ https://t.co/XbQnYiB6wp",
+          "createdAt": "2026-07-29T16:23:22.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 23,
+            "retweets": 15,
+            "likes": 102,
+            "views": 30184
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOaIANBaoAA6ELC.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082500306303348788",
+          "url": "https://x.com/huggingface/status/2082500306303348788",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @askalphaxiv: alphaXiv 🤝 Hugging Face\n\nWe’re excited to share that you can now sign in to alphaXiv with your HuggingFace account! 🤗\n\nTod…",
+          "createdAt": "2026-07-29T16:15:38.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 20,
+            "likes": 0,
+            "views": 2569
+          },
+          "media": []
+        },
+        {
+          "id": "2082431335784677448",
+          "url": "https://x.com/huggingface/status/2082431335784677448",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @HuggingApps: ABot World 0.5B is out! we have now world models at home, running in real-time on consumer GPU \n\nfeed it an initial image,…",
+          "createdAt": "2026-07-29T11:41:34.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 194,
+            "likes": 0,
+            "views": 3099
+          },
+          "media": []
+        },
+        {
+          "id": "2082239992701592031",
+          "url": "https://x.com/huggingface/status/2082239992701592031",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @kimmonismus: The biggest surprise in Hugging Face’s full forensic report isn’t that OpenAI’s agent escaped its sandbox. We already knew…",
+          "createdAt": "2026-07-28T23:01:15.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 598,
+            "likes": 0,
+            "views": 2508
+          },
+          "media": []
+        },
+        {
+          "id": "2082239933989703907",
+          "url": "https://x.com/huggingface/status/2082239933989703907",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @AndrewCurran_: Full Technical Timeline of the Hugging Face incident. https://t.co/UV9cj1HmTd",
+          "createdAt": "2026-07-28T23:01:01.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 22,
+            "likes": 0,
+            "views": 2271
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOV6Y5taQAAaikr.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082239867795218920",
+          "url": "https://x.com/huggingface/status/2082239867795218920",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @Chris_Wozniczek: if anyone wonders how a root cause analysis should look like and a post incident report\n\nthis is how\n\nthe huggingface…",
+          "createdAt": "2026-07-28T23:00:45.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 8,
+            "likes": 0,
+            "views": 2270
+          },
+          "media": []
+        },
+        {
+          "id": "2082239598252487067",
+          "url": "https://x.com/huggingface/status/2082239598252487067",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @RachelTobac: Super impressed with @huggingface's breakdown of the AI agent autonomous cyber attack from OpenAI, including technical tim…",
+          "createdAt": "2026-07-28T22:59:41.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 150,
+            "likes": 0,
+            "views": 2461
+          },
+          "media": []
+        },
+        {
+          "id": "2082202140257227130",
+          "url": "https://x.com/huggingface/status/2082202140257227130",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @ClementDelangue: The first autonomous agent cyberattack is an unprecedented event that deserves unprecedented transparency. Today we’re…",
+          "createdAt": "2026-07-28T20:30:50.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 1195,
+            "likes": 0,
+            "views": 2480
+          },
+          "media": []
+        },
+        {
+          "id": "2082122787880333596",
+          "url": "https://x.com/huggingface/status/2082122787880333596",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "Training Agents 3: Learn how to do train a local/ open weight agent with  reinforcement learning https://t.co/HKpiDR7iXG",
+          "createdAt": "2026-07-28T15:15:31.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 17,
+            "retweets": 41,
+            "likes": 255,
+            "views": 30841
+          },
+          "media": []
+        },
+        {
+          "id": "2081997340718645544",
+          "url": "https://x.com/huggingface/status/2081997340718645544",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @SergioPaniego: quick reminder! 🚨\n\ntomorrow (Tuesday, July 28), we're back with Class 3 of the Training Agents live series\n\n🧠 what: rein…",
+          "createdAt": "2026-07-28T06:57:02.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 0,
+            "retweets": 18,
+            "likes": 0,
+            "views": 3182
+          },
+          "media": []
+        },
+        {
+          "id": "2081972340724797495",
+          "url": "https://x.com/huggingface/status/2081972340724797495",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @NVIDIAAI: 10 million downloads and counting for NVIDIA Cosmos models on @huggingface. 🤗\n\nThis milestone belongs to the developers and r…",
+          "createdAt": "2026-07-28T05:17:41.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 0,
+            "retweets": 60,
+            "likes": 0,
+            "views": 2813
+          },
+          "media": []
+        },
+        {
+          "id": "2081936884289216936",
+          "url": "https://x.com/huggingface/status/2081936884289216936",
+          "handle": "huggingface",
+          "authorName": "Hugging Face",
+          "verified": true,
+          "text": "RT @HuggingApps: Microsoft just dropped Mage-VL 4B on Hugging Face\n\nan efficient codec-native streaming VLM that describes live events as t…",
+          "createdAt": "2026-07-28T02:56:48.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 0,
+            "retweets": 176,
+            "likes": 0,
+            "views": 2865
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

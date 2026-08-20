@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.1",
+  "purpose": "同稿盲听选择已授权成年女声；仅用于选声，不替换正式旁白。",
+  "input": "production-docs/narration.txt",
+  "baseManifest": "production-docs/narration.json",
+  "speedRatio": -5,
+  "output": "audio/auditions/index.json",
+  "takes": [
+    {
+      "id": "female-a",
+      "label": "A",
+      "voice": "xiaohe2",
+      "performance": {
+        "delivery": "自然、好奇、对话感的成年女性科技讲解者。像向一位刚接触 SuperToken 的客户解释产品；问题句轻轻抛出，解释句放松展开，结论简洁落下。避免播音腔、朗诵腔、带货腔和逐句重新起势。",
+        "emphasisPhrases": ["SuperToken", "真实请求", "图片", "视频", "后台记录"],
+        "pausePolicy": "问句后留 0.35–0.50 秒；产品、结果和后台切换处留短气口；章节末尾保留自然换气。不赶字，不拖尾音。"
+      }
+    },
+    {
+      "id": "female-b",
+      "label": "B",
+      "voice": "xiaohe2",
+      "performance": {
+        "delivery": "自然、成熟、亲近的成年女性科技讲解者。像一位有准备但不背稿的编辑，把复杂操作讲给坐在旁边的客户听。每一段先把问题讲清，再顺着真实状态推进；解释句放松展开，短结论清楚落下，转折时轻收后再推进。避免播音腔、朗诵腔、带货腔、撒娇和填充口头禅。",
+        "emphasisPhrases": ["SuperToken", "真实请求", "图片", "视频", "后台记录"],
+        "pausePolicy": "问句后留 0.35–0.50 秒；同一观点内只自然呼吸；产品、结果、后台切换处留短气口；重点短语前微停、后完整落字；章节结尾留 0.55–0.80 秒。不加速赶时间，不拉长尾音。"
+      }
+    }
+  ]
+}

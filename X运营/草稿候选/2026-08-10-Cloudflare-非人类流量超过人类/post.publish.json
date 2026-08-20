@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T11:12:01+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Cloudflare-非人类流量超过人类/post.md",
+    "sha256": "5dfb74e508f87a4aa0bb6f31172d56a26917df9b73898413e75212ece8382936"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Cloudflare：非人类流量首次超过人类",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "bbefcf38159b4cc7f368c7331c61dc7d775bb2b2fdcaeb9634983a8add279589",
+    "body_start_sentinel": "人类已经丢掉了互联网流量第一名，但“机器”不等于 AI Agent。",
+    "body_end_sentinel": "图里的 53% 来自 Thales，其中 40% 是恶意 Bot。更值得盯的是机器请求的角色变化：不再只有爬虫，还出现了能调用 API、执行任务、付款的 Agent。网站以后要同时服务人和机器。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/jacky_huu/status/2086646830167974297",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2086653281787633751 2026-08-10-Cloudflare-非人类流量超过人类 SIMILAR 1 https://x.com/memegoai/status/2086653281787633751 2026-08-10-Cloudflare-非人类流量超过人类 SIMILAR 0.0072 https://x.com/memegoai/status/2085727607602204717 2026-08-07-美国7月非农-美股"
+      },
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: url_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2086653281787633751 2026-08-10-Cloudflare-非人类流量超过人类 Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/X运营/运营系统/publish_dedupe.mjs check --url https://x.com/jacky_huu/status/208664683016797"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-10T03:19:53.384Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

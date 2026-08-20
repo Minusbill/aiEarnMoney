@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "Bill-纯纯的爸爸",
+  "mode": "draft",
+  "state": "ready_for_editor",
+  "title": "语音 AI 调工具时，为什么会突然没声？",
+  "body_file": "post.md",
+  "images": [
+    {
+      "path": "images/01-cover.png",
+      "origin": "original",
+      "label": "纯纯AI｜原创制图"
+    },
+    {
+      "path": "images/02-architecture.png",
+      "origin": "original",
+      "label": "纯纯AI｜原创制图"
+    },
+    {
+      "path": "images/03-boundary.png",
+      "origin": "original",
+      "label": "纯纯AI｜原创制图"
+    }
+  ],
+  "sources": [
+    "https://openai.com/index/continuous-voice-interaction-with-gpt-live/"
+  ],
+  "claim_boundary": "The 6-to-1 network-round-trip figure is OpenAI's architecture description, not an end-to-end latency promise or independent benchmark.",
+  "image_order_checked": true,
+  "placeholder_count": 0,
+  "local_path_in_body": false,
+  "base64_in_body": false,
+  "editor_check": {
+    "checked_at": "2026-08-06T11:35:00+08:00",
+    "result": "blocked",
+    "reason": "Xiaohongshu creator portal presented SMS login; no authenticated creator session was available."
+  },
+  "unpublished_reason": "Creator portal requires SMS login. No upload or publish action was attempted.",
+  "next_step": "After the creator account is signed in, upload the three images in order and recheck account, title, body, preview, and publish availability."
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T03:02:30.000Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Cloudflare-Wallets-x402/post.md",
+    "sha256": "070ae2cd12df5eb17afdaf4ea1411ed45c18b0ac14db9458c22cf8ae1179dac7"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Cloudflare Wallets：给 Agent 的身份与预算",
+    "summary": "Cloudflare 官方公开 Wallets 的双层钱包、x402 微支付和上线边界。",
+    "body_heading": "X正文",
+    "body_sha256": "ca84c004f4a0dc39b976400dad2aa3078d1981df821052485964158f58faac7c",
+    "body_start_sentinel": "互联网头号保安，开始给 AI Agent 设计“零花钱”了。",
+    "body_end_sentinel": "现在能做的第一步是认领 Wallet handle。官方博客写得很清楚：充值和支付功能是后续上线，不是今天注册完就能让 Agent 自动花钱。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/CloudflareDev/status/2084703103333654765",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T03:09:01.642Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

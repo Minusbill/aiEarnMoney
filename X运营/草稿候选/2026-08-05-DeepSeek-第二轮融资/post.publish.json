@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T20:18:47+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-DeepSeek-第二轮融资/post.md",
+    "sha256": "375ed36e486e8121d5cdb4f8707a0b4daaff724ef44403d95c64b84ec0f08c23"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "DeepSeek 第二轮融资谈判（草稿）",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "ac4eacc0fca6bc0a2bc266b9aed80d6e55aa565650ed2e0b6282ab242eed2c52",
+    "body_start_sentinel": "据 TechNode 8 月 5 日 X 帖，DeepSeek 据报重启第二轮融资谈判，规模为人民币 500 亿元。",
+    "body_end_sentinel": "来源：https://x.com/technodechina/status/2084900014719942999",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.257Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

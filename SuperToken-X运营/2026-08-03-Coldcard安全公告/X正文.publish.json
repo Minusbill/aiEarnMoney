@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T03:35:26+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-03-Coldcard安全公告/X正文.md",
+    "sha256": "186968bb0dad15b05df7885a6642f1cdc3aa14838ad660f23e533d243544cf10"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Coldcard 官方警告：部分旧种子可能不够随机",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "13176666d59435435766462eacb27572ab98bb0b11a02a3d4c02a6820701427f",
+    "body_start_sentinel": "Coldcard 官方目前置顶着一条安全公告：部分固件生成的 Bitcoin 种子，可能存在熵不足风险。",
+    "body_end_sentinel": "来源：Coinkite / Coldcard Security Advisory；盗币规模与攻击仍在进行的说法来自 Decrypt 对 Galaxy Research 的转述",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

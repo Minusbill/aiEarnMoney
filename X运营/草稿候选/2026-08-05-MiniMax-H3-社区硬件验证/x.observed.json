@@ -1,0 +1,17 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "这次真正有用的不是 “SOTA”，是本地运行的硬件门槛被社区往下拽了。\n\nMiniMax 官方转发的公开说明称，H3 在他们没测试过的游戏显卡和 MacBook 上跑通；原帖列出的例子包括 RTX 3060 12GB、16GB 显存卡，以及完全离线的 MacBook。\n\n这里的“跑通”是社区验证，不是官方硬件支持承诺。速度、分辨率、显存占用和完整工作流，还得看各自的量化与设置。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "published",
+  "quoted_post_url": "https://x.com/RyanLeeMiniMax/status/2084827810661793983",
+  "quoted_post_media_preserved": true,
+  "public_url": "https://x.com/memegoai/status/2084920368125681846",
+  "apidance_metrics": { "views": 8, "likes": 0, "replies": 0, "reposts": 0 }
+}

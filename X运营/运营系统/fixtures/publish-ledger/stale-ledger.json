@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-08-05T00:00:00.000Z",
+  "claims": {
+    "823aab35ba7180d9f9311450369a893d141537e5d9587196261e57a87fc884f4": {
+      "artifactDirectory": "fixture",
+      "claimedAt": "2026-08-05T00:00:00.000Z",
+      "state": "claimed",
+      "publicUrl": null,
+      "committedAt": null,
+      "abandonReason": null
+    }
+  }
+}

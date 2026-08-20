@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 2,
+  "sourceText": "production-docs/pilot/performance-audition-full.txt",
+  "sourceManifest": "production-docs/pilot/performance-f-segmented.json",
+  "audioFile": "audio/pilot-c-master.wav",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "performance": {
+    "strategy": "two-section directed performance",
+    "joinPauseSec": 0.38,
+    "selection": "C",
+    "selectedBy": "用户",
+    "selectedAt": "2026-08-12T05:15:29+08:00",
+    "note": "用户回复‘c 吧 目前用’，仅放行本轮工作音轨，不代表完整代表段通过。"
+  },
+  "measured": {
+    "durationSec": 15.76,
+    "sha256": "7729d6dce1b34d09428bb3a9794c2908e11cfe64ea2f29e49b448dc27812c0fe",
+    "codec": "pcm_s16le",
+    "sampleRate": 24000,
+    "channels": 2,
+    "integratedLufs": -15.7,
+    "truePeakDb": -4.5
+  },
+  "sentenceStartsSec": [0, 2.97, 6.258, 10.459],
+  "endingPadSec": 0.5,
+  "ttsChars": 83
+}

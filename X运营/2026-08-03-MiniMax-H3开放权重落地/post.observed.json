@@ -1,0 +1,15 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "昨晚还写着 “soon”，今天 Hugging Face 仓库已经落地了 👀\n\nMiniMax H3 这次放出的是 H3-Base 权重：本地可复现 768p 音画生成；复杂提示的 Context-IR 和 2K regeneration 仍是官方托管模块，完整 2K 工作流还要接 API。\n\n许可证也别跳过：它采用 MiniMax H3 Community License，把美国、欧盟、英国、韩国列为排除地区；年收入超过 2,000 万美元的商业产品或服务，需要另取书面授权。\n\n对开发者来说，H3 Base 已能拿来本地验证和二次开发；要上全球生产环境，模块和许可证都得先过一遍。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish",
+  "quoted_post_url": "https://x.com/MiniMax_AI/status/2084106804032872591",
+  "quoted_official_media_preserved": true
+}

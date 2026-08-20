@@ -1,0 +1,71 @@
+{
+  "version": "2.1",
+  "methodology": "科普视频口播方法论-v2.6.0",
+  "techTier": "B",
+  "topic": "宇树科技，到底是一家什么公司？",
+  "contentType": "product_intro",
+  "audience": "因宇树 IPO 话题或人形机器人动作视频而第一次认识这家公司的中文科技观众",
+  "durationSecTarget": 90,
+  "format": "16:9 横版讲解，画面 + 中文口播",
+  "fourSignatures": {
+    "question": "宇树科技究竟在做什么，四足、人形和机械臂为何会出现在同一家公司产品线里？",
+    "viewerDecision": "看完能把宇树理解为以足式机器人和相关部件为主线的民用机器人公司，而不是只把它等同于一段人形机器人动作视频或一只机器狗。",
+    "motionThesis": "见 motion-thesis.md：从公开产品全貌进入四足、人形和部件关系，再落到动作演示不能外推的边界。",
+    "factBoundary": [
+      "本片不判断 IPO 的具体阶段、发行结果、估值、股价或投资价值。",
+      "官网公开产品页和演示仅证明产品线与采集时页面内容，不证明通用自主能力、长期稳定性、销量、营收或客户部署效果。",
+      "公司对核心部件、运动控制和应用的表述属于公司陈述，不替代独立技术测评或安全认证。"
+    ]
+  },
+  "videoGoal": "产品介绍",
+  "contentContract": {
+    "factProtagonist": "宇树官网公开呈现的民用机器人产品线：消费级与行业级四足机器人、人形机器人、机械臂及相关部件；代表对象为 Go2 四足机器人和 G1 人形机器人。",
+    "openingEvidenceObject": "宇树官网公开的 G1 人形机器人和 Go2 四足机器人页面／产品画面，在开场 8 秒内同屏进入并被标出为不同产品形态。",
+    "evidenceChain": [
+      {
+        "claim": "宇树官网将公司描述为面向消费与行业的高性能足式、人形机器人和六轴机械臂等的研发、生产与销售企业。",
+        "evidenceObject": "宇树 About 页面公司的公开文字介绍与产品分类。",
+        "source": "https://www.unitree.com/about",
+        "sourceType": "official"
+      },
+      {
+        "claim": "官网分别展示 Go2 四足机器人与 G1 人形机器人，说明两种形态都在公开产品线中。",
+        "evidenceObject": "Go2 与 G1 的公开产品页、产品全貌及网页状态。",
+        "source": "https://www.unitree.com/go2",
+        "sourceType": "official"
+      },
+      {
+        "claim": "四足与人形产品的形态差异可以用来解释它们面对的移动与交互约束不同。",
+        "evidenceObject": "本片明确标注为编辑分析的关系图，配合官网公开产品形态。",
+        "source": "https://www.unitree.com/g1",
+        "sourceType": "editorial_diagram"
+      }
+    ],
+    "closingBoundary": "理解宇树公司时，可以先用公开产品线分辨四足、人形和机械臂各自的形态；具体型号是否能在真实任务中可靠工作，仍要看任务、软件、安全要求和现场验证。",
+    "timeSensitivity": "dated_background",
+    "observedAt": "2026-08-12T17:20:00+08:00",
+    "typeSpecificPlan": "开场以真实产品全貌回应“这是什么公司”；中段沿四足、行业四足、人形、机械臂的公开分类推进，并用一张明确标注的编辑关系图解释形态差异；收束只回答产品线理解与证据边界。IPO 只作为公众关注背景，不进入阶段、估值或交易判断。"
+  },
+  "sources": [
+    "https://www.unitree.com/about",
+    "https://www.unitree.com/go2",
+    "https://www.unitree.com/g1",
+    "https://www.unitree.com/"
+  ],
+  "cannotClaim": [
+    "宇树已处于某个具体 IPO 阶段或将以某一估值上市。",
+    "任何单一动作展示已经证明机器人具备通用劳动、自主决策或稳定商用能力。",
+    "官网的自述已经被独立测评、客户复购或安全认证验证。"
+  ],
+  "trialRulesThisFilm": [
+    "motion-thesis",
+    "beat-map",
+    "state-change-ratio-80",
+    "effective-type-size"
+  ],
+  "status": {
+    "runbookStep": 0,
+    "pilotPassed": false,
+    "publishBlocked": true
+  }
+}

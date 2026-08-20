@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T18:51:51+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-MiniMax-VibeApps-浏览器桌面Agent/post.md",
+    "sha256": "d56f22c7501219700b0d0ae320e4fce2443b4f4da4e2a2445f441210b8aeee3f"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "MiniMax VibeApps 浏览器桌面 Agent",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "cdb6d3e3dca4e7e3d5bc94f64136127b26a69d523c2e2e1c5589b533b56bd44b",
+    "body_start_sentinel": "MiniMax 的 GitHub 里有个挺好玩的项目：VibeApps。",
+    "body_end_sentinel": "README 写明，桌面和数据可以在浏览器本地运行，Agent 面板仍要自己配置 LLM API key；我还没实际跑过。这个项目有意思的地方，是把“工具调用”变成了能看见窗口和状态变化的东西。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "x.observed.json body_text does not match post.md"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.496Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

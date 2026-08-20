@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.3",
+  "channel": "article",
+  "topicClass": "serious_fact",
+  "headline": "他把三双打成日常，也把争论留了十八年",
+  "subtitle": "威斯布鲁克退役：一个不会减速的人，终于停下了。",
+  "layout": {
+    "kind": "evidence",
+    "headlineLines": [
+      "他把三双打成日常，",
+      "也把争论留了十八年"
+    ],
+    "eyebrow": "RUSSELL WESTBROOK · 2008-2026",
+    "factLabel": "NBA 官方人物素材"
+  },
+  "visualMetaphor": "抽象球场上的速度弧线在人物荣誉肖像旁收束，表现十八年高速比赛留下的纪录与争论。",
+  "verifiedClaims": [
+    {
+      "claim": "威斯布鲁克宣布从 NBA 退役，结束 18 个赛季的职业生涯。",
+      "source": "https://x.com/russwest44/status/2087607645540585686",
+      "sourceType": "official"
+    },
+    {
+      "claim": "威斯布鲁克以 209 次三双保持 NBA 生涯三双纪录。",
+      "source": "https://www.nba.com/news/russell-westbrook-retires-nba-after-18-seasons",
+      "sourceType": "official"
+    }
+  ],
+  "characterMode": "none",
+  "officialAssets": [
+    {
+      "file": "images/nba-official-mvp-portrait.jpg",
+      "source": "https://x.com/NBA/status/2087658022768406726",
+      "role": "NBA 官方发布的威斯布鲁克 MVP 奖杯肖像",
+      "fit": "contain",
+      "evidenceRole": "factual_subject",
+      "subjectId": "russell-westbrook-mvp-portrait",
+      "subject": "拉塞尔·威斯布鲁克",
+      "sourceAuthenticity": "official_public",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "a42706e882039c03dcb5f1130570c48cf1b6bdcb3e7bb37196b53754d9ed75fc"
+    }
+  ],
+  "conceptAssets": [
+    {
+      "file": "images/image2-basketball-background.png",
+      "role": "Image2 生成的无字抽象篮球场与速度轨迹，只承担非事实氛围",
+      "evidenceRole": "nonfactual_concept",
+      "subject": "抽象篮球场、运动弧线与四组同心环",
+      "sourceAuthenticity": "generated",
+      "depictsClaimedObject": false,
+      "containsNamedFactualSubject": false,
+      "placeholder": false,
+      "fileSha256": "61fae461557d7a7a9d2db2436942a4cc22a0b25e2d20f7f38a57ddec0332ef1e",
+      "generator": "SuperToken Image2",
+      "nativeSize": "2048x1152"
+    }
+  ],
+  "evidenceBoundary": "人物与奖杯来自 NBA 官方素材；抽象球场由 Image2 生成，不是比赛现场、新闻照片或 NBA 官方背书。标题中的‘打成日常’与‘争论十八年’是基于生涯纪录和公开讨论的编辑概括。",
+  "output": {
+    "file": "images/cover-article-2400x960.png",
+    "width": 2400,
+    "height": 960
+  },
+  "qa": {
+    "sha256": "b017ba95b337ba1bbfb692d2c3820726ead12e1bf5b2e85113f5b4a7ee444540",
+    "status": "passed",
+    "reviewer": "user-approved-for-x-publication",
+    "reviewedAt": "2026-08-13T13:53:32+08:00"
+  }
+}

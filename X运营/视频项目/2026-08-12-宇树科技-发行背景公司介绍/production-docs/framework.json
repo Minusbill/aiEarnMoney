@@ -1,0 +1,110 @@
+{
+  "version": "2.1",
+  "methodology": "科普视频口播方法论-v2.6.0",
+  "techTier": "A",
+  "topic": "宇树科技：发行背景下，这到底是一家什么公司？",
+  "contentType": "product_intro",
+  "audience": "对机器人和宇树科技感到好奇、但尚不熟悉产品与商业化证据的泛科技观众",
+  "durationSecTarget": 116,
+  "format": "16:9 横版讲解，画面 + 中文女性口播",
+  "fourSignatures": {
+    "question": "公开发行材料出现后，宇树科技究竟卖什么、已披露哪些交付口径，又该怎样有限地看待它与国内外机器人公司的路线差异？",
+    "viewerDecision": "观众应把宇树理解为同时经营四足、人形和组件的机器人公司，并在关注发行进展时优先核对交付、验收、复购、成本和稳定任务能力，而不凭动作演示或发行热度下判断。",
+    "motionThesis": "一份公开发行材料中的宇树，从单个机器人动作印象展开为产品、收入、交付和路线坐标，说明公司身份应先由可交付产品与经营证据定义。",
+    "factBoundary": [
+      "本片只说明截至 2026-08-13 可核验的公开发行材料和官方产品信息；没有取得挂牌结果文件，不称其已经上市。",
+      "本片不提供申购、交易、估值或价格预测建议。",
+      "海外和国内同业的收入、出货、客户与会计口径不统一，不做财务强弱排名。",
+      "王兴兴部分只使用招股书与官网历史页确认的成立时间、学历、职务、控制权、研发经历和 XDog/创业节点；不叙述未经核验的学校、性格、私生活或创业传闻。",
+      "动作演示、公司自述和产品页面不能单独证明通用任务能力、客户复购或长期盈利。"
+    ]
+  },
+  "videoGoal": "产品/公司介绍：在公开发行材料背景下识别公司、产品、交付证据与比较边界",
+  "contentContract": {
+    "factProtagonist": "宇树科技的公开披露身份：以四足机器人、人形机器人和机器人组件为主营产品，并在发行文件中披露收入结构、销量和出货口径。",
+    "openingEvidenceObject": "纯纯AI首帧中的宇树官网 G1 公开产品画面；随后以公开招股意向书确认公司主体，再展开为官方 B2、G1 产品素材与 2025 年收入结构编辑图。",
+    "evidenceChain": [
+      {
+        "claim": "宇树科技前身于 2016-08-26 设立，王兴兴为控股股东、实际控制人。",
+        "evidenceObject": "招股意向书中的发行人基本情况与实际控制人披露页。",
+        "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+        "sourceType": "primary"
+      },
+      {
+        "claim": "招股书披露 2025 年主营收入中，人形机器人占 51.78%，四足机器人占 41.62%，机器人组件占 6.19%。",
+        "evidenceObject": "基于招股书产品收入表绘制的 `assets/editorial-2025-revenue-mix.png`。",
+        "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+        "sourceType": "primary"
+      },
+      {
+        "claim": "招股书披露 2025 年四足机器人销量为 23,037 台；人形机器人出货量为 5,511 台、销量为 5,215 台，二者口径不同。",
+        "evidenceObject": "基于招股书产销表绘制的 `assets/editorial-2025-delivery.png`。",
+        "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+        "sourceType": "primary"
+      },
+      {
+        "claim": "宇树公开展示 Go2、B2 等四足产品和 G1 等人形产品；产品页证明产品存在与公司定位，不单独证明任务商业化效果。",
+        "evidenceObject": "本项目已归档的官方 Go2、B2、G1 产品素材。",
+        "source": "https://www.unitree.com/g1",
+        "sourceType": "official"
+      },
+      {
+        "claim": "Tesla/Optimus、Boston Dynamics/Atlas、Figure，以及优必选、云深处、越疆的比较只用于说明产品与应用路线。",
+        "evidenceObject": "来源明确的路线图；每家公司只放其官方网站可见的产品或应用定位。",
+        "source": "https://bostondynamics.com/products/atlas/",
+        "sourceType": "official"
+      }
+    ],
+    "closingBoundary": "观众应继续跟踪产品是否被签收验收、是否形成复购、单价与成本如何变化、研发投入是否换来稳定任务能力；发行节奏和展示动作都不是这些问题的替代品。",
+    "timeSensitivity": "current_event",
+    "observedAt": "2026-08-13T00:00:00+08:00",
+    "typeSpecificPlan": "先让观众看见宇树官网公开的产品形态，再把 2026 年 7 月公开招股意向书和 2026 年 8 月发行安排公告作为公司身份与披露背景，依次解释产品、收入与交付口径、创始人岗位和同业路线；收束时只给出后续经营观察项。"
+  },
+  "sources": [
+    {
+      "title": "宇树科技股份有限公司首次公开发行股票并在科创板上市招股意向书",
+      "tier": "A",
+      "date": "2026-07-31",
+      "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+      "localEvidence": "tmp/unitree/unitree-prospectus-20260731.real.pdf",
+      "sha256": "e4853787132a0030649ffe4ca6608b281e59aed0d6e3d0fe8667cfb1cdcff01f"
+    },
+    {
+      "title": "Unitree 官方产品页：G1",
+      "tier": "B",
+      "date": "2026-08-13",
+      "url": "https://www.unitree.com/g1"
+    },
+    {
+      "title": "Unitree 官方产品页：Go2",
+      "tier": "B",
+      "date": "2026-08-13",
+      "url": "https://www.unitree.com/go2"
+    },
+    {
+      "title": "Unitree 官方产品页：B2",
+      "tier": "B",
+      "date": "2026-08-13",
+      "url": "https://www.unitree.com/b2"
+    }
+  ],
+  "cannotClaim": [
+    "已经上市、发行已经完成或任何未归档的发行结果",
+    "宇树、Tesla、Boston Dynamics、Figure 或任何国内同行谁更强",
+    "机器人动作视频代表通用工作能力或客户价值",
+    "王兴兴的个性、学校、私人经历或无法由招股书或官网历史页支撑的创业故事",
+    "任何交易、估值、申购或价格判断"
+  ],
+  "trialRulesThisFilm": [
+    "motion-thesis",
+    "beat-map",
+    "state-change-ratio-80",
+    "evidence-led-comparison",
+    "serious-tech-explainer-chunchun-host"
+  ],
+  "status": {
+    "runbookStep": 0,
+    "pilotPassed": false,
+    "publishBlocked": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T16:29:55+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-MiniMax-H3-社区硬件验证/post.md",
+    "sha256": "bf11f52f69a70ae700e456002159d08b42b1108adc160f31d6717fce49edfbbc"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "MiniMax H3 社区硬件验证",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "da83abc8d78fbfcfad0cfb8ce938f2eacc755e398bb73acbe753959ac251cd1e",
+    "body_start_sentinel": "这次真正有用的不是 “SOTA”，是本地运行的硬件门槛被社区往下拽了。",
+    "body_end_sentinel": "这里的“跑通”是社区验证，不是官方硬件支持承诺。速度、分辨率、显存占用和完整工作流，还得看各自的量化与设置。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json exists but body_text is missing"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.457Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

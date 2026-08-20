@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-02T23:32:23+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-MiniMax-H3开放权重/X正文.md",
+    "sha256": "57b5b1431fc8abf8780746668ac9c20afd528fa837232ad025e0619f3fa337c3"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "MiniMax H3：权重快来了，但先别急着翻仓库",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "d805cf1a74318dc936f40cdb73ce8251824c4965262c10ce3e649006e2238672",
+    "body_start_sentinel": "国产视频模型这回真要卷到开放权重了 👀",
+    "body_end_sentinel": "先别急着翻仓库，官方目前只说了 soon；这两条帖子里，发布日期和许可证都没写 😄",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

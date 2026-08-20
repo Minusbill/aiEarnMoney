@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T22:18:30+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab/post.md",
+    "sha256": "8d271c732a6040cab9ea36ca59833311abec827e77c8c36cd763ae2990771a6e"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Tesla 与 SpaceX 的 Terafab",
+    "summary": "Tesla 官方宣布在德州建设 Terafab，SpaceX 随后确认这是下一步。",
+    "body_heading": "X正文",
+    "body_sha256": "c59faa1de2a2434676533146797c8dd4bc5959620d02fc0482b864fb6a169610",
+    "body_start_sentinel": "汽车公司和火箭公司，开始把芯片厂写进同一张路线图了。",
+    "body_end_sentinel": "目前公开的是建设目标，还没有投产时间和芯片型号。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/Tesla/status/2085365278276284803",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T14:25:47.048Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

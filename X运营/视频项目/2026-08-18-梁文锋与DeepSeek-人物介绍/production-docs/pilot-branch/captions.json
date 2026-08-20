@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "authoritativeText": "production-docs/pilot-branch/narration-branch-v1.txt",
+  "authoritativeTextSha256": "5f2323c32e9c5d0cc5ca1080a15437b795dfdab2f40d60d42eacc8936efd96df",
+  "segments": [
+    {
+      "startSec": 0,
+      "endSec": 4.181,
+      "text": "2023 年，梁文锋决定再往前走一步。"
+    },
+    {
+      "startSec": 4.181,
+      "endSec": 11.376,
+      "text": "团队独立建立了深度求索。幻方是出资方之一，前期提供工程师和算力。"
+    },
+    {
+      "startSec": 11.376,
+      "endSec": 17.592,
+      "text": "新公司没有先追一款容易变现的应用。目标很直接：“做研究，做探索。”"
+    }
+  ]
+}

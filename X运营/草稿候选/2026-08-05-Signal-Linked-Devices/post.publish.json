@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T15:44:49+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-Signal-Linked-Devices/post.md",
+    "sha256": "0610efa6c7a2ff722634e46b7bbcc9d052dcfeeb6e21589d63005f1e83d19051"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Signal 链接设备更新",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "5b678b8f9ddeb0e7c36a36361d89de4bdcaab58ba313e62a51716935cacf3928",
+    "body_start_sentinel": "Signal 的多设备支持又往前一步：Android 现在可以把另一部 Android 手机或 Android 平板链接到同一账号，iOS 也开始支持把 iPhone 作为链接设备。",
+    "body_end_sentinel": "这是版本 rollout，不是每个地区的到达时间承诺。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json exists but body_text is missing"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.732Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

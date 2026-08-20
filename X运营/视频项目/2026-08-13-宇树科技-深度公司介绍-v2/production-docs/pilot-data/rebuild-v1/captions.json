@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "authoritativeText": "production-docs/narration.txt",
+  "authoritativeTextSha256": "6ff4f8810b195c74b77c06fd8211a063a806dc3251a2820d5e824e961e9f15c5",
+  "timingOnlySource": "production-docs/captions.json",
+  "segments": [
+    { "startSec": 0, "endSec": 3.51, "text": "把产品放进收入结构，轮廓就出来了。", "sourceTextStart": 309, "sourceTextEnd": 326 },
+    { "startSec": 3.51, "endSec": 7.523, "text": "2025 年，人形已经占主营收入的一半以上。", "sourceTextStart": 328, "sourceTextEnd": 350 },
+    { "startSec": 7.523, "endSec": 9.108, "text": "四足大约占四成。", "sourceTextStart": 352, "sourceTextEnd": 360 },
+    { "startSec": 9.108, "endSec": 11.205, "text": "组件是第三类收入。", "sourceTextStart": 362, "sourceTextEnd": 371 },
+    { "startSec": 11.205, "endSec": 14.848, "text": "这说明宇树不是只卖一台舞台上的机器人。", "sourceTextStart": 373, "sourceTextEnd": 392 },
+    { "startSec": 14.848, "endSec": 18.437, "text": "人形和四足，两条整机线都在贡献收入。", "sourceTextStart": 394, "sourceTextEnd": 412 },
+    { "startSec": 18.437, "endSec": 19.753, "text": "再看量和价。", "sourceTextStart": 419, "sourceTextEnd": 425 },
+    { "startSec": 19.753, "endSec": 24.674, "text": "2023 年，四足销量是 3,121 台。", "sourceTextStart": 427, "sourceTextEnd": 448 },
+    { "startSec": 24.674, "endSec": 28.709, "text": "到 2025 年，变成了 23,037 台。", "sourceTextStart": 450, "sourceTextEnd": 472 },
+    { "startSec": 28.709, "endSec": 32.202, "text": "同期，产品组合的平均售价在下降。", "sourceTextStart": 474, "sourceTextEnd": 490 },
+    { "startSec": 32.202, "endSec": 35.901, "text": "从 3.83 万元，降到 3.03 万元。", "sourceTextStart": 492, "sourceTextEnd": 513 },
+    { "startSec": 35.901, "endSec": 39.062, "text": "卖得更多，补上了均价下降的部分。", "sourceTextStart": 515, "sourceTextEnd": 531 },
+    { "startSec": 39.062, "endSec": 41.542, "text": "但这不是同一型号统一降价。", "sourceTextStart": 533, "sourceTextEnd": 546 },
+    { "startSec": 41.542, "endSec": 44.181, "text": "它反映的是产品组合在变化。", "sourceTextStart": 548, "sourceTextEnd": 561 }
+  ]
+}

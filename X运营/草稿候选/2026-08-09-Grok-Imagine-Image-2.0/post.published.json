@@ -1,0 +1,24 @@
+{
+  "account": "@memegoai",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "quoted_post_url": "https://x.com/grok/status/2085931542262526102",
+  "image_count": 0,
+  "public_url": "https://x.com/memegoai/status/2086286970003575201",
+  "body_text": "8 月 8 日，Grok 官方宣布 Imagine Image 2.0。\n\n官方列出的卖点是精确编辑、清晰文字渲染、更好的事实准确性，以及“用于真实工作”。这次更新的切入点，不再只是生成新图：它把改现有素材、处理图片文字和交付工作流放进了同一组产品卖点里。\n\n目前公开确认的是这组功能方向，具体入口和可用范围以官方产品页为准。\n\nhttps://x.com/grok/status/2085931542262526102",
+  "verifiedAt": "2026-08-09T03:02:56.775Z",
+  "textMatch": true,
+  "linkMap": [
+    {
+      "placeholder": "<URL_1>",
+      "sourceUrl": "https://x.com/grok/status/2085931542262526102",
+      "publishedUrl": "https://t.co/Kf6DBV9vLH",
+      "platformRewritten": true
+    }
+  ],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

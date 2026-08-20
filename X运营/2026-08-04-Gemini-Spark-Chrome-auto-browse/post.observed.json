@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "会逛网页的 Gemini，到了付款前得踩刹车。🛑\n\nGoogle 刚把 Gemini Spark 接进 Chrome 的自动浏览：在你授权后，它能用已登录账号约看房、查航班并启动预订；但付款等敏感操作会交回给用户确认。\n\n这项自动浏览功能先在美国为 Google AI Pro 和 Ultra 用户推出，后续再扩地区。\n\n网页 Agent 真正难的不是会点按钮，而是知道哪一颗不能替你点。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

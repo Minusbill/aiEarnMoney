@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0",
+  "audio": "audio/narration.mp3",
+  "audioSha256": "1623c5c8f6e98c45b48c32df623b8bb28a27d0b53cf7d5e9f205c753c33928f1",
+  "alignment": "production-docs/alignment/v7-large-v3/whisper-full.json",
+  "alignmentSha256": "21616ae4b950008a62dd2e3bca99951d280d7eb807e8639b70295ba71f61abb2",
+  "sourceCharacters": 1275,
+  "transcriptCharacters": 1272,
+  "exactCharacterMatches": 1230,
+  "exactMatchRate": 0.9647,
+  "editDistance": 87,
+  "note": "ASR 字词不作为字幕正文。自动定位覆盖完整候选音频；全片字幕与节奏仍待人工听看。"
+}

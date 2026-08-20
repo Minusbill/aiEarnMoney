@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T16:14:13.602Z",
+  "handle": "QwenLM",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 12,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle recent posts returned.",
+    "No exact-handle Top posts returned."
+  ]
+}

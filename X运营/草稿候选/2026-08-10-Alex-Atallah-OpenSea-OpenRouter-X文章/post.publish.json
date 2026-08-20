@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T00:35:32+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章/post.md",
+    "sha256": "480d6eaff8026bf0201773dbcf6f83237cdf85d9a207c7e002652fb637e74408"
+  },
+  "content": {
+    "kind": "report",
+    "title": "从 OpenSea 到 OpenRouter：Alex Atallah 为什么总能提前找到新世界的入口？",
+    "summary": "OpenSea 巅峰融资估值达到 133 亿美元。离开日常管理后，联合创始人 Alex Atallah 又创办了 OpenRouter。媒体如今报道 Stripe 正洽谈收购 OpenRouter，这笔交易尚未得到双方确认。比传闻价格更值得研究的，是他两次在新市场里搭建统一入口的方法。",
+    "body_heading": "X正文",
+    "body_sha256": "37b0891620c2e7160b7e962d94f5b4d3f53c6c59f067466393daa60918bac1f5",
+    "body_start_sentinel": "2026 年 8 月 10 日，20VC 主持人 Harry Stebbings 把最直接的问题抛给了 Alex Atallah：",
+    "body_end_sentinel": "- 信息截止：2026-08-10（Asia/Shanghai）",
+    "sections": [
+      "成功之前，他先关掉了一家公司",
+      "OpenSea 最早的两个月，交易量只有 50 万美元",
+      "公司进入高峰，他却想重新回到 0 到 1",
+      "OpenRouter 不训练模型，它负责让模型变得可选择",
+      "两家公司，其实在做同一道题",
+      "Stripe 为什么会对 OpenRouter 感兴趣",
+      "他两次抓住的，都是“市场形成之前的市场”",
+      "来源与信息截止"
+    ],
+    "expected_image_count": 6,
+    "images": [
+      {
+        "index": 1,
+        "alt": "Alex Atallah 在个人网站与 OpenSea 官方页面长期使用的头像",
+        "source": "images/01-alex-atallah-official-avatar.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章/images/01-alex-atallah-official-avatar.png",
+        "exists": true,
+        "sha256": "e4341d8bf09350de57a62962b61bae263466c252acac7faa75dedf2e2af0300c"
+      },
+      {
+        "index": 2,
+        "alt": "Alex Atallah 从 Apollo.ai 到 OpenRouter 的创业时间线",
+        "source": "images/02-founder-timeline.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章/images/02-founder-timeline.png",
+        "exists": true,
+        "sha256": "f5def6abeea7d6456aa254e4c3fe4b3da13b8649be5e9126534e94612bf496f7"
+      },
+      {
+        "index": 3,
+        "alt": "OpenSea 官网公开的产品视觉",
+        "source": "images/03-opensea-official.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章/images/03-opensea-official.jpg",
+        "exists": true,
+        "sha256": "c6efca735a59116e027bae1aa3dc3c1e5183fbbc7071bee2c47387017d637b83"
+      },
+      {
+        "index": 4,
+        "alt": "OpenRouter 官方发布的 1.13 亿美元 B 轮融资图片",
+        "source": "images/04-openrouter-series-b-official.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章/images/04-openrouter-series-b-official.png",
+        "exists": true,
+        "sha256": "68855dcff750a6165bed99fea4f492b41060aba3b11eec71a9c9028a07634865"
+      },
+      {
+        "index": 5,
+        "alt": "OpenSea 与 OpenRouter 的市场结构对比",
+        "source": "images/05-opensea-openrouter-compare.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章/images/05-opensea-openrouter-compare.png",
+        "exists": true,
+        "sha256": "6b160dd72c2e1c38c0d7de9818b458b1f5ade3eed983f985bae88979bc970734"
+      },
+      {
+        "index": 6,
+        "alt": "OpenRouter 与 Stripe 潜在协同的分析示意",
+        "source": "images/06-stripe-openrouter-mechanism.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章/images/06-stripe-openrouter-mechanism.png",
+        "exists": true,
+        "sha256": "2f9e41233459e2b94ccad179b698495cb3427995924d93676492da7f7576b8e9"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T17:37:33.051Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

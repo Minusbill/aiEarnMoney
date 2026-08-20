@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T19:25:53+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-MiniMax-H3开放权重落地/post.md",
+    "sha256": "83c52424938d64911ad965fda1e4b7ab5c9436792f127cdb9b67c566c4002ca9"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "MiniMax H3 权重落地：本地 768p，2K 与全球商用仍有边界",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "9c67385fbba7c7b5d037ddb8c6d39759bd3e6030cd18594124874efad5a79ef8",
+    "body_start_sentinel": "昨晚还写着 “soon”，今天 Hugging Face 仓库已经落地了 👀",
+    "body_end_sentinel": "对开发者来说，H3 Base 已能拿来本地验证和二次开发；要上全球生产环境，模块和许可证都得先过一遍。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

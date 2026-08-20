@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "1.0",
+  "generatedBy": "video-gate.mjs",
+  "runbook": {
+    "id": "ke-pu-koubo-runbook",
+    "version": "2.9.7"
+  },
+  "checkedAt": "2026-08-14T06:01:33.567Z",
+  "currentContiguousStep": -1,
+  "productionReadyThroughStep": -1,
+  "steps": [
+    {
+      "id": 0,
+      "name": "选题闸门",
+      "status": "failed",
+      "missing": [
+        "production-docs/framework.json"
+      ],
+      "evidence": []
+    },
+    {
+      "id": 1,
+      "name": "运动主命题",
+      "status": "failed",
+      "missing": [
+        "production-docs/motion-thesis.md"
+      ],
+      "evidence": []
+    },
+    {
+      "id": 2,
+      "name": "钩子三选一",
+      "status": "failed",
+      "missing": [
+        "production-docs/script-review.md",
+        "production-docs/cover.json"
+      ],
+      "evidence": []
+    },
+    {
+      "id": 3,
+      "name": "逐字稿",
+      "status": "failed",
+      "missing": [
+        "production-docs/script.md",
+        "production-docs/script-review.md"
+      ],
+      "evidence": []
+    },
+    {
+      "id": 4,
+      "name": "连续节拍图",
+      "status": "failed",
+      "missing": [
+        "production-docs/beat-map.md"
+      ],
+      "evidence": []
+    },
+    {
+      "id": 5,
+      "name": "代表段试片",
+      "status": "failed",
+      "missing": [
+        "production-docs/pilot/shot-recipes.json",
+        "production-docs/pilot/timeline.json",
+        "production-docs/pilot/pilot-plan.md",
+        "production-docs/pilot/pilot-notes.md",
+        "production-docs/pilot/pilot-review.json"
+      ],
+      "evidence": []
+    },
+    {
+      "id": 6,
+      "name": "全片画面与采集",
+      "status": "failed",
+      "missing": [
+        "production-docs/scene-plan.md",
+        "production-docs/asset-manifest.md",
+        "production-docs/reference-study.json"
+      ],
+      "evidence": []
+    },
+    {
+      "id": 7,
+      "name": "单轨TTS与对齐",
+      "status": "failed",
+      "missing": [
+        "production-docs/narration.json",
+        "production-docs/narration.txt",
+        "production-docs/timeline.json",
+        "production-docs/shot-recipes.json",
+        "audio/narration.mp3",
+        "audio/tts-review.json"
+      ],
+      "evidence": []
+    },
+    {
+      "id": 8,
+      "name": "SFX/BGM可选",
+      "status": "skipped",
+      "missing": [
+        "production-docs/sfx-map.json"
+      ],
+      "evidence": []
+    },
+    {
+      "id": 9,
+      "name": "六道终审 + 平台封面预检",
+      "status": "failed",
+      "missing": [
+        "production-docs/frame-review.md",
+        "production-docs/final-review.json",
+        "final/video.mp4",
+        "final/qa.json"
+      ],
+      "evidence": []
+    },
+    {
+      "id": 10,
+      "name": "发布后复盘",
+      "status": "failed",
+      "missing": [
+        "production-docs/failure-entry.md"
+      ],
+      "evidence": []
+    }
+  ]
+}

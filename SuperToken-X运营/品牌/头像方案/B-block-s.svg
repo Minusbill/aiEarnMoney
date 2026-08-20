@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">SuperToken Block S</title>
+  <desc id="desc">A bold geometric S assembled as a continuous token-like path on a vermilion background.</desc>
+  <rect width="1024" height="1024" fill="#F05236"/>
+  <path
+    d="M318 210H766V366H448L405 409L448 452H624L726 554V670L622 774H258V618H554L597 575L554 532H374L258 416V316L364 210H318Z"
+    fill="#FFF8F1"
+  />
+  <rect x="455" y="455" width="114" height="114" rx="18" fill="#111412"/>
+</svg>

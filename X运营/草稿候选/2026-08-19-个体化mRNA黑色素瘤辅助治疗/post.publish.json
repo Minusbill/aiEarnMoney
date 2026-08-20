@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-19T22:45:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-19-个体化mRNA黑色素瘤辅助治疗/post.md",
+    "sha256": "f52f45c60b0f878c79eb890434c7c51e317ee4658f9b216a1f86feb7926e4eef"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "mRNA 癌症疫苗三期阳性，能治癌吗？",
+    "summary": "解释个体化 mRNA 黑色素瘤术后辅助治疗的适用范围、已公布结果与未公开数据。",
+    "body_heading": "X正文",
+    "body_sha256": "0ea137ddfa4fa844479ced32a60ecf6323d4489ee66f19e5d9e303ce5779773b",
+    "body_start_sentinel": "“mRNA 癌症疫苗三期阳性”，不等于健康人有了防癌针。",
+    "body_end_sentinel": "https://www.merck.com/news/merck-and-moderna-announce-phase-3-interpath-001-trial-of-intismeran-autogene-plus-keytruda-met-endpoints-of-recurrence-free-survival-rfs-and-distant-metastasis-free-survival-dmfs-in-patient/",
+    "sections": [],
+    "expected_image_count": 2,
+    "images": [
+      {
+        "index": 1,
+        "alt": "个体化 mRNA 黑色素瘤辅助治疗的适用边界图",
+        "source": "images/01-mrna-melanoma-boundary.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-19-个体化mRNA黑色素瘤辅助治疗/images/01-mrna-melanoma-boundary.png",
+        "exists": true,
+        "sha256": "913114ede481a2a32dc19c18a3fbfc6e1f7a8ec593453eca65f54dc8313a9464"
+      },
+      {
+        "index": 2,
+        "alt": "Merck 2026-08-19 官方公告的顶线结果截图",
+        "source": "images/source/03-merck-results-boundary.png",
+        "role": "official_source_screenshot",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-19-个体化mRNA黑色素瘤辅助治疗/images/source/03-merck-results-boundary.png",
+        "exists": true,
+        "sha256": "ee1c62b6d095d0d12a0b10bfbf3af0cfbbb9f6d02b574dfea70dfe347fe1c643"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-19T14:24:33.602Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

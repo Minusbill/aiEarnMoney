@@ -1,0 +1,10 @@
+{
+  "validation": {
+    "valid": false,
+    "errors": [
+      { "gate": "body_sha256", "detail": "fixture mismatch" }
+    ],
+    "validatedAt": "2026-08-20T11:50:00.000Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

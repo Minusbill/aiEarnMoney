@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "pilot-caption-map@1",
+  "scope": "current-script-opening-v14-preview",
+  "sourceRole": "reviewed_narration",
+  "authoritativeText": "production-docs/narration.txt",
+  "authoritativeTextSha256": "81b2483aeeb1f54fbc943fee644394324acabc1c031f65134eaea0b543eec02d",
+  "timingAuthority": "production-docs/pilot/v14-preview-timeline.json",
+  "timingMethod": "v14 单轨试音实测 17.376 秒；按句群间实测静音安排三个完整可读停留，不使用 ASR。",
+  "segments": [
+    {
+      "beatId": "pilot-v14-market-reaction",
+      "startSec": 0,
+      "endSec": 8.02,
+      "text": "2025 年 1 月 27 日，英伟达一天损失了 5930 亿美元市值，创下华尔街单家公司单日纪录。",
+      "sourceTextStart": 0,
+      "sourceTextEnd": 50,
+      "displayLines": ["2025 年 1 月 27 日，英伟达一天损失了", "5930 亿美元市值，创下华尔街单家公司单日纪录"],
+      "displayPosition": { "mode": "top", "topPx": 690, "centerXPx": 960 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "画面数字只承担量级与日期；完整新闻句只在白字字幕出现，避开底部日期路线与来源。"
+    },
+    {
+      "beatId": "pilot-v14-r1-release",
+      "startSec": 8.02,
+      "endSec": 12,
+      "text": "一周前，这家杭州公司刚刚发布推理模型 R1。",
+      "sourceTextStart": 96,
+      "sourceTextEnd": 118,
+      "displayLines": ["一周前，这家杭州公司", "刚刚发布推理模型 R1"],
+      "displayPosition": { "mode": "top", "topPx": 650, "centerXPx": 408 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "字幕置于官方论文标题页左侧暗场，不进入论文题名、蓝鲸标识与作者区。"
+    },
+    {
+      "beatId": "pilot-v14-person-question",
+      "startSec": 12,
+      "endSec": 17.376,
+      "text": "一个研究机器视觉、后来做量化交易的人，为什么又把资源投进基础模型？",
+      "sourceTextStart": 180,
+      "sourceTextEnd": 213,
+      "displayLines": ["一个研究机器视觉、后来做量化交易的人，", "为什么又把资源投进基础模型"],
+      "displayPosition": { "mode": "top", "topPx": 606, "centerXPx": 480 },
+      "displayStyle": "outline",
+      "sourceTextAvoidance": "字幕固定在人物照片左侧暗场，不压人物脸、手势、讲台和底部路线。"
+    }
+  ]
+}

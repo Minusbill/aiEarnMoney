@@ -1,0 +1,343 @@
+{
+  "schemaVersion": "1.3",
+  "channel": "video",
+  "topicClass": "serious_fact",
+  "headline": "张雪：把热爱造进世界赛场",
+  "subtitle": "从争取一次车队机会，到创立 ZXMOTO 的二十年",
+  "layout": {
+    "kind": "founder_story",
+    "headlineLines": [
+      "张雪：",
+      "把热爱",
+      "造进世界赛场"
+    ],
+    "directUse": "一张 Image2 概念底图加确定性三层标题；不叠加事实卡、品牌标识或其他 UI。"
+  },
+  "visualMetaphor": "成年修车人与纯纯共同把扳手和检查灯落到同一颗发动机螺栓，车间在同一画面中连向赛道。",
+  "verifiedClaims": [
+    {
+      "claim": "2006 年的张雪明确表示，上电视并不重要，他希望被车队看见并获得比赛机会。",
+      "source": "https://www.douyin.com/video/7623071503642266920",
+      "sourceType": "primary"
+    },
+    {
+      "claim": "2026 年 3 月 29 日，Valentin Debise 驾驶 ZXMOTO 820RR 为 ZXMOTO Factory Evan Bros Racing 赢得 WorldSSP 葡萄牙站 Race 2。",
+      "source": "https://www.worldsbk.com/en/news/2026/03/29/debises-double-two-races-in-portimao-two-wins-for-zxmoto-while-masia-makes-a-miraculous-podium-comeback/1014564",
+      "sourceType": "official"
+    }
+  ],
+  "characterMode": "chunchun",
+  "characterException": {
+    "authorizedByUser": true,
+    "presenterOnly": true,
+    "factAndConceptSeparated": true,
+    "noFinancialOrTradingCopy": true,
+    "scope": "仅本项目生成概念封面；用户于 2026-08-17 选定 V3 标题方向，并要求纯纯沿用统一形象。"
+  },
+  "officialAssets": [
+    {
+      "file": "assets/zhangxue-2006-portrait-30.5s.png",
+      "source": "https://www.douyin.com/video/7623071503642266920",
+      "role": "正片中的张雪事实素材；不合成本次概念封面。",
+      "fit": "contain",
+      "evidenceRole": "factual_subject",
+      "subjectId": "zhangxue-2006-interview",
+      "subject": "2006 年湖南卫视采访中的张雪",
+      "sourceAuthenticity": "primary_record",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "35ad7b2c9a1b492c7380c7a26ebfae9054784271724014c9125a3709f78d3bc9",
+      "derivedFrom": {
+        "file": "assets/douyin-2006-interview-source.mp4",
+        "fileSha256": "3fba2334269055eadc524b952a79be679a3130e12d15a97cebd7ba313d4d2387",
+        "source": "https://www.douyin.com/video/7623071503642266920",
+        "timestamp": "00:00:30.500",
+        "operation": "只抽取原视频单帧并裁出 470x790+260+460 的张雪半身区域；不生成、不补全、不重绘人物像素。"
+      }
+    },
+    {
+      "file": "assets/worldsbk-race2-zxmoto-crop.png",
+      "source": "https://www.worldsbk.com/en/news/2026/03/29/debises-double-two-races-in-portimao-two-wins-for-zxmoto-while-masia-makes-a-miraculous-podium-comeback/1014564",
+      "role": "正片中的 WorldSSP 事实素材；不合成本次概念封面。",
+      "fit": "contain",
+      "evidenceRole": "factual_subject",
+      "subjectId": "zxmoto-820rr-worldssp-race2",
+      "subject": "Valentin Debise 驾驶的 ZXMOTO 820RR 赛车",
+      "sourceAuthenticity": "official_public",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "fileSha256": "4da069abf4aa32d3aca8d09f35b192531727144e399fcc82cbb0307e8da2c37a",
+      "derivedFrom": {
+        "file": "assets/worldsbk-race2-zxmoto-official.jpg",
+        "fileSha256": "292dd8d5bc590185c6f795112498fc9b2ff9b381dc1b3a829da5d80e5dbce0af",
+        "source": "https://resources.wsbk.pulselive.com/wsbk/photo/2026/03/29/5b9710e1-b0c4-448d-bea3-611da4f9808c/WSSP-RACE2-report.jpg",
+        "operation": "只裁出官方原图中 820RR 与终点线区域，不重绘、不补全、不改变赛事主体像素。"
+      }
+    }
+  ],
+  "conceptAssets": [
+    {
+      "id": "title-stage-v3-16x9",
+      "file": "assets/cover-concept-zhangxue-chunchun-title-integrated-v2-20260817-16x9-2048x1152.png",
+      "role": "V3 横版的无字原生概念底图；左侧物理墙面为后加标题预留。",
+      "evidenceRole": "nonfactual_concept",
+      "subject": "纯纯、无名成年修车人、无标识通用跑车与车间到赛道的编辑性关系",
+      "sourceAuthenticity": "generated",
+      "depictsClaimedObject": false,
+      "containsNamedFactualSubject": false,
+      "placeholder": false,
+      "fileSha256": "1e779e4f972f334907648620206b03060118af368e301d3f65f022089e277565",
+      "model": "Image2（SuperToken 登录工作台人工生成）",
+      "artifact": "dcd813bb-4e33-44a3-87a4-d9a70634f315",
+      "nativeDimensions": "2048x1152"
+    },
+    {
+      "id": "title-stage-v3-4x3",
+      "file": "assets/cover-concept-zhangxue-chunchun-v3-4x3-1440x1080.png",
+      "role": "V3 4:3 专用概念底图；从独立的 Image2 1536x1024 安全源裁去两侧无主体纹理后导出，不由横版裁切。",
+      "evidenceRole": "nonfactual_concept",
+      "subject": "纯纯、无名成年修车人、无标识通用跑车与车间到赛道的编辑性关系",
+      "sourceAuthenticity": "generated",
+      "depictsClaimedObject": false,
+      "containsNamedFactualSubject": false,
+      "placeholder": false,
+      "fileSha256": "4bc97f8a43e8a2720fb4b35f16fd75fe32e00f505683274c7ef70fc601837466",
+      "model": "Image2（SuperToken 登录工作台人工生成）",
+      "artifact": "ad6f0c8c-8160-4c17-8663-36fadea944b8",
+      "nativeDimensions": "1440x1080",
+      "derivedFrom": {
+        "file": "assets/cover-concept-zhangxue-chunchun-v3-4x3-safe-source-20260817-1536x1024.png",
+        "fileSha256": "f587baa30b6de12677a7ab1063987b702353d127f36937b17085468f26b5777a",
+        "operation": "只裁中央 1365x1024 安全区域后等比导出 1440x1080；只删除两侧无主体纹理，不补全、不重绘。"
+      }
+    },
+    {
+      "id": "douyin-vertical-v4-native",
+      "file": "assets/cover-douyin-vertical-v4-1080x1440-base.png",
+      "role": "抖音 3:4 专用无字概念底图；由 1024x1536 Image2 竖版安全源仅裁上 85、下 86 像素无主体纹理并缩放导出，不由横版成品裁切。",
+      "evidenceRole": "nonfactual_concept",
+      "subject": "纯纯、无名成年修车人、无标识通用跑车与车间到赛道的编辑性关系",
+      "sourceAuthenticity": "generated",
+      "depictsClaimedObject": false,
+      "containsNamedFactualSubject": false,
+      "placeholder": false,
+      "fileSha256": "3dbdb599f8f5b48dec3293321e24745469e9eba55607fd55fdb199b447950fca",
+      "model": "Image2（SuperToken 登录工作台人工生成）",
+      "artifact": "3f798bf2-07d7-4292-936d-7b4075e6360d",
+      "nativeDimensions": "1024x1536",
+      "derivedFrom": {
+        "file": "assets/cover-douyin-vertical-v4-native-1024x1536.png",
+        "fileSha256": "a49a946f1a27505e3d499369bc4bc8e8fe89c66bcf6298c69c80528b1f6de0b4",
+        "operation": "只裁中央 1024x1365+0+85 安全区域后等比导出 1080x1440；只删除上下无主体纹理，不补全、不重绘。"
+      }
+    }
+  ],
+  "evidenceBoundary": "封面中的人是依据公开成年外貌参考生成的无名修车人，不是张雪事实影像；跑车不是 ZXMOTO 820RR，车间和赛道不是 WorldSSP 现场。概念画面不证明张雪、ZXMOTO 或 WorldSSP 的任何事实，也不表示机构背书。真实采访帧与 WorldSBK 官方赛事图只保留给正片事实段落。Valentin Debise 驾驶 820RR 的分站胜利不能写成张雪本人驾驶或 2026 赛季世界总冠军。根 16:9 与抖音 4:3、3:4 已按各自展示位签收；其他画幅仍待人工视觉审阅，且不代表后台预览或发布。",
+  "rendering": {
+    "method": "native_image2_concept_plus_deterministic_title_html",
+    "renderer": "final/cover-review/title-integrated-v3-16x9.html；final/cover-review/title-integrated-v3-4x3.html；final/cover-review/title-integrated-v4-douyin-3x4.html",
+    "note": "16:9 与 4:3 各自使用原生概念源和独立标题排版；抖音 3:4 将使用以 V3 横版为身份与动作参考的原生竖版概念源。各画幅均不从横版成品裁切，也不叠加事实卡或其他 UI。"
+  },
+  "output": {
+    "file": "assets/cover-video-1920x1080.png",
+    "width": 1920,
+    "height": 1080
+  },
+  "qa": {
+    "sha256": "3b6cc9703325bb38ab760cf74a90286467d9e1a8387ac56bf97457656e955e61",
+    "status": "passed",
+    "reviewer": "项目用户",
+    "reviewedAt": "2026-08-17T13:32:40+08:00"
+  },
+  "platformVariants": {
+    "youtube_thumbnail_16_9": {
+      "placement": "YouTube 自定义缩略图候选",
+      "layout": {
+        "kind": "founder_story",
+        "headlineLines": ["张雪：", "把热爱", "造进世界赛场"],
+        "directUse": "从 V3 16:9 标题版独立缩放输出。"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "sourceConceptId": "title-stage-v3-16x9",
+        "titleSafeArea": { "x": 0.048, "y": 0.152, "width": 0.327, "height": 0.34 },
+        "factSafeArea": { "x": 0.048, "y": 0.7, "width": 0.327, "height": 0.12 }
+      },
+      "output": { "file": "assets/cover-youtube-thumbnail-1280x720.png", "width": 1280, "height": 720 },
+      "qa": { "sha256": "eb84872e2c84dff899825da62b15bda76c50bd8bbe31df699f44a55d139a92fd", "status": "pending_human_review" }
+    },
+    "x_video_first_frame_16_9": {
+      "placement": "X 视频首帧候选",
+      "layout": {
+        "kind": "founder_story",
+        "headlineLines": ["张雪：", "把热爱", "造进世界赛场"],
+        "directUse": "从 V3 16:9 标题版独立重渲染。"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "sourceConceptId": "title-stage-v3-16x9",
+        "titleSafeArea": { "x": 0.048, "y": 0.152, "width": 0.327, "height": 0.34 },
+        "factSafeArea": { "x": 0.048, "y": 0.7, "width": 0.327, "height": 0.12 }
+      },
+      "output": { "file": "assets/cover-x-first-frame-1920x1080.png", "width": 1920, "height": 1080 },
+      "qa": { "sha256": "3b6cc9703325bb38ab760cf74a90286467d9e1a8387ac56bf97457656e955e61", "status": "pending_human_review" }
+    },
+    "bilibili_home_4_3": {
+      "placement": "B站首页推荐封面候选",
+      "layout": {
+        "kind": "founder_story",
+        "headlineLines": ["张雪：", "把热爱", "造进世界赛场"],
+        "directUse": "从 V3 4:3 专用底图独立重渲染；V5 沿用已签收的抖音横封面标题层级，提升人物名与“世界赛场”的缩略图可读性。"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "sourceConceptId": "title-stage-v3-4x3",
+        "titleSafeArea": { "x": 0.04, "y": 0.109, "width": 0.306, "height": 0.34 },
+        "factSafeArea": { "x": 0.04, "y": 0.57, "width": 0.306, "height": 0.12 }
+      },
+      "output": { "file": "assets/cover-bilibili-home-v5-1440x1080.png", "width": 1440, "height": 1080 },
+      "qa": {
+        "sha256": "edca49ee8f6bec92d321847835ca46e5deb64bd5398904b1a8fabe67cef832ec",
+        "status": "passed",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T19:13:22+08:00"
+      }
+    },
+    "bilibili_profile_16_9": {
+      "placement": "B站个人空间封面候选",
+      "layout": {
+        "kind": "founder_story",
+        "headlineLines": ["张雪：", "把热爱", "造进世界赛场"],
+        "directUse": "从 V3 16:9 专用概念底图独立重渲染；V5 延续已签收的标题层级，人物名为第一阅读点。"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "sourceConceptId": "title-stage-v3-16x9",
+        "titleSafeArea": { "x": 0.048, "y": 0.152, "width": 0.327, "height": 0.34 },
+        "factSafeArea": { "x": 0.048, "y": 0.7, "width": 0.327, "height": 0.12 }
+      },
+      "output": { "file": "assets/cover-bilibili-profile-v5-1920x1080.png", "width": 1920, "height": 1080 },
+      "qa": {
+        "sha256": "c5c37ec00df42da2715dfab2bf22c030d497e9fa8de2247ca44f72e7a959eb71",
+        "status": "passed",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T19:13:22+08:00"
+      }
+    },
+    "douyin_horizontal_4_3": {
+      "placement": "抖音横封面候选",
+      "layout": {
+        "kind": "founder_story",
+        "headlineLines": ["张雪：", "把热爱", "造进世界赛场"],
+        "directUse": "从 V3 4:3 专用底图独立重渲染；V5 提升人物名与“世界赛场”的缩略图可读性。"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "sourceConceptId": "title-stage-v3-4x3",
+        "titleSafeArea": { "x": 0.04, "y": 0.109, "width": 0.306, "height": 0.34 },
+        "factSafeArea": { "x": 0.04, "y": 0.57, "width": 0.306, "height": 0.12 }
+      },
+      "output": { "file": "assets/cover-douyin-horizontal-v5-1440x1080.png", "width": 1440, "height": 1080 },
+      "qa": {
+        "sha256": "edca49ee8f6bec92d321847835ca46e5deb64bd5398904b1a8fabe67cef832ec",
+        "status": "passed",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T18:37:48+08:00"
+      }
+    },
+    "douyin_vertical_3_4": {
+      "placement": "抖音竖封面候选",
+      "layout": {
+        "kind": "founder_story",
+        "headlineLines": ["张雪：", "把热爱", "造进世界赛场"],
+        "directUse": "将以当前 V3 横版无字概念图和纯纯主参考为输入，原生重构为竖版；标题仅在上方车间留白区确定性排版。"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "sourceConceptId": "douyin-vertical-v4-native",
+        "titleSafeArea": { "x": 0.07, "y": 0.06, "width": 0.66, "height": 0.29 },
+        "factSafeArea": { "x": 0.07, "y": 0.37, "width": 0.34, "height": 0.09 },
+        "subjectSafeArea": { "x": 0.05, "y": 0.48, "width": 0.90, "height": 0.43 },
+        "generationPlan": "1024x1536 原生 Image2 安全源；只允许裁去上下各 85/86 像素无主体车间纹理，导出 1080x1440。横版只作身份、比例、共同维修动作与纯纯风格参考。"
+      },
+      "output": { "file": "assets/cover-douyin-vertical-v4-1080x1440.png", "width": 1080, "height": 1440 },
+      "qa": {
+        "sha256": "ce9d7232fd1df8d6a937fd1c1552f13a060f280d5c147ba9c95be3e71e4e9fde",
+        "status": "passed",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-18T16:39:42+08:00"
+      }
+    },
+    "xiaohongshu_feed_preview_3_4": {
+      "placement": "小红书信息流封面预览候选",
+      "layout": {
+        "kind": "founder_story",
+        "headlineLines": ["张雪：", "把热爱", "造进世界赛场"],
+        "directUse": "沿用已签收的原生竖版概念底图与标题层级，独立导出小红书上传文件；最终展示比例以创作后台真实预览为准。"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "sourceConceptId": "douyin-vertical-v4-native",
+        "titleSafeArea": {"x": 0.07, "y": 0.06, "width": 0.66, "height": 0.29},
+        "factSafeArea": {"x": 0.07, "y": 0.37, "width": 0.34, "height": 0.09},
+        "subjectSafeArea": {"x": 0.05, "y": 0.48, "width": 0.9, "height": 0.43}
+      },
+      "output": {
+        "file": "assets/cover-xiaohongshu-feed-v1-1080x1440.png",
+        "width": 1080,
+        "height": 1440
+      },
+      "qa": {
+        "sha256": "ee2ba983f020caa8ac128c1b4aa46bf69508a8a6db93bc89aa4c9c446e342ceb",
+        "status": "pending_human_review"
+      }
+    },
+    "wechat_channels_profile_3_4": {
+      "placement": "视频号个人主页卡片",
+      "layout": {
+        "kind": "founder_story",
+        "headlineLines": ["张雪：", "把热爱", "造进世界赛场"],
+        "directUse": "使用 V3 身份与互动关系一致的原生竖版概念底图；标题留在上方车间留白，不由横版首帧裁切。"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "sourceConceptId": "douyin-vertical-v4-native",
+        "titleSafeArea": {"x": 0.07, "y": 0.06, "width": 0.66, "height": 0.29},
+        "factSafeArea": {"x": 0.07, "y": 0.37, "width": 0.34, "height": 0.09},
+        "subjectSafeArea": {"x": 0.05, "y": 0.48, "width": 0.9, "height": 0.43}
+      },
+      "output": {
+        "file": "assets/cover-wechat-channels-profile-v5-1080x1440.png",
+        "width": 1080,
+        "height": 1440
+      },
+      "qa": {
+        "sha256": "ce9d7232fd1df8d6a937fd1c1552f13a060f280d5c147ba9c95be3e71e4e9fde",
+        "status": "pending_human_review"
+      }
+    },
+    "wechat_channels_share_4_3": {
+      "placement": "视频号分享卡片",
+      "layout": {
+        "kind": "founder_story",
+        "headlineLines": ["张雪：", "把热爱", "造进世界赛场"],
+        "directUse": "使用 V3 4:3 专用概念底图；人物、车和纯纯完整保留，标题单独排版，不由 16:9 首帧裁切。"
+      },
+      "recomposition": {
+        "strategy": "recompose",
+        "sourceConceptId": "title-stage-v3-4x3",
+        "titleSafeArea": {"x": 0.04, "y": 0.109, "width": 0.306, "height": 0.34},
+        "factSafeArea": {"x": 0.04, "y": 0.57, "width": 0.306, "height": 0.12}
+      },
+      "output": {
+        "file": "assets/cover-wechat-channels-share-v5-1440x1080.png",
+        "width": 1440,
+        "height": 1080
+      },
+      "qa": {
+        "sha256": "edca49ee8f6bec92d321847835ca46e5deb64bd5398904b1a8fabe67cef832ec",
+        "status": "pending_human_review"
+      }
+    }
+  }
+}

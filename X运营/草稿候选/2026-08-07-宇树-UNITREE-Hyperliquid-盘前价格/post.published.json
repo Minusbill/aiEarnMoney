@@ -1,0 +1,25 @@
+{
+  "public_url": "https://x.com/memegoai/status/2085616695734096301",
+  "body_text": "宇树还没开始上市交易，Hyperliquid 上的 `xyz:UNITREE` 盘前永续合约先给了一个很热的价格：截至 14:33（北京时间），中间价约 88.13 美元。\n\n盘面很热。\n\n按 @HumanoidInvest 的口径，81 美元盘价对应约 320 亿美元。按同一口径机械外推，88.13 美元约对应 348 亿美元，约合人民币 2360 亿元（按 1 美元≈6.79 元人民币）。\n\n第一财经报道，宇树 IPO 发行价为 150.80 元/股，对应发行后估值约 610 亿元人民币、约 90 亿美元。这样算，盘面给出的“情绪估值”约是 IPO 发行估值的 3.9 倍。\n\n要看清口径：`xyz:UNITREE` 是第三方部署的盘前永续合约，不是宇树股票；348 亿美元是按一条 X 帖口径做的机械推算，属于非官方、非独立确认的市场情绪参考，不构成投资建议。\n\n盘口数据：Hyperliquid 官方 API https://api.hyperliquid.xyz/info\nIPO 口径：第一财经 https://x.com/yicaichina/status/2085540817645736338",
+  "verifiedAt": "2026-08-07T06:39:26.864Z",
+  "textMatch": true,
+  "linkMap": [
+    {
+      "placeholder": "<URL_1>",
+      "sourceUrl": "https://api.hyperliquid.xyz/info",
+      "publishedUrl": "https://t.co/3EfaQm9nQa",
+      "platformRewritten": true
+    },
+    {
+      "placeholder": "<URL_2>",
+      "sourceUrl": "https://x.com/yicaichina/status/2085540817645736338",
+      "publishedUrl": "https://t.co/SuSbUoQ58L",
+      "platformRewritten": true
+    }
+  ],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

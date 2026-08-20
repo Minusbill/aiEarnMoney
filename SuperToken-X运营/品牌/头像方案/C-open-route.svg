@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">SuperToken Open Route</title>
+  <desc id="desc">Two opposing route gates form an implied S around a lime token on a cobalt background.</desc>
+  <rect width="1024" height="1024" fill="#1737D1"/>
+  <path d="M216 497V326C216 251 277 190 352 190H724L826 292L696 422H402V497H216Z" fill="#F7F8F2"/>
+  <path d="M808 527V698C808 773 747 834 672 834H300L198 732L328 602H622V527H808Z" fill="#F7F8F2"/>
+  <path d="M512 420L604 512L512 604L420 512L512 420Z" fill="#D7FF3F"/>
+</svg>

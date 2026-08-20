@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T21:31:53+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-三星电视小游戏网络中转/post.md",
+    "sha256": "018ae129d9c2059325e88a1c3a08bfbe9706baf29b2e14a3ad716db81a72989b"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "三星电视小游戏网络中转",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "2bb4e6b13c682b3b981545486e521c894626388c2cfc61729cd09f26df36af83",
+    "body_start_sentinel": "吃豆人负责吃豆子，没想到还可能顺手把你家宽带借给陌生人。📺",
+    "body_end_sentinel": "原文就放这儿，想看细节再点开。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

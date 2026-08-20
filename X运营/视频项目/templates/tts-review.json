@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "verdict": "pending",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "audioFile": "audio/narration.mp3",
+  "audioSha256": "",
+  "selection": {
+    "auditionReviewFile": "audio/auditions/listener-package/listener-review.json",
+    "auditionReviewSha256": "",
+    "selectedLabel": "",
+    "selectedVoice": { "id": "", "label": "", "adultConfirmed": false },
+    "sameTextSha256": ""
+  },
+  "performance": {
+    "delivery": "",
+    "emphasisPhrases": [],
+    "pausePolicy": ""
+  },
+  "samples": {
+    "opening": { "status": "pending", "timecode": "", "note": "" },
+    "middle": { "status": "pending", "timecode": "", "note": "" },
+    "ending": { "status": "pending", "timecode": "", "note": "" }
+  }
+}

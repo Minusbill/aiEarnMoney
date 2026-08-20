@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "1.3",
+  "renderer": "remotion:UnitreeOverseasRoutesPilotV1",
+  "timingAuthority": "production-docs/pilot-overseas/timeline-v1.json",
+  "status": "candidate_machine_pass_pending_human_review",
+  "shots": [
+    {
+      "id": "overseas-01-official-route-overview",
+      "timelineBeatId": "overseas-01-overview",
+      "renderer": "remotion:UnitreeOverseasRoutesPilotV1",
+      "narrativeAction": "先以 Atlas、Optimus、Figure 的三张官方真实对象图建立公开产品路线，不把对象总览扩写成经营结果。",
+      "mainMotion": "official-object-overview-sequence",
+      "sourceAssets": [
+        {
+          "file": "ui-capture/atlas-2026-08-13/full.png",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "Boston Dynamics Atlas 公开产品页",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "cef81c336f0be225f6035542c92eec95c35d72182d19bacf7b3b4c97c2f580e2",
+          "source": "https://bostondynamics.com/products/atlas/",
+          "rightsBoundary": "只证明 Atlas 的公开产品与任务路线；不证明客户效果、收入、利润或出货。"
+        },
+        {
+          "file": "assets/overseas-official/tesla-optimus-ai-20260815.avif",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "Tesla Optimus 官方 AI 页面产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "1e9068961be2dc474b30491b23d7d942ea7e62ecc046ed5abe1143777fc0fb4c",
+          "source": "https://www.tesla.com/AI",
+          "rightsBoundary": "只证明 Tesla 对 Optimus 的公开路线陈述；不证明商业化、客户结果、出货、收入或利润。"
+        },
+        {
+          "file": "assets/overseas-official/figure-03-official-20260815.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "Figure 03 官方产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9456f460d7ecc286ea39105036e12f306807c7d62b0a48f7c90ccf013397666e",
+          "source": "https://www.figure.ai/figure",
+          "rightsBoundary": "只建立 Figure 03 的公开产品路线，不替代客户结果或机器人业务财务。"
+        }
+      ],
+      "startState": "三张真实产品图按公司独立可见，未与来源或经营文字叠压。",
+      "endState": "三家产品名称稳定可读，画面仍不作经营排名。",
+      "camera": { "kind": "official-object-overview", "vector": "三张官方对象在同一深色画布依次落稳；不做闪白、交叉淡化或伪 3D 旋转。" },
+      "transitionOut": { "mechanism": "opaque_bridge", "reason": "总览先退出到同一深色路线桥，再进入 Atlas 的独立真实对象。" },
+      "scanReview": {
+        "candidate": "final/pilot-overseas/rebuild-v3/unitree-overseas-routes-pilot-v3-candidate.mp4",
+        "candidateSha256": "e12dc98966afec49599a1fb0761a9f9c5243f96d3f882ac3149a8861a70951c2",
+        "scanFrame": 220,
+        "classification": "sustained_change",
+        "reason": "总览在 frame 219 完整退出；frame 220 只建立深色路线桥，随后才进入 Atlas。该变化不叠加两套可读页面或文字，仍待同 SHA 人眼复核。",
+        "reviewFrames": [219, 220, 224]
+      },
+      "hold": { "minSec": 0.8, "reviewFrames": [180] },
+      "audioAnchor": { "kind": "narration", "cue": "04:07.175-04:14.508：海外比较与三家公开产品路线总览。" }
+    },
+    {
+      "id": "overseas-02-atlas-real-page",
+      "timelineBeatId": "overseas-02-atlas",
+      "renderer": "remotion:UnitreeOverseasRoutesPilotV1",
+      "narrativeAction": "用 Atlas 官方页面建立运动、操作与工业任务的公开路线。",
+      "mainMotion": "settle-on-official-page",
+      "sourceAssets": [
+        {
+          "file": "ui-capture/atlas-2026-08-13/full.png",
+          "kind": "official_public_page_capture",
+          "evidenceRole": "factual_subject",
+          "subject": "Boston Dynamics Atlas 公开产品页",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "cef81c336f0be225f6035542c92eec95c35d72182d19bacf7b3b4c97c2f580e2",
+          "source": "https://bostondynamics.com/products/atlas/",
+          "rightsBoundary": "只证明公司公开产品与任务路线，不替代客户效果或机器人业务财务。"
+        }
+      ],
+      "startState": "Atlas 页面独立可读。",
+      "endState": "Atlas 名称、任务文字和来源角标稳定可读。",
+      "camera": { "kind": "gentle-settle", "vector": "同页轻收镜；不与 Optimus 或 Figure 页面叠压。" },
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "切换到 Figure 的独立公开页面。" },
+      "hold": { "minSec": 0.8, "reviewFrames": [195] },
+      "audioAnchor": { "kind": "narration", "cue": "04:14.508-04:18.575：Atlas 的公开路线。" }
+    },
+    {
+      "id": "overseas-03-optimus-real-object",
+      "timelineBeatId": "overseas-03-optimus",
+      "renderer": "remotion:UnitreeOverseasRoutesPilotV1",
+      "narrativeAction": "用 Tesla 官方 Optimus 图建立人工智能与制造体系的公开路线语境。",
+      "mainMotion": "settle-on-official-object",
+      "sourceAssets": [
+        {
+          "file": "assets/overseas-official/tesla-optimus-ai-20260815.avif",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "Tesla Optimus 官方 AI 页面产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "1e9068961be2dc474b30491b23d7d942ea7e62ecc046ed5abe1143777fc0fb4c",
+          "source": "https://www.tesla.com/AI",
+          "rightsBoundary": "只证明 Tesla 对 Optimus 的公开路线陈述；不证明商业化、客户结果、出货、收入或利润。"
+        }
+      ],
+      "startState": "Optimus 官方图独立可读。",
+      "endState": "Tesla、Optimus、路线文字和来源角标稳定可读。",
+      "camera": { "kind": "gentle-settle", "vector": "在同一官方图内轻收镜；离开前不引入金融数字。" },
+      "transitionOut": { "mechanism": "opaque_bridge", "reason": "Optimus 先完全退出到深色底，再进入 Figure 的独立官方产品图。" },
+      "hold": { "minSec": 0.8, "reviewFrames": [425] },
+      "audioAnchor": { "kind": "narration", "cue": "04:18.575-04:22.075：Optimus 的公开路线语境。" }
+    },
+    {
+      "id": "overseas-04-figure-real-object",
+      "timelineBeatId": "overseas-04-figure",
+      "renderer": "remotion:UnitreeOverseasRoutesPilotV1",
+      "narrativeAction": "用 Figure 03 官方产品图建立人形机器人与企业任务的公开路线。",
+      "mainMotion": "settle-on-official-object",
+      "sourceAssets": [
+        {
+          "file": "assets/overseas-official/figure-03-official-20260815.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "Figure 03 官方产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9456f460d7ecc286ea39105036e12f306807c7d62b0a48f7c90ccf013397666e",
+          "source": "https://www.figure.ai/figure",
+          "rightsBoundary": "只建立 Figure 03 的公开产品路线，不替代客户结果或机器人业务财务。"
+        }
+      ],
+      "startState": "Figure 03 官方产品图独立可读。",
+      "endState": "Figure、企业任务文字和来源角标稳定可读。",
+      "camera": { "kind": "gentle-settle", "vector": "在同一官方图内轻收镜；终态进入任务轴前回到统一深色底。" },
+      "transitionOut": { "mechanism": "opaque_bridge", "reason": "Figure 产品图退出后才出现编辑任务轴，避免双重可读状态。" },
+      "hold": { "minSec": 0.8, "reviewFrames": [532] },
+      "audioAnchor": { "kind": "narration", "cue": "04:22.075-04:25.475：Figure 的公开路线。" }
+    },
+    {
+      "id": "overseas-05-task-axis-boundary",
+      "timelineBeatId": "overseas-05-route-axis",
+      "renderer": "remotion:UnitreeOverseasRoutesPilotV1",
+      "narrativeAction": "让已建立的真实对象在同一任务轴上回归，最后明确锁定不可直接排榜的财务边界。",
+      "mainMotion": "route-axis-sequential-lock",
+      "sourceAssets": [
+        {
+          "file": "ui-capture/atlas-2026-08-13/full.png",
+          "kind": "official_public_page_capture",
+          "evidenceRole": "factual_subject",
+          "subject": "Boston Dynamics Atlas 公开产品页",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "cef81c336f0be225f6035542c92eec95c35d72182d19bacf7b3b4c97c2f580e2",
+          "source": "https://bostondynamics.com/products/atlas/",
+          "rightsBoundary": "缩略图继续建立 Atlas 事实对象，不承担财务或客户效果判断。"
+        },
+        {
+          "file": "assets/overseas-official/tesla-optimus-ai-20260815.avif",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "Tesla Optimus 官方 AI 页面产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "1e9068961be2dc474b30491b23d7d942ea7e62ecc046ed5abe1143777fc0fb4c",
+          "source": "https://www.tesla.com/AI",
+          "rightsBoundary": "缩略图继续建立 Optimus 事实对象，不承担财务或客户效果判断。"
+        },
+        {
+          "file": "assets/overseas-official/figure-03-official-20260815.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "Figure 03 官方产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "9456f460d7ecc286ea39105036e12f306807c7d62b0a48f7c90ccf013397666e",
+          "source": "https://www.figure.ai/figure",
+          "rightsBoundary": "缩略图继续建立 Figure 事实对象，不承担财务或客户效果判断。"
+        },
+        {
+          "file": "assets/official-g1-hero-original.jpg",
+          "kind": "official_product_image",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree G1 人形机器人官网产品图",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3c00dbc254aadbd3b713d41c586d35dbd306e5c06f61c63f941e07b6cfeceaf7",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "缩略图只作为宇树已披露硬件路线的真实对象，不把它伪装成其他公司的产品。"
+        }
+      ],
+      "startState": "前三家公司真实产品图已退出，深色任务轴是唯一主要可读状态。",
+      "endState": "任务路线与“不做经营排名”边界同屏稳定，字幕、来源与标签互不覆盖。",
+      "camera": { "kind": "stable-editorial-axis", "vector": "水平任务轴先绘制，四行事实对象依次落稳；最终边界从底部不透明上移。" },
+      "transitionOut": { "mechanism": "section_boundary", "reason": "海外路线结束后，行业章节重新建立预测单位和来源。" },
+      "hold": { "minSec": 0.8, "reviewFrames": [710] },
+      "audioAnchor": { "kind": "narration", "cue": "04:25.475-04:31.415：路线比较边界与不做经营排名。" }
+    }
+  ]
+}

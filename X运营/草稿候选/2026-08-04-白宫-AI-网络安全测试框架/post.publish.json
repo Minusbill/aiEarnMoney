@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T10:39:04+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-白宫-AI-网络安全测试框架/post.md",
+    "sha256": "f99859c5309e506f0cd763d734483ec14018b9eebcccd7897d7f9f576da6886f"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "白宫 AI 网络安全测试框架",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "b1a0d71daed707e6f77f3060074c34812d9e805bceca05762b1e8fdca7d1b12e",
+    "body_start_sentinel": "AI 大厂可能要参加一场“能不能黑进去”的考试。",
+    "body_end_sentinel": "目前能确认的是自愿测试框架，不是已经生效的强制监管规则。",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "白宫 AI 网络安全测试框架机制图，SuperToken 原创制图",
+        "source": "images/white-house-ai-cyber-tests.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-白宫-AI-网络安全测试框架/images/white-house-ai-cyber-tests.png",
+        "exists": true,
+        "sha256": "9445b1aa08e17477d94f54d88bdb4dc595c65576c3bec7abec90b27da309c882"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:55.577Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

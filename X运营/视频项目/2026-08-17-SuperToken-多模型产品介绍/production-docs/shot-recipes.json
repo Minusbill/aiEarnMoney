@@ -1,0 +1,503 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/timeline.json",
+  "methodBoundary": "封面令牌、任务卡、代表性模型标识的空间位置与动作、成本底座、开发结构模块、无字分镜、规模门、材质、光线与相机都是编辑解释。官网、定价页、文档、控制台、接口、模型广场页面和第三方工具画面都不进入成片。模型段只显示 2026-08-17 官方公开模型广场当时可见、且逐文件绑定 SHA 的 GPT、Claude、Gemini、Grok、MiniMax、即梦和可灵七项标识；不构成完整目录、版本、价格、长期可用、自动路由、性能或合作关系承诺。",
+  "shots": [
+    {
+      "id": "shot-00-cover-token",
+      "timelineBeatId": "beat-00-cover-token",
+      "renderer": "remotion:SuperTokenCoverHeroIntroV3",
+      "narrativeAction": "封面先完整建立 SuperToken 与纯纯主持人的关系，随后中心编辑令牌旋转后退并展开三条关系轨道。",
+      "mainMotion": "token-recede-and-relationship-spread",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "assets/cover-video-1920x1080-v7-wordmark-emphasis.png",
+          "kind": "generated_editorial_cover",
+          "evidenceRole": "nonfactual_concept",
+          "subject": "纯纯主持人与 SuperToken 入口关系的无字概念封面",
+          "sourceAuthenticity": "generated",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "73e274f4ac6ef050464ae86a6366c7ef0c2a759f6523e3115574189db5234548",
+          "sourceContract": "production-docs/cover.json",
+          "sourceContractSha256": "1b27bd50bad3e6ae8398714d6c9748a59b5aea79a0230e255362b182584bf4b7",
+          "rightsBoundary": "它只承担频道首帧与一个入口的编辑关系；不是 SuperToken 页面、产品界面、模型目录或功能证明。"
+        }
+      ],
+      "startState": "v7 封面完整可读，中心令牌仍保持静止。",
+      "endState": "令牌已缩入深色空间，轨道短暂扩散，画面准备不透明交给原创任务空间。",
+      "camera": {
+        "kind": "locked-cover-to-depth",
+        "vector": "不移动封面构图；只让中心令牌沿视觉深度后退，避免裁切纯纯、标题或展台。"
+      },
+      "sharedObjectIds": [
+        "editorial-entry-token"
+      ],
+      "transitionOut": {
+        "mechanism": "opaque_bridge",
+        "reason": "封面令牌和任务空间都属于编辑概念，使用深色桥接只为保持一个可读状态。"
+      },
+      "hold": {
+        "minSec": 0.5,
+        "reviewFrames": [
+          0,
+          15,
+          35
+        ]
+      },
+      "audioAnchor": {
+        "kind": "silent_prelude",
+        "cue": "0.00–1.20 秒不进入旁白与字幕。"
+      }
+    },
+    {
+      "id": "shot-01-problem",
+      "timelineBeatId": "beat-01-problem",
+      "renderer": "remotion:SuperTokenProductFullV1",
+      "narrativeAction": "封面品牌锁定后直接进入深色编辑空间，让代码、图像和视频三张任务卡由分散状态磁吸成同一入口。",
+      "mainMotion": "three-task-cards-magnetic-gather",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "代码、图像和视频任务卡的入口困扰解释",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "rightsBoundary": "任务卡只解释观众面对的任务差异，不仿造 SuperToken 界面、模型选择、自动路由、调用或生成结果。"
+        }
+      ],
+      "startState": "封面桥接已完成，深色编辑空间干净可读。",
+      "endState": "代码、图像和视频三卡形成稳定层级，没有网页或第三方界面。",
+      "camera": {
+        "kind": "task-field-forward-push",
+        "vector": "镜头沿中心轴轻推到收束的任务卡，不做网页滚动或模拟操作。"
+      },
+      "sharedObjectIds": [
+        "editorial-task-cards"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "editorial-task-cards",
+        "reason": "同一组三任务卡在下一节被收束为统一入口。"
+      },
+      "hold": {
+        "minSec": 1.1,
+        "reviewFrames": [
+          80,
+          145,
+          360
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "AI 工具越来越多，到每种任务都可能换一次入口。"
+      }
+    },
+    {
+      "id": "shot-02-one-platform",
+      "timelineBeatId": "beat-02-one-platform",
+      "renderer": "remotion:SuperTokenProductFullV1",
+      "narrativeAction": "三张任务卡收成同一入口，七张来源已绑定的代表性模型标识卡围绕入口依次建立并稳定停留；两枚负责人授权的定性规模铭牌随后进入中心卡下方。",
+      "mainMotion": "task-card-to-representative-model-field",
+      "factualSubjects": [
+        {
+          "id": "representative-gpt-openai",
+          "label": "GPT / OpenAI 代表性模型标识",
+          "assetFile": "assets/official/model-logos/market-openai.svg"
+        },
+        {
+          "id": "representative-claude-anthropic",
+          "label": "Claude / Anthropic 代表性模型标识",
+          "assetFile": "assets/official/model-logos/market-claude.svg"
+        },
+        {
+          "id": "representative-gemini-google",
+          "label": "Gemini / Google 代表性模型标识",
+          "assetFile": "assets/official/model-logos/market-gemini.svg"
+        },
+        {
+          "id": "representative-grok-xai",
+          "label": "Grok / xAI 代表性模型标识",
+          "assetFile": "assets/official/model-logos/market-grok.svg"
+        },
+        {
+          "id": "representative-minimax",
+          "label": "MiniMax 代表性模型标识",
+          "assetFile": "assets/official/model-logos/market-minimax.svg"
+        },
+        {
+          "id": "representative-jimeng",
+          "label": "即梦代表性模型标识",
+          "assetFile": "assets/official/model-logos/market-jimeng.svg"
+        },
+        {
+          "id": "representative-kling-kuaishou",
+          "label": "可灵 / 快手代表性模型标识",
+          "assetFile": "assets/official/model-logos/market-kling.svg"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "代表性模型标识围绕一个入口的空间编排",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "rightsBoundary": "入口卡、标识卡位置和动作是编辑关系，不是官网模型广场、筛选器、自动选择器或价格系统。"
+        },
+        {
+          "file": "production-docs/model-ecosystem-source.json",
+          "kind": "official_product_ui_observation",
+          "evidenceRole": "evidence_context",
+          "subject": "2026-08-17 官方公开模型广场当时可见的七项代表性标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "38d435347a33b789690e2987f548e1bf5c9e7c8e81091394de568f2d221f4f52",
+          "source": "https://supertoken.cc/pricing",
+          "rightsBoundary": "只证明制作日公开页面当时可见的有限生态；不构成完整目录、版本、价格、长期可用或合作关系承诺。"
+        },
+        {
+          "file": "assets/official/model-logos/market-openai.svg",
+          "kind": "official_public_extracted_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "representative-gpt-openai",
+          "subject": "OpenAI 标识，与 GPT 家族标签同屏",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3d6856bb1d8f92d188042f52ea062fb443ad066f84e0be873f163bc82e3e2524",
+          "source": "https://supertoken.cc/pricing",
+          "rightsBoundary": "不声明具体 GPT 版本、数量、价格或长期可用。"
+        },
+        {
+          "file": "assets/official/model-logos/market-claude.svg",
+          "kind": "official_public_extracted_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "representative-claude-anthropic",
+          "subject": "Claude 标识，与 Anthropic 标签同屏",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "455c715e60d6cc95230d2062e2566aa63905c4a408fa134fb8d132666f24da31",
+          "source": "https://supertoken.cc/pricing",
+          "rightsBoundary": "不声明具体 Claude 版本、数量、价格或长期可用。"
+        },
+        {
+          "file": "assets/official/model-logos/market-gemini.svg",
+          "kind": "official_public_extracted_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "representative-gemini-google",
+          "subject": "Gemini 标识，与 Google 标签同屏",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "d5bb53720859e168fda19dc8a030aec8f8dd18da3e2ec9da4cc315d4500dbdd7",
+          "source": "https://supertoken.cc/pricing",
+          "rightsBoundary": "不声明具体 Gemini 版本、数量、价格或长期可用。"
+        },
+        {
+          "file": "assets/official/model-logos/market-grok.svg",
+          "kind": "official_public_extracted_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "representative-grok-xai",
+          "subject": "Grok 标识，与 xAI 标签同屏",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3a26ec89c1279a4d1c509e2b463ff6ce95394cbf4f4a870cbf91c5fe26934256",
+          "source": "https://supertoken.cc/pricing",
+          "rightsBoundary": "不声明具体 Grok 版本、数量、价格或长期可用。"
+        },
+        {
+          "file": "assets/official/model-logos/market-minimax.svg",
+          "kind": "official_public_extracted_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "representative-minimax",
+          "subject": "MiniMax 标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "35d4256ad5b6a76b2869d1f171741205f78560e66121f58264cd8f5d0d3eac5e",
+          "source": "https://supertoken.cc/pricing",
+          "rightsBoundary": "不声明具体 MiniMax 版本、数量、价格或长期可用。"
+        },
+        {
+          "file": "assets/official/model-logos/market-jimeng.svg",
+          "kind": "official_public_extracted_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "representative-jimeng",
+          "subject": "即梦标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "d669af1d273978fe1a341568d28532b1a8972e8036eeddffab12a6f384c863ce",
+          "source": "https://supertoken.cc/pricing",
+          "rightsBoundary": "不声明具体即梦版本、数量、价格或长期可用。"
+        },
+        {
+          "file": "assets/official/model-logos/market-kling.svg",
+          "kind": "official_public_extracted_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "representative-kling-kuaishou",
+          "subject": "可灵标识，与快手标签同屏",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3da763b70839a2cb257e459ad0aa94755a99d15808778aee6c5bafa68f494ba3",
+          "source": "https://supertoken.cc/pricing",
+          "rightsBoundary": "不声明具体可灵版本、数量、价格或长期可用。"
+        },
+        {
+          "file": "production-docs/internal-business-scale-source.json",
+          "kind": "authorized_internal_scale_record",
+          "evidenceRole": "evidence_context",
+          "subject": "负责人授权的定性规模口径：已服务多家企业，已有上千名用户",
+          "sourceAuthenticity": "authorized_internal",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "dec812001b4fda806f079513f60225944342573f7fb307a1c34779d4557bb995",
+          "sourceContract": "production-docs/internal-business-scale-source.json",
+          "sourceContractSha256": "dec812001b4fda806f079513f60225944342573f7fb307a1c34779d4557bb995",
+          "rightsBoundary": "只显示两项定性规模文字；不披露精确数量、客户名称、活跃或付费口径、收入或增长率。"
+        }
+      ],
+      "startState": "三张任务卡仍分离在编辑空间。",
+      "endState": "七项代表性模型、中心 SuperToken 入口与“多家企业 / 上千名用户”规模铭牌均已可读并停留。",
+      "camera": {
+        "kind": "forward-model-field-settle",
+        "vector": "镜头从收束的主卡平稳推进到代表性模型场；七项标识只各进入一次，不绕单一厂商转圈，不产生 Logo 雨。"
+      },
+      "sharedObjectIds": [
+        "editorial-task-cards",
+        "editorial-entry-token",
+        "editorial-representative-model-field"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "editorial-entry-token",
+        "reason": "中心入口令牌在下一节变为按任务平衡的三维底座核心。"
+      },
+      "hold": {
+        "minSec": 1.6,
+        "reviewFrames": [
+          510,
+          650,
+          805
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "SuperToken 到先把手上的事做出来，其中含已服务规模的两句。"
+      }
+    },
+    {
+      "id": "shot-03-task-fit",
+      "timelineBeatId": "beat-03-task-fit",
+      "renderer": "remotion:SuperTokenProductFullV1",
+      "narrativeAction": "将快速回答、深度开发和视觉创作依次落到无数字三维底座，最后让成本更可控的定性结论落稳。",
+      "mainMotion": "three-task-cost-base-balance",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "任务匹配与成本更可控的三维编辑关系",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "rightsBoundary": "三维底座、任务体和结论只解释任务匹配与成本更可控；不代表固定价格、最低价、优惠、竞品比较、自动选模或实际节省金额。"
+        }
+      ],
+      "startState": "有限模型生态已完全退出，底座尚未完成落位。",
+      "endState": "三种任务体在无数字底座上稳定停留，成本更可控作为定性结论可读。",
+      "camera": {
+        "kind": "three-quarter-task-balance",
+        "vector": "相机以三分之四俯视角轻推到平衡台，任务体落下时不晃动、不旋转镜头。"
+      },
+  "sharedObjectIds": [
+    "editorial-entry-token",
+    "editorial-cost-base"
+  ],
+  "transitionOut": {
+    "mechanism": "section_boundary",
+    "reason": "成本结论完整停留后，以不透明场景边界转入开发与创作两种工作方式的编辑空间。"
+      },
+      "hold": {
+        "minSec": 1.2,
+        "reviewFrames": [
+          940,
+          1080,
+          1170
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "模型多不是为了堆选择，到成本才更可控。"
+      }
+    },
+    {
+      "id": "shot-04-work-modes",
+      "timelineBeatId": "beat-04-work-modes",
+      "renderer": "remotion:SuperTokenProductFullV1",
+      "narrativeAction": "左侧六个结构模块逐步落成，右侧三张无字分镜由折叠状态展开为连续镜头；两组对象完成一次可读停留后向中心编辑令牌收束。",
+      "mainMotion": "3d-structure-and-storyboard-converge",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "开发结构模块与图像视频无字分镜的三维编辑解释",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "rightsBoundary": "结构模块、无字分镜和中心令牌只说明使用方向；不仿造终端、控制台、Canvas、生成界面、代码结果或第三方产品页面。"
+        }
+      ],
+  "startState": "成本结论已读完，新的开发与创作空间标题和两侧基座先建立可读状态。",
+      "endState": "开发结构模块和创作无字分镜收束到同一编辑令牌，随后以一张主卡交给规模门。",
+      "camera": {
+        "kind": "three-quarter-structure-storyboard-push",
+        "vector": "相机沿中心轻推，先保持左右结构和分镜均可读，再在收束时进入中心令牌；两端标签保持在字幕安全区之外。"
+      },
+      "sharedObjectIds": [
+        "editorial-development-structure",
+        "editorial-creation-storyboards",
+        "editorial-merged-work-card"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "editorial-merged-work-card",
+        "reason": "结构模块和无字分镜收束后的同一主卡将穿过个人、团队和企业规模门。"
+      },
+      "hold": {
+        "minSec": 1,
+        "reviewFrames": [
+          1290,
+          1400,
+          1480
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "写代码时，到接住不同的工作方式。"
+      }
+    },
+    {
+      "id": "shot-05-scale",
+      "timelineBeatId": "beat-05-scale",
+      "renderer": "remotion:SuperTokenProductFullV1",
+      "narrativeAction": "汇合后的主卡依次穿过个人、团队和企业三道厚门，团队和企业功能只以简短标签出现并保持可读。",
+      "mainMotion": "three-scale-gates-open",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "个人、团队和企业扩展的三道规模门编辑解释",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "rightsBoundary": "规模门与权限、额度、费用、高并发、私有化、专属线路文字仅作使用与扩展方向解释，不是后台、报价、QPS、SLA、容量或压测证明。"
+        }
+      ],
+      "startState": "双轨已合并为一张位于中心的主工作卡。",
+      "endState": "企业门打开后主卡停在前景，三层扩展方向全部读完。",
+      "camera": {
+        "kind": "centerline-gate-dolly",
+        "vector": "相机沿单一中轴穿门前进；每道门完整开启后停留，不以快速闪切代替状态变化。"
+      },
+      "sharedObjectIds": [
+        "editorial-merged-work-card",
+        "editorial-scale-gates"
+      ],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "企业门与主卡完整退出；结尾沿同一中轴建立单一品牌锁定，不再复用带字主卡。"
+      },
+      "hold": {
+        "minSec": 1.2,
+        "reviewFrames": [
+          1580,
+          1740,
+          1890
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "一个人可以先把工作跑通，到按业务需要继续扩展。"
+      }
+    },
+    {
+      "id": "shot-06-lockup",
+      "timelineBeatId": "beat-06-lockup",
+      "renderer": "remotion:SuperTokenProductFullV1",
+      "narrativeAction": "规模门和主工作卡退出后，用一次品牌锁定、无字聚合光环与官网地址收束结论。",
+      "mainMotion": "single-brand-focus-to-site-lockup",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "production-docs/editorial-relationship-contract.json",
+          "kind": "editorial_relationship_spec",
+          "evidenceRole": "editorial_explanation",
+          "subject": "无字聚合光环、SuperToken 品牌锁定与官网地址的编辑收束",
+          "sourceAuthenticity": "editorial",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "sourceContract": "production-docs/editorial-relationship-contract.json",
+          "sourceContractSha256": "c43a49917a3813897e1abab9526fb35688093d68b932c3bec35ac696c565cb2a",
+          "rightsBoundary": "聚合光环、轨道和品牌锁定均为编辑表达；不重复中央品牌卡、模型清单、价格、会员口号或未经公开支持的性能承诺。"
+        }
+      ],
+      "startState": "企业门与主工作卡已经退出，结尾信息尚未建立。",
+      "endState": "一处 SuperToken 品牌名、短副标题与 supertoken.cc 保持稳定可读至少 1.8 秒。",
+      "camera": {
+        "kind": "fixed-center-brand-lockup",
+        "vector": "固定中轴先建立品牌名，再以无字光环把视线下交给官网地址；网址扫光只执行一次，随后完全静止。"
+      },
+      "sharedObjectIds": [],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "产品介绍在可读的品牌锁定状态结束，不再新增事实、模型或促销信息。"
+      },
+      "hold": {
+        "minSec": 1.8,
+        "reviewFrames": [
+          1980,
+          2085,
+          2160
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration",
+        "cue": "模型会继续变多，到让多模型不再是一堆名字。"
+      }
+    }
+  ],
+  "status": "ready_for_formal_renderer_build"
+}

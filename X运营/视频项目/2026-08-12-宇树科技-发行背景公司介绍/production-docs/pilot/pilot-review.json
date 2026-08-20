@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "verdict": "pending",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "video": "final/pilot/pilot.mp4",
+  "videoSha256": "2c020226b9e8e8b6f441c9698488d7167412006d1cdf2f9415be49737cd38ade",
+  "productionContinuation": {
+    "status": "approved_by_user",
+    "reviewer": "bill",
+    "reviewedAt": "2026-08-13T00:00:00+08:00",
+    "scope": "用户确认保持 E（xiaohe2，speedRatio -2）并继续完成完整横版科普片。",
+    "boundary": "这只授权继续制作，不替代代表段六项逐项人工检查，也不构成最终成片终审。"
+  },
+  "checks": {
+    "hook_question_plus_visible_object": { "status": "pending", "timecode": "", "note": "" },
+    "at_least_two_non_entrance_state_changes": { "status": "pending", "timecode": "", "note": "" },
+    "one_main_motion_per_shot": { "status": "pending", "timecode": "", "note": "" },
+    "readable_type_and_no_english_midword_break": { "status": "pending", "timecode": "", "note": "" },
+    "human_voice_not_obvious_reading": { "status": "pending", "timecode": "", "note": "" },
+    "evidence_sourced_in_pilot": { "status": "pending", "timecode": "", "note": "" }
+  }
+}

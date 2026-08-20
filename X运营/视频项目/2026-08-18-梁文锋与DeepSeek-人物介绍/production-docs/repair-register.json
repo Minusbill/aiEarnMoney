@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "第 03 章 2023 年路线分开代表段的候选音频、字幕与动效锚点",
+  "status": "candidate_fix_pending_human_review",
+  "items": [
+    {
+      "id": "R001",
+      "reportedBy": "用户",
+      "reportedAt": "2026-08-19T20:00:00+08:00",
+      "severity": "release_blocker",
+      "issue": "v7 候选字幕看起来比口播提前。排查发现根因是从完整 v7 试听裁取代表段时使用了粗粒度 ASR 分配的时间范围，而不是实际句群边界。",
+      "affectedCandidate": {
+        "video": "final/pilot-branch-2023-route-v7-candidate.mp4",
+        "videoSha256": "09e4ea7413ec382189c1d1ca9a5dbe7eb112e512c5c5d9a564e3d497bec51fa1",
+        "audioRangeSec": [78.138, 96.049],
+        "status": "invalid_for_human_review"
+      },
+      "evidence": {
+        "diagnosticTranscript": "对 v7 裁音单独转录，开头仍包含上一句“被抬高了”，结尾停在“目标很直接”，没有包含“做研究，做探索”。",
+        "causeBoundary": "完整 v7 音轨的现有 ASR 只有一个长区间，不能用于精确裁切人物段。"
+      },
+      "fix": {
+        "candidateAudio": "audio/pilot/liangwenfeng-branch-v8-xiaohe2.mp3",
+        "audioSha256": "12eb6a593d03184da774231aeed0660bb92b0cb7054be5709f71d9b51174a691",
+        "sourceAudio": "audio/auditions/xiaohe2-current-script-v7-single-request.mp3",
+        "sourceAudioSha256": "1623c5c8f6e98c45b48c32df623b8bb28a27d0b53cf7d5e9f205c753c33928f1",
+        "sourceRangeSec": [79.455, 97.595],
+        "durationSec": 18.14,
+        "captions": "production-docs/pilot-branch-v8/captions.json",
+        "visualProject": "motion/pilot-branch-v8-hyperframes",
+        "changeSummary": "v8 初版虽已重分九个句群，时间仍沿用了粗粒度估计，实际把第一句压在 0.06–0.94 秒，而 token 时间显示口播到 2.82 秒才说完。现以 Whisper large-v3 token 时间重排九句，每条字幕在实际开口后约 0.12 秒进入；出资方标签和访谈引语仍保持在对应台词出现后。",
+        "tokenTimingEvidence": {
+          "file": "production-docs/pilot-branch-v8/alignment/whisper-large-v3-token-timing.json",
+          "fileSha256": "f028560fe1495dab2826eb9f16a9c8539c7331790e4be98c00f12f5b177b9231",
+          "role": "timing_only",
+          "model": "whisper.cpp large-v3"
+        }
+      },
+      "machineEvidence": {
+        "command": "HYPERFRAMES_RUN_ID=liang-v8-caption-r2 npm run check -- --at 0.16,2.88,3.06,5.34,6.58,8.9,10.7,12.46,15.3,16.58,17.7 --at-transitions",
+        "result": "passed: lint、runtime、layout、motion 均为 0 问题；112 个采样点无布局问题，73/73 对比度检查通过。",
+        "captionContractCheck": "9 条 HTML caption clip 的 data-start/data-duration 与 captions.json 全量一致。",
+        "renderedCandidate": {
+          "file": "final/pilot-branch-2023-route-v8-candidate.mp4",
+          "fileSha256": "bf1073ebf1106c661676f395e2c09a0225b2500788a92f6c05e0cef688ebe835",
+          "qa": "final/pilot-branch-2023-route-v8-candidate.qa-audio-sync.json",
+          "audioSync": "five windows, max absolute offset 0ms, range 0ms, tolerance 20ms",
+          "visualFlashScan": "transientCount=0; sustainedChangeCount=0"
+        },
+        "motionPreflight": {
+          "directory": "final/pilot-branch-2023-route-v8-motion-review/",
+          "frames": [0, 4, 87, 89, 155, 157, 197, 199, 263, 265, 319, 321, 373, 375, 457, 459, 496, 498, 531, 540],
+          "status": "evidence_complete_pending_human_review"
+        }
+      },
+      "agentVisualInspection": {
+        "status": "completed_not_human_signoff",
+        "frames": "motion/pilot-branch-v8-hyperframes/snapshots-caption-r2/",
+        "result": "17 个切点前后帧中，单条白色字幕始终位于底部安全带；未见与路线、资料标注或引语重叠。"
+      },
+      "humanReview": {
+        "status": "pending",
+        "requiredDecision": "确认 v8 中字幕、出资方标签和“做研究，做探索”均不早于口播，并确认 v8 可渲染为候选片。"
+      }
+    },
+    {
+      "id": "R002",
+      "reportedBy": "用户",
+      "reportedAt": "2026-08-19T22:00:00+08:00",
+      "severity": "release_blocker",
+      "issue": "v8 终段把“独立研究路线”向下移动 100px，侵入蓝色分支的运动通道。即使局部未遮住字，也形成线条与文字相互抢读的布局冲突。",
+      "affectedCandidate": {
+        "video": "final/pilot-branch-2023-route-v8-candidate.mp4",
+        "videoSha256": "bf1073ebf1106c661676f395e2c09a0225b2500788a92f6c05e0cef688ebe835",
+        "status": "invalid_for_human_review"
+      },
+      "fix": {
+        "visualProject": "motion/pilot-branch-v8-hyperframes",
+        "changeSummary": "研究优先段不再向下移动路线标签。短引开始时，路线标签淡出，资源与出资标签降至背景层；蓝色支线保持为下层关系图，短引获得独立阅读区。",
+        "candidateStatus": "rendered_machine_review_complete",
+        "candidate": {
+          "file": "final/pilot-branch-2023-route-v9-clearance-candidate.mp4",
+          "fileSha256": "6b238fa961e6ee32423bf60e4100a0d76b9c9d12f4407927a1f3a2699a10683d"
+        }
+      },
+      "machineEvidence": {
+        "command": "HYPERFRAMES_RUN_ID=liang-v9-clearance-r1 npm run check -- --at 14.9,15.18,15.28,15.5,16.5,17.0,17.7,18.0 --at-transitions",
+        "result": "passed: lint、runtime、layout、motion 均为 0 问题；107 个采样点无布局问题，69/69 对比度检查通过。",
+        "qa": {
+          "file": "final/pilot-branch-2023-route-v9-clearance-candidate.qa.json",
+          "audioSync": "five windows, max absolute offset 0ms, range 0ms, tolerance 20ms",
+          "visualFlashScan": "transientCount=0; sustainedChangeCount=0"
+        },
+        "motionPreflight": {
+          "directory": "final/pilot-branch-2023-route-v9-clearance-motion-review/",
+          "frames": [450, 456, 459, 465, 495, 498, 510, 531, 540],
+          "status": "evidence_complete_pending_human_review"
+        }
+      },
+      "agentVisualInspection": {
+        "status": "completed_not_human_signoff",
+        "result": "已全分辨率审看路线标签退出、短引入场与终态。短引出现后，蓝色曲线未穿过任何可读文字；路线、资源和出资关系保留为次级信息。"
+      },
+      "humanReview": {
+        "status": "pending",
+        "requiredDecision": "确认终段所有可读文字均与路线保持明确间距，且“做研究，做探索”成为唯一视觉焦点。"
+      }
+    },
+    {
+      "id": "R003",
+      "reportedBy": "用户",
+      "reportedAt": "2026-08-20T09:00:00+08:00",
+      "severity": "release_blocker",
+      "issue": "全片候选出现标题安全区不足、三维路线与章节画面互相透叠、字幕视觉入口偏晚等问题。",
+      "affectedCandidate": {
+        "video": "final/full-v6-caption-layer-repair-20260820-candidate.mp4",
+        "videoSha256": "3db2aa397cdf4a780f2cd1da6cff97d921ee2ea542aa40a64f64f0b918e3653c",
+        "status": "invalid_for_human_review"
+      },
+      "fix": {
+        "visualProject": "motion/full-v2-threejs-hyperframes",
+        "changeSummary": "章节标题下移到独立实色安全带并禁止换行；章节面板建立隔离层并裁掉跨层溢出；模型环形特效收进面板；字幕入口由旁白时间边界提前 80ms 调整为 120ms，双行字幕同步收紧内边距与字号。",
+        "candidateStatus": "rendered_machine_review_complete",
+        "candidate": {
+          "file": "final/full-v7-caption-layout-repair-20260820-candidate.mp4",
+          "fileSha256": "8e2f45f41960ff2fba10e10e6472753b5098a339ec8f9dcedebf8a1f15b8a6c8"
+        }
+      },
+      "machineEvidence": {
+        "command": "HYPERFRAMES_RUN_ID=liang-caption-layout-r4 npm run check -- --at 0,5.96,6.0,6.12,7.18,26.22,46.78,70.43,96.06,128.56,137.5,144.6,145.08,148.2,152.3,158.6,163.6,171.6,179.6,186.6 --at-transitions",
+        "result": "passed: lint、runtime、layout、motion 均为 0 问题；289 个采样点无布局问题；47/47 对比度检查通过。",
+        "qa": {
+          "file": "final/full-v7-caption-layout-repair-20260820-candidate.qa.json",
+          "sha256": "8e2f45f41960ff2fba10e10e6472753b5098a339ec8f9dcedebf8a1f15b8a6c8",
+          "audioSync": "five windows, max absolute offset 0ms, range 0ms, tolerance 20ms",
+          "visualFlashScan": "transientCount=0; sustainedChangeCount=1 (6.0s intentional cover-to-event handoff)"
+        },
+        "motionPreflight": {
+          "directory": "final/full-v7-caption-layout-repair-20260820-candidate-motion-review/",
+          "frames": [0, 178, 180, 204, 225, 788, 1403, 2116, 2889, 3860, 4360, 4440, 4580, 4665, 4815, 5600],
+          "status": "evidence_complete_pending_human_review"
+        }
+      },
+      "agentVisualInspection": {
+        "status": "completed_not_human_signoff",
+        "result": "关键帧中封面标题完整；章节标题在实色安全带内；三维路线不穿过章节面板、成就卡或字幕带；字幕保持单层底部阅读区。"
+      },
+      "humanReview": {
+        "status": "pending",
+        "requiredDecision": "完整观看新候选，确认字幕与口播跟口、标题没有被裁切、特效和原画不互相抢读，并复核 6.0 秒有意场景切换。"
+      }
+    }
+  ]
+}

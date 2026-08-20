@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "1.3",
+  "timelineAuthority": "production-docs/pilot-product/timeline-v30.json",
+  "renderer": "remotion:UnitreeProductEvidencePilotV33",
+  "candidate": {
+    "file": "final/pilot-product/unitree-product-evidence-v33-single-reading-candidate.mp4",
+    "fileSha256": "76466b0a19a5d891e181c7f5d973c146603a5d7f7436965cedce8d83d633f370",
+    "durationSec": 40.066667,
+    "qaFile": "final/pilot-product/unitree-product-evidence-v33-single-reading-candidate-qa.json",
+    "visualFlashReport": "final/pilot-product/unitree-product-evidence-v33-single-reading-candidate-qa-visual-flash-scan.json",
+    "visualFlashReportSha256": "ae1b1801aad038c82d3a0c36266e4abb7706b85d03b6544788ce642cfe893a65",
+    "status": "pending_human_review"
+  },
+  "methodBoundary": "v33 只替换 v32 的 B2 网页运动实现。G1、Go2、字幕、B2 原始参数页和边界页沿用 v32 的已测量旁白时钟及实现。修复目标不是禁止所有亮度变化或稳定的明确对照，而是保证交接期只有一个主要可读状态：事实网页先完整建立；不同状态之间由完整不透明深色承接；跑动素材和参数表都只在前一状态已不可读后出现。自动扫描只证明没有瞬时脉冲，不能代替人对叠读、抖动、裁切和节奏的判断。",
+  "implementationAssets": [
+    {
+      "file": "motion-runtime/public/unitree-product-v30/g1-page-scroll-safe-v32.mp4",
+      "fileSha256": "06efd01ac058ab9bebc1cbbe564d03a36e443242fc252919b5412d13a43a02d4",
+      "derivedFrom": "ui-capture/unitree-g1-2026-08-13/operations/g1-product-scroll/operation.mp4",
+      "sourceFileSha256": "d23bfa6fb7fa20e355d4f27edf606beaff3bf95ce15481ae1e06650ee0c03734",
+      "visualFlashSource": {
+        "reportFile": "final/pilot-product/g1-page-scroll-safe-v32-visual-flash-scan.json",
+        "reportSha256": "06d3f733afbe230cae71d69542f0baaa1c1a25f2270e31d03e6a2e65ff2ee1d3",
+        "sourceSha256": "06efd01ac058ab9bebc1cbbe564d03a36e443242fc252919b5412d13a43a02d4",
+        "usedRange": { "startSec": 0, "endSec": 1.8 },
+        "entryStrategy": "trim_to_stable_frame",
+        "entryStrategyNote": "安全派生从稳定深色 G1 页面开始；运行时不暴露原录屏的加载白底或原片内场景跳变。",
+        "exitStrategy": "hold_then_cut",
+        "exitStrategyNote": "网页安全片结束后冻结可读终态，再由完整不透明的产品轴章节切换承接。",
+        "sustainedChanges": []
+      }
+    },
+    {
+      "file": "motion-runtime/public/unitree-product-v30/go2-page-scroll-safe-v32.mp4",
+      "fileSha256": "8209d131dfdf8ace37ef3c4e35f316c625bf74f4906b6305f78325839b545272",
+      "derivedFrom": "ui-capture/unitree-go2-2026-08-13/operations/go2-product-scroll/operation.mp4",
+      "sourceFileSha256": "514bac363d9714bfcb069c7eb9c66ceed23d00e2527acbc5389643a668b3143d",
+      "visualFlashSource": {
+        "reportFile": "final/pilot-product/go2-page-scroll-safe-v32-visual-flash-scan.json",
+        "reportSha256": "cca1be8c3ed7daf92e760b3b6f44d231fa0c69c5296bc2a8e2157803896ea58a",
+        "sourceSha256": "8209d131dfdf8ace37ef3c4e35f316c625bf74f4906b6305f78325839b545272",
+        "usedRange": { "startSec": 0, "endSec": 0.533333 },
+        "entryStrategy": "opaque_bridge",
+        "entryStrategyNote": "Go2 只在前一 G1 证据板被完整深色章节底遮住后进入；安全派生不含原录屏的加载状态。",
+        "exitStrategy": "hold_then_cut",
+        "exitStrategyNote": "第 16 个源帧后在同一解码源冻结，随后用完整不透明 B2 章节桥接，不与 B2 网页交叉淡化。",
+        "sustainedChanges": []
+      }
+    },
+    {
+      "file": "motion-runtime/public/unitree-product-v30/b2-page-scroll-safe-v32.mp4",
+      "fileSha256": "e5eff2ac761f811699c9a53b8d72796db059d7ea2def239d91b2d53479fdac70",
+      "derivedFrom": "ui-capture/unitree-b2-2026-08-13/operations/b2-product-scroll/operation.mp4",
+      "sourceFileSha256": "64273d4adfbd5afba2017e8819c1a38fa14f775f9c292ccf9697a28444c9f90e",
+      "visualFlashSource": {
+        "reportFile": "final/pilot-product/b2-page-scroll-safe-v32-visual-flash-scan.json",
+        "reportSha256": "83b3a4a4761b33846a53e31ea39dfe6284150b0939cf2712505f9ab765363e49",
+        "sourceSha256": "e5eff2ac761f811699c9a53b8d72796db059d7ea2def239d91b2d53479fdac70",
+        "usedRange": { "startSec": 1.16, "endSec": 1.2 },
+        "entryStrategy": "stable_still_handoff",
+        "entryStrategyNote": "v33 只将该安全派生第 35 帧作为 B2 参数页前的被遮暗背景，不以它承担跑动镜头或滚动浏览。",
+        "exitStrategy": "opaque_bridge",
+        "exitStrategyNote": "该冻结背景先被深色证据台完全覆盖，纸张和参数表随后才在台内建立。",
+        "sustainedChanges": []
+      }
+    },
+    {
+      "file": "motion-runtime/public/unitree-product-v30/b2-outdoor-framed-safe-v33.mp4",
+      "fileSha256": "6d00fdcc0f20540bac457a5b42abb8e41dc5939f934b476701d0807e52e909b7",
+      "derivedFrom": "ui-capture/unitree-b2-2026-08-13/operations/b2-product-scroll/safe-sources/b2-outdoor-stable-f145-f182.mp4",
+      "sourceFileSha256": "39db1d52753db3f6777c891c6fc081957c82a195744ec579ff578f96e5cccf89",
+      "operation": "为 v33 单独制作的安全派生：仅保留公开 B2 户外跑动这一可读状态，移除网页页眉/导航残留和后续无关页面状态；派生中在同一源内保持安全末态，运行时不在播放源与另一静帧源之间切换。",
+      "visualFlashSource": {
+        "reportFile": "final/pilot-product/b2-outdoor-framed-safe-v33-visual-flash-scan.json",
+        "reportSha256": "4fefaa4079bc0756eb3aeae98c0618af78ad5acd5559fef031e9e40796f37086",
+        "sourceSha256": "6d00fdcc0f20540bac457a5b42abb8e41dc5939f934b476701d0807e52e909b7",
+        "usedRange": { "startSec": 0, "endSec": 5.066667 },
+        "entryStrategy": "opaque_bridge",
+        "entryStrategyNote": "B2 官网首屏先由不透明深色层完全承接，随后才从同一深色层揭示户外跑动；不存在网页标题与跑动画面的半透明叠读。",
+        "exitStrategy": "opaque_bridge",
+        "exitStrategyNote": "跑动保持为唯一可读状态，深色遮罩完全盖住后才进入原始披露页；安全末态冻结仍在同一派生源内完成。",
+        "sustainedChanges": []
+      }
+    }
+  ],
+  "shots": [
+    {
+      "id": "v33-shot-01-g1-web-and-evidence",
+      "timelineBeatIds": ["product-01-g1-public-page", "product-02-g1-product-position", "product-03-g1-price", "product-04-g1-dimensions"],
+      "narrativeAction": "用真实 G1 页面建立产品对象，再把人民币价格和尺寸重量拆回招股书原文。",
+      "mainMotion": "native-public-page-scroll-then-evidence-board",
+      "factualSubjects": [
+        { "id": "unitree-g1", "label": "Unitree G1 人形机器人公开产品页", "assetFile": "ui-capture/unitree-g1-2026-08-13/full.png" },
+        { "id": "g1-parameters", "label": "G1 价格和尺寸的招股书披露", "assetFile": "assets/source-pages/prospectus-p101-g1-product-parameters.png" }
+      ],
+      "sourceAssets": [
+        { "file": "ui-capture/unitree-g1-2026-08-13/full.png", "kind": "official_public_page_capture", "evidenceRole": "factual_subject", "subjectId": "unitree-g1", "subject": "Unitree G1 人形机器人公开产品页", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "a970862f22ab90db590d6d12a60773c9f72878fa54772c8d4d0dad7d1678913f", "source": "https://www.unitree.com/g1", "rightsBoundary": "公开页面仅证明产品公开呈现；人民币数据由招股书承担。" },
+        { "file": "assets/source-pages/prospectus-p101-g1-product-parameters.png", "kind": "rendered_primary_record_page", "evidenceRole": "factual_subject", "subjectId": "g1-parameters", "subject": "G1 身高约 132cm、体重约 35kg 的参数披露", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "f05828195dab04b9936997b1e95e378c380479a7a99e75924c23883daca61d63", "source": "assets/unitree-prospectus-20260731.pdf", "rightsBoundary": "参数随配置而异；价格在同一镜的 p136 上下文中单独标注。" }
+      ],
+      "startState": "G1 官网首屏完整可读。",
+      "endState": "G1 页面和拆分来源在深色证据板上落稳。",
+      "transitionOut": { "mechanism": "opaque-model-axis-cut", "reason": "G1 与 Go2 不是同一产品；先完整遮住 G1 证据板，再建立 Go2。候选扫描中点帧为 402。" },
+      "hold": { "minSec": 0.85, "reviewFrames": [96, 402] },
+      "audioAnchor": { "kind": "narration", "cue": "0.40–13.40：G1 的产品形态、价格和尺寸。" }
+    },
+    {
+      "id": "v33-shot-02-go2-web",
+      "timelineBeatIds": ["product-05-go2-public-page", "product-06-go2-air-price"],
+      "narrativeAction": "建立 Go2 的真实公开产品对象，并标明 Air 人民币价格来自招股书。",
+      "mainMotion": "native-public-page-scroll-then-hold",
+      "factualSubjects": [
+        { "id": "unitree-go2", "label": "Unitree Go2 四足机器人公开产品页", "assetFile": "ui-capture/unitree-go2-2026-08-13/full.png" }
+      ],
+      "sourceAssets": [
+        { "file": "ui-capture/unitree-go2-2026-08-13/full.png", "kind": "official_public_page_capture", "evidenceRole": "factual_subject", "subjectId": "unitree-go2", "subject": "Unitree Go2 四足机器人公开产品页", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "7972303a336bba30e7101394a77bf11562bd878ee8cf82c23f5a137880d00d3e", "source": "https://www.unitree.com/go2", "rightsBoundary": "公开网页只承担产品事实对象；人民币价格来自招股书。" }
+      ],
+      "startState": "Go2 首屏完整可读。",
+      "endState": "Go2 产品对象与招股书来源标签均在安全区落稳。",
+      "transitionOut": { "mechanism": "opaque-rail-cut", "reason": "Go2 与 B2 是不同产品，完整深色产品轴切换后才揭示 B2；候选扫描中点帧为 559。" },
+      "hold": { "minSec": 0.6, "reviewFrames": [556, 559, 570] },
+      "audioAnchor": { "kind": "narration", "cue": "13.40–18.64：Go2 的定位与 Air 版本起售价。" }
+    },
+    {
+      "id": "v33-shot-03-b2-single-reading",
+      "timelineBeatIds": ["product-07-b2-public-page", "product-08-b2-payload"],
+      "narrativeAction": "先建立 B2 官网首屏，再经不透明深色桥接进入 B2 户外跑动；跑动停稳后才出现招股书参数标签。",
+      "mainMotion": "opaque-bridge-to-single-source-outdoor-run",
+      "factualSubjects": [
+        { "id": "unitree-b2", "label": "Unitree B2 四足机器人公开页面与户外跑动", "assetFile": "ui-capture/unitree-b2-2026-08-13/full.png" },
+        { "id": "b2-parameters", "label": "B2 持续行走负载的招股书参数表", "assetFile": "assets/source-pages/prospectus-p103-b2-product-parameters.png" }
+      ],
+      "sourceAssets": [
+        { "file": "ui-capture/unitree-b2-2026-08-13/full.png", "kind": "official_public_page_capture", "evidenceRole": "factual_subject", "subjectId": "unitree-b2", "subject": "Unitree B2 公开产品页", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "4616f32e541d5d4817d43b701f60349c528dfe71ba80a12bfd6ee8d61e6b40bd", "source": "https://www.unitree.com/b2", "rightsBoundary": "官网公开页面与跑动只证明公开呈现，不外推客户验收或第三方性能。" },
+        { "file": "assets/source-pages/prospectus-p103-b2-product-parameters.png", "kind": "rendered_primary_record_page", "evidenceRole": "factual_subject", "subjectId": "b2-parameters", "subject": "B2 持续行走负载超过 40kg 和 IP68 的参数披露", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "5cc319e871b1378d66aaca348270c54e7ba34e879507f1579ce95a1bd3dd30dc", "source": "assets/unitree-prospectus-20260731.pdf", "rightsBoundary": "只使用 B2 行；B2-W 的 IP67 不进入本镜。" }
+      ],
+      "startState": "B2 官网首屏是唯一可读页面状态。",
+      "endState": "B2 户外跑动是唯一主要可读状态，参数标签在深色安全区内落稳。",
+      "transitionOut": { "mechanism": "opaque-scan-to-primary-record", "sharedObjectId": "b2-parameters", "reason": "户外跑动先被不透明深色层完整接住，随后才建立参数表。候选扫描中点帧依次为 609、620、764、778、784、799；这些均待人工审美结论。" },
+      "hold": { "minSec": 0.72, "reviewFrames": [604, 609, 620, 621, 762, 764, 776, 778, 784, 799, 810] },
+      "audioAnchor": { "kind": "narration", "cue": "18.64–25.92：B2 面向巡检、救援等行业场景，持续行走负载超过 40kg。" }
+    },
+    {
+      "id": "v33-shot-04-b2-primary-record-and-boundary",
+      "timelineBeatIds": ["product-09-b2-ip68-primary-record", "product-10-parameter-boundary", "product-11-position-not-proof", "product-12-external-validation"],
+      "narrativeAction": "在原始参数表中锁定 B2 一行，再收束到“参数用于识别定位，仍要看第三方测试和客户运行记录”。",
+      "mainMotion": "primary-record-reticle-lock-to-boundary-line",
+      "factualSubjects": [
+        { "id": "b2-product-parameters", "label": "宇树招股书中的 B2 参数表", "assetFile": "assets/source-pages/prospectus-p103-b2-product-parameters.png" },
+        { "id": "unitree-b2-photo", "label": "Unitree B2 官方产品实拍", "assetFile": "assets/official-b2-industry.jpg" }
+      ],
+      "sourceAssets": [
+        { "file": "assets/source-pages/prospectus-p103-b2-product-parameters.png", "kind": "rendered_primary_record_page", "evidenceRole": "factual_subject", "subjectId": "b2-product-parameters", "subject": "宇树招股书中的 B2 参数表", "sourceAuthenticity": "primary_record", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "5cc319e871b1378d66aaca348270c54e7ba34e879507f1579ce95a1bd3dd30dc", "source": "assets/unitree-prospectus-20260731.pdf", "rightsBoundary": "保持 B2 与 B2-W 参数行分离，编辑框选不等同独立验证。" },
+        { "file": "assets/official-b2-industry.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subjectId": "unitree-b2-photo", "subject": "Unitree B2 官方产品实拍", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "541cabe7590e736e93fa2e6018117d3ab1806adf17ea3e6c797b0a30f2393c36", "source": "https://www.unitree.com/b2", "rightsBoundary": "只证明官网公开产品呈现，不证明客户任务结果。" }
+      ],
+      "startState": "深色证据台完整遮住网页，原始参数表尚未与另一页面叠读。",
+      "endState": "产品定位与外部验证边界稳定可读，未伪造第三方数据或客户界面。",
+      "transitionOut": { "mechanism": "chapter_boundary", "reason": "该产品章节在深色边界页稳定收束；扫描中点帧为 857，下一章另起事实对象。" },
+      "hold": { "minSec": 1, "reviewFrames": [799, 810, 857, 860, 930, 1080, 1182] },
+      "audioAnchor": { "kind": "narration", "cue": "25.92–40.07：IP68、参数边界与外部验证要求。" }
+    }
+  ],
+  "candidateVisualFlashReview": {
+    "status": "pending_human_review",
+    "reviewFramesDirectory": "final/pilot-product/motion-review-v33-single-reading-final-sha",
+    "sustainedChanges": [
+      { "startFrame": 402, "endFrame": 402, "midpointFrame": 402, "status": "pending", "narrativeReason": "G1 证据板结束，完整深色章节底建立 Go2 产品对象。", "handoffMechanism": "不透明产品轴章节切换；G1 和 Go2 不叠读。", "reviewer": "", "reviewedAt": "" },
+      { "startFrame": 559, "endFrame": 559, "midpointFrame": 559, "status": "pending", "narrativeReason": "Go2 章节结束，建立 B2 官网首屏。", "handoffMechanism": "完整深色桥接后进入 B2，两个产品页不交叉淡化。", "reviewer": "", "reviewedAt": "" },
+      { "startFrame": 609, "endFrame": 610, "midpointFrame": 609, "status": "pending", "narrativeReason": "B2 官网首屏开始被深色桥接层遮住。", "handoffMechanism": "不透明深色遮罩先成为唯一可读状态，跑动未出现。", "reviewer": "", "reviewedAt": "" },
+      { "startFrame": 618, "endFrame": 621, "midpointFrame": 620, "status": "pending", "narrativeReason": "安全派生的 B2 跑动在深色桥接完成后建立。", "handoffMechanism": "跑动以单一来源逐步显现；网页文字已不可读。", "reviewer": "", "reviewedAt": "" },
+      { "startFrame": 762, "endFrame": 765, "midpointFrame": 764, "status": "pending", "narrativeReason": "B2 跑动结束，开始进入参数证据的深色承接层。", "handoffMechanism": "不透明深色遮罩覆盖跑动，参数表仍未出现。", "reviewer": "", "reviewedAt": "" },
+      { "startFrame": 778, "endFrame": 778, "midpointFrame": 778, "status": "pending", "narrativeReason": "B2 跑动镜与参数表镜的章节边界建立。", "handoffMechanism": "先保持深色读法；不把跑动、网页和纸张同时交给观众。", "reviewer": "", "reviewedAt": "" },
+      { "startFrame": 782, "endFrame": 786, "midpointFrame": 784, "status": "pending", "narrativeReason": "深色证据台和原始表格容器完成建立。", "handoffMechanism": "原始表格只在深色台内从左向右出现，前一状态已被完全遮住。", "reviewer": "", "reviewedAt": "" },
+      { "startFrame": 799, "endFrame": 799, "midpointFrame": 799, "status": "pending", "narrativeReason": "原始参数表的局部亮区首次建立。", "handoffMechanism": "先有完整表格证据台，再出现纸张亮区和说明，不先闪白底。", "reviewer": "", "reviewedAt": "" },
+      { "startFrame": 857, "endFrame": 857, "midpointFrame": 857, "status": "pending", "narrativeReason": "参数表镜完成后收束到产品定位和外部验证边界。", "handoffMechanism": "不透明深色层承接浅色表格，边界页独立建立。", "reviewer": "", "reviewedAt": "" }
+    ]
+  }
+}

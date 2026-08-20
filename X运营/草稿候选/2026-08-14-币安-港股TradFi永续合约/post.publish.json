@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-14T09:56:14+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-币安-港股TradFi永续合约/post.md",
+    "sha256": "b4aa0a8f900a427d873e5a11bfbed810e06bd1dd6de571df3c899d3c4fcb1c78"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "d6c409f0799fd4444560fb6b00be851de5ecb10bb4b301ee8b0c252a90e92a14",
+    "body_start_sentinel": "币安上的是港股类价格永续，不是股票现货。",
+    "body_end_sentinel": "https://fapi.binance.com/fapi/v1/exchangeInfo",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "币安 HK_EQUITY 合约结构与代码清单",
+        "source": "images/01-binance-hk-equity-map.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-币安-港股TradFi永续合约/images/01-binance-hk-equity-map.png",
+        "exists": true,
+        "sha256": "cb6bf8f11ef13b4728784b2d59d8a8d292074ae27b0946929d8514d36cb95a5d"
+      }
+    ],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-14T01:56:50.990Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

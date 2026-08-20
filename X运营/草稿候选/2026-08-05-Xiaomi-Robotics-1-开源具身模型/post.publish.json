@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T21:41:55+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-Xiaomi-Robotics-1-开源具身模型/post.md",
+    "sha256": "8e0da43470b792c6aedb396fdf8b2b126a1c673fc6bb94b3c716969c77eced5a"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Xiaomi-Robotics-1 开源具身模型",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "4fd7fea8f642b4be629a5d26e68ec86e2f9eaa2d177af1e20c40e0ac3a985b1d",
+    "body_start_sentinel": "小米机器人团队公开了一个具身模型，项目页展示的任务包括收拾沙发、整理厨房用品和给手机装盒子。",
+    "body_end_sentinel": "来源：小米机器人官方项目页。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json exists but body_text is missing"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "x.observed.json body_text does not match post.md"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.974Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

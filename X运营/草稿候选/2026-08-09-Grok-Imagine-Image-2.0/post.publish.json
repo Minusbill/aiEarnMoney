@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-09T10:55:16+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0/post.md",
+    "sha256": "a3141fc0859974d4e5db8fc97f4515c5431399993943d05590f63df645f77182"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Grok Imagine Image 2.0：图像模型开始往“可交付”走",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "aaabd0459097050c45fc68b7e840fd5e69e5d56c429d2b5d1ded0fe3a0ce82ad",
+    "body_start_sentinel": "8 月 8 日，Grok 官方宣布 Imagine Image 2.0。",
+    "body_end_sentinel": "https://x.com/grok/status/2085931542262526102",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-09T03:04:34.108Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

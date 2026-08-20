@@ -1,0 +1,50 @@
+{
+  "version": "2.0",
+  "methodology": "科普视频口播方法论-v2.4",
+  "techTier": "A",
+  "topic": "什么时候该用统一模型入口，什么时候仍然不够",
+  "audience": "对 AI 产品和调用链路感兴趣、不一定写底层推理代码的科技观众",
+  "durationSecTarget": 75,
+  "format": "16:9 横版讲解，画面 + 中文口播",
+  "fourSignatures": {
+    "question": "模型和供应商都在变的时候，统一调用入口什么时候值得用，什么时候仍然不够？",
+    "viewerDecision": "判断自己是否该先上统一 API/路由/账单，还是继续直连厂商并自建备用。",
+    "motionThesis": "见 motion-thesis.md",
+    "factBoundary": [
+      "Stripe 与 OpenRouter 未宣布交易完成；约 100 亿美元为《华尔街日报》报道的潜在价格，不是官方成交价。",
+      "模型数、供应商数等以 OpenRouter 官网公开口径为准，非第三方审计。",
+      "本片不证明 OpenRouter 长期护城河，也不证明任何收购一定发生。",
+      "不编造产品内未展示的操作体验；界面仅使用公开页截图。"
+    ]
+  },
+  "videoGoal": "解释机制 + 决策边界（非融资新闻综述）",
+  "oneLiner": "统一入口解决的是选择、路由和结算的组织成本；厂商直连与自建路由仍然可能是正确答案。",
+  "sources": [
+    "https://openrouter.ai/",
+    "https://openrouter.ai/about",
+    "https://openrouter.ai/pricing",
+    "https://openrouter.ai/blog/announcements/series-b/",
+    "https://alexatallah.com/",
+    "WSJ 2026-07-23 Stripe/OpenRouter 报道（潜在收购，未成交）"
+  ],
+  "cannotClaim": [
+    "交易已完成",
+    "100 亿美元为官方估值",
+    "统一入口必然赢",
+    "亲测某条路由一定更稳"
+  ],
+  "inheritsFrom": "2026-08-11-OpenRouter-横版PPT（v4 成片与来源笔记）",
+  "trialRulesThisFilm": [
+    "motion-thesis",
+    "beat-map",
+    "state-change-ratio-80",
+    "effective-type-size",
+    "open-8s-question-plus-object",
+    "seam-vector-carrier"
+  ],
+  "status": {
+    "runbookStep": 4,
+    "pilotPassed": false,
+    "publishBlocked": true
+  }
+}

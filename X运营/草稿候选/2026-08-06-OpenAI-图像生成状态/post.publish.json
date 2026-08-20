@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T00:07:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-OpenAI-图像生成状态/post.md",
+    "sha256": "da9356f3c1fa547e66dbdbd6e33ace9c1d5218bd329f431271262bea21f83139"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "OpenAI 图像生成状态",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "7e325063fe76fbb6834c33ef38df60ff2cd94f674002dc5222bbe09e1c35a960",
+    "body_start_sentinel": "OpenAI 状态页显示：图像生成错误已从“调查”进入“监控恢复”。",
+    "body_end_sentinel": "需要赶工的先看状态页：https://status.openai.com/incidents/01KZ96S5HEWX0CX26W2WFYFKE6",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2085036285761294715 2026-08-06-OpenAI-图像生成状态 SIMILAR 1 https://x.com/memegoai/status/2085036285761294715 2026-08-06-OpenAI-图像生成状态 SIMILAR 0.0693 https://x.com/memegoai/status/2085056848999379020 2026-08-06-OpenAI-文件对话与GPT-Actions"
+      },
+      {
+        "gate": "record_schema",
+        "detail": "FAIL: records=1 invalid=1 fixed=0 FAIL X运营/草稿候选/2026-08-06-OpenAI-图像生成状态/发布记录.md contentRole: must be one of 引用快讯 | 原创解释 | 常青内容 | 第一人称 | 回复 | 栏目 structure: must be one of 三段式 | 倒装 | 边界前置 | 单句 | 对照 | 提问 Command failed: /Users/bill/.nvm/versions/node/v22.16.0/bin/node /Users/bill/Documents/AI赚钱/X运营/运营"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T12:25:09.188Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

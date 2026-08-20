@@ -1,0 +1,51 @@
+{
+  "source": {
+    "markdown": "post.md",
+    "sha256": "fa713ab2953b078250a34926966e910681ef2990b73f96d90d0d0c0a668cf140"
+  },
+  "content": {
+    "body_heading": "X正文",
+    "body_sha256": "199c4eb406523bd8a89bdc1c4d05699249bf348f279f6642ee641fb0e6f07dc6",
+    "body_start_sentinel": "alpha",
+    "body_end_sentinel": "omega",
+    "sections": [
+      "Fixture",
+      "X正文"
+    ],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/运营系统/fixtures/gate/valid/images/proof.png",
+        "sha256": "4bd5099b11c4c1aafbbd85c9e5b18b4a891516a7386b4a7997f37983fa181b13"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-14T00:38:56.844Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

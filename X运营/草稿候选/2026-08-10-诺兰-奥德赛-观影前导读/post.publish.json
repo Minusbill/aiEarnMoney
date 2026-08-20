@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T14:55:05+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/post.md",
+    "sha256": "96d72452785a99314b69cd8843aa53384c5f44816b7d8fe8d5ffa3298d509ca0"
+  },
+  "content": {
+    "kind": "report",
+    "title": "诺兰《奥德赛》观影前：先读懂这场跨越二十年的回家",
+    "summary": "十年战争，十年漂泊。诺兰把荷马《奥德赛》搬上 IMAX 银幕前，先用一篇无剧透导读理清两部史诗、二十年时间线、主要人物和三个关键词。",
+    "body_heading": "X正文",
+    "body_sha256": "261b7fd8a0c19004c497419349e73a8f5deef45f5e783141b826b2ea796deb08",
+    "body_start_sentinel": "一个人离家打了十年仗，又在海上漂了十年。",
+    "body_end_sentinel": "信息截止：2026-08-10（Asia/Shanghai）",
+    "sections": [
+      "“荷马史诗”其实是两部作品",
+      "荷马是谁？传说比简历多",
+      "故事为什么从“快到家”时讲起",
+      "先认清人物，不必背完整族谱",
+      "看懂《奥德赛》的三个关键词",
+      "海怪不是彼此孤立的关卡",
+      "诺兰版已经公开了什么",
+      "进场前，记住五个问题",
+      "来源与信息截止"
+    ],
+    "expected_image_count": 7,
+    "images": [
+      {
+        "index": 1,
+        "alt": "诺兰《奥德赛》电影官网的特洛伊木马官方视觉",
+        "source": "images/01-trojan-horse-official.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/images/01-trojan-horse-official.jpg",
+        "exists": true,
+        "sha256": "19459d9cde1286de1933456b9fb8376f457cab583415ef8e3ca88e40a13e6002"
+      },
+      {
+        "index": 2,
+        "alt": "《奥德赛》二十年故事时间与二十四卷叙事顺序",
+        "source": "images/02-twenty-year-timeline.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/images/02-twenty-year-timeline.png",
+        "exists": true,
+        "sha256": "9d2d42e1a817d77a53ca5df1235e41fc2f57df20386f8a726fd29b680a3b3567"
+      },
+      {
+        "index": 3,
+        "alt": "约公元前 450 年的奥德修斯归乡陶板浮雕，Met Open Access",
+        "source": "images/04-homecoming-met-cc0.jpg",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/images/04-homecoming-met-cc0.jpg",
+        "exists": true,
+        "sha256": "613cc80baaa04650eb1eb27d5fd3df24e305c4434755b142435dbf26d983eb69"
+      },
+      {
+        "index": 4,
+        "alt": "《奥德赛》主要人物与五股力量关系图",
+        "source": "images/03-character-map.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/images/03-character-map.png",
+        "exists": true,
+        "sha256": "f15e37affb17663a742f224666297ac6ea56b92201a13ea0d8edc3108432499f"
+      },
+      {
+        "index": 5,
+        "alt": "Charles-François Marchal 约 1868 年画作《Penelope》，Met Open Access",
+        "source": "images/05-penelope-met-cc0.jpg",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/images/05-penelope-met-cc0.jpg",
+        "exists": true,
+        "sha256": "60890f8ae775f52ab8b5aebd5fcd43304e75194b3bc7ec60f70098278c609658"
+      },
+      {
+        "index": 6,
+        "alt": "John Flaxman 构图、1805 年版画《Ulysses at the Table of Circe》，Met Open Access",
+        "source": "images/06-circe-met-cc0.jpg",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/images/06-circe-met-cc0.jpg",
+        "exists": true,
+        "sha256": "7349ca7dc5814e6262894e4df7482155ccdeae34e21b0031737023a7797ca66b"
+      },
+      {
+        "index": 7,
+        "alt": "诺兰《奥德赛》电影官网的 IMAX 70mm 官方视觉",
+        "source": "images/07-imax70mm-official.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/images/07-imax70mm-official.jpg",
+        "exists": true,
+        "sha256": "6f9d92baa9e5131048c87b75822c1fae2a789bf453190b59a6c93682c27a94e9"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

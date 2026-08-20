@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "timelineAuthority": "production-docs/pilot-humanoid/timeline-v1.json",
+  "renderer": "remotion:UnitreeHumanoidSalesPilotV1",
+  "scopeBoundary": "本段只解释同一张原始披露表中的 2025 年人形产品产量、出货量、销量和收入确认状态。它不比较型号、客户、技术水平或海外出货。",
+  "shots": [
+    {
+      "id": "humanoid-sales-and-shipment",
+      "timelineBeatIds": ["humanoid-sales-and-shipment"],
+      "narrativeAction": "原始表短暂建立出处后，把销量和出货量放进两条不同的口径路径，最后收束为“不能混着听”。",
+      "mainMotion": "primary_table_to_two_revenue_recognition_lanes",
+      "startState": "深色背景、来源、年份和单位清楚；完整原始表可辨认但不承担长时间讲解。",
+      "endState": "销量 5,215 台与出货量 5,511 台分别落到各自收入确认边界；字幕保持在底部安全区。",
+      "cameraVector": "固定二维关系图；原页从右侧进入后退出，两个数据路径按旁白依次建立，不做半透明叠读。",
+      "handoff": "chapter_hard_cut_after_stable_hold",
+      "hold": { "minSec": 1.5, "reviewFrames": [0, 45, 100, 185, 280, 340, 430] },
+      "audioAnchor": "2025 年，人形销量是 5,215 台。／出货量是 5,511 台。／两者不能混着听。",
+      "dataEvidence": [
+        {
+          "file": "assets/source-pages/data-chapter-v1/prospectus-p145-humanoid-sales.png",
+          "fileSha256": "f9bd131f55d0edc8f32b2850c796484288c16e680ad32a7d47d8bdf0eb5ecf6e",
+          "kind": "primary_record",
+          "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+          "period": "2025",
+          "unit": "台",
+          "definition": "人形机器人产量 5,716 台、出货量 5,511 台、销量 5,215 台；披露文本说明部分已发货产品尚未完成签收、验收等收入确认程序。",
+          "rightsBoundary": "出货不写成已确认收入；销量和出货量不相加，也不用于推断客户数、型号份额或未来收入。"
+        }
+      ]
+    }
+  ]
+}

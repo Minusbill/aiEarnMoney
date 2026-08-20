@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T00:45:48+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-SK海力士-Marvell-CMM-Ax/post.md",
+    "sha256": "8f2626106e7a39aa5e6d6e10519ec81420016b199b699d602a596bf608edff39"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "SK hynix 与 Marvell CMM-Ax：纯纯AI X帖",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "1f9826313dd6a11c41d543757cc94a44f1c24286409c9f0b589e41d64ef630b2",
+    "body_start_sentinel": "长上下文推理，开始从 GPU 的活变成内存架构题了。",
+    "body_end_sentinel": "具体模型、上下文长度和测试配置还没公开，先别把它当通用加速比。但长上下文的瓶颈，确实正在往内存搬。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.773Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

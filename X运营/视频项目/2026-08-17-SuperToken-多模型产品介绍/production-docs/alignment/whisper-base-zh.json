@@ -1,0 +1,296 @@
+{
+	"systeminfo": "WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/bill/.cache/whisper-cpp/ggml-base.bin",
+		"language": "zh",
+		"translate": false
+	},
+	"result": {
+		"language": "zh"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,800"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3800
+			},
+			"text": "AI工具越來越多,麻煩不是少一個模型"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,800",
+				"to": "00:00:06,960"
+			},
+			"offsets": {
+				"from": 3800,
+				"to": 6960
+			},
+			"text": "而是模型多到,不知道該從哪裡開始用"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,960",
+				"to": "00:00:09,440"
+			},
+			"offsets": {
+				"from": 6960,
+				"to": 9440
+			},
+			"text": "寫代碼、做圖、做視頻"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,440",
+				"to": "00:00:11,880"
+			},
+			"offsets": {
+				"from": 9440,
+				"to": 11880
+			},
+			"text": "每種任務都可能換一次入口"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:11,880",
+				"to": "00:00:15,440"
+			},
+			"offsets": {
+				"from": 11880,
+				"to": 15440
+			},
+			"text": "SuperToken把多家模型集中到一個平台"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,440",
+				"to": "00:00:17,800"
+			},
+			"offsets": {
+				"from": 15440,
+				"to": 17800
+			},
+			"text": "開發、創作和團隊使用"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,800",
+				"to": "00:00:19,400"
+			},
+			"offsets": {
+				"from": 17800,
+				"to": 19400
+			},
+			"text": "從同一個地方開始"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:19,400",
+				"to": "00:00:21,760"
+			},
+			"offsets": {
+				"from": 19400,
+				"to": 21760
+			},
+			"text": "不必先記住一場串模型名"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:21,760",
+				"to": "00:00:23,560"
+			},
+			"offsets": {
+				"from": 21760,
+				"to": 23560
+			},
+			"text": "先把手上的事做出來"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,560",
+				"to": "00:00:25,880"
+			},
+			"offsets": {
+				"from": 23560,
+				"to": 25880
+			},
+			"text": "模型多不是為了對選擇"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,880",
+				"to": "00:00:29,440"
+			},
+			"offsets": {
+				"from": 25880,
+				"to": 29440
+			},
+			"text": "是讓不同任務可以用更合適的能力來完成"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:29,440",
+				"to": "00:00:32,120"
+			},
+			"offsets": {
+				"from": 29440,
+				"to": 32120
+			},
+			"text": "不用每件事都上最重的工具"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,120",
+				"to": "00:00:35,280"
+			},
+			"offsets": {
+				"from": 32120,
+				"to": 35280
+			},
+			"text": "選擇更貼近任務,成本才更可控"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,280",
+				"to": "00:00:38,720"
+			},
+			"offsets": {
+				"from": 35280,
+				"to": 38720
+			},
+			"text": "寫代碼時,把模型接近常用的開發工具"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:38,720",
+				"to": "00:00:42,320"
+			},
+			"offsets": {
+				"from": 38720,
+				"to": 42320
+			},
+			"text": "做圖和做視頻時,在切到對應的創作能力"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,320",
+				"to": "00:00:45,040"
+			},
+			"offsets": {
+				"from": 42320,
+				"to": 45040
+			},
+			"text": "一套平台,接觸不同的工作方式"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,040",
+				"to": "00:00:47,320"
+			},
+			"offsets": {
+				"from": 45040,
+				"to": 47320
+			},
+			"text": "一個人可以先把工作跑通"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,320",
+				"to": "00:00:50,800"
+			},
+			"offsets": {
+				"from": 47320,
+				"to": 50800
+			},
+			"text": "團隊使用時,在管理權限、額度和費用"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,800",
+				"to": "00:00:54,000"
+			},
+			"offsets": {
+				"from": 50800,
+				"to": 54000
+			},
+			"text": "業務量繼續增長,也可以進入企業方案"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,000",
+				"to": "00:00:56,880"
+			},
+			"offsets": {
+				"from": 54000,
+				"to": 56880
+			},
+			"text": "高病發場景、私有化和專屬線路"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,880",
+				"to": "00:00:58,720"
+			},
+			"offsets": {
+				"from": 56880,
+				"to": 58720
+			},
+			"text": "按業務需要繼續擴展"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,720",
+				"to": "00:01:00,440"
+			},
+			"offsets": {
+				"from": 58720,
+				"to": 60440
+			},
+			"text": "模型會繼續變多"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,440",
+				"to": "00:01:03,760"
+			},
+			"offsets": {
+				"from": 60440,
+				"to": 63760
+			},
+			"text": "真正重要的,是你能不能更快把他們用起來"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,760",
+				"to": "00:01:07,080"
+			},
+			"offsets": {
+				"from": 63760,
+				"to": 67080
+			},
+			"text": "SuperToken,讓多模型不再是一堆名字"
+		}
+	]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T12:23:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-DeepSeek-Kill-Zone观点/post.md",
+    "sha256": "d1cc16a4ff576239add17b2511c982bb1ec09e71db3b05ba46b528840009c393"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "DeepSeek Kill Zone：纯纯AI观点",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "50d03136d8e22eb6f1d9f51dae2ef2e59df43f72d491bbd9ca6f5c05ca623033",
+    "body_start_sentinel": "这张图有道理，但“DeepSeek Kill Zone”更像竞争格局草图，不是一条能直接量化的“斩杀线”。",
+    "body_end_sentinel": "对中国团队也一样，降成本是第一步；能不能留住用户，才是第二条曲线。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

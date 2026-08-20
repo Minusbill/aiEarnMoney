@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T20:37:50.232Z",
+  "handle": "Google",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 8,
+      "returned": 22,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2082861483055075450",
+          "url": "https://x.com/Google/status/2082861483055075450",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "Introducing Gemini Robotics 2: the next era of truly adaptable robots from @GoogleDeepMind 🤖\n\nPowered by three new models, it brings whole-body control, fine dexterity, and teamwork to complex tasks — making robots more helpful in the real world. https://t.co/aey7mLztYc",
+          "createdAt": "2026-07-30T16:10:49.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 183,
+            "retweets": 313,
+            "likes": 2218,
+            "views": 465464
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082842377991933952/vid/avc1/1536x1920/JX40LwH70XgCH5n5.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084375451728842892",
+          "url": "https://x.com/Google/status/2084375451728842892",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @madebygoogle: To switch phones, you have to be open to what’s new. And to what opens. \n\nGoogle #Pixel11 Pro Fold.\n\nAsk more of your pho…",
+          "createdAt": "2026-08-03T20:26:48.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 82,
+            "likes": 0,
+            "views": 10023
+          },
+          "media": []
+        },
+        {
+          "id": "2084336530282123453",
+          "url": "https://x.com/Google/status/2084336530282123453",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @antigravity: Here’s a roundup of some of the latest agent workflows, interactive demos, and build guides from our community 🧵",
+          "createdAt": "2026-08-03T17:52:08.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 0,
+            "retweets": 65,
+            "likes": 0,
+            "views": 17221
+          },
+          "media": []
+        },
+        {
+          "id": "2084306026577244627",
+          "url": "https://x.com/Google/status/2084306026577244627",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "Gemini Spark can now tap into @GoogleChrome’s auto browse feature to take care of complex errands for you online 🔎\n\nWith your permission, Gemini Spark can use your logged-in accounts to take care of tasks like scheduling viewings for apartments you've saved or researching flight options and starting the booking process.",
+          "createdAt": "2026-08-03T15:50:55.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 97,
+            "retweets": 121,
+            "likes": 1194,
+            "views": 290758
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084305032363565056/vid/avc1/3840x2160/e5VWuCclvUAQChAd.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084306029160943642",
+          "url": "https://x.com/Google/status/2084306029160943642",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "This all works while protecting against security threats like prompt injection. Auto browse is designed to keep you in control by handing sensitive actions, like payments, back to you for confirmation.\n\nThis integration is rolling out to Google AI Pro and Ultra subscribers in the U.S., and will expand to additional regions in the future.\n\nLearn more ↓ https://t.co/8cDYF0MAeL",
+          "createdAt": "2026-08-03T15:50:56.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 3,
+            "retweets": 5,
+            "likes": 46,
+            "views": 21138
+          },
+          "media": []
+        },
+        {
+          "id": "2083306701734744192",
+          "url": "https://x.com/Google/status/2083306701734744192",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @OfficialLoganK: A conversation with the Google DeepMind Robotics team about our latest Gemini Robotics 2 model, the arc of robotics pro…",
+          "createdAt": "2026-07-31T21:39:58.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 48,
+            "likes": 0,
+            "views": 20475
+          },
+          "media": []
+        },
+        {
+          "id": "2083304489558167635",
+          "url": "https://x.com/Google/status/2083304489558167635",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @GeminiApp: Gemini Spark is rolling out to Google AI Pro users outside the U.S.\n\nSpark is your personal AI agent that works in the backg…",
+          "createdAt": "2026-07-31T21:31:10.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 0,
+            "retweets": 254,
+            "likes": 0,
+            "views": 17231
+          },
+          "media": []
+        },
+        {
+          "id": "2083234370337296815",
+          "url": "https://x.com/Google/status/2083234370337296815",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @GeminiApp: This month’s Gemini Drops brings even more intelligence and agentic power to your desktop and mobile experience. \n\nLet's div…",
+          "createdAt": "2026-07-31T16:52:33.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 82,
+            "likes": 0,
+            "views": 22533
+          },
+          "media": []
+        },
+        {
+          "id": "2083225953526845894",
+          "url": "https://x.com/Google/status/2083225953526845894",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "Need to find a fall internship, study for an upcoming admissions exam or master a new skill? Here are 10 ways our AI tools can help ↓\n\n🗓️ Build a dashboard to track internship opportunities and application deadlines using Canvas in AI Mode. Simply open AI Mode and turn on the Canvas tool to open a dedicated workspace. Then try a conversational prompt, like: “Build me a dashboard to find information on fall internships in NYC focused on marketing and communications in fashion. Include details on deadlines and application requirements.”\n\n🎤 Prep for upcoming interviews by rehearsing with Gemini Live. You can have a natural, free-flowing conversation out loud — just like you would in an interview. Plus, you can ask the @GeminiApp for real-time feedback on your delivery, pacing and tone.\n\n✏️ Create custom study guides for summer courses using AI Mode in Search. Just select the Canvas tool from the plus (+) menu and ask AI Mode in Search to make you a comprehensive study guide, complete with relevant links and images. You can then ask follow-up questions, upload your notes to add more context and share a link to the guide with your classmates or export it to @googledocs.\n\n📹 Explore a hobby or pick up a new creative project with YouTube Learning. On select @YouTube videos, you can tap the “Ask” button to get a summary of its key points and even create a brief quiz on its contents — all without leaving the video.\n\n🎓 Prep for tests with study notebooks in Gemini. After assessing your knowledge gaps with a diagnostic quiz, Gemini will keep you on track with bite-sized lessons and progress checks.\n\n🔎 Learn a new skill with Search Live. Just open the Google app and tap the Live icon under the search bar. Then point your camera at anything in your environment you want to know more about. Try asking for advice or for tips on how to use certain tools or equipment.\n\n🎧 Turn your notes into a podcast with Gemini Notebook (formerly NotebookLM). Upload your notes, then use the Audio Overview feature to create a podcast between two AI hosts discussing your notes. You can even interrupt the hosts with questions if you don’t understand something.\n\n📃 Workshop your resume and cover letter with Gemini Notebook. Create a notebook for your job or internship search, then upload all your career clutter — like old projects, positive feedback and resumes. @Gemini_Notebook can fine-tune your application materials, identify key strengths, and turn your background experience into a coherent narrative that you can pitch to employers.\n\n⚽ Get instant feedback on your sports form with Gemini video analysis. Record a quick clip of yourself in action, and ask Gemini how you can improve.\n\n🧠 Brainstorm internship options and explore possible job opportunities with Career Dreamer. Just input your experiences, skills and interests and find potential career paths tailored to your background.",
+          "createdAt": "2026-07-31T16:19:06.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 72,
+            "retweets": 158,
+            "likes": 1299,
+            "views": 824566
+          },
+          "media": []
+        },
+        {
+          "id": "2083225955477213461",
+          "url": "https://x.com/Google/status/2083225955477213461",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "For a full breakdown ↓\nhttps://t.co/lOyt8I5NtE",
+          "createdAt": "2026-07-31T16:19:06.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 2,
+            "retweets": 8,
+            "likes": 58,
+            "views": 27994
+          },
+          "media": []
+        },
+        {
+          "id": "2083211218773229860",
+          "url": "https://x.com/Google/status/2083211218773229860",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @googledevs: Raph vibe coded an e-ink picture frame with Gemini 3.6 Flash and Nano Banana that helps his family start their day. \n\nLearn…",
+          "createdAt": "2026-07-31T15:20:33.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 27,
+            "likes": 0,
+            "views": 23186
+          },
+          "media": []
+        },
+        {
+          "id": "2082945661377683752",
+          "url": "https://x.com/Google/status/2082945661377683752",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @GeminiApp: Gemini Spark 🤝 @GoogleChrome\n\nGemini Spark is now integrated with auto browse in Google Chrome. With your permission, Spark…",
+          "createdAt": "2026-07-30T21:45:19.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 261,
+            "likes": 0,
+            "views": 19714
+          },
+          "media": []
+        },
+        {
+          "id": "2082942126996746266",
+          "url": "https://x.com/Google/status/2082942126996746266",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @GoogleDeepMind: This is how Gemini Robotics 2 helps @Apptronik’s Apollo 2 use whole body intelligence to pack for a sports game ↓ https…",
+          "createdAt": "2026-07-30T21:31:16.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 153,
+            "likes": 0,
+            "views": 17041
+          },
+          "media": []
+        },
+        {
+          "id": "2082939059182215325",
+          "url": "https://x.com/Google/status/2082939059182215325",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @tulseedoshi: Excited to see Gemini 3.6 Flash deliver frontier-level accuracy at $2.41/query and 164s. \n\nTry Gemini 3.6 Flash for financ…",
+          "createdAt": "2026-07-30T21:19:05.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 20,
+            "likes": 0,
+            "views": 18759
+          },
+          "media": []
+        },
+        {
+          "id": "2082919204765024543",
+          "url": "https://x.com/Google/status/2082919204765024543",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @ChanduThota: A picture is worth a thousand words - even in a well-crafted Google Doc :)\n\nPowered by Nanobanana 🍌, you can now create an…",
+          "createdAt": "2026-07-30T20:00:11.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 0,
+            "retweets": 17,
+            "likes": 0,
+            "views": 20223
+          },
+          "media": []
+        },
+        {
+          "id": "2082895574294987211",
+          "url": "https://x.com/Google/status/2082895574294987211",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @NewsFromGoogle: Gemini 3.6 Flash and 3.5 Flash-Lite are helping builders balance speed, efficiency, and intelligence — at scale. \n\nHere…",
+          "createdAt": "2026-07-30T18:26:17.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 0,
+            "retweets": 24,
+            "likes": 0,
+            "views": 22684
+          },
+          "media": []
+        },
+        {
+          "id": "2082861664022532134",
+          "url": "https://x.com/Google/status/2082861664022532134",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "Learn more ↓ https://t.co/Ivf8AWzyWt",
+          "createdAt": "2026-07-30T16:11:33.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 3,
+            "retweets": 5,
+            "likes": 47,
+            "views": 25172
+          },
+          "media": []
+        },
+        {
+          "id": "2082850448193589435",
+          "url": "https://x.com/Google/status/2082850448193589435",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @OfficialLoganK: Introducing Gemini Robotics ER 2, our latest robotics embodied reasoning model based on Gemini. \n\nSo much progress from…",
+          "createdAt": "2026-07-30T15:26:58.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 0,
+            "retweets": 170,
+            "likes": 0,
+            "views": 22974
+          },
+          "media": []
+        },
+        {
+          "id": "2082844315420602827",
+          "url": "https://x.com/Google/status/2082844315420602827",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "RT @GoogleDeepMind: One brain. For any robot. 🤖\n\nWe’re launching Gemini Robotics 2: our next-generation physical AI bringing full body inte…",
+          "createdAt": "2026-07-30T15:02:36.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 0,
+            "retweets": 825,
+            "likes": 0,
+            "views": 21136
+          },
+          "media": []
+        },
+        {
+          "id": "2082834775757177228",
+          "url": "https://x.com/Google/status/2082834775757177228",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "Now you can transform any place with Nano Banana 2’s image generation capabilities right in @GoogleEarth.  🍌Visualize what your city looked like a century ago, reimagine an empty lot as a community garden, brainstorm professional real estate plans, and more.\n\nJust zoom in to a place in Google Earth on web, tap “create image,” and type whatever you want to see — or try one of the five prompts in this 🧵",
+          "createdAt": "2026-07-30T14:24:42.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 75,
+            "retweets": 107,
+            "likes": 679,
+            "views": 310963
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082833216730206208/vid/avc1/1080x1440/ZnakvNxP6Q07r3la.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082834784770724330",
+          "url": "https://x.com/Google/status/2082834784770724330",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "Reimagine your favorite place: “Transform the Google Mountain View campus into a futuristic sci-fi utopia with glowing walkways, glass biodomes, flying transport pods, and trees wrapped around buildings.”",
+          "createdAt": "2026-07-30T14:24:44.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 6,
+            "retweets": 3,
+            "likes": 41,
+            "views": 22026
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082834394834776064/vid/avc1/1920x1080/VyXVCjMh7EfMrDLy.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082834786310123787",
+          "url": "https://x.com/Google/status/2082834786310123787",
+          "handle": "Google",
+          "authorName": "Google",
+          "verified": true,
+          "text": "Image generation with Nano Banana is rolling out globally today for @GoogleEarth web users. Explore more ways it can help bring your ideas to life ↓ https://t.co/j8qhg2Go2X",
+          "createdAt": "2026-07-30T14:24:44.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 2,
+            "retweets": 2,
+            "likes": 36,
+            "views": 22341
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

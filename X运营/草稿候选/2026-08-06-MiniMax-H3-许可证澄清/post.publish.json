@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T02:02:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-MiniMax-H3-许可证澄清/post.md",
+    "sha256": "5527af283a4dd293080b526c25ca7e22617bd878dd88df6238912cc4c34c264c"
+  },
+  "content": {
+    "kind": "x-reply",
+    "title": "MiniMax H3 许可证边界补充",
+    "summary": "对 8 月 3 日 H3 开放权重帖补充官方许可证问答中的正式授权路径和 API 全球可用边界。",
+    "body_heading": "X正文",
+    "body_sha256": "430ce8f337a29807fa72549b458b71887d2a5ae70270f67319f85ccc18173f8e",
+    "body_start_sentinel": "补充一个容易误读的许可证边界：美国、欧盟、英国、韩国暂时不在 H3 开放权重的社区许可范围，但组织可以提交正式授权申请，MiniMax 会按部署场景和合规控制审核。API 仍按官方问答说明全球可用。",
+    "body_end_sentinel": "所以“受限地区不能直接下载即用”成立，“这些地区永久不能用”不成立。官方问答：https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/QA-about-License.md",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "reply": {
+    "in_reply_to": "https://x.com/memegoai/status/2084239361823097257"
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "zero_placeholders",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "image_hashes_exact",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "image_count_exact",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "zero_local_or_base64_references",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "section_order_preserved",
+        "detail": "required_gates is missing this mandatory gate"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:57.205Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T14:23:37+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Manus-独立运营-数据迁移/post.md",
+    "sha256": "c166ab4b73606e6e3ea92b6cfb0e13d278d609c96d36f99795310a91ad7b20db"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Manus 独立运营：先备份数据",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "7e2ca31c6cb86ddbb47e847c09f451d3f11625b3e43cefb006d43688dc76846b",
+    "body_start_sentinel": "Manus 恢复独立运营后，受影响用户要先备份数据，再处理其他事情。",
+    "body_end_sentinel": "官方公告：https://x.com/ManusAI/status/2087162893796327868 备份入口：https://manus.im/backup",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2087431604922875938 2026-08-12-Manus-独立运营-数据迁移 SIMILAR 1 https://x.com/memegoai/status/2087431604922875938 2026-08-12-Manus-独立运营-数据迁移 SIMILAR 0.0212 https://x.com/memegoai/status/2087279281915506973 2026-08-12-Grok-Bot-早期测试 SIMIL"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-12T15:51:18.187Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

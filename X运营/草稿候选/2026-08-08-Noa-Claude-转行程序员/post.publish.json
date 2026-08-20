@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-08T11:05:03+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-Noa-Claude-转行程序员/post.md",
+    "sha256": "31c0d5801893a7ee00e602b9dfe773bb4cde0f195eecbbfe129e69a2214158e7"
+  },
+  "content": {
+    "kind": "report",
+    "title": "前 AV 女优 Noa 退圈后做程序员：她说用 Claude 做网页和自动化",
+    "summary": "日本前 AV 女优 Noa 公开说，自己去年退圈后开始以程序员身份工作，用 Claude 做自动化和网页制作。身份反差带来热度，真正值得看的，是 AI 如何缩短个人拿出第一版作品的时间。",
+    "body_heading": "X正文",
+    "body_sha256": "ea74a17fab7c88699f8290623fe7a3ac63969ad296539455375ea24f532a991f",
+    "body_start_sentinel": "前 AV 女优退圈后做程序员，还说自己用 Claude 做网页和自动化。这条自述的传播点很直接：职业反差足够大。",
+    "body_end_sentinel": "信息截至：2026-08-08（北京时间）。当事人原帖在本次 Apidance 回读中未返回内容，文中的事实均归因于两家媒体对其自述的转引；四张配图均为纯纯AI原创解释图，不代表当事人的真实工作场景。",
+    "sections": [
+      "已确认的事实",
+      "Claude 实际帮到哪一步？",
+      "原型不是交付",
+      "一个个案，不是一张职业趋势图",
+      "来源与说明"
+    ],
+    "expected_image_count": 4,
+    "images": [
+      {
+        "index": 1,
+        "alt": "封面：Noa 的公开自述与 Claude",
+        "source": "images/01-cover.png",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-Noa-Claude-转行程序员/images/01-cover.png",
+        "exists": true,
+        "sha256": "fe1e0b7e302f399cd4e8440fb2f8ba1d05e2907c52fabe474db09b3fc1f16d2e"
+      },
+      {
+        "index": 2,
+        "alt": "媒体转引的 Noa 原话",
+        "source": "images/02-source-quote.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-Noa-Claude-转行程序员/images/02-source-quote.png",
+        "exists": true,
+        "sha256": "3d7b4a6c0ea750277584b73b3ef0b835331c1c8275dfcf89a4e8f858b6184068"
+      },
+      {
+        "index": 3,
+        "alt": "从需求到交付的工作流",
+        "source": "images/03-claude-workflow.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-Noa-Claude-转行程序员/images/03-claude-workflow.png",
+        "exists": true,
+        "sha256": "5180881e1873e4477ae0034a3293a552552a25482f4eaf6c2a5a37f2fc266501"
+      },
+      {
+        "index": 4,
+        "alt": "这条故事的事实边界",
+        "source": "images/04-evidence-boundary.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-Noa-Claude-转行程序员/images/04-evidence-boundary.png",
+        "exists": true,
+        "sha256": "bdfadfbce1a56f71092dc259d233de47578a4f25b643f3360453c8642c65d3ed"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "dedupe",
+        "detail": "FAIL: text_conflicts=1 hours=72 CONFLICT https://x.com/memegoai/status/2085929657765896682 2026-08-08-Noa-Claude-转行程序员 SIMILAR 1 https://x.com/memegoai/status/2085929657765896682 2026-08-08-Noa-Claude-转行程序员 SIMILAR 0.0154 https://x.com/memegoai/status/2085297388957344096 MiniMax-H3-视频大模型-公众号-2026-08"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-08T03:25:59.194Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

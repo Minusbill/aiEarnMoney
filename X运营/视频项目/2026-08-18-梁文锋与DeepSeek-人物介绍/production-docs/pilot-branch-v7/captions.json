@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0",
+  "timingStatus": "candidate_audio_aligned",
+  "authoritativeText": "production-docs/pilot-branch-v7/narration.txt",
+  "sourceDerivation": "连续摘自 production-docs/narration.txt；显示文字不使用 ASR 转录。",
+  "segments": [
+    { "startSec": 0, "endSec": 1.32, "text": "2023 年，量化业务仍在运行。" },
+    { "startSec": 1.32, "endSec": 4.18, "text": "梁文锋决定再往前走一步。他在采访里说，" },
+    { "startSec": 4.18, "endSec": 8.04, "text": "团队独立建立了一家新公司，名字叫深度求索，" },
+    { "startSec": 8.04, "endSec": 10.02, "text": "幻方是出资方之一。" },
+    { "startSec": 10.02, "endSec": 15.41, "text": "新公司没有先追一款容易变现的应用。目标很直接：" },
+    { "startSec": 15.41, "endSec": 17.911, "text": "“做研究，做探索。”" }
+  ]
+}

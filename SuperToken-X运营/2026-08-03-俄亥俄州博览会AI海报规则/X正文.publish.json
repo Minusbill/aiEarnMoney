@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T07:49:46+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-03-俄亥俄州博览会AI海报规则/X正文.md",
+    "sha256": "4c54c563f02797a4dd154705f52d53522894d0de68d8138ac4edd3185e30c051"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "俄亥俄州博览会：今年允许 AI，明年比赛禁用",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "18597c931b9e1d2e6b60d14429d216d36e435156edfd5877f2a146aa10050cbd",
+    "body_start_sentinel": "俄亥俄州博览会今年的海报比赛，允许申报时使用 AI；明年要禁用了。",
+    "body_end_sentinel": "来源：Ohio State Fair 官方 Poster Contest 页面；规则调整与获奖信息以官网为准",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

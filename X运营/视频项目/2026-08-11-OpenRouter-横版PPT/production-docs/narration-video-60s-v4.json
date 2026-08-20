@@ -1,0 +1,22 @@
+{
+  "version": "4.0",
+  "title": "OpenRouter：模型调用的入口为什么值钱",
+  "language": "zh-CN",
+  "aspectRatio": "16:9",
+  "audio": {
+    "provider": "volcengine_seed",
+    "voice": "vivi2",
+    "speedRatio": -5,
+    "strategy": "single_take",
+    "selectionReason": "采用受控池中定位为成年、自然、灵动、松弛的 Vivi 2.0；整条旁白一次生成，避免跨段重置音色和语气，并保留解释型口播的自然停顿。"
+  },
+  "fullText": "模型越来越多，调用却更麻烦。接口、价格、可用性，一直在变。OpenRouter 把选择和路由，收进一个入口。\n\n它的创始人 Alex Atallah 之前做过 OpenSea。二零二三年，他把聚合的思路，带到了模型调用。\n\nOpenRouter 不训练模型。它官网列出四百多个模型，来自七十多家供应商。统一接口、计费，还有故障切换，都是它在做的事。\n\n五月，OpenRouter 宣布完成一点一三亿美元 B 轮融资。融资不能证明长期价值，但模型入口，已经开始被当作基础设施来评估。\n\n据《华尔街日报》报道，Stripe 正在洽谈收购 OpenRouter，潜在价格约一百亿美元。双方没有宣布成交。\n\n所以值得看的，不只是这笔传闻。当厂商能直连、客户能自建时，这个入口还剩下什么。答案只能靠长期的稳定性和可控性。",
+  "blocks": [
+    { "id": "01", "slide": 1, "weight": 49, "text": "模型越来越多，调用却更麻烦。接口、价格、可用性，一直在变。OpenRouter 把选择和路由，收进一个入口。", "sourceStatus": "解释" },
+    { "id": "02", "slide": 2, "weight": 42, "text": "它的创始人 Alex Atallah 之前做过 OpenSea。二零二三年，他把聚合的思路，带到了模型调用。", "sourceStatus": "已确认事实" },
+    { "id": "03", "slide": 3, "weight": 56, "text": "OpenRouter 不训练模型。它官网列出四百多个模型，来自七十多家供应商。统一接口、计费，还有故障切换，都是它在做的事。", "sourceStatus": "公司产品说明" },
+    { "id": "04", "slide": 5, "weight": 53, "text": "五月，OpenRouter 宣布完成一点一三亿美元 B 轮融资。融资不能证明长期价值，但模型入口，已经开始被当作基础设施来评估。", "sourceStatus": "公司公告加编辑解释" },
+    { "id": "05", "slide": 6, "weight": 52, "text": "据《华尔街日报》报道，Stripe 正在洽谈收购 OpenRouter，潜在价格约一百亿美元。双方没有宣布成交。", "sourceStatus": "媒体报道，未确认交易" },
+    { "id": "06", "slide": 8, "weight": 50, "text": "所以值得看的，不只是这笔传闻。当厂商能直连、客户能自建时，这个入口还剩下什么。答案只能靠长期的稳定性和可控性。", "sourceStatus": "编辑结论" }
+  ]
+}

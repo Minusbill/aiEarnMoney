@@ -1,0 +1,417 @@
+{
+  "schemaVersion": "1.3",
+  "verdict": "pending",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "candidateStatus": "historical_candidate_superseded_by_current_opening_contract",
+  "video": "final/rebuild-v12/unitree-deep-dive-master-v5-b-streamcopy-candidate.mp4",
+  "qaFile": "final/rebuild-v12/qa-v12.json",
+  "videoSha256": "ac96d421561e58c4312f7e068aa810e320cfdd4b98609d4f0d3350ed5804e296",
+  "reviewScope": "本文件只保留 Master V5 v12 B 正式单轨重封装版本的历史终审证据。v11 因同行产品画面按旧比例拉伸、与已测量字幕时间点错位而仅作历史失败证据。v12 和 v13 均未使用当前纯纯 chibi + 真实 G1/Go2 首帧，不能再作为当前母版或发布文件；重新取得当前全片候选后，必须新建同 SHA 的终审证据。",
+  "machinePreflight": {
+    "verifiedAt": "2026-08-15T18:56:56.739Z",
+    "durationSec": 371.88,
+    "audioSync": "正式 B 旁白 SHA cf73192d5cfac1e8a7f19bc2045d2fb279cf4d181a2ac2c3d25b85d4fa97fbf2；以 stream copy 封装，五窗口均为 0ms，容差 20ms。",
+    "visualFlash": "瞬时脉冲 0；扫描报告中的 32 个持续变化已逐项登记，仍待人工结论。",
+    "loudness": "-21.9 LUFS、-7.2 dBTP；尚未完成移动端听感与最终响度处理。"
+  },
+  "reviewKit": {
+    "purpose": "full-transition-motion-review 逐项绑定 v12 的 32 个扫描持续变化；peer review 专门抽查同行对象、字幕与图表时钟。两者均为机器生成的待人工审阅证据，不能替代完整观看或三段人声试听。",
+    "sourceVideoSha256": "ac96d421561e58c4312f7e068aa810e320cfdd4b98609d4f0d3350ed5804e296",
+    "clips": [
+      {
+        "type": "full_transition_frames",
+        "file": "final/rebuild-v12/full-transition-motion-review/motion-review.json",
+        "sha256": "ee8837aaf608a85694c70e3ef13020d384a1fd0647d43100adf3705e4c244bf5",
+        "status": "pending_human_review"
+      },
+      {
+        "type": "peer_caption_clock_frames",
+        "file": "final/rebuild-v12/motion-review-peer-v12/motion-review.json",
+        "sha256": "6d397f3eb27d23f03b615ee2d3af2dec4755a2a9e3da0a73d8f4f421f3374656",
+        "status": "pending_human_review"
+      },
+      {
+        "type": "chapter_review_copies",
+        "file": "final/rebuild-v12/review-pack/README.md",
+        "sha256": "7ae8d251bf85c96f86105383864343d23dae0d63e98335ac6616b9dbe3005f38",
+        "status": "pending_human_review"
+      },
+      {
+        "type": "platform_cover_contact_sheet",
+        "file": "final/rebuild-v12/cover-review/contact-sheet.png",
+        "sha256": "1993cfa32becdb7a2e4c2ce2022d38d8d5a0fe61c3dee10db96490dbc9459c56",
+        "status": "pending_human_review"
+      }
+    ]
+  },
+  "visualFlashReview": {
+    "reportFile": "final/rebuild-v12/qa-v12-visual-flash-scan.json",
+    "reportSha256": "f6360f62aabd5435bc1815668bf3076a1b017496ea11b96d2fed5a2d6b314c9b",
+    "videoSha256": "ac96d421561e58c4312f7e068aa810e320cfdd4b98609d4f0d3350ed5804e296",
+    "sustainedChanges": [
+      {
+        "startFrame": 116,
+        "endFrame": 116,
+        "midpointFrame": 116,
+        "status": "pending",
+        "narrativeReason": "2025 春晚节目窗口结束后，明确切入宇树 G1 官网产品动作，避免把节目镜头与 G1 混成同一型号。",
+        "handoffMechanism": "春晚节目窗口完整结束后，以直接硬切进入已建立的 G1 官网动作；不做透明叠读或跨源冻结。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 302,
+        "endFrame": 302,
+        "midpointFrame": 302,
+        "status": "pending",
+        "narrativeReason": "“春晚舞台之外，宇树到底是一家什么公司？”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 503,
+        "endFrame": 503,
+        "midpointFrame": 503,
+        "status": "pending",
+        "narrativeReason": "“春晚舞台之外，宇树到底是一家什么公司？”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 776,
+        "endFrame": 776,
+        "midpointFrame": 776,
+        "status": "pending",
+        "narrativeReason": "“卖什么、生意跑得怎样、还要证明什么？”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 858,
+        "endFrame": 858,
+        "midpointFrame": 858,
+        "status": "pending",
+        "narrativeReason": "“G1、Go2、B2：先看真实产品，再看定位。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 940,
+        "endFrame": 940,
+        "midpointFrame": 940,
+        "status": "pending",
+        "narrativeReason": "“G1、Go2、B2：先看真实产品，再看定位。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 1082,
+        "endFrame": 1082,
+        "midpointFrame": 1082,
+        "status": "pending",
+        "narrativeReason": "“G1、Go2、B2：先看真实产品，再看定位。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 1192,
+        "endFrame": 1192,
+        "midpointFrame": 1192,
+        "status": "pending",
+        "narrativeReason": "“G1、Go2、B2：先看真实产品，再看定位。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 1336,
+        "endFrame": 1336,
+        "midpointFrame": 1336,
+        "status": "pending",
+        "narrativeReason": "“G1、Go2、B2：先看真实产品，再看定位。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 1469,
+        "endFrame": 1469,
+        "midpointFrame": 1469,
+        "status": "pending",
+        "narrativeReason": "“G1、Go2、B2：先看真实产品，再看定位。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 2024,
+        "endFrame": 2024,
+        "midpointFrame": 2024,
+        "status": "pending",
+        "narrativeReason": "“三类产品如何进入收入结构？”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 2769,
+        "endFrame": 2769,
+        "midpointFrame": 2769,
+        "status": "pending",
+        "narrativeReason": "“四足销量增加，产品组合均价下降。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 3094,
+        "endFrame": 3094,
+        "midpointFrame": 3094,
+        "status": "pending",
+        "narrativeReason": "“人形销量和出货量，不能混着听。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 3394,
+        "endFrame": 3394,
+        "midpointFrame": 3394,
+        "status": "pending",
+        "narrativeReason": "“从 XDog 到今天：产品路线从哪里来？”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 3714,
+        "endFrame": 3714,
+        "midpointFrame": 3714,
+        "status": "pending",
+        "narrativeReason": "“从 XDog 到今天：产品路线从哪里来？”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 4504,
+        "endFrame": 4504,
+        "midpointFrame": 4504,
+        "status": "pending",
+        "narrativeReason": "“从 XDog 到今天：产品路线从哪里来？”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 5124,
+        "endFrame": 5124,
+        "midpointFrame": 5124,
+        "status": "pending",
+        "narrativeReason": "“收入增长之后，归母和扣非要分开看。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 5705,
+        "endFrame": 5705,
+        "midpointFrame": 5705,
+        "status": "pending",
+        "narrativeReason": "“收入增长之后，归母和扣非要分开看。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 5914,
+        "endFrame": 5914,
+        "midpointFrame": 5914,
+        "status": "pending",
+        "narrativeReason": "越疆 CRA 的真实产品镜头在对应口播开始后建立。",
+        "handoffMechanism": "用下一对象的完整不透明产品/图表状态直接接住旁白时间点；不在两种产品或两组可读数据之间透明叠加。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 6032,
+        "endFrame": 6032,
+        "midpointFrame": 6032,
+        "status": "pending",
+        "narrativeReason": "云深处绝影 X30 的真实产品镜头在对应口播开始后建立。",
+        "handoffMechanism": "用下一对象的完整不透明产品/图表状态直接接住旁白时间点；不在两种产品或两组可读数据之间透明叠加。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 6150,
+        "endFrame": 6150,
+        "midpointFrame": 6150,
+        "status": "pending",
+        "narrativeReason": "乐聚 KUAVO 的真实产品镜头在对应口播开始后建立。",
+        "handoffMechanism": "用下一对象的完整不透明产品/图表状态直接接住旁白时间点；不在两种产品或两组可读数据之间透明叠加。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 6274,
+        "endFrame": 6274,
+        "midpointFrame": 6274,
+        "status": "pending",
+        "narrativeReason": "同行经营图在“经营数据不能读成技术总榜”开始时建立。",
+        "handoffMechanism": "用下一对象的完整不透明产品/图表状态直接接住旁白时间点；不在两种产品或两组可读数据之间透明叠加。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 6992,
+        "endFrame": 6992,
+        "midpointFrame": 6992,
+        "status": "pending",
+        "narrativeReason": "同行比较边界在“技术水平还要回到具体任务”开始时建立。",
+        "handoffMechanism": "用下一对象的完整不透明产品/图表状态直接接住旁白时间点；不在两种产品或两组可读数据之间透明叠加。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 7117,
+        "endFrame": 7117,
+        "midpointFrame": 7117,
+        "status": "pending",
+        "narrativeReason": "“先看同行做什么产品，再看经营口径。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 7350,
+        "endFrame": 7350,
+        "midpointFrame": 7350,
+        "status": "pending",
+        "narrativeReason": "“海外各自解决什么任务，不做经营排名。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 7476,
+        "endFrame": 7476,
+        "midpointFrame": 7476,
+        "status": "pending",
+        "narrativeReason": "“海外各自解决什么任务，不做经营排名。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 7587,
+        "endFrame": 7587,
+        "midpointFrame": 7587,
+        "status": "pending",
+        "narrativeReason": "“海外各自解决什么任务，不做经营排名。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 7691,
+        "endFrame": 7691,
+        "midpointFrame": 7691,
+        "status": "pending",
+        "narrativeReason": "“海外各自解决什么任务，不做经营排名。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 7867,
+        "endFrame": 7867,
+        "midpointFrame": 7867,
+        "status": "pending",
+        "narrativeReason": "“海外各自解决什么任务，不做经营排名。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 8542,
+        "endFrame": 8542,
+        "midpointFrame": 8542,
+        "status": "pending",
+        "narrativeReason": "“行业空间不是订单，关键还在任务、成本和复购。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 9514,
+        "endFrame": 9514,
+        "midpointFrame": 9514,
+        "status": "pending",
+        "narrativeReason": "“融资、发行市值和估值倍数，不能混成一个数字。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 10278,
+        "endFrame": 10278,
+        "midpointFrame": 10278,
+        "status": "pending",
+        "narrativeReason": "“从舞台到市场，最终要看收入和利润能否继续对上。”章节内的已计划事实状态变化；该帧保留给人工确认读屏、节奏和对象连续性。",
+        "handoffMechanism": "在同一章节中以单一、全不透明的事实对象、图表或关系状态建立变化；不同时保留两组可读主状态。",
+        "reviewer": "",
+        "reviewedAt": ""
+      }
+    ],
+    "pendingSustainedChangeCount": 32,
+    "pendingSustainedChangeBoundary": "v12 的 32 个持续变化均已逐项绑定扫描帧、叙事理由和承接机制，但没有人工签收。仅可作为人工复核清单，不能通过视觉终审。",
+    "fullTransitionMotionReview": "final/rebuild-v12/full-transition-motion-review/motion-review.json",
+    "fullTransitionMotionReviewSha256": "ee8837aaf608a85694c70e3ef13020d384a1fd0647d43100adf3705e4c244bf5",
+    "peerCaptionClockMotionReview": "final/rebuild-v12/motion-review-peer-v12/motion-review.json",
+    "peerCaptionClockMotionReviewSha256": "6d397f3eb27d23f03b615ee2d3af2dec4755a2a9e3da0a73d8f4f421f3374656",
+    "outroMotionReview": "final/rebuild-v10/outro-motion-review/motion-review.json",
+    "outroMotionReviewSha256": "c41102bd62ea4e45944094dbcb4268815502c69358576ce5968bc9a0e89bda6a",
+    "outroMotionReviewBoundary": "该片尾专项帧审仅绑定历史 v10；v12 继续使用其同源 B2 派生素材，但完整候选的转场证据以 fullTransitionMotionReview 为准。"
+  },
+  "gates": {
+    "facts": {
+      "status": "pending",
+      "timecode": "",
+      "note": "待人工核对 v12 的春晚、产品、人物、同行、数据与估值的事实/权利边界。"
+    },
+    "spoken": {
+      "status": "pending",
+      "timecode": "",
+      "note": "待试听 v12 正式单请求 B 旁白的开头、中段、03:42–03:58 与结尾。"
+    },
+    "rhythm": {
+      "status": "pending",
+      "timecode": "",
+      "note": "待完整观看 v12，确认产品停留、同行比较与章节交接。"
+    },
+    "sync": {
+      "status": "pending",
+      "timecode": "",
+      "note": "机器五窗口为 0ms；同行段已按字幕时间重锚，仍待人工确认口播、字幕和切镜。"
+    },
+    "visual": {
+      "status": "pending",
+      "timecode": "",
+      "note": "待审 v12 的 32 个持续变化、图表安全区和 480px 可读性。"
+    },
+    "mix": {
+      "status": "pending",
+      "timecode": "",
+      "note": "待移动端人声清晰度、响度和真峰值人工结论。"
+    }
+  }
+}

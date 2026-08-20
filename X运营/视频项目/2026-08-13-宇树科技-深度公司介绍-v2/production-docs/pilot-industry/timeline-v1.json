@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "purpose": "用正式 B 旁白的行业条件段，验证 GGII 两个不同货币口径的 2030 市场预测能与宇树订单、收入和国家比较严格分开，并把叙事落到任务、成本与持续付费条件。",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 30.268,
+  "timingAuthority": {
+    "file": "audio/pilots/industry-chapter-v1-271.415-301.683.wav",
+    "sha256": "80c864bb8e5627a548c9d8b810e66c97cccfa3b4461e9e8844214ca935d74b5d",
+    "durationSec": 30.268,
+    "sourceRangeSec": { "start": 271.415, "end": 301.683 },
+    "sourceAudio": "audio/narration.mp3",
+    "sourceAudioSha256": "18b3da2988648e44a050b422758739a041ec9650684c2c2833df5714ca0f7461",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "performance": "B：成熟、亲近、思路型科技讲解。"
+  },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "sourceRole": "reviewed_narration",
+    "authoritativeText": "production-docs/narration.txt",
+    "authoritativeTextSha256": "6ff4f8810b195c74b77c06fd8211a063a806dc3251a2820d5e824e961e9f15c5",
+    "captionsFile": "production-docs/captions.json",
+    "asr": { "role": "timing_only", "file": "audio/auditions/single-request-v4-listener-package/timing-only.json" }
+  },
+  "renderer": "remotion:UnitreeIndustryConditionsPilotV1",
+  "beats": [
+    { "id": "two-currency-forecasts", "startSec": 0, "endSec": 15.6, "intent": "从两张招股书引用的原始页建立出处，再分别呈现 2030 年人形 150 亿美元与四足超过 80 亿元人民币的预测。" },
+    { "id": "forecast-boundary", "startSec": 15.6, "endSec": 22.2, "intent": "明确两套货币口径不可相加，也不构成宇树订单。" },
+    { "id": "commercialization-conditions", "startSec": 22.2, "endSec": 30.268, "intent": "将行业空间落回可观察的任务重复性、成本和持续付费条件。" }
+  ]
+}

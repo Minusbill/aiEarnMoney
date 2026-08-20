@@ -1,0 +1,21 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "public_url": "https://x.com/memegoai/status/2084894098838978894",
+  "published_at": "2026-08-05T06:47:43.000Z",
+  "body_text_match": true,
+  "body_text": "Ling-3.0-flash 的权重已经落到 Hugging Face。\n\n模型卡写的是总 124B、每 token 激活 5.1B，MIT 许可；但官方 SGLang/vLLM 示例都是 4 GPU，不能把“5.1B 激活”理解成单卡 5B 模型。模型卡里的 benchmark 和 Agent 体验，先按发布方口径看。\n\n我还没跑过：https://huggingface.co/inclusionAI/Ling-3.0-flash",
+  "observed_body_text": "Ling-3.0-flash 的权重已经落到 Hugging Face。\n\n模型卡写的是总 124B、每 token 激活 5.1B，MIT 许可；但官方 SGLang/vLLM 示例都是 4 GPU，不能把“5.1B 激活”理解成单卡 5B 模型。模型卡里的 benchmark 和 Agent 体验，先按发布方口径看。\n\n我还没跑过：https://t.co/KLmYhWARvy",
+  "image_count": 0,
+  "editor_state": "published",
+  "publish_gate": "PASS",
+  "public_verification": {
+    "account": "@memegoai",
+    "source_link_card": "https://huggingface.co/inclusionAI/Ling-3.0-flash",
+    "metrics": {"views": 10, "likes": 0, "replies": 0, "reposts": 0, "bookmarks": null},
+    "captured_at": "2026-08-05T06:48:04.000Z",
+    "provider": "apidance-twitter-posts"
+  }
+}

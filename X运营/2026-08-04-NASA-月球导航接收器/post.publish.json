@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T09:29:48+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-04-NASA-月球导航接收器/post.md",
+    "sha256": "339e9a6b0c9ccf1eb922067902cf3d1321d81cd15d0f08bf2f1e2620ab39f20e"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "NASA 测试月球距离接收 GPS 信号",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "c3643484bf559d22efb627ee7d8b064b01b6d9607dbe125826cb1fb302371fad",
+    "body_start_sentinel": "月球也要“蹭”GPS 了。",
+    "body_end_sentinel": "月球导航，先从把地球的信号听清开始。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

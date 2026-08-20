@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T17:57:59+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读/wechat-image-post.md",
+    "sha256": "83c2a60f4fd51c323379fe03d6173bb37690532ba750a6b02a92ccef9a126a4c"
+  },
+  "content": {
+    "kind": "report",
+    "title": "看诺兰《奥德赛》前，先懂这5件事",
+    "summary": "",
+    "body_heading": "公众号贴图正文",
+    "body_sha256": "4ee4706dfeee21a150735d942fa1ce62c698ef9bcf4d4ef48a9dc7da34aa051e",
+    "body_start_sentinel": "十年战争，十年漂泊，一个人回家用了二十年。看诺兰《奥德赛》前，用 6 张图理清荷马史诗、24 卷时间线、人物关系和 IMAX 版本。无剧透，翻完再进场。",
+    "body_end_sentinel": "十年战争，十年漂泊，一个人回家用了二十年。看诺兰《奥德赛》前，用 6 张图理清荷马史诗、24 卷时间线、人物关系和 IMAX 版本。无剧透，翻完再进场。",
+    "sections": [],
+    "expected_image_count": 6,
+    "images": [
+      {
+        "index": 1,
+        "alt": "纯纯AI《奥德赛》无剧透观影导读封面",
+        "source": "../../../小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/00-cover-chunchun.png",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/00-cover-chunchun.png",
+        "exists": true,
+        "sha256": "70c7444a6664a9b1760e636536961b8be2e8cca8adf4e2cb0d8b2b1e11194113"
+      },
+      {
+        "index": 2,
+        "alt": "诺兰《奥德赛》电影官方竖版视觉",
+        "source": "../../../小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/00-cover-official.jpg",
+        "role": "cover",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/00-cover-official.jpg",
+        "exists": true,
+        "sha256": "2ad5e904006a76f61102e3a3291afbc8770bcc0656d91d0d0c8207018e1ec906"
+      },
+      {
+        "index": 3,
+        "alt": "《奥德赛》二十年故事时间与二十四卷叙事顺序",
+        "source": "../../../小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/02-twenty-year-timeline-xhs.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/02-twenty-year-timeline-xhs.png",
+        "exists": true,
+        "sha256": "ba9745d5ebb762dda5537bc8dc0c4fff789df0ea134fdd5c72f8e61115ad74d2"
+      },
+      {
+        "index": 4,
+        "alt": "《奥德赛》主要人物与返乡关系图",
+        "source": "../../../小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/03-character-map-xhs.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/03-character-map-xhs.png",
+        "exists": true,
+        "sha256": "c2c6462d4ec756b04c5e6ee7918674f46d7c3e3abe5c74dfa87fb8218460f9b0"
+      },
+      {
+        "index": 5,
+        "alt": "John Flaxman 构图、1805 年版画《Ulysses at the Table of Circe》，Met Open Access",
+        "source": "../../../小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/06-circe-met-cc0.jpg",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/06-circe-met-cc0.jpg",
+        "exists": true,
+        "sha256": "7349ca7dc5814e6262894e4df7482155ccdeae34e21b0031737023a7797ca66b"
+      },
+      {
+        "index": 6,
+        "alt": "诺兰《奥德赛》电影官网的 IMAX 70mm 官方视觉",
+        "source": "../../../小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/07-imax70mm-official.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/小红书运营/2026-08-10-诺兰-奥德赛-观影前导读/images/07-imax70mm-official.jpg",
+        "exists": true,
+        "sha256": "6f9d92baa9e5131048c87b75822c1fae2a789bf453190b59a6c93682c27a94e9"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "wechat",
+      "mode": "publish",
+      "account": "纯纯AI"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

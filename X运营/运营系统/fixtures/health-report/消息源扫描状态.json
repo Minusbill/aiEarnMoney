@@ -1,0 +1,19 @@
+{
+  "sources": {
+    "healthy": {
+      "lastAttemptAt": "2026-08-20T11:55:00.000Z",
+      "lastStatus": "success",
+      "consecutiveFailures": 0
+    },
+    "failing": {
+      "lastAttemptAt": "2026-08-20T11:58:00.000Z",
+      "lastStatus": "failure",
+      "consecutiveFailures": 3
+    },
+    "silent": {
+      "lastAttemptAt": "2026-08-20T11:00:00.000Z",
+      "lastStatus": "success",
+      "consecutiveFailures": 0
+    }
+  }
+}

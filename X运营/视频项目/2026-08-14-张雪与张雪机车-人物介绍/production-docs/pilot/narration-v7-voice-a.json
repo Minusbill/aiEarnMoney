@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v7_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v7-pilot-origin",
+    "delivery": "像纪录片旁白接住刚刚结束的年轻人原声。语气自然、有温度，先让观众看见十九岁的愿望，再落到修车和练车的日常。",
+    "emphasisPhrases": [
+      "想进摩托车队",
+      "愿意让他上场"
+    ],
+    "pausePolicy": "“镜头之外”后短停；最后一句留出能进入下一章的气口。",
+    "contextTexts": [
+      "像纪录片旁白接住刚刚结束的年轻人原声。语气自然、有温度，先让观众看见十九岁的愿望，再落到修车和练车的日常。",
+      "需要自然强调的词语：想进摩托车队、愿意让他上场。",
+      "停顿策略：“镜头之外”后短停；最后一句留出能进入下一章的气口。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v7-voice-a.txt",
+  "sourceTextSha256": "1fc60ee653ad1f3161a8527173f43377f1c4871acbf8241a51ba85a1de4cc83c",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "7ec2171a7f523f25af83ea68588bd1d213e119f04a063ecc6721d97ea5daf6a6",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v7-voice-a.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "d09e2d43738a895b6cb3102ff19bc29e866e50e3ef76b25a953cb74d99ab4866"
+  },
+  "measured": {
+    "durationSec": 18.168,
+    "sha256": "5c6db1dbeee4c93d8491385bc469cab735a47afd3ac0b49589188d3738aaa3fb",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T16:49:50.652Z",
+  "ttsChars": 88,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "1fc60ee653ad1f3161a8527173f43377f1c4871acbf8241a51ba85a1de4cc83c",
+    "reconstructedTextSha256": "1fc60ee653ad1f3161a8527173f43377f1c4871acbf8241a51ba85a1de4cc83c",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 88,
+      "sourceSegmentSha256": "1fc60ee653ad1f3161a8527173f43377f1c4871acbf8241a51ba85a1de4cc83c",
+      "requestChars": 88,
+      "requestText": "镜头里的张雪才十九岁，说自己想进摩托车队。镜头之外，他还在修车行干活，也在江边练车。节目记下他十六岁开始修车，十七岁自己开起车行。那时他想要的很实在：有一支车队，愿意让他上场。",
+      "requestTextSha256": "1fc60ee653ad1f3161a8527173f43377f1c4871acbf8241a51ba85a1de4cc83c",
+      "ttsChars": 88,
+      "sectionId": "zhangxue-v7-pilot-origin"
+    }
+  ]
+}

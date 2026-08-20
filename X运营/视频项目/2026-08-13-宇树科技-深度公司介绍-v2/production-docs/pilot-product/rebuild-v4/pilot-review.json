@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "status": "passed_representative_only",
+  "candidate": {
+    "file": "final/pilot-product/rebuild-v4/unitree-product-chapter-v4-candidate.mp4",
+    "sha256": "c2e687cd68fa79455463f1016ea55a49e982e23a80f879fda7775919182df628",
+    "qaFile": "final/pilot-product/rebuild-v4/qa.json",
+    "qaSha256": "8c99fa552031a3436e0887c316d885197e6695361fdda1d286bf92fb6957c947",
+    "motionReviewFile": "final/pilot-product/rebuild-v4/motion-review/motion-review.json",
+    "motionReviewSha256": "aef5dff06468cfea42daa03e6eb9c6a3107ab6c3e55e583c6ef98bb188355232"
+  },
+  "reviewPlan": {
+    "frames": [0, 38, 100, 133, 134, 175, 230, 256, 257, 330, 371, 372, 440, 475, 476, 520, 640, 695],
+    "humanChecks": [
+      "G1、Go2、B2 的名称、事实对象和口播对应。",
+      "每个切换点无白帧、黑帧、半透明叠页或两套可读状态。",
+      "Go2 与 B2 页面文字、顶部型号标签和底部单行字幕不互相遮挡。",
+      "B2 演示的工作人员和牵引线仍可见，标签没有夸大为自主任务。",
+      "音轨与字幕均映射正式 B 旁白的 27.160–50.354 秒。"
+    ]
+  },
+  "machinePreflight": {
+    "durationSec": 23.2,
+    "audioOffsetMs": 0,
+    "transientPulseCount": 0,
+    "sustainedChangeCount": 6,
+    "notes": "6 段持续变化均在已声明的连续官网动作源内；仍需按 reviewPlan 帧号人工确认。"
+  },
+  "humanReview": {
+    "reviewer": "用户",
+    "reviewedAt": "2026-08-14T22:10:00+08:00",
+    "decision": "pass",
+    "scope": "仅签收本候选的产品代表段；不外推到完整母版或其他产品镜头。",
+    "frameDecision": {
+      "g1Go2B2ObjectMatch": "pass",
+      "transitionsSingleReadableState": "pass",
+      "pageCaptionLayout": "pass",
+      "b2BoundaryAndContext": "pass",
+      "audioCaptionTiming": "pass"
+    },
+    "note": "用户确认代表段通过。机器检查仍只作为匹配 SHA 的辅助证据。"
+  },
+  "decision": "pass"
+}

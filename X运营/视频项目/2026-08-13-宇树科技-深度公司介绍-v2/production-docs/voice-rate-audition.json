@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.1",
+  "purpose": "以同一段口播、同一女声、同一表演意图校准火山语速。候选只比较速率；不替代完整长稿的真人感试听。",
+  "input": "production-docs/voice-rate-calibration.txt",
+  "baseManifest": "production-docs/voice-rate-calibration-manifest.json",
+  "speedRatio": -5,
+  "output": "audio/auditions/rate-calibration/index.json",
+  "takes": [
+    { "id": "xiaohe-rate-minus5", "label": "A", "voice": "xiaohe2", "speedRatio": -5 },
+    { "id": "xiaohe-rate-minus8", "label": "B", "voice": "xiaohe2", "speedRatio": -8 },
+    { "id": "xiaohe-rate-minus12", "label": "C", "voice": "xiaohe2", "speedRatio": -12 }
+  ]
+}

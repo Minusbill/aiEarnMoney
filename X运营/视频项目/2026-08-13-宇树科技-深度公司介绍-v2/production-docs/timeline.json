@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.2",
+  "title": "宇树科技：舞台之外，机器人生意做到哪一步",
+  "status": "v9-current-same-text-b-audio-clock-locked; selected-for-rebuild-pending-human-listening-and-visual-review",
+  "audioFile": "audio/narration.mp3",
+  "audioSha256": "cf73192d5cfac1e8a7f19bc2045d2fb279cf4d181a2ac2c3d25b85d4fa97fbf2",
+  "durationSec": 371.88,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "transition": {
+    "type": "opaque_bridge_or_hard_cut",
+    "durationSec": 0.4,
+    "boundary": "不同事实页面、不同产品和不同数据图不得半透明交叠；具体交接由新版逐镜配方声明。"
+  },
+  "timingEvidence": {
+    "asrArtifact": "production-docs/alignment/v9-current-b-20260815-whisper-small.json",
+    "asrArtifactSha256": "ae10de951c2f8f179852dee68392d345679591b422dd0b6dd7c2d5810732ffe2",
+    "asrRole": "timing_only",
+    "asrSegmentCount": 96,
+    "boundaryMethod": "Whisper 只提供当前 v9 同稿 B 原轨的句群秒点；每章边界由审核稿锚点映射到结构化字幕时间，显示字幕逐字来自 narration.txt，不能采用识别文本。末句保持到 ffprobe 实测音轨末尾。",
+    "finalizationBoundary": "本时钟绑定用户选择的 v9 同稿 B 原轨（SHA-256 cf73192d5cfac1e8a7f19bc2045d2fb279cf4d181a2ac2c3d25b85d4fa97fbf2）。开头、中段和结尾仍待人工试听；任何音频 SHA 或审核稿变化都会使本时间线失效。"
+  },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "sourceRole": "reviewed_narration",
+    "authoritativeText": "production-docs/narration.txt",
+    "captionsFile": "production-docs/captions.json",
+    "asr": {
+      "role": "timing_only",
+      "file": "production-docs/alignment/v9-current-b-20260815-whisper-small.json"
+    }
+  },
+  "beats": [
+    {
+      "id": "beat-01-stage-question",
+      "startSec": 0,
+      "endSec": 16.774,
+      "caption": "春晚舞台之外，宇树到底是一家什么公司？",
+      "sourceStatus": "H1 春晚事实镜只建立认知入口，不等同于工业交付或产品性能。",
+      "visual": { "kind": "rebuild_pending", "subject": "H1 春晚公开表演与编辑性问题" }
+    },
+    {
+      "id": "beat-02-three-questions",
+      "startSec": 16.774,
+      "endSec": 25.861,
+      "caption": "卖什么、生意跑得怎样、还要证明什么？",
+      "sourceStatus": "问题链先建立，随后才进入匹配的真实产品。",
+      "visual": { "kind": "rebuild_pending", "subject": "三问与产品线入口" }
+    },
+    {
+      "id": "beat-03-products",
+      "startSec": 25.861,
+      "endSec": 48.969,
+      "caption": "G1、Go2、B2：先看真实产品，再看定位。",
+      "sourceStatus": "必须使用连续官方产品动作与稳定官网页；官网演示不等同于客户验收。",
+      "visual": { "kind": "rebuild_pending", "subject": "G1、Go2、B2 真实产品" }
+    },
+    {
+      "id": "beat-04-revenue-mix",
+      "startSec": 48.969,
+      "endSec": 67.482,
+      "caption": "三类产品如何进入收入结构？",
+      "sourceStatus": "收入结构按旁白增量建立；公司总营收与三类主营产品收入须分开标示。",
+      "visual": { "kind": "rebuild_pending", "subject": "人形、四足与组件收入结构" }
+    },
+    {
+      "id": "beat-05-quadruped-volume-price",
+      "startSec": 67.482,
+      "endSec": 92.308,
+      "caption": "四足销量增加，产品组合均价下降。",
+      "sourceStatus": "只展示已核验的产品组合量价关系，不把均价变化说成同一型号统一降价。",
+      "visual": { "kind": "rebuild_pending", "subject": "四足销量与组合均价关系" }
+    },
+    {
+      "id": "beat-06-humanoid-shipments",
+      "startSec": 92.308,
+      "endSec": 103.134,
+      "caption": "人形销量和出货量，不能混着听。",
+      "sourceStatus": "销量和出货量分开标示；不从两者差异推断收入确认或验收流程。",
+      "visual": { "kind": "rebuild_pending", "subject": "人形销量与出货量" }
+    },
+    {
+      "id": "beat-07-founder-xdog",
+      "startSec": 103.134,
+      "endSec": 150.14,
+      "caption": "从 XDog 到今天：产品路线从哪里来？",
+      "sourceStatus": "人物肖像须经编辑性引用权利审查；学历、设立和控制权分别回到原始记录。",
+      "visual": { "kind": "rebuild_pending", "subject": "王兴兴、XDog、学校记录与公司设立" }
+    },
+    {
+      "id": "beat-08-operating-quality",
+      "startSec": 150.14,
+      "endSec": 190.157,
+      "caption": "收入增长之后，归母和扣非要分开看。",
+      "sourceStatus": "经营桥按旁白逐项构建；2026 年一季度只代表一个季度，不外推全年。",
+      "visual": { "kind": "rebuild_pending", "subject": "2025 经营质量与 2026Q1 反差" }
+    },
+    {
+      "id": "beat-09-domestic-peers",
+      "startSec": 190.157,
+      "endSec": 237.246,
+      "caption": "先看同行做什么产品，再看经营口径。",
+      "sourceStatus": "每家必须先出现对应真实产品，产品范围常驻；经营样本不是技术总榜。",
+      "visual": { "kind": "rebuild_pending", "subject": "Walker S、CRA、绝影 X30、KUAVO 与经营比较" }
+    },
+    {
+      "id": "beat-10-overseas-routes",
+      "startSec": 237.246,
+      "endSec": 262.227,
+      "caption": "海外各自解决什么任务，不做经营排名。",
+      "sourceStatus": "只呈现官方公开路线与任务描述；不补机器人业务财务、订单或技术排名。",
+      "visual": { "kind": "rebuild_pending", "subject": "Atlas、Optimus、Figure 与公开路线" }
+    },
+    {
+      "id": "beat-11-industry-conditions",
+      "startSec": 262.227,
+      "endSec": 292.829,
+      "caption": "行业空间不是订单，关键还在任务、成本和复购。",
+      "sourceStatus": "GGII 预测的美元与人民币口径分开显示，不能相加或当作宇树订单。",
+      "visual": { "kind": "rebuild_pending", "subject": "人形和四足行业预测及商业化条件" }
+    },
+    {
+      "id": "beat-12-valuation-boundary",
+      "startSec": 292.829,
+      "endSec": 325.653,
+      "caption": "融资、发行市值和估值倍数，不能混成一个数字。",
+      "sourceStatus": "只讲已披露定价口径与可比边界，不做价格预测或交易建议。",
+      "visual": { "kind": "rebuild_pending", "subject": "融资估值、发行市值、市销率与可比边界" }
+    },
+    {
+      "id": "beat-13-observation",
+      "startSec": 325.653,
+      "endSec": 371.88,
+      "caption": "从舞台到市场，最终要看收入和利润能否继续对上。",
+      "sourceStatus": "回扣开场，只保留可核验的观察项；不补现金流判断。",
+      "visual": { "kind": "rebuild_pending", "subject": "产品、经营与收入利润观察轴" }
+    }
+  ]
+}

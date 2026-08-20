@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F4F5F2"/>
+
+  <rect width="1600" height="184" fill="#151718"/>
+  <rect x="80" y="42" width="8" height="96" fill="#F2B84B"/>
+  <text x="118" y="91" fill="#FFFFFF" font-family="Heiti SC" font-size="55" font-weight="600">BSC“股币”热</text>
+  <text x="118" y="139" fill="#C7CCCA" font-family="Heiti SC" font-size="27">部分股票 Meme 已用 NVDAB 作为报价资产</text>
+  <text x="1520" y="72" text-anchor="end" fill="#F2B84B" font-family="Arial, sans-serif" font-size="19" font-weight="700">MARKET NOTE  /  2026.08.03</text>
+  <text x="1520" y="119" text-anchor="end" fill="#FFFFFF" font-family="Heiti SC" font-size="24">纯纯AI｜原创制图</text>
+
+  <text x="80" y="240" fill="#6F7773" font-family="Arial, sans-serif" font-size="19" font-weight="700">01  TWO LAYERS</text>
+  <line x1="80" y1="260" x2="1520" y2="260" stroke="#CBD0CC" stroke-width="2"/>
+
+  <rect x="80" y="292" width="500" height="218" fill="#E4EEE8"/>
+  <text x="112" y="335" fill="#2B684B" font-family="Heiti SC" font-size="23" font-weight="600">代币化证券</text>
+  <text x="112" y="402" fill="#171A18" font-family="Arial, sans-serif" font-size="57" font-weight="700">NVDAB</text>
+  <text x="348" y="402" fill="#87908B" font-family="Arial, sans-serif" font-size="31">/</text>
+  <text x="382" y="402" fill="#171A18" font-family="Arial, sans-serif" font-size="57" font-weight="700">SPYB</text>
+  <text x="112" y="451" fill="#4E5752" font-family="Heiti SC" font-size="23">有发行、底层权利与地区限制</text>
+  <text x="112" y="486" fill="#4E5752" font-family="Heiti SC" font-size="23">不等于直接持有上市公司股票</text>
+
+  <line x1="626" y1="304" x2="626" y2="496" stroke="#C4C9C6" stroke-width="2"/>
+  <circle cx="626" cy="400" r="8" fill="#F2B84B"/>
+  <line x1="626" y1="400" x2="934" y2="400" stroke="#F2B84B" stroke-width="4"/>
+  <path d="M934 400 L913 387 L913 413 Z" fill="#F2B84B"/>
+  <text x="780" y="358" text-anchor="middle" fill="#171A18" font-family="Heiti SC" font-size="22" font-weight="600">NVDAB 进入报价资产</text>
+  <text x="780" y="439" text-anchor="middle" fill="#6F7773" font-family="Heiti SC" font-size="19">GMGN：GPU、RTX 报价地址</text>
+  <text x="780" y="468" text-anchor="middle" fill="#6F7773" font-family="Heiti SC" font-size="19">均指向 NVDAB 合约</text>
+
+  <rect x="980" y="292" width="540" height="218" fill="#F1E7E4"/>
+  <text x="1012" y="335" fill="#A6493F" font-family="Heiti SC" font-size="23" font-weight="600">股票题材 Meme</text>
+  <text x="1012" y="402" fill="#171A18" font-family="Arial, sans-serif" font-size="52" font-weight="700">GPU</text>
+  <text x="1140" y="402" fill="#87908B" font-family="Arial, sans-serif" font-size="29">/</text>
+  <text x="1173" y="402" fill="#171A18" font-family="Arial, sans-serif" font-size="52" font-weight="700">RTX</text>
+  <text x="1292" y="402" fill="#87908B" font-family="Arial, sans-serif" font-size="29">/</text>
+  <text x="1325" y="402" fill="#171A18" font-family="Arial, sans-serif" font-size="39" font-weight="700">NVDA6900</text>
+  <text x="1012" y="451" fill="#4E5752" font-family="Heiti SC" font-size="23">借股票名称与社区叙事传播</text>
+  <text x="1012" y="486" fill="#4E5752" font-family="Heiti SC" font-size="23">不代表获得英伟达或发行方背书</text>
+
+  <text x="80" y="574" fill="#6F7773" font-family="Arial, sans-serif" font-size="19" font-weight="700">02  24H VOLUME ON BSC</text>
+  <text x="1520" y="574" text-anchor="end" fill="#6F7773" font-family="Heiti SC" font-size="19">单位：百万美元｜GMGN 24h 榜单</text>
+  <line x1="80" y1="594" x2="1520" y2="594" stroke="#CBD0CC" stroke-width="2"/>
+
+  <g stroke="#D7DAD7" stroke-width="1">
+    <line x1="336" y1="630" x2="336" y2="806"/>
+    <line x1="592" y1="630" x2="592" y2="806"/>
+    <line x1="848" y1="630" x2="848" y2="806"/>
+    <line x1="1104" y1="630" x2="1104" y2="806"/>
+    <line x1="1360" y1="630" x2="1360" y2="806"/>
+  </g>
+  <g fill="#8A918D" font-family="Arial, sans-serif" font-size="17">
+    <text x="336" y="625" text-anchor="middle">0</text>
+    <text x="592" y="625" text-anchor="middle">3.5</text>
+    <text x="848" y="625" text-anchor="middle">7.0</text>
+    <text x="1104" y="625" text-anchor="middle">10.5</text>
+    <text x="1360" y="625" text-anchor="middle">14.0</text>
+  </g>
+
+  <text x="80" y="683" fill="#171A18" font-family="Arial, sans-serif" font-size="29" font-weight="700">NVDAB</text>
+  <rect x="336" y="651" width="977" height="42" fill="#4D9A6A"/>
+  <text x="1333" y="682" fill="#171A18" font-family="Arial, sans-serif" font-size="27" font-weight="700">13.36</text>
+
+  <text x="80" y="749" fill="#171A18" font-family="Arial, sans-serif" font-size="29" font-weight="700">SPYB</text>
+  <rect x="336" y="717" width="700" height="42" fill="#4C6FAF"/>
+  <text x="1056" y="748" fill="#171A18" font-family="Arial, sans-serif" font-size="27" font-weight="700">9.57</text>
+
+  <text x="80" y="815" fill="#171A18" font-family="Arial, sans-serif" font-size="29" font-weight="700">GPU</text>
+  <rect x="336" y="783" width="413" height="42" fill="#D66759"/>
+  <text x="769" y="814" fill="#171A18" font-family="Arial, sans-serif" font-size="27" font-weight="700">5.65</text>
+
+  <line x1="80" y1="850" x2="1520" y2="850" stroke="#CBD0CC" stroke-width="1"/>
+  <text x="80" y="878" fill="#707873" font-family="Heiti SC" font-size="16">证券定义：Binance bStocks 公告；成交数据：GMGN。数值为抓取时点快照，不构成投资建议。</text>
+</svg>

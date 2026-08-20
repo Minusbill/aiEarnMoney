@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0",
+  "targets": [
+    { "platform": "youtube", "profile": "youtube_thumbnail_16_9", "preview": { "status": "pending_human_review" } },
+    { "platform": "x", "profile": "x_video_first_frame_16_9", "preview": { "status": "pending_human_review" } },
+    { "platform": "bilibili", "profile": "bilibili_home_4_3", "preview": { "status": "pending_human_review" } },
+    { "platform": "bilibili", "profile": "bilibili_profile_16_9", "preview": { "status": "pending_human_review" } },
+    { "platform": "douyin", "profile": "douyin_vertical_3_4", "preview": { "status": "pending_human_review" } },
+    { "platform": "wechat_channels", "profile": "wechat_channels_vertical_preview_9_16", "preview": { "status": "pending_human_review" } },
+    { "platform": "xiaohongshu", "profile": "xiaohongshu_feed_preview_3_4", "preview": { "status": "pending_human_review" } }
+  ]
+}

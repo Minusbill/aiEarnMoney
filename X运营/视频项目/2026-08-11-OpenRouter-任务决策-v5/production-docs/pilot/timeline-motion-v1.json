@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "title": "OpenRouter 任务决策 v5 - motion-v1 代表段",
+  "audioFile": "audio/pilot-motion-v1.mp3",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "transitionPolicy": "封面至产品页为叙事停顿后的硬切；产品页至关系图使用不透明品牌幕帘；关系图至统一入口在同一画布中连续收拢。禁止两张可读页面透明叠加。",
+  "beats": [
+    {
+      "id": "motion-01-cover",
+      "startSec": 0,
+      "endSec": 3.36,
+      "caption": "",
+      "sourceStatus": "封面合同 production-docs/cover.json；角色插画为概念层，官方公开界面为事实层",
+      "visual": { "kind": "image", "src": "assets/cover-video-1920x1080.png" }
+    },
+    {
+      "id": "motion-02-models-ui",
+      "startSec": 3.36,
+      "endSec": 5.84,
+      "caption": "不是模型本身变难了。",
+      "captionTheme": "light",
+      "captionBottom": 64,
+      "sourceStatus": "OpenRouter Models 公开截图，2026-08-11；只证明采集时可见页面状态",
+      "visual": { "kind": "real_ui", "src": "assets/openrouter-models-2026-08-11.png" }
+    },
+    {
+      "id": "motion-03-relationship-map",
+      "startSec": 5.84,
+      "endSec": 14.76,
+      "caption": "模型、接口、账单、备用路线，都要分别处理。",
+      "captionTheme": "light",
+      "captionBottom": 64,
+      "sourceStatus": "本项目编辑分析；不代表 OpenRouter 官方系统架构",
+      "visual": { "kind": "programmatic_editorial_relation" }
+    },
+    {
+      "id": "motion-04-unified-entry",
+      "startSec": 14.76,
+      "endSec": 19.248,
+      "caption": "OpenRouter 先把这些关系，收进一个入口。",
+      "captionTheme": "light",
+      "captionBottom": 64,
+      "sourceStatus": "OpenRouter 官网公开定位 + 本项目编辑关系图；不外推实际路由效果",
+      "visual": { "kind": "programmatic_editorial_relation" }
+    }
+  ]
+}

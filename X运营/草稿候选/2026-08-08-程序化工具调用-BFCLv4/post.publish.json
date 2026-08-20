@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-08T10:53:55+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-程序化工具调用-BFCLv4/post.md",
+    "sha256": "88aa7a8307e99b2e794ada19eb4ad3c4dbc3c0ebd6ad67b51100e700711647b7"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "程序化工具调用的 BFCL v4 对比",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "f2f7c6ce3a5acc1d3cd860d397d1701d719b1f3485352c8d6d1c0aa355221d5b",
+    "body_start_sentinel": "Agent 调工具时，JSON 可能正在成为额外的接口负担。",
+    "body_end_sentinel": "论文：https://arxiv.org/abs/2608.06370v1",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-08T13:43:27.457Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

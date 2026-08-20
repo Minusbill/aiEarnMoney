@@ -1,0 +1,21 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "draft",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "国内 L3/L4 自动驾驶，终于有了一条写明的安全准入基线。\n\n工信部公布 `GB 44721-2026`《智能网联汽车 自动驾驶系统安全要求》：适用于装有 L3、L4 系统的 M、N 类车辆，不含自动泊车；标准拟于 2027 年 7 月 1 日实施。\n\n它要求车企覆盖研发、生产到部署后的安全保障；L3 还要监测驾驶人是否具备接管能力。标准发布不等于所有相关车型明天就能上路或开卖，车型准入、使用场景和道路管理仍是不同门槛。\n\n官方：\nhttps://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_16d1319a933d4ffd8501e60dc4d88491.html",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "draft_saved",
+  "saved_at": "2026-08-04T23:05:00+08:00",
+  "platform_draft_list": "https://x.com/compose/post/unsent/drafts",
+  "verification": {
+    "visible_account": "@memegoai",
+    "save_notice": "你的草稿已保存。",
+    "draft_list_entry_start": "国内 L3/L4 自动驾驶，终于有了一条写明的安全准入基线。",
+    "visible_attached_media_count": 0
+  }
+}

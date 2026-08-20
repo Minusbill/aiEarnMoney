@@ -1,0 +1,21 @@
+{
+  "platform": "x",
+  "content_kind": "quote-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-03T19:26:24+08:00",
+  "public_url": "https://x.com/memegoai/status/2084239361823097257",
+  "quoted_post_url": "https://x.com/MiniMax_AI/status/2084106804032872591",
+  "official_source_url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+  "attached_media_count": 0,
+  "quoted_official_media_preserved": true,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_body_start": "昨晚还写着 “soon”，今天 Hugging Face 仓库已经落地了 👀",
+    "quoted_card_author": "@MiniMax_AI",
+    "quoted_video_duration_seconds": 42,
+    "visible_self_uploaded_media_count": 0
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.3",
+  "title": "张雪人物片代表段：横向像素成长路线 V3",
+  "status": "candidate_pending_human_review",
+  "timingAuthority": "production-docs/pilot/timeline-pixel-rider-v3.json",
+  "captionMapFile": "production-docs/pilot/captions-pixel-rider-v3.json",
+  "audioFile": "audio/pilot/pixel-rider-v2-xiaohe2.mp3",
+  "audioSha256": "8a9b2f5be9abc2e901d6df1af95cd3afda213adb3061c4b57eaabba164f257e0",
+  "durationSec": 31.08,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "visualContract": {
+    "mainMotion": "一条严格水平的像素道路从 2006 年向右延伸。同一概念骑手在字幕句群的边界硬切换代，检查点只短暂飞出像素碎片；车辆类型依次服务修车、车队/工厂、创业研发、达喀尔团队、重庆造车和赛事终点；不做镜头推拉、斜向道路或抖动。",
+    "conceptBoundary": "六组人物、年龄层、服装与通用车是无名概念演绎，不表示张雪在对应年份的真实外貌、体型、车辆、驾驶行为或现场活动。前五段不能被标为张雪的实际座驾；生成概念越野车也不表示张雪参加或驾驶达喀尔。",
+    "factualVehicleBoundary": "台账目前只可确认 KOVE 450 Rally EX 是 2024 达喀尔赛段中凯越车手 Mason Klein 驾驶的车型，不能转写为张雪本人座驾；2026 年只由 WorldSBK 官方资料窗建立 Debise 驾驶 ZXMOTO 820RR 的两场分站胜利。",
+    "factualBoundary": "2006、2009 至 2013、2017、2023、2024.04 和 2026.03 的节点只由 claim-ledger 所列来源建立。资料窗中的车手、车型、车队与赛果各自明确归因。",
+    "captionBoundary": "字幕固定在道路下方的独立安全区。资料窗的照片位于上半部，文字位于中部，底部字幕不与照片或事实说明相交。"
+  },
+  "beats": [
+    {
+      "id": "pixel-rider-v3-2006",
+      "startSec": 0,
+      "endSec": 4.165,
+      "caption": "2006 年，十九岁的张雪想进摩托车队。",
+      "visual": "无名年轻概念角色从修理铺推着小排量通勤车起步，在 2006 检查点的像素碎片中接力；人物和车辆不作为历史肖像或具体车型。",
+      "evidence": "C01、C02；19 岁和车队愿望来自 2006 年原始采访。"
+    },
+    {
+      "id": "pixel-rider-v3-2009-2013",
+      "startSec": 4.165,
+      "endSec": 10.932,
+      "caption": "后来，他进过职业车队，在浙江工厂从事摩托车工作，又到重庆造车。",
+      "visual": "概念角色骑通用训练街车穿过旗帜、工厂和重庆造车的编辑地标；检查点的像素碎片承接上一阶段。",
+      "evidence": "C11；具体个人车型未核实。"
+    },
+    {
+      "id": "pixel-rider-v3-2017",
+      "startSec": 10.932,
+      "endSec": 14.805,
+      "caption": "2017 年，他和合伙人共同创立凯越。",
+      "visual": "人物在 2017 检查点后变为研发者与概念样车，蓝图地标表示共同创业后的造车动作。",
+      "evidence": "C12；凯越成绩不归为张雪个人。"
+    },
+    {
+      "id": "pixel-rider-v3-2023",
+      "startSec": 14.805,
+      "endSec": 18.695,
+      "caption": "2023 年，凯越三辆赛车完成达喀尔。",
+      "visual": "路线进入概念山地和团队越野车地标，画面用“车手团队节点”标明不能读为张雪本人驾驶；不绘制真实型号替身。",
+      "evidence": "C30；这是凯越与车手团队的结果。C31 仅确认 2024 赛段的 KOVE 450 Rally EX 与 Mason Klein。"
+    },
+    {
+      "id": "pixel-rider-v3-2024",
+      "startSec": 18.695,
+      "endSec": 22.848,
+      "caption": "2024 年 4 月，他在重庆创立张雪机车。",
+      "visual": "更成熟的无名概念角色穿过工厂地标，骑通用现代街车到达重庆与 ZXMOTO 节点。",
+      "evidence": "C14、C27；不裁定离开原企业原因。"
+    },
+    {
+      "id": "pixel-rider-v3-2026",
+      "startSec": 22.848,
+      "endSec": 31.08,
+      "caption": "2026 年 3 月，法国车手德比斯驾驶 ZXMOTO 820RR，在葡萄牙站赢下两场比赛。",
+      "visual": "概念运动型车抵达终点检查点后降低权重，WorldSBK 官方资料窗展开。资料窗才建立 820RR、Debise、车队与两场分站胜利。",
+      "evidence": "C17、C18、C28；820RR 是三缸运动车型，Debise 是驾驶者。"
+    }
+  ],
+  "reviewFrames": [0, 105, 120, 125, 225, 324, 328, 390, 440, 444, 510, 557, 561, 620, 682, 686, 742, 770, 780, 870, 932]
+}

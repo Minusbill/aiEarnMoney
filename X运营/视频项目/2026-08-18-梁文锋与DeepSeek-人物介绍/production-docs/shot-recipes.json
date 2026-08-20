@@ -1,0 +1,1427 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/timeline.json",
+  "methodBoundary": "全片候选按已签收的 2023 分岔语法扩展。真实资料只短读后回到同一条横向研究路线；图形、路线与数据台只解释关系，不替代人物、公司、网页或论文的事实对象。",
+  "shots": [
+    {
+      "id": "full-shot-01-global-attention",
+      "timelineBeatId": "beat-01-global-attention",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "一张签收封面先建立人物、DeepSeek 与十六年问题。",
+      "mainMotion": "cover-holds-then-route-activates",
+      "factualSubjects": [
+        {
+          "id": "liangwenfeng-public-photo",
+          "label": "具名媒体报道中的梁文锋公开讲话形象",
+          "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png"
+        },
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "subjectId": "liangwenfeng-public-photo",
+          "subject": "具名媒体报道中的梁文锋公开讲话形象",
+          "sourceAuthenticity": "reliable_media",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "kind": "reliable_media_public_photo",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2025 / 01 / 27 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "一周进入全球视野 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "从封面左侧标题留白进入右侧人物，再落回下方横向路线。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-1"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          193
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "0.000–7.040：一周进入全球视野"
+      }
+    },
+    {
+      "id": "full-shot-02-r1-question",
+      "timelineBeatId": "beat-02-r1-question",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "R1 标题页短读后，画面回到人物问题。",
+      "mainMotion": "evidence-lens-opens-then-retracts",
+      "factualSubjects": [
+        {
+          "id": "deepseek-r1-official-paper",
+          "label": "DeepSeek-R1 官方技术报告标题页",
+          "assetFile": "assets/deepseek-r1-official-paper-title-crop.png"
+        },
+        {
+          "id": "liangwenfeng-public-photo",
+          "label": "具名媒体报道中的梁文锋公开讲话形象",
+          "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-r1-official-paper-title-crop.png",
+          "subjectId": "deepseek-r1-official-paper",
+          "subject": "DeepSeek-R1 官方技术报告标题页",
+          "sourceAuthenticity": "official_public",
+          "source": "https://github.com/deepseek-ai/DeepSeek-R1",
+          "kind": "official_public_document_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "8d7a79a8110839b99fd4ec4d162c557927e01cd0f7934d12cc66c2912b24695c",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "subjectId": "liangwenfeng-public-photo",
+          "subject": "具名媒体报道中的梁文锋公开讲话形象",
+          "sourceAuthenticity": "reliable_media",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "kind": "reliable_media_public_photo",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2025 / 01 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "R1 让更多人第一次听见 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-2"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          719
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "7.060–24.580：R1 让更多人第一次听见"
+      }
+    },
+    {
+      "id": "full-shot-03-machine-vision",
+      "timelineBeatId": "beat-03-machine-vision",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "浙江大学原页建立学历与机器视觉方向。",
+      "mainMotion": "record-lens-opens-then-route-continues",
+      "factualSubjects": [
+        {
+          "id": "zju-liangwenfeng-education",
+          "label": "浙江大学资料中的梁文锋学历与机器视觉研究记录",
+          "assetFile": "assets/official-pages/zju-liangwenfeng-education-record-official.png"
+        },
+        {
+          "id": "liangwenfeng-public-photo",
+          "label": "具名媒体报道中的梁文锋公开讲话形象",
+          "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/official-pages/zju-liangwenfeng-education-record-official.png",
+          "subjectId": "zju-liangwenfeng-education",
+          "subject": "浙江大学资料中的梁文锋学历与机器视觉研究记录",
+          "sourceAuthenticity": "official_public",
+          "source": "http://www.ice.zju.edu.cn/redir.php?catalog_id=9&object_id=686299",
+          "kind": "official_public_page_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "3f34015537658185d247d43df76fa38f966a98ea4d1e58302a59a7d5bea37225",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "subjectId": "liangwenfeng-public-photo",
+          "subject": "具名媒体报道中的梁文锋公开讲话形象",
+          "sourceAuthenticity": "reliable_media",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "kind": "reliable_media_public_photo",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 1985 → 2010 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "从机器视觉开始 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-3"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          1089
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "24.600–36.930：从机器视觉开始"
+      }
+    },
+    {
+      "id": "full-shot-04-automated-trading",
+      "timelineBeatId": "beat-04-automated-trading",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "特征网格拉直为一条自动化交易数据线。",
+      "mainMotion": "route-state-progresses-rightward",
+      "factualSubjects": [
+        {
+          "id": "liangwenfeng-public-photo",
+          "label": "具名媒体报道中的梁文锋公开讲话形象",
+          "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "subjectId": "liangwenfeng-public-photo",
+          "subject": "具名媒体报道中的梁文锋公开讲话形象",
+          "sourceAuthenticity": "reliable_media",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "kind": "reliable_media_public_photo",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2008 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "算法进入市场 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-4"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          1474
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "36.950–49.760：算法进入市场"
+      }
+    },
+    {
+      "id": "full-shot-05-highflyer",
+      "timelineBeatId": "beat-05-highflyer",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "幻方官网 2019 节点短读，路线开始有算力刻度。",
+      "mainMotion": "official-history-lens-locks-to-route",
+      "factualSubjects": [
+        {
+          "id": "highflyer-history-2019",
+          "label": "幻方官网 2019 年百亿量化与幻方 AI 节点",
+          "assetFile": "assets/pilot-v13/high-flyer-history-2019-official.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/pilot-v13/high-flyer-history-2019-official.png",
+          "subjectId": "highflyer-history-2019",
+          "subject": "幻方官网 2019 年百亿量化与幻方 AI 节点",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.high-flyer.cn/history/",
+          "kind": "official_public_page_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "b6782e3c6c3eb673446fa125281580a37f1d8b1d4d1f0a6565485362d535166b",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2015 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "共同创立幻方量化 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-5"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          1794
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "49.780–60.410：共同创立幻方量化"
+      }
+    },
+    {
+      "id": "full-shot-06-ai-system",
+      "timelineBeatId": "beat-06-ai-system",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "2020 与 2021 官网节点依次给路线增加训练系统与实验集群。",
+      "mainMotion": "year-nodes-advance-on-one-route",
+      "factualSubjects": [
+        {
+          "id": "highflyer-history-2020",
+          "label": "幻方官网 2020 年萤火一号节点",
+          "assetFile": "assets/official-pages/high-flyer-history-2020-official.png"
+        },
+        {
+          "id": "highflyer-history-2021",
+          "label": "幻方官网 2021 年萤火二号节点",
+          "assetFile": "assets/official-pages/high-flyer-history-2021-official.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/official-pages/high-flyer-history-2020-official.png",
+          "subjectId": "highflyer-history-2020",
+          "subject": "幻方官网 2020 年萤火一号节点",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.high-flyer.cn/history/",
+          "kind": "official_public_page_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "b3285d6edd932b60576c3bc5b2ff2bf81320be8d74170eb8fae0ecd40f8a4fa6",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/official-pages/high-flyer-history-2021-official.png",
+          "subjectId": "highflyer-history-2021",
+          "subject": "幻方官网 2021 年萤火二号节点",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.high-flyer.cn/history/",
+          "kind": "official_public_page_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "1d687146d87d8557b94ac828695e9364332991c07eb19968a1b120c64ae383bb",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2019 → 2021 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "量化公司里长出 AI 系统 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-6"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          2096
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "60.430–70.500：量化公司里长出 AI 系统"
+      }
+    },
+    {
+      "id": "full-shot-07-compute-pressure",
+      "timelineBeatId": "beat-07-compute-pressure",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "主路线经过约束门，研究分支仍未出现。",
+      "mainMotion": "route-passes-through-constraint-gate",
+      "factualSubjects": [
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2022 → 2023 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "算力门槛被抬高 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-7"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          2356
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "70.520–79.160：算力门槛被抬高"
+      }
+    },
+    {
+      "id": "full-shot-08-branch",
+      "timelineBeatId": "beat-08-branch",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "沿用通过的 2023 分岔语法：量化主线继续运行，资源进入独立公司。",
+      "mainMotion": "resources-branch-without-stopping-mainline",
+      "factualSubjects": [
+        {
+          "id": "highflyer-history-2019",
+          "label": "幻方官网 2019 年百亿量化与幻方 AI 节点",
+          "assetFile": "assets/pilot-v13/high-flyer-history-2019-official.png"
+        },
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/pilot-v13/high-flyer-history-2019-official.png",
+          "subjectId": "highflyer-history-2019",
+          "subject": "幻方官网 2019 年百亿量化与幻方 AI 节点",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.high-flyer.cn/history/",
+          "kind": "official_public_page_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "b6782e3c6c3eb673446fa125281580a37f1d8b1d4d1f0a6565485362d535166b",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2023 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "一条路继续，一条路分开 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-8"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          2739
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "79.180–91.930：一条路继续，一条路分开"
+      }
+    },
+    {
+      "id": "full-shot-09-research-choice",
+      "timelineBeatId": "beat-09-research-choice",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "访谈短引成为唯一阅读焦点，路线在此停稳。",
+      "mainMotion": "quote-resolves-into-held-route",
+      "factualSubjects": [
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2023 / 07 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "做研究，做探索 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-9"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          3340
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "91.950–111.940：做研究，做探索"
+      }
+    },
+    {
+      "id": "full-shot-10-young-team",
+      "timelineBeatId": "beat-10-young-team",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "人物照片退为组织锚点，研究节点从下向上聚拢。",
+      "mainMotion": "research-nodes-gather-into-team",
+      "factualSubjects": [
+        {
+          "id": "liangwenfeng-public-photo",
+          "label": "具名媒体报道中的梁文锋公开讲话形象",
+          "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png"
+        },
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "subjectId": "liangwenfeng-public-photo",
+          "subject": "具名媒体报道中的梁文锋公开讲话形象",
+          "sourceAuthenticity": "reliable_media",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "kind": "reliable_media_public_photo",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 TEAM 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "让年轻团队做难题 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-10"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          3818
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "111.960–127.870：让年轻团队做难题"
+      }
+    },
+    {
+      "id": "full-shot-11-open-research",
+      "timelineBeatId": "beat-11-open-research",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "研究节点聚拢后打开论文、代码与模型权重三条出口。",
+      "mainMotion": "research-outputs-open-from-one-node",
+      "factualSubjects": [
+        {
+          "id": "deepseek-r1-official-paper",
+          "label": "DeepSeek-R1 官方技术报告标题页",
+          "assetFile": "assets/deepseek-r1-official-paper-title-crop.png"
+        },
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-r1-official-paper-title-crop.png",
+          "subjectId": "deepseek-r1-official-paper",
+          "subject": "DeepSeek-R1 官方技术报告标题页",
+          "sourceAuthenticity": "official_public",
+          "source": "https://github.com/deepseek-ai/DeepSeek-R1",
+          "kind": "official_public_document_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "8d7a79a8110839b99fd4ec4d162c557927e01cd0f7934d12cc66c2912b24695c",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 OPEN 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "给试错，也把结果公开 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-11"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          4275
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "127.890–143.120：给试错，也把结果公开"
+      }
+    },
+    {
+      "id": "full-shot-12-v2",
+      "timelineBeatId": "beat-12-v2",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "V2 节点把研究路线推入行业价格反应，但不显示新闻截图。",
+      "mainMotion": "model-node-unlocks-next-route-state",
+      "factualSubjects": [
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2024 / 05 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "V2 先改变了价格 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-12"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          4499
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "143.140–150.590：V2 先改变了价格"
+      }
+    },
+    {
+      "id": "full-shot-13-efficiency-question",
+      "timelineBeatId": "beat-13-efficiency-question",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "约束门收紧为训练效率问题，给 V3 留出因果入口。",
+      "mainMotion": "route-passes-through-constraint-gate",
+      "factualSubjects": [
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 QUESTION 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "卡更少，能不能训得足够强 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-13"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          4790
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "150.610–160.280：卡更少，能不能训得足够强"
+      }
+    },
+    {
+      "id": "full-shot-14-v3-training",
+      "timelineBeatId": "beat-14-v3-training",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "用确定性数据台展示正式训练口径，不把成本外推为全部投入。",
+      "mainMotion": "training-boundary-builds-and-holds",
+      "factualSubjects": [
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 V3 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "一次正式训练的边界 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-14"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          5085
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "160.300–170.120：一次正式训练的边界"
+      }
+    },
+    {
+      "id": "full-shot-15-v3-boundary",
+      "timelineBeatId": "beat-15-v3-boundary",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "账本边界先扣住，路线才继续走向 R1。",
+      "mainMotion": "route-state-progresses-rightward",
+      "factualSubjects": [
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 BOUNDARY 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "这不是全部成本 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-15"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          5461
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "170.140–182.640：这不是全部成本"
+      }
+    },
+    {
+      "id": "full-shot-16-r1-table",
+      "timelineBeatId": "beat-16-r1-table",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "官方标题页只建立 R1，Table 4 随后短读并显示同表的正反差异。",
+      "mainMotion": "paired-results-build-with-counterexample",
+      "factualSubjects": [
+        {
+          "id": "deepseek-r1-official-paper",
+          "label": "DeepSeek-R1 官方技术报告标题页",
+          "assetFile": "assets/deepseek-r1-official-paper-title-crop.png"
+        },
+        {
+          "id": "deepseek-r1-table4",
+          "label": "DeepSeek-R1 官方技术报告 Table 4 同表比较",
+          "assetFile": "assets/official-pages/deepseek-r1-table4-official.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-r1-official-paper-title-crop.png",
+          "subjectId": "deepseek-r1-official-paper",
+          "subject": "DeepSeek-R1 官方技术报告标题页",
+          "sourceAuthenticity": "official_public",
+          "source": "https://github.com/deepseek-ai/DeepSeek-R1",
+          "kind": "official_public_document_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "8d7a79a8110839b99fd4ec4d162c557927e01cd0f7934d12cc66c2912b24695c",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/official-pages/deepseek-r1-table4-official.png",
+          "subjectId": "deepseek-r1-table4",
+          "subject": "DeepSeek-R1 官方技术报告 Table 4 同表比较",
+          "sourceAuthenticity": "official_public",
+          "source": "https://github.com/deepseek-ai/DeepSeek-R1",
+          "kind": "official_public_document_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "90d6ebcaf124d14423958ca15abf9dedd2aecf490acde1d3a2dfd3b3a79d364a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2025 / 01 / 20 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "R1 走进同一张表 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-16"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          5791
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "182.660–193.670：R1 走进同一张表"
+      }
+    },
+    {
+      "id": "full-shot-17-r1-route",
+      "timelineBeatId": "beat-17-r1-route",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "比较图收回到持续路线，避免把局部同表结果讲成全面胜负。",
+      "mainMotion": "paired-results-fold-back-into-route",
+      "factualSubjects": [
+        {
+          "id": "deepseek-r1-table4",
+          "label": "DeepSeek-R1 官方技术报告 Table 4 同表比较",
+          "assetFile": "assets/official-pages/deepseek-r1-table4-official.png"
+        },
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/official-pages/deepseek-r1-table4-official.png",
+          "subjectId": "deepseek-r1-table4",
+          "subject": "DeepSeek-R1 官方技术报告 Table 4 同表比较",
+          "sourceAuthenticity": "official_public",
+          "source": "https://github.com/deepseek-ai/DeepSeek-R1",
+          "kind": "official_public_document_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "90d6ebcaf124d14423958ca15abf9dedd2aecf490acde1d3a2dfd3b3a79d364a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 R1 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "不是总分，是进入讨论中心 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-17"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          6308
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "193.690–210.880：不是总分，是进入讨论中心"
+      }
+    },
+    {
+      "id": "full-shot-18-public-route",
+      "timelineBeatId": "beat-18-public-route",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "下载、市场与开发者是三层外部回应，不互相替代。",
+      "mainMotion": "public-route-connects-to-developer-nodes",
+      "factualSubjects": [
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2025 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "代码和权重，把路线交出去 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-18"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          6569
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "210.900–219.600：代码和权重，把路线交出去"
+      }
+    },
+    {
+      "id": "full-shot-19-nature-capital",
+      "timelineBeatId": "beat-19-nature-capital",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "Nature 页面只短读题名和发表信息；融资状态单列为外部回应。",
+      "mainMotion": "paper-lens-then-capital-layer-separates",
+      "factualSubjects": [
+        {
+          "id": "nature-deepseek-r1-paper",
+          "label": "Nature 页面中的 DeepSeek-R1 论文题名与发表信息",
+          "assetFile": "ui-capture/nature-deepseek-r1-paper/full.png"
+        },
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "ui-capture/nature-deepseek-r1-paper/full.png",
+          "subjectId": "nature-deepseek-r1-paper",
+          "subject": "Nature 页面中的 DeepSeek-R1 论文题名与发表信息",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.nature.com/articles/s41586-025-09422-z",
+          "kind": "official_public_page_capture",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "f02abdef407bf011713e14185bbc92d08a5e6a3f1b69a8d57b2678496ead5b41",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2025 → 2026 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "同行讨论与外部下注 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-19"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          6925
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "219.620–231.440：同行讨论与外部下注"
+      }
+    },
+    {
+      "id": "full-shot-20-decision",
+      "timelineBeatId": "beat-20-decision",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "把团队成果与梁文锋的资源配置决定重新分开，回到人物主线。",
+      "mainMotion": "portrait-recedes-while-team-route-remains",
+      "factualSubjects": [
+        {
+          "id": "liangwenfeng-public-photo",
+          "label": "具名媒体报道中的梁文锋公开讲话形象",
+          "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png"
+        },
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "subjectId": "liangwenfeng-public-photo",
+          "subject": "具名媒体报道中的梁文锋公开讲话形象",
+          "sourceAuthenticity": "reliable_media",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "kind": "reliable_media_public_photo",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 THE DECISION 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "把积累交给基础研究 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-20"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          7280
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "231.460–243.300：把积累交给基础研究"
+      }
+    },
+    {
+      "id": "full-shot-21-statement",
+      "timelineBeatId": "beat-21-statement",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "人物原话落在一条已经走到台前的研究路上。",
+      "mainMotion": "quote-resolves-into-held-route",
+      "factualSubjects": [
+        {
+          "id": "liangwenfeng-public-photo",
+          "label": "具名媒体报道中的梁文锋公开讲话形象",
+          "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png"
+        },
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "subjectId": "liangwenfeng-public-photo",
+          "subject": "具名媒体报道中的梁文锋公开讲话形象",
+          "sourceAuthenticity": "reliable_media",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "kind": "reliable_media_public_photo",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2024 / QUOTE 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "不永远处在跟随的位置 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route",
+        "route-node-21"
+      ],
+      "transitionOut": {
+        "mechanism": "shared_element",
+        "sharedObjectId": "research-route",
+        "reason": "同一条横向研究路线贯穿相邻节拍；前一拍的资料窗口在下一拍可读状态建立前退为不可读。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          7436
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "243.320–248.500：不永远处在跟随的位置"
+      }
+    },
+    {
+      "id": "full-shot-22-route-continues",
+      "timelineBeatId": "beat-22-route-continues",
+      "renderer": "hyperframes:motion/full-v1-hyperframes",
+      "narrativeAction": "V4 只作为官方文档更新节点；最后回到论文、代码和向右的路线。",
+      "mainMotion": "route-extends-right-and-settles",
+      "factualSubjects": [
+        {
+          "id": "deepseek-official-blue-whale",
+          "label": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "assetFile": "assets/deepseek-official-blue-whale-crop.png"
+        },
+        {
+          "id": "deepseek-r1-official-paper",
+          "label": "DeepSeek-R1 官方技术报告标题页",
+          "assetFile": "assets/deepseek-r1-official-paper-title-crop.png"
+        }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-crop.png",
+          "subjectId": "deepseek-official-blue-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "source": "https://www.deepseek.com/",
+          "kind": "official_public_brand_asset_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        },
+        {
+          "file": "assets/deepseek-r1-official-paper-title-crop.png",
+          "subjectId": "deepseek-r1-official-paper",
+          "subject": "DeepSeek-R1 官方技术报告标题页",
+          "sourceAuthenticity": "official_public",
+          "source": "https://github.com/deepseek-ai/DeepSeek-R1",
+          "kind": "official_public_document_crop",
+          "evidenceRole": "factual_subject",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "8d7a79a8110839b99fd4ec4d162c557927e01cd0f7934d12cc66c2912b24695c",
+          "rightsBoundary": "只展示与本拍旁白直接对应的公开事实对象；不从该素材补推未写入台词的时间、人物动机、性能、估值或商业结论。"
+        }
+      ],
+      "startState": "研究路线停在 2026 / 08 前一个已读节点，当前资料或关系尚未成为第一阅读点。",
+      "endState": "路线仍在更新 的事实对象或解释状态完整可读，路线保留并在切换前稳定停留。",
+      "camera": {
+        "kind": "virtual-route-follow",
+        "vector": "沿横向研究路线向右推进；资料窗口建立后停止移动，退出时由同一节点交接到下一拍。"
+      },
+      "sharedObjectIds": [
+        "research-route"
+      ],
+      "transitionOut": {
+        "mechanism": "section_boundary",
+        "reason": "结尾只留下向右延伸的路线、论文与代码，作为全片稳定终态。"
+      },
+      "hold": {
+        "minSec": 0.55,
+        "reviewFrames": [
+          7888
+        ]
+      },
+      "audioAnchor": {
+        "kind": "narration_v7_measured_audio",
+        "cue": "248.520–263.568：路线仍在更新"
+      }
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "narration.txt",
+  "sourceScript": "script.md",
+  "sourceDerivation": "narration-from-script@1",
+  "audioFile": "auditions-final/narration-dynamic-sections.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "delivery": "同一成年女性中文讲解声纹，真实、清楚、有力量但不播音腔。整片按故事推进：开场先给结果和问题，人物经历稳住，2023 年的选择放慢，DeepSeek 时刻抬到最高点，结尾坚定后留余韵。不要添加原稿没有的口头填充词。",
+    "emphasisPhrases": [
+      "DeepSeek 时刻",
+      "做研究，做探索",
+      "首先是敢",
+      "R1",
+      "中国 AI 的崛起",
+      "只是开始"
+    ],
+    "pausePolicy": "时间节点后留短停顿；章节交界留约半拍；问句和关键判断前后留出可听见的气口；最后一句前留一拍。",
+    "pitchRatio": 0,
+    "contextTexts": [
+      "同一成年女性中文讲解声纹，真实、清楚、有力量但不播音腔。整片按故事推进：开场先给结果和问题，人物经历稳住，2023 年的选择放慢，DeepSeek 时刻抬到最高点，结尾坚定后留余韵。不要添加原稿没有的口头填充词。",
+      "需要自然强调的词语：DeepSeek 时刻、做研究，做探索、首先是敢、R1、中国 AI 的崛起、只是开始。",
+      "停顿策略：时间节点后留短停顿；章节交界留约半拍；问句和关键判断前后留出可听见的气口；最后一句前留一拍。"
+    ],
+    "sectionId": ""
+  },
+  "performanceSections": [
+    {
+      "id": "opening",
+      "speedRatio": -3,
+      "performance": {
+        "delivery": "开场干脆利落，先把华尔街异常、杭州公司和 R1 一口气推到观众面前；最后的“是谁”收住，像把问题递给观众。",
+        "emphasisPhrases": [
+          "5930 亿美元",
+          "登顶",
+          "R1",
+          "做出 DeepSeek 的人，是谁"
+        ],
+        "pausePolicy": "前三段连续推进；每个结果后短停；最后问句前后留半拍。"
+      }
+    },
+    {
+      "id": "person",
+      "speedRatio": -5,
+      "performance": {
+        "delivery": "人物经历平稳、亲近、清楚，不煽情；把湛江、浙大、机器视觉和量化交易说成一条逐步积累的路。",
+        "emphasisPhrases": [
+          "1985 年",
+          "十七岁",
+          "浙江大学",
+          "一点点试"
+        ],
+        "pausePolicy": "出生、入学、硕士毕业和转入量化交易后各留短停；最后一句收得自然。"
+      }
+    },
+    {
+      "id": "company",
+      "speedRatio": -5,
+      "performance": {
+        "delivery": "语气稳中有推进，把幻方量化和幻方 AI 讲成能力逐层累积；“一张卡走到万卡”要有清晰的上行感。",
+        "emphasisPhrases": [
+          "2015 年",
+          "幻方量化",
+          "2019 年",
+          "万卡规模",
+          "萤火集群"
+        ],
+        "pausePolicy": "年份后短停；“别人看它……它内部却……”前后各留一点对照空间。"
+      }
+    },
+    {
+      "id": "decision",
+      "speedRatio": -7,
+      "performance": {
+        "delivery": "2023 年这一章放慢，像讲一个真正需要承担风险的决定；“做研究，做探索”“首先是敢”要有分量，最后一句落到押注研究。",
+        "emphasisPhrases": [
+          "2023 年",
+          "做研究，做探索",
+          "首先是敢",
+          "押在了研究上"
+        ],
+        "pausePolicy": "2023 年后稍停；两句引语前后各留半拍；“押在了研究上”前留一拍再落句。"
+      }
+    },
+    {
+      "id": "team",
+      "speedRatio": -5,
+      "performance": {
+        "delivery": "恢复稳定节奏，带出年轻团队的具体质感；说到公开论文、代码和权重时，语气从人物转向行动，结尾要有打开地基的画面感。",
+        "emphasisPhrases": [
+          "年轻的本土团队",
+          "热爱和好奇心",
+          "论文、代码和模型权重",
+          "把地基亮给所有人"
+        ],
+        "pausePolicy": "团队构成和招人标准之间留短停；最后两句逐步收紧，不连续抢拍。"
+      }
+    },
+    {
+      "id": "models",
+      "speedRatio": -3,
+      "performance": {
+        "delivery": "从 V2、V3 到 R1 逐步抬升，节奏更有推动力；说到“DeepSeek 时刻”时力度最高，但保持清楚，不喊口号。",
+        "emphasisPhrases": [
+          "2024 年",
+          "V2、V3",
+          "R1 发布",
+          "AI 的 Sputnik moment",
+          "DeepSeek 时刻"
+        ],
+        "pausePolicy": "版本节点短促清楚；R1 后留半拍；“DeepSeek 时刻”前后留明显空隙；最后一句稍放慢。"
+      }
+    },
+    {
+      "id": "impact",
+      "speedRatio": -5,
+      "performance": {
+        "delivery": "最后一章从论文和公开评价稳稳落到影响力，再落到梁文锋的判断；“中国 AI 的崛起”坚定但克制，“只是开始”收在余劲里。",
+        "emphasisPhrases": [
+          "Nature",
+          "全球第 10",
+          "开源第 1",
+          "中国 AI 不可能永远处在跟随的位置",
+          "中国 AI 的崛起",
+          "只是开始"
+        ],
+        "pausePolicy": "论文、V4、融资三个节点分开说；引用后留短停；“中国 AI 的崛起”前留半拍；“只是开始”前留一拍并放慢。"
+      }
+    }
+  ],
+  "status": "generated_unreviewed",
+  "sourceTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "a8310e007c98ca9ef4921253cc7fca3bfd2624414bea8477bc8b760bf0761be0",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "af4adf0b9b5bd9b19fea5fc841a1534e865d91b98964afb570b7b1c5c4e7fef1",
+    "performanceSections": [
+      {
+        "index": 1,
+        "sectionId": "video-narration-opening",
+        "speedRatio": -3,
+        "performanceSectionId": "opening",
+        "performanceRequestFingerprint": "4190e3a714d5097e277f7b0c415c95352b5b5eb9239cd270f2a0ebbc744f15cb"
+      },
+      {
+        "index": 2,
+        "sectionId": "video-narration-person",
+        "speedRatio": -5,
+        "performanceSectionId": "person",
+        "performanceRequestFingerprint": "89ead079fb99367ca418562ed327bdbc7e4d0baf7036879ede09cdcfa4717885"
+      },
+      {
+        "index": 3,
+        "sectionId": "video-narration-company",
+        "speedRatio": -5,
+        "performanceSectionId": "company",
+        "performanceRequestFingerprint": "cbb4dcddbfb9e80b7e0ceddd4a6d9e337be200e2dcda002181a5951ee5b5fb04"
+      },
+      {
+        "index": 4,
+        "sectionId": "video-narration-decision",
+        "speedRatio": -7,
+        "performanceSectionId": "decision",
+        "performanceRequestFingerprint": "59a58d84c049aea6d3dc420be937e76213772b00912705f73a51cc4fc16712a4"
+      },
+      {
+        "index": 5,
+        "sectionId": "video-narration-team",
+        "speedRatio": -5,
+        "performanceSectionId": "team",
+        "performanceRequestFingerprint": "a90e4e50791af62bf06f4be1c0c3d61804c55b02478b5634658260a8f8375e75"
+      },
+      {
+        "index": 6,
+        "sectionId": "video-narration-models",
+        "speedRatio": -3,
+        "performanceSectionId": "models",
+        "performanceRequestFingerprint": "558a52004ffe7684cab3076dbec86b5529d37e220ec721044598a05e4eb706c0"
+      },
+      {
+        "index": 7,
+        "sectionId": "video-narration-impact",
+        "speedRatio": -5,
+        "performanceSectionId": "impact",
+        "performanceRequestFingerprint": "0a9fe20deec4db6470625d867e8991b695add839b60d3d33035a1bd666a8424d"
+      }
+    ]
+  },
+  "measured": {
+    "durationSec": 194.928,
+    "sha256": "c79a2c65a74674adc4eb70d252b6d5ad8f856804107bc01c1cf9f50db52dcaed",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-20T02:31:51.811Z",
+  "ttsChars": 1128,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
+    "reconstructedTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 148,
+      "sourceSegmentSha256": "e1bcb739bfab603b9e065d7044fe011b9bb9187882a81d0d6a3a51678aec8af1",
+      "requestChars": 148,
+      "requestText": "2025 年 1 月 27 日，英伟达单日市值蒸发 5930 亿美元，创下华尔街纪录。\n\n震源是一家杭州公司：它的 App 刚在美国苹果应用商店登顶，下载量超过 ChatGPT。\n\n一周前，这家公司刚发布推理模型 R1。很多人第一次听到梁文锋，就是这一周。\n\n做出 DeepSeek 的人，是谁？",
+      "requestTextSha256": "e1bcb739bfab603b9e065d7044fe011b9bb9187882a81d0d6a3a51678aec8af1",
+      "boundaryAfter": {
+        "sourceWhitespace": "\n\n",
+        "sourceWhitespaceChars": 2,
+        "sourceWhitespaceSha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+        "insertedSilenceSec": 0.42
+      },
+      "ttsChars": 148,
+      "sectionId": "video-narration-opening",
+      "speedRatio": -3,
+      "performanceSectionId": "opening",
+      "performanceRequestFingerprint": "4190e3a714d5097e277f7b0c415c95352b5b5eb9239cd270f2a0ebbc744f15cb"
+    },
+    {
+      "index": 1,
+      "sourceSegmentChars": 110,
+      "sourceSegmentSha256": "fa8633cd0312e836c87190aa595fa10ae3452349299c13352f16a74a1e7f5d5a",
+      "requestChars": 110,
+      "requestText": "1985 年，梁文锋出生在广东湛江，父亲是小学老师。四十年后，这个名字上了华尔街的头条。\n\n十七岁进入浙江大学，研究机器视觉，2010 年硕士毕业。毕业后，他进入股票量化交易。没有金融履历，就从数据、模型和程序一点点试。",
+      "requestTextSha256": "fa8633cd0312e836c87190aa595fa10ae3452349299c13352f16a74a1e7f5d5a",
+      "boundaryAfter": {
+        "sourceWhitespace": "\n\n",
+        "sourceWhitespaceChars": 2,
+        "sourceWhitespaceSha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+        "insertedSilenceSec": 0.42
+      },
+      "ttsChars": 110,
+      "sectionId": "video-narration-person",
+      "speedRatio": -5,
+      "performanceSectionId": "person",
+      "performanceRequestFingerprint": "89ead079fb99367ca418562ed327bdbc7e4d0baf7036879ede09cdcfa4717885"
+    },
+    {
+      "index": 1,
+      "sourceSegmentChars": 129,
+      "sourceSegmentSha256": "e64df14747f50c78f7ab3cd2ed8ec8a61237016071c0fe13b375a3dc954bfa32",
+      "requestChars": 129,
+      "requestText": "2015 年，梁文锋和浙大校友共同创立幻方量化。此后几年，量化策略几乎全部换成 AI 模型，算力从一张卡走到万卡规模。\n\n2019 年，幻方 AI 成立，萤火集群随后投入运行。别人看它是一家量化基金。它内部却藏着一支 AI 团队、一套训练系统、一座计算集群。",
+      "requestTextSha256": "e64df14747f50c78f7ab3cd2ed8ec8a61237016071c0fe13b375a3dc954bfa32",
+      "boundaryAfter": {
+        "sourceWhitespace": "\n\n",
+        "sourceWhitespaceChars": 2,
+        "sourceWhitespaceSha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+        "insertedSilenceSec": 0.42
+      },
+      "ttsChars": 129,
+      "sectionId": "video-narration-company",
+      "speedRatio": -5,
+      "performanceSectionId": "company",
+      "performanceRequestFingerprint": "cbb4dcddbfb9e80b7e0ceddd4a6d9e337be200e2dcda002181a5951ee5b5fb04"
+    },
+    {
+      "index": 1,
+      "sourceSegmentChars": 144,
+      "sourceSegmentSha256": "61725c5c85cf0da97f1b59470e544ff3e11fdf461d52759ba00b2579ea2f9007",
+      "requestChars": 144,
+      "requestText": "2023 年，梁文锋决定再往前走一步。7 月，团队独立成立深度求索，幻方是出资方之一。\n\n新公司没有先做容易变现的应用。目标很直接：“做研究，做探索。”\n\n梁文锋说，创新首先是一个信念问题：“为什么硅谷那么有创新精神？首先是敢。”\n\n量化本可以让他继续闷声赚钱。他把这张券，押在了研究上。",
+      "requestTextSha256": "61725c5c85cf0da97f1b59470e544ff3e11fdf461d52759ba00b2579ea2f9007",
+      "boundaryAfter": {
+        "sourceWhitespace": "\n\n",
+        "sourceWhitespaceChars": 2,
+        "sourceWhitespaceSha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+        "insertedSilenceSec": 0.42
+      },
+      "ttsChars": 144,
+      "sectionId": "video-narration-decision",
+      "speedRatio": -7,
+      "performanceSectionId": "decision",
+      "performanceRequestFingerprint": "59a58d84c049aea6d3dc420be937e76213772b00912705f73a51cc4fc16712a4"
+    },
+    {
+      "index": 1,
+      "sourceSegmentChars": 171,
+      "sourceSegmentSha256": "d0bcccd9f85799efbc04f6765cbb868c9c52360f1f3e50bfc3782ec5f2d05ea8",
+      "requestChars": 171,
+      "requestText": "他定方向、找人、调资源，把难题交给一支年轻的本土团队。梁文锋说，做出 V2 的团队没有海外归国成员，都是应届生、没毕业的博士，还有工作才几年的年轻人。\n\n他招人只看热爱和好奇心。一个想法出现，有人愿意做就先聚起来；显示出潜力，公司再集中算力和人员。\n\n论文、代码和模型权重，他全部公开。别人把代码当护城河。他选择拆掉护城河，把地基亮给所有人。",
+      "requestTextSha256": "d0bcccd9f85799efbc04f6765cbb868c9c52360f1f3e50bfc3782ec5f2d05ea8",
+      "boundaryAfter": {
+        "sourceWhitespace": "\n\n",
+        "sourceWhitespaceChars": 2,
+        "sourceWhitespaceSha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+        "insertedSilenceSec": 0.42
+      },
+      "ttsChars": 171,
+      "sectionId": "video-narration-team",
+      "speedRatio": -5,
+      "performanceSectionId": "team",
+      "performanceRequestFingerprint": "a90e4e50791af62bf06f4be1c0c3d61804c55b02478b5634658260a8f8375e75"
+    },
+    {
+      "index": 1,
+      "sourceSegmentChars": 134,
+      "sourceSegmentSha256": "53622f9a6d69457fcf6af39fa3338a6c00d86e072294ba06623c64e8f7fc31e0",
+      "requestChars": 134,
+      "requestText": "2024 年，V2、V3 相继发布。\n\n2025 年 1 月 20 日，R1 发布。硅谷投资人 Marc Andreessen 把这一刻比作“AI 的 Sputnik moment”。\n\n人们把这一周叫作：DeepSeek 时刻。\n\n从一张卡，到万卡集群，再到这一刻。",
+      "requestTextSha256": "53622f9a6d69457fcf6af39fa3338a6c00d86e072294ba06623c64e8f7fc31e0",
+      "boundaryAfter": {
+        "sourceWhitespace": "\n\n",
+        "sourceWhitespaceChars": 2,
+        "sourceWhitespaceSha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+        "insertedSilenceSec": 0.42
+      },
+      "ttsChars": 134,
+      "sectionId": "video-narration-models",
+      "speedRatio": -3,
+      "performanceSectionId": "models",
+      "performanceRequestFingerprint": "558a52004ffe7684cab3076dbec86b5529d37e220ec721044598a05e4eb706c0"
+    },
+    {
+      "index": 1,
+      "sourceSegmentChars": 292,
+      "sourceSegmentSha256": "8a8adc9d9b7df6c595bc6d9de150c0e3ba7fada9f8188f0513a65145501ac247",
+      "requestChars": 292,
+      "requestText": "2025 年 9 月，R1 的训练方法论文登上《Nature》，进入正式同行讨论。\n\n2026 年 4 月，V4 发布。Artificial Analysis 的综合智能榜把它排进全球第 10，Vals AI 的代码榜排开源第 1。离最顶尖的模型，已经很近了。\n\n同年，DeepSeek 完成首轮外部融资，媒体称投后估值约 4500 亿元人民币；第二轮仍在推进，寻求接近 5000 亿元。\n\n梁文锋在 2024 年的采访里说：“中国 AI 不可能永远处在跟随的位置。”\n\n今天，DeepSeek 让世界看到了中国 AI 的崛起，和更多可能性。\n\n而 DeepSeek 时刻，只是开始。",
+      "requestTextSha256": "8a8adc9d9b7df6c595bc6d9de150c0e3ba7fada9f8188f0513a65145501ac247",
+      "ttsChars": 292,
+      "sectionId": "video-narration-impact",
+      "speedRatio": -5,
+      "performanceSectionId": "impact",
+      "performanceRequestFingerprint": "0a9fe20deec4db6470625d867e8991b695add839b60d3d33035a1bd666a8424d"
+    }
+  ]
+}

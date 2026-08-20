@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-13T01:24:25+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-Intel-xAI算力扩张/intel.md",
+    "sha256": "6902e8b2bcc22214862fd40c16a0a63ef6be4334e8187e611d2236d3a5556eef"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "英特尔 200 亿美元募资",
+    "body_heading": "X正文",
+    "body_sha256": "d65b11d0e589168663976968d4d07f1d451b9769b486ba495570d4d89032e3b1",
+    "body_start_sentinel": "英特尔把一次股票发行，从 150 亿美元上调到了 200 亿美元。",
+    "body_end_sentinel": "信息截止：2026 年 8 月 13 日。",
+    "sections": [], "expected_image_count": 1,
+    "images": [{"index":1,"alt":"英特尔募资数据图","source":"images/intel-card-cn.jpg","role":"editorial_evidence","is_local":true,"absolute_path":"/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-Intel-xAI算力扩张/images/intel-card-cn.jpg","exists":true,"sha256":"6b6b11b7707d7080bc98b1bae2af75851e822487d294d84a913b415fab163d52"}], "cover": null
+  },
+  "targets": [{"platform":"x","mode":"publish","account":"@memegoai"}],
+  "required_gates": ["source_hash_exact","body_sha256","image_hashes_exact","account_exact","authorized_mode_exact","body_start_present","body_end_present","section_order_preserved","image_count_exact","zero_placeholders","zero_local_or_base64_references","post_text_exact"],
+  "validation": {"valid":true,"errors":[],"warnings":[],"validatedAt":"2026-08-13T01:24:25+08:00","validatedBy":"publish_gate.mjs@1"}
+}

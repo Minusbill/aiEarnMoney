@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.2",
+  "generatedAt": "2026-08-15T18:23:06.452Z",
+  "input": {
+    "file": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-13-宇树科技-深度公司介绍-v2/assets/peer-official/ubtech-walker-s-official.mp4",
+    "sha256": "aedf82d4fb888ddd3481929310d11342765700dc35421ae5440e43b83aafdd3b",
+    "durationSec": 12.96,
+    "averageFrameRate": "25/1",
+    "sampledFrames": 324
+  },
+  "threshold": {
+    "ydif": 18,
+    "units": "8-bit luma average absolute frame difference",
+    "localSample": {
+      "width": 160,
+      "height": 90,
+      "severePixelDelta": 48,
+      "changedAreaRatio": 0.08,
+      "brightOrDarkAreaRatio": 0.025
+    },
+    "pulseReturnWindowSec": 1
+  },
+  "candidates": [
+    {
+      "startFrame": 91,
+      "endFrame": 91,
+      "startSec": 3.64,
+      "endSec": 3.64,
+      "signals": [
+        "global_luma_delta",
+        "local_changed_area",
+        "new_dark_region"
+      ],
+      "maxYdif": 56.187,
+      "maxLocalChangedAreaRatio": 0.47,
+      "maxNewBrightAreaRatio": 0,
+      "maxNewDarkAreaRatio": 0.124,
+      "classification": "sustained_change",
+      "direction": "darken",
+      "yavgBefore": 62.73,
+      "yavgAfter": 49.988,
+      "peakDistance": 13.338,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 137,
+      "endFrame": 137,
+      "startSec": 5.48,
+      "endSec": 5.48,
+      "signals": [
+        "global_luma_delta",
+        "local_changed_area",
+        "new_dark_region"
+      ],
+      "maxYdif": 73.967,
+      "maxLocalChangedAreaRatio": 0.539,
+      "maxNewBrightAreaRatio": 0,
+      "maxNewDarkAreaRatio": 0.432,
+      "classification": "sustained_change",
+      "direction": "darken",
+      "yavgBefore": 90.706,
+      "yavgAfter": 16.769,
+      "peakDistance": 73.938,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 213,
+      "endFrame": 213,
+      "startSec": 8.52,
+      "endSec": 8.52,
+      "signals": [
+        "global_luma_delta",
+        "local_changed_area",
+        "new_dark_region"
+      ],
+      "maxYdif": 28.453,
+      "maxLocalChangedAreaRatio": 0.196,
+      "maxNewBrightAreaRatio": 0,
+      "maxNewDarkAreaRatio": 0.071,
+      "classification": "sustained_change",
+      "direction": "darken",
+      "yavgBefore": 45.749,
+      "yavgAfter": 45.335,
+      "peakDistance": 0.245,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    },
+    {
+      "startFrame": 262,
+      "endFrame": 262,
+      "startSec": 10.48,
+      "endSec": 10.48,
+      "signals": [
+        "global_luma_delta",
+        "local_changed_area",
+        "new_dark_region"
+      ],
+      "maxYdif": 25.411,
+      "maxLocalChangedAreaRatio": 0.204,
+      "maxNewBrightAreaRatio": 0,
+      "maxNewDarkAreaRatio": 0.057,
+      "classification": "sustained_change",
+      "direction": "brighten",
+      "yavgBefore": 38.606,
+      "yavgAfter": 40.828,
+      "peakDistance": 1.736,
+      "returnFrame": null,
+      "returnSec": null,
+      "reviewAction": "可能是有意的状态/场景改变：必须在镜头配方中写明原因、承接机制和中点帧；若不是有意改变，按瞬时闪变修复。"
+    }
+  ],
+  "status": "review_required",
+  "reviewBoundary": "此扫描同时标记全屏亮度突变与缩小画面中的局部亮/暗块突变，不能把有意场景切换判为通过，也不能证明不存在低对比度闪烁、抖动、叠页或字幕时序问题。每个候选必须由人工结合全分辨率帧和镜头配方判定；未知或无叙事意义的瞬时脉冲不得进入候选成片。"
+}

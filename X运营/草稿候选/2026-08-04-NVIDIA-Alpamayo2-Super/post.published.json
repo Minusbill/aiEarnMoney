@@ -1,0 +1,19 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-04T23:44:06+08:00",
+  "public_url": "https://x.com/memegoai/status/2084666698460999741",
+  "quoted_post_url": "https://x.com/JensenHuang/status/2084656303046332747",
+  "image_count": 0,
+  "native_quote_media_count": 2,
+  "prepublish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "body_text": "NVIDIA 的新自动驾驶推理模型，开始把“为什么这么开”交出来。\n\nAlpamayo 2 Super 面向 Robotaxi 和自动驾驶，官方称它覆盖 360° 感知、高层驾驶决策和自动推理标注。\n\n能商用不等于已量产。接下来要看推理链能否被压进车端模型。",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_quote_source": "@JensenHuang",
+    "visible_quote_media_count": 2
+  }
+}

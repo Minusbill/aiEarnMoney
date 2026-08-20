@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/narration.txt",
+  "audioFile": "audio/narration.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -2,
+  "performance": {
+    "delivery": "自然、有好奇心、带一点讲故事节奏的成年女性科技讲解者。像纯纯AI把一份刚看到的机器人公司文件讲给朋友听。开场问题轻微上扬；数字清楚但不像报表播报；比较段平实，不制造国别或强弱对立；结尾干净收住。不要播音腔、不要拖字、不要每句重新起势。",
+    "emphasisPhrases": [
+      "到底是一家什么公司",
+      "四足、人形和组件",
+      "23,037 台",
+      "5,511 台",
+      "5,215 台",
+      "董事长、总经理和首席技术官",
+      "Atlas 属于 Boston Dynamics",
+      "签收验收、复购、成本"
+    ],
+    "pausePolicy": "问句后、三类产品列举后、出货与销量对照后、组织结构边界后各留 0.25–0.45 秒自然气口；数字不逐个拖读，结论句只留短停。",
+    "contextTexts": [
+      "自然、有好奇心、带一点讲故事节奏的成年女性科技讲解者。像纯纯AI把一份刚看到的机器人公司文件讲给朋友听。开场问题轻微上扬；数字清楚但不像报表播报；比较段平实，不制造国别或强弱对立；结尾干净收住。不要播音腔、不要拖字、不要每句重新起势。",
+      "需要自然强调的词语：到底是一家什么公司、四足、人形和组件、23,037 台、5,511 台、5,215 台、董事长、总经理和首席技术官、Atlas 属于 Boston Dynamics、签收验收、复购、成本。",
+      "停顿策略：问句后、三类产品列举后、出货与销量对照后、组织结构边界后各留 0.25–0.45 秒自然气口；数字不逐个拖读，结论句只留短停。"
+    ],
+    "sectionId": "unitree-issuer-background-e-v2"
+  },
+  "measured": {
+    "durationSec": 141.096,
+    "sha256": "be7100f2ddbf0693afc9e67b3f100e00c02163d2e379bc433b3ac9cb566b7064",
+    "codec": "mp3"
+  },
+  "beats": [],
+  "sourceTextSha256": "60c6159bf975af5d07f06f6cf95b6e6c6b851fc9ce2fcddd0633114ba9d28101",
+  "generatedAt": "2026-08-12T18:39:55.995Z",
+  "ttsChars": 815
+}

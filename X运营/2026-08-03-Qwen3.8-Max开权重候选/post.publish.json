@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T12:32:03+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-Qwen3.8-Max开权重候选/post.md",
+    "sha256": "08ff668f925f5af059e2f171b7e8ebfbf3c28d22d6cf4d49073e1ec6c7c94b28"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Qwen3.8-Max 开权重：纯纯AI X帖",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "9ab461cda000f9b577d6d481a208b860df2ae278adac0b74517b6fc27eb67a8e",
+    "body_start_sentinel": "这次不只是又多了一个“Max”，而是 Max 也要开权重了。",
+    "body_end_sentinel": "模型发得很快；能让团队用起来，才是下一场竞争。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "1.0",
+  "generatedBy": "video-gate.mjs",
+  "runbook": {
+    "id": "ke-pu-koubo-runbook",
+    "version": "2.9.9"
+  },
+  "checkedAt": "2026-08-19T21:57:27.592Z",
+  "currentContiguousStep": -1,
+  "productionReadyThroughStep": -1,
+  "steps": [
+    {
+      "id": 0,
+      "name": "选题闸门",
+      "status": "failed",
+      "missing": [
+        "缺少: question, viewerDecision, factBoundary"
+      ],
+      "evidence": [
+        "production-docs/framework.json"
+      ],
+      "validation": [
+        {
+          "id": "framework-signatures",
+          "ok": false,
+          "message": "缺少: question, viewerDecision, factBoundary"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "运动主命题",
+      "status": "failed",
+      "missing": [
+        "文本为空、占位或过短: production-docs/motion-thesis.md"
+      ],
+      "evidence": [
+        "production-docs/motion-thesis.md"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": false,
+          "message": "文本为空、占位或过短: production-docs/motion-thesis.md"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "钩子三选一",
+      "status": "failed",
+      "missing": [
+        "script-review.md 需有 3 个钩子、选定项和可见对象"
+      ],
+      "evidence": [
+        "production-docs/script-review.md",
+        "production-docs/cover.json"
+      ],
+      "validation": [
+        {
+          "id": "hook-review",
+          "ok": false,
+          "message": "script-review.md 需有 3 个钩子、选定项和可见对象"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "逐字稿",
+      "status": "failed",
+      "missing": [
+        "script.md 需至少 80 字并以 --- 切出节拍"
+      ],
+      "evidence": [
+        "production-docs/script.md",
+        "production-docs/script-review.md"
+      ],
+      "validation": [
+        {
+          "id": "script-beats",
+          "ok": false,
+          "message": "script.md 需至少 80 字并以 --- 切出节拍"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "连续节拍图",
+      "status": "failed",
+      "missing": [
+        "beat-map.md 需至少 2 拍，并记录状态变化与来源"
+      ],
+      "evidence": [
+        "production-docs/beat-map.md"
+      ],
+      "validation": [
+        {
+          "id": "beat-map",
+          "ok": false,
+          "message": "beat-map.md 需至少 2 拍，并记录状态变化与来源"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "代表段试片",
+      "status": "failed",
+      "missing": [
+        "production-docs/pilot/timeline.json"
+      ],
+      "evidence": [
+        "production-docs/pilot/shot-recipes.json",
+        "production-docs/pilot/pilot-plan.md",
+        "production-docs/pilot/pilot-notes.md",
+        "production-docs/pilot/pilot-review.json"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "全片画面与采集",
+      "status": "failed",
+      "missing": [
+        "文本为空、占位或过短: production-docs/scene-plan.md, production-docs/asset-manifest.md"
+      ],
+      "evidence": [
+        "production-docs/scene-plan.md",
+        "production-docs/asset-manifest.md",
+        "production-docs/reference-study.json"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": false,
+          "message": "文本为空、占位或过短: production-docs/scene-plan.md, production-docs/asset-manifest.md"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "单轨TTS与对齐",
+      "status": "failed",
+      "missing": [
+        "audio/narration.mp3"
+      ],
+      "evidence": [
+        "production-docs/narration.json",
+        "production-docs/narration.txt",
+        "production-docs/timeline.json",
+        "production-docs/shot-recipes.json",
+        "audio/tts-review.json"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "SFX/BGM可选",
+      "status": "skipped",
+      "missing": [],
+      "evidence": [
+        "production-docs/sfx-map.json"
+      ],
+      "validation": [
+        {
+          "id": "sfx-map",
+          "ok": true,
+          "status": "skipped",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-杨植麟与Moonshot-人物介绍/production-docs/sfx-map.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "六道终审 + 平台封面预检",
+      "status": "failed",
+      "missing": [
+        "final/video.mp4",
+        "final/qa.json"
+      ],
+      "evidence": [
+        "production-docs/frame-review.md",
+        "production-docs/final-review.json"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "发布后复盘",
+      "status": "failed",
+      "missing": [
+        "文本为空、占位或过短: production-docs/failure-entry.md"
+      ],
+      "evidence": [
+        "production-docs/failure-entry.md"
+      ],
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": false,
+          "message": "文本为空、占位或过短: production-docs/failure-entry.md"
+        }
+      ]
+    }
+  ]
+}

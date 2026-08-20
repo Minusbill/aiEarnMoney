@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "xiaohongshu-note",
+  "account": "纯纯AI",
+  "mode": "publish",
+  "state": "draft_saved_unverified",
+  "title": "三代蜘蛛侠，差的不只是演员",
+  "body_file": "post.md",
+  "scheduled_for": null,
+  "images": [
+    {"path": "images/00-cover-chunchun.png", "origin": "approved_brand_asset_derived_layout", "label": "纯纯AI approved 3:4 brand cover with deterministic title"},
+    {"path": "images/01-three-generations-xhs.png", "origin": "original", "label": "纯纯AI｜原创制图"},
+    {"path": "images/02-tobey-2002-official.jpg", "origin": "official", "label": "Spider-Man (2002) Sony Pictures official poster, preserved unmodified"},
+    {"path": "images/03-gwen-fall-official.jpg", "origin": "official", "label": "The Amazing Spider-Man 2 Sony Pictures official promotional frame, preserved unmodified"},
+    {"path": "images/04-no-way-home-three-spider-men-official.jpg", "origin": "official", "label": "No Way Home Sony Pictures official preview image, preserved unmodified"},
+    {"path": "images/05-brand-new-day-official.jpg", "origin": "official", "label": "Brand New Day Sony Pictures official poster, preserved unmodified"}
+  ],
+  "sources": [
+    "https://www.sonypictures.com/movies/spiderman",
+    "https://www.sonypictures.com/movies/spiderman2",
+    "https://www.sonypictures.com/movies/spiderman3",
+    "https://www.sonypictures.com/movies/theamazingspiderman",
+    "https://www.sonypictures.com/movies/theamazingspiderman2",
+    "https://www.sonypictures.com/movies/spidermanhomecoming",
+    "https://www.sonypictures.com/movies/spidermanfarfromhome",
+    "https://www.sonypictures.com/movies/spidermannowayhome",
+    "https://www.sonypictures.com/movies/spidermanbrandnewday",
+    "https://www.youtube.com/watch?v=mwDmOUM078o",
+    "https://www.youtube.com/watch?v=19pkBDAWPE8"
+  ],
+  "claim_boundary": "影片名称、年份、演员与所用宣传素材来自 Sony Pictures 官方页面或官方视频；责任、失去、独立是编辑解读。九部只计算三代真人独立电影，《美国队长3》不计入个人电影数量。",
+  "image_order_checked": false,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_in_body": false,
+  "editor_check": {
+    "checked_at": "2026-08-10T17:27:00+08:00",
+    "result": "complete_editor_import_before_connection_loss",
+    "reason": "Creator portal displayed account 纯纯AI, exact title, complete body, 6/18 images and cover preview 1/6. The prior editor state showed a 20:15 schedule selection, but the final publish control was never activated; after the user removed the timing limit, the browser tab could not be recovered to switch to immediate publish."
+  },
+  "published_at_observed": null,
+  "public_url": null,
+  "publication_note": null,
+  "unpublished_reason": "Final publish action not executed: Codex in-app browser could not attach any tab, and Chrome lacks the ChatGPT browser extension. Local mode is publish with no scheduled time."
+}

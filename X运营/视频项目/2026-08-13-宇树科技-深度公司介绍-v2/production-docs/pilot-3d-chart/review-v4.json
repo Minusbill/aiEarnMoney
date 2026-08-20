@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "spatial-volume-price mechanism only",
+  "reviewedAt": "2026-08-14T14:52:42+08:00",
+  "reviewer": "用户",
+  "decision": "approved_for_this_mechanism",
+  "media": {
+    "file": "motion-runtime/out/unitree-volume-price-3d-pilot.mp4",
+    "sha256": "a3cd3155a3b6855fa25b8ad2986fe74e4f0ba87e356151818ed7917fc351657d",
+    "durationSec": 13.056,
+    "resolution": "1920x1080@30fps"
+  },
+  "reviewedFrames": [0, 45, 105, 180, 240, 320, 370],
+  "accepted": [
+    "3D 柱体用于销量量级，价格使用独立读数轨。",
+    "主标题、售价、销量、年份、来源和读图边界不互相遮挡。",
+    "蓝绿色背景保留空间感且未压低红色价格线可读性。"
+  ],
+  "notApprovedOrClaimed": [
+    "完整母版接入",
+    "旁白、字幕与音画同步",
+    "所有财务、估值或同行图表的 3D 化",
+    "真实产品完整三维旋转能力"
+  ],
+  "machineEvidence": {
+    "qa": "final/pilot-3d-chart/qa-v4.json",
+    "motionReview": "final/pilot-3d-chart/motion-review-v4/motion-review.json"
+  }
+}

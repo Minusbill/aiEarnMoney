@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T01:30:42+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-OpenAI-文件对话与GPT-Actions状态/post.md",
+    "sha256": "3de7c23b4977c0442916ba37220d29f29d0d4406b841e3188975a0cd36d2b1e9"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "OpenAI 文件对话与 Custom GPT Actions 状态",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "3f4f2b9e0bc23d4218fa92c7bea0ad3eee96d870b0f59276eacb6c420caee7a9",
+    "body_start_sentinel": "OpenAI 状态页刚新增两起服务事件：",
+    "body_end_sentinel": "文件/图片对话：https://status.openai.com/incidents/01KZ9E7QD8WFJD5DMF73QGVYH8 Custom GPT Actions：https://status.openai.com/incidents/01KZ9DMQD2GJ8JJWDN7572RH78",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "body_end_present",
+        "detail": "body does not end with body_end_sentinel"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json exists but body_text is missing"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:57.284Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.3",
+  "status": "machine_pass_pending_human_review",
+  "renderer": "remotion:UnitreePeerComparisonPilotV3",
+  "timingAuthority": "production-docs/pilot-peer/timeline-v3-current-clock.json",
+  "sourceOfTruth": "v5 单请求旁白和简体审核字幕。旧 peer 候选只保留为历史问题与实现证据，不用作当前时钟。",
+  "renderedCandidate": {
+    "file": "final/pilot-peer/rebuild-v5-current-clock-v6-frame-exact/unitree-peer-comparison-v5-current-clock-v6-frame-exact-candidate.mp4",
+    "sha256": "7f09c329a4d97900397e57d9ed76787f08154e30284fa2ac481a89f9164e4933",
+    "knownRejectedPredecessors": [
+      "rebuild-v5-current-clock-v3: smaller comparison typography and unreviewed layout",
+      "rebuild-v5-current-clock-v4: profitability bars could enter the revenue column",
+      "rebuild-v5-current-clock-v5-layout-separated: frame 703 left only a caption because of a rounded-second boundary"
+    ],
+    "status": "machine_pass_pending_human_review"
+  },
+  "shots": [
+    {
+      "id": "peer-v5-01-walker-s",
+      "timelineBeatId": "peer-v5-01-walker",
+      "narrativeAction": "真实 Walker S 建立工业人形产品形态。",
+      "mainMotion": "gentle-settle-on-official-product",
+      "startState": "优必选、Walker S、工业人形和来源边界完整可读。",
+      "endState": "产品主体、名称和类型稳定，不引入经营排名。",
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "不同公司产品不半透明叠读。" },
+      "sourceAssets": [{ "file": "assets/peer-official/ubtech-walker-s-official.webp", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "优必选 Walker S 官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "539f395701d22bb2819f5f4fb1b4a441bb456afa288d9e1da1ff81f007c16aa5", "source": "https://www.ubtrobot.com/cn/humanoid/products/walker-s", "rightsBoundary": "只建立优必选公开的工业人形产品形态。" }],
+      "audioAnchor": "188.784-196.469",
+      "reviewFrames": [0, 120, 230]
+    },
+    {
+      "id": "peer-v5-02-dobot-cra",
+      "timelineBeatId": "peer-v5-02-cra",
+      "narrativeAction": "真实 CRA 建立协作机械臂产品线。",
+      "mainMotion": "gentle-settle-on-official-product",
+      "startState": "越疆、CRA 系列、协作机械臂和来源边界完整可读。",
+      "endState": "产品主体完整，不把机械臂写成人形同行。",
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "不同公司产品不叠读。" },
+      "sourceAssets": [{ "file": "assets/peer-official/dobot-cra-safe-poster.png", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "越疆 CRA 系列官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "c433e6a20e853c7d580d511709131c3382b22cd815853e9c2389314644736693", "source": "https://www.dobot.cn/products/cra-series/cra.html", "rightsBoundary": "只建立越疆公开的协作机械臂产品线。" }],
+      "audioAnchor": "196.469-199.643",
+      "reviewFrames": [231, 280, 325]
+    },
+    {
+      "id": "peer-v5-03-deeprobotics-x30",
+      "timelineBeatId": "peer-v5-03-x30",
+      "narrativeAction": "真实绝影 X30 建立行业级四足产品形态。",
+      "mainMotion": "gentle-settle-on-official-product",
+      "startState": "云深处、绝影 X30、行业四足和来源边界完整可读。",
+      "endState": "4:3 原始主体以 contain 完整保留，不裁头、脚或腿。",
+      "transitionOut": { "mechanism": "hard_cut_evidence", "reason": "不同公司产品不叠读。" },
+      "sourceAssets": [{ "file": "assets/peer-official/deeprobotics-x30-official-product-20260815.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "云深处绝影 X30 官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "eeb925ea346993dcca1a24f793cf47f20a23ce91d764e4c8ff8915c24d6d7c0a", "source": "https://www.deeprobotics.cn/robot/index/product3.html", "rightsBoundary": "只建立云深处公开的行业级四足产品形态。" }],
+      "audioAnchor": "199.643-203.750",
+      "reviewFrames": [326, 390, 448]
+    },
+    {
+      "id": "peer-v5-04-leju-kuavo",
+      "timelineBeatId": "peer-v5-04-kuavo",
+      "narrativeAction": "真实 KUAVO 5 / 5-W 建立人形与轮式人形产品范围，并承接不可将经营数据读成技术总榜的边界。",
+      "mainMotion": "gentle-settle-on-official-product",
+      "startState": "乐聚、KUAVO 5 / 5-W、产品类型和来源边界完整可读。",
+      "endState": "产品范围不同的解释完成后，旧产品页完全退出。",
+      "transitionOut": { "mechanism": "opaque_bridge", "reason": "产品页清出后才建立经营表。" },
+      "sourceAssets": [{ "file": "assets/peer-official/leju-kuavo-5-official.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "乐聚 KUAVO 5 / 5-W 官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "beb1b42efd1c3bb49bd00d131c8244c251daa6f4d9a79c35870d9fda2877996b", "source": "https://www.lejurobot.cn/zh/products/kuavo-5", "rightsBoundary": "只建立乐聚公开的人形与轮式人形产品范围。" }],
+      "audioAnchor": "203.750-212.218",
+      "reviewFrames": [449, 560, 702]
+    },
+    {
+      "id": "peer-v5-05-operating-chart",
+      "timelineBeatId": "peer-v5-05-operating",
+      "narrativeAction": "可比表先建立产品范围，再依次建立营业收入与扣非净利率。",
+      "mainMotion": "semantic-revenue-then-margin-build",
+      "startState": "标题、来源、优必选真实缩略图与范围行第一帧可读；数值和条形尚未提前出现。",
+      "endState": "产品范围常驻，收入、净利率、不可把经营表读成技术总榜的边界均完整可读。",
+      "transitionOut": { "mechanism": "opaque_section_cut", "reason": "结束经营结果后再进入技术边界总结。" },
+      "sourceAssets": [
+        { "file": "assets/peer-official/ubtech-walker-s-official.webp", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "优必选 Walker S 官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "539f395701d22bb2819f5f4fb1b4a441bb456afa288d9e1da1ff81f007c16aa5", "source": "https://www.ubtrobot.com/cn/humanoid/products/walker-s", "rightsBoundary": "缩略图只识别产品范围。" },
+        { "file": "assets/unitree/official-g1-hero-original.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "Unitree G1 官网产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "3c00dbc254aadbd3b713d41c586d35dbd306e5c06f61c63f941e07b6cfeceaf7", "source": "https://www.unitree.com/g1", "rightsBoundary": "缩略图只识别宇树公开硬件范围。" },
+        { "file": "assets/peer-official/dobot-cra-safe-poster.png", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "越疆 CRA 系列官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "c433e6a20e853c7d580d511709131c3382b22cd815853e9c2389314644736693", "source": "https://www.dobot.cn/products/cra-series/cra.html", "rightsBoundary": "缩略图只识别协作机械臂范围。" },
+        { "file": "assets/peer-official/deeprobotics-x30-official-product-20260815.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "云深处绝影 X30 官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "eeb925ea346993dcca1a24f793cf47f20a23ce91d764e4c8ff8915c24d6d7c0a", "source": "https://www.deeprobotics.cn/robot/index/product3.html", "rightsBoundary": "缩略图只识别行业四足范围。" },
+        { "file": "assets/peer-official/leju-kuavo-5-official.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "乐聚 KUAVO 5 / 5-W 官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "beb1b42efd1c3bb49bd00d131c8244c251daa6f4d9a79c35870d9fda2877996b", "source": "https://www.lejurobot.cn/zh/products/kuavo-5", "rightsBoundary": "缩略图只识别产品范围。" }
+      ],
+      "audioAnchor": "212.218-232.811",
+      "reviewFrames": [703, 748, 900, 1030, 1234, 1320]
+    },
+    {
+      "id": "peer-v5-06-boundary",
+      "timelineBeatId": "peer-v5-06-boundary",
+      "narrativeAction": "经营数据只说明结果差异，技术判断回到任务、客户与产品范围。",
+      "mainMotion": "boundary-cards-and-product-band",
+      "startState": "标题和第一张‘经营结果’结论卡第一帧已经完整，避免空页或白色承接。",
+      "endState": "三张边界卡和五家公司真实产品带稳定停留。",
+      "transitionOut": { "mechanism": "section_boundary", "reason": "下一章重新建立海外公开路线。" },
+      "sourceAssets": [
+        { "file": "assets/peer-official/ubtech-walker-s-official.webp", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "优必选 Walker S 官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "539f395701d22bb2819f5f4fb1b4a441bb456afa288d9e1da1ff81f007c16aa5", "source": "https://www.ubtrobot.com/cn/humanoid/products/walker-s", "rightsBoundary": "产品带仅帮助识别优必选产品范围。" },
+        { "file": "assets/unitree/official-g1-hero-original.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "Unitree G1 官网产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "3c00dbc254aadbd3b713d41c586d35dbd306e5c06f61c63f941e07b6cfeceaf7", "source": "https://www.unitree.com/g1", "rightsBoundary": "产品带仅帮助识别宇树硬件范围。" },
+        { "file": "assets/peer-official/dobot-cra-safe-poster.png", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "越疆 CRA 系列官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "c433e6a20e853c7d580d511709131c3382b22cd815853e9c2389314644736693", "source": "https://www.dobot.cn/products/cra-series/cra.html", "rightsBoundary": "产品带仅帮助识别协作机械臂范围。" },
+        { "file": "assets/peer-official/deeprobotics-x30-official-product-20260815.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "云深处绝影 X30 官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "eeb925ea346993dcca1a24f793cf47f20a23ce91d764e4c8ff8915c24d6d7c0a", "source": "https://www.deeprobotics.cn/robot/index/product3.html", "rightsBoundary": "产品带仅帮助识别行业四足范围。" },
+        { "file": "assets/peer-official/leju-kuavo-5-official.jpg", "kind": "official_product_image", "evidenceRole": "factual_subject", "subject": "乐聚 KUAVO 5 / 5-W 官方产品图", "sourceAuthenticity": "official_public", "depictsClaimedObject": true, "placeholder": false, "fileSha256": "beb1b42efd1c3bb49bd00d131c8244c251daa6f4d9a79c35870d9fda2877996b", "source": "https://www.lejurobot.cn/zh/products/kuavo-5", "rightsBoundary": "产品带仅帮助识别乐聚产品范围。" }
+      ],
+      "audioAnchor": "232.811-236.953",
+      "reviewFrames": [1321, 1340, 1380, 1444]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "public_url": "https://x.com/memegoai/status/2087982102142976250",
+  "body_text": "X 开始把“为什么这条会被少推”变成可查的东西。\n\n今天更新的 x-algorithm 仓库，公开了 For You 的推荐流程：关注内外的内容一起召回，再按互动预测打分。这次加入了影响可见性的过滤系统和相关标签代码。\n\n配套的 Under the Hood 工具会展示账号和帖文上可能限制曝光的标签汇总。它不会解释每一次曝光决定，仓库也没有公开所有生产服务、数据和线上配置；但“限流”至少开始有代码和标签可供审计了。",
+  "verifiedAt": "2026-08-13T22:33:31.344Z",
+  "textMatch": true,
+  "linkMap": [],
+  "verificationSource": "apidance:TweetDetail",
+  "quotePostMatch": true,
+  "quoted_post_url": "https://x.com/XOpenSource/status/2087951962004230428"
+}

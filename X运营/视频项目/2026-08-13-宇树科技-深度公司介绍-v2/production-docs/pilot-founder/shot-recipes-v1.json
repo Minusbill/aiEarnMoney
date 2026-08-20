@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "1.3",
+  "timelineAuthority": "production-docs/pilot-founder/timeline-v1.json",
+  "status": "pending_human_review",
+  "candidate": {
+    "file": "final/pilot-founder/unitree-founder-evidence-v8-display-derived-candidate.mp4",
+    "fileSha256": "bacff2460f8a4543d3787566bd92b5edf2abe65aba0b3933d4da23e108f31ebf",
+    "durationSec": 43.866,
+    "qaFile": "final/pilot-founder/unitree-founder-evidence-v8-display-derived-candidate-qa.json",
+    "qaFileSha256": "78f77c4f799ddf8c23d27b354140e222cfdf07ab200a05f6fc096e32a74d7682",
+    "visualFlashReport": "final/pilot-founder/unitree-founder-evidence-v8-display-derived-candidate-qa-visual-flash-scan.json",
+    "visualFlashReportSha256": "df082cef6410272585354ff35ad728d4aec20f595f5dbd1844ab7fc5bfc61a68",
+    "status": "pending_human_review"
+  },
+  "methodBoundary": "本样片只验证来源先建立、局部聚焦、单一日期线和不透明章节交接。V8 用 F01/F02 的等比显示派生替换直接显示超长原图，以消除浏览器源图解码告警；派生不裁切、重绘或补全，原始 F01/F02 仍是事实锚点。它不代表全片完成，也不把试听派生音频升级为正式 TTS。",
+  "sourceAssets": [
+    {
+      "id": "F01",
+      "file": "ui-capture/wang-xingxing-shu-2026-08-13/full.png",
+      "fileSha256": "f411bf091ecc4c31a4401b6326b1d26db42f6534cf8072a551594b249dd37af9",
+      "evidenceRole": "factual_subject",
+      "subject": "王兴兴、上海大学机械工程硕士和 XDog 的校友材料",
+      "sourceAuthenticity": "official_public",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "source": "https://alumni.shu.edu.cn/info/1018/3152.htm",
+      "rightsBoundary": "学校公开页面的编辑性引用；人物照片、XDog 与文字仅作为原始材料上下文。"
+    },
+    {
+      "id": "F02",
+      "file": "ui-capture/wang-xingxing-zstu-2026-08-13/full.png",
+      "fileSha256": "144eac60181e9996da915e5a53ced26434937a8aca2ce3520cc585f360f91a8d",
+      "evidenceRole": "factual_subject",
+      "subject": "王兴兴、浙江理工大学 2013 届机械电子工程专业校友材料",
+      "sourceAuthenticity": "official_public",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "source": "https://alumni.zstu.edu.cn/info/1093/3057.htm",
+      "rightsBoundary": "学校公开页面的编辑性引用；不从人物材料推断性格、动机或私生活。"
+    },
+    {
+      "id": "D05",
+      "file": "assets/source-pages/prospectus-p065-founder-control.png",
+      "fileSha256": "7f523c682605fb340788dbc147ae437100bbe2c2592bd1e69ed619d465005799",
+      "evidenceRole": "factual_subject",
+      "subject": "王兴兴的职务与发行前表决权结构",
+      "sourceAuthenticity": "primary_record",
+      "depictsClaimedObject": true,
+      "placeholder": false,
+      "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-07-31/688836_20260731_EDQK.pdf",
+      "rightsBoundary": "招股意向书第 65 页、发行前时点。职务和表决权结构不外推为未来经营结果。"
+    }
+  ],
+  "derivedAssets": [
+    {
+      "id": "F02D",
+      "file": "assets/founder-derived/f02-zstu-full-display-1024w.png",
+      "fileSha256": "fabadb7428df6ab5d2adc5f44f48f18ab91f21ca208d94b2691021f2c3f619ab",
+      "derivedFrom": "F02",
+      "operation": "等比例缩小为 1024x4031 的显示派生，仅减少浏览器解码负担；不裁切、不重绘、不补全，显示时仍保留原页完整上下文。"
+    },
+    {
+      "id": "F01D",
+      "file": "assets/founder-derived/f01-shu-full-display-1024w.png",
+      "fileSha256": "d68d21778fe4e7f66db409c58cdd676a707cfd03bace9347d582a3db3e9c71eb",
+      "derivedFrom": "F01",
+      "operation": "等比例缩小为 1024x2771 的显示派生，仅减少浏览器解码负担；不裁切、不重绘、不补全，显示时仍保留原页完整上下文。"
+    },
+    {
+      "id": "F02A",
+      "file": "assets/founder-derived/f02-zstu-profile-region.png",
+      "fileSha256": "062686b082c8151a078293617e279cc0f882cf285e985a04e155e9cddfe53dc5",
+      "derivedFrom": "F02",
+      "operation": "确定性像素裁切，2200x2400 @ x=800,y=1200；未重绘、补全或生成。"
+    },
+    {
+      "id": "F01A",
+      "file": "assets/founder-derived/f01-shu-xdog-region.png",
+      "fileSha256": "e9d139385ee350a44f2fc094330c7794ff16a03e549079662a2042284c8751e9",
+      "derivedFrom": "F01",
+      "operation": "确定性像素裁切，2400x2600 @ x=700,y=4500；保留学校页面中的 XDog 上下文，未重绘、补全或生成。"
+    },
+    {
+      "id": "D05A",
+      "file": "assets/founder-derived/d05-founder-control-region.png",
+      "fileSha256": "b70cbd8cb38b0bc28f1b22c318cbc16293a10f0342f33cb234f00d3cdd8d9279",
+      "derivedFrom": "D05",
+      "operation": "确定性像素裁切，1323x920 @ x=0,y=0；保留招股书页眉、68.7816% 及简历原文。"
+    }
+  ],
+  "shots": [
+    {
+      "id": "founder-shot-01-source-spread",
+      "timelineBeatIds": ["founder-01-question", "founder-02-early-work"],
+      "narrativeAction": "把两份学校原始页并列为来源入口，不先给人物评价。",
+      "mainMotion": "source-pages-establish",
+      "startState": "两份学校页在深色工作台内完整可见。",
+      "endState": "浙江理工页面成为唯一主要可读状态。",
+      "transitionOut": { "mechanism": "opaque-rail-cut", "reason": "两份独立学校页不做半透明叠读；深色日期线遮住来源扩展后才进入局部聚焦。" },
+      "hold": { "minSec": 0.7, "reviewFrames": [0, 88, 176] },
+      "audioAnchor": { "kind": "audition_derived_narration", "cue": "0.00–6.16：为什么回看早期作品。" }
+    },
+    {
+      "id": "founder-shot-02-school-and-xdog",
+      "timelineBeatIds": ["founder-03-zstu", "founder-04-shu-master", "founder-05-xdog"],
+      "narrativeAction": "先在浙江理工原页确认教育信息，再在上海大学原页确认硕士、2016 年与 XDog。",
+      "mainMotion": "page-to-local-evidence-focus",
+      "startState": "浙江理工学校页完整建立，随后只聚焦同页教育信息。",
+      "endState": "上海大学原页中的 XDog 区域单独稳定可读。",
+      "transitionOut": { "mechanism": "opaque-timeline-bridge", "sharedObjectId": "founder-timeline", "reason": "学校页完全退出后，才揭示编辑日期线；页面与关系图不同时可读。" },
+      "hold": { "minSec": 0.8, "reviewFrames": [240, 348, 498, 612] },
+      "audioAnchor": { "kind": "audition_derived_narration", "cue": "6.16–20.44：学历、2016 年毕业与 XDog。" }
+    },
+    {
+      "id": "founder-shot-03-timeline-to-control",
+      "timelineBeatIds": ["founder-06-startup", "founder-07-technology-path", "founder-08-roles", "founder-09-control"],
+      "narrativeAction": "在编辑日期线上标出创业时间和技术路径，再以原始披露页收束当前职务与表决权。",
+      "mainMotion": "single-date-line-extends-then-primary-record-lock",
+      "startState": "2013、2016 与当前沿同一根日期线依次落稳。",
+      "endState": "招股书 D05 的 68.7816% 和三项职务在原始页上下文中稳定可读。",
+      "transitionOut": { "mechanism": "chapter-final-hold", "reason": "本章以原始披露页收束，不将编辑关系图延续为未经核验的预测。" },
+      "hold": { "minSec": 1, "reviewFrames": [720, 888, 1054, 1202, 1310] },
+      "audioAnchor": { "kind": "audition_derived_narration", "cue": "20.44–43.88：2016 创业、编辑技术路径、当前三职和发行前表决权。" }
+    }
+  ],
+  "review": {
+    "status": "pending_human_review",
+    "mustCheck": [
+      "学校和招股书页的可读区域是否完整，且没有误裁文字或人物。",
+      "任一章节交接中是否同时出现两份可读页面、页面和日期线，或页面和表决权卡。",
+      "XDog 是否只以上海大学原页中的真实对象出现。",
+      "“电驱四足到人形”是否被明确识别为编辑关系梳理，未伪装成一手结论。",
+      "底部字幕是否单行、没有遮住来源、人物、机器人或关键数字。",
+      "试听派生音轨是否自然；该判断不能代替完整盲听。"
+    ]
+  },
+  "candidateVisualFlashReview": {
+    "status": "pending_human_review",
+    "reviewFramesDirectory": "final/pilot-founder/motion-review-v8-display-derived-final-sha",
+    "sustainedChanges": [
+      {
+        "startFrame": 177,
+        "endFrame": 179,
+        "midpointFrame": 178,
+        "status": "pending",
+        "narrativeReason": "学校来源总览结束，进入浙江理工大学教育经历页。",
+        "handoffMechanism": "前一来源页先被全幅不透明深色承接层遮住；中点只保留青色章节轨，下一页尚未出现。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 193,
+        "endFrame": 197,
+        "midpointFrame": 195,
+        "status": "pending",
+        "narrativeReason": "浙江理工大学教育经历页在深色承接后建立。",
+        "handoffMechanism": "深色承接层仍覆盖场景替换；下一页面在前一页面不可读后才揭示。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 337,
+        "endFrame": 341,
+        "midpointFrame": 339,
+        "status": "pending",
+        "narrativeReason": "浙江理工大学页结束，进入上海大学硕士材料。",
+        "handoffMechanism": "全幅不透明深色承接和黄绿色章节轨先建立；不允许两份学校页面交叉可读。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 356,
+        "endFrame": 356,
+        "midpointFrame": 356,
+        "status": "pending",
+        "narrativeReason": "上海大学材料的深色阅读场景完成建立。",
+        "handoffMechanism": "前一浅色页面已完全退出；只出现上海大学页面和该页的编辑说明。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 605,
+        "endFrame": 607,
+        "midpointFrame": 606,
+        "status": "pending",
+        "narrativeReason": "XDog 原始页面结束，进入编辑日期线。",
+        "handoffMechanism": "不透明珊瑚色章节桥接先覆盖学校页；日期线尚未揭示，因此没有页面与关系图叠读。",
+        "reviewer": "",
+        "reviewedAt": ""
+      },
+      {
+        "startFrame": 1059,
+        "endFrame": 1063,
+        "midpointFrame": 1061,
+        "status": "pending",
+        "narrativeReason": "编辑日期线结束，建立上交所招股书职务与发行前表决权记录。",
+        "handoffMechanism": "全幅不透明深色承接和黄绿色章节轨先遮住日期线；浅色招股书页只在其后出现。",
+        "reviewer": "",
+        "reviewedAt": ""
+      }
+    ]
+  }
+}

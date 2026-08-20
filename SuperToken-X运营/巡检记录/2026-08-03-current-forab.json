@@ -1,0 +1,819 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T16:33:01.038Z",
+  "handle": "_FORAB",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 20,
+      "returned": 21,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "1910255140734644382",
+          "url": "https://x.com/_FORAB/status/1910255140734644382",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "今天起，生活就正式变成双人模式了。\n过去两年半，每天都一起枯坐在电脑前。\n是时候，迈向下一步了。 https://t.co/o9N7RynwhO",
+          "createdAt": "2025-04-10T08:54:51.000Z",
+          "ageDays": 480,
+          "metrics": {
+            "replies": 2149,
+            "retweets": 58,
+            "likes": 4576,
+            "views": 1778079
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GoKWwXkaAAAdVWU.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/GoKW1FaaMAELjcp.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084281816186556557",
+          "url": "https://x.com/_FORAB/status/2084281816186556557",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "大火箭 SpaceX 老板亲自喊单，马斯克回应网友，关于 SpaceX 股价到达底部的推文，表示他也认为当前 SpaceX 股价低估了。 https://t.co/W7D7MRsrGB",
+          "createdAt": "2026-08-03T14:14:43.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 48,
+            "retweets": 3,
+            "likes": 60,
+            "views": 37556
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOza0TDaUAAWB_0.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOzbMIXawAA7247.png"
+            }
+          ],
+          "quotedPost": {
+            "id": "2084276940286870014",
+            "url": "https://x.com/elonmusk/status/2084276940286870014",
+            "handle": "elonmusk",
+            "authorName": "Elon Musk",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_normal.jpg",
+            "verified": true,
+            "text": "@Gfilche I think so",
+            "createdAt": "2026-08-03T13:55:21.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 428,
+              "retweets": 257,
+              "likes": 7151,
+              "views": 414762
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084257051585425485",
+          "url": "https://x.com/_FORAB/status/2084257051585425485",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "之前一直发小米车祸的那位老哥，晚间小米发布声明表示，这位老哥其实是长期用 AI 生成假车祸视频，抹黑他们公司，已向警方报案，之后作出了 7 日拘留处罚。\n\n而另外一位这么干的老哥，也被作出行政罚款。 https://t.co/jUrcGRJmem",
+          "createdAt": "2026-08-03T12:36:19.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 50,
+            "retweets": 1,
+            "likes": 42,
+            "views": 19295
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOzD6BJaIAATegw.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOzD8X5aYAAqgZ2.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084254186389086688",
+          "url": "https://x.com/_FORAB/status/2084254186389086688",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "全球最大的比特币储备公司 Strategy，为了拯救自家的优先股，在上周卖出了 1638 枚比特币，同时还出售了自家的普通股，募得更多现金。\n\n在过去，这家公司不断发行锚定价值 100 美金，年化 12% 的优先股，募得资金去购买比特币，使比特币储备扩大到 84 万枚。\n\n但随着今年 5 月，自家优先股跌破 100 美金，至今未回到官方参考价后，微策略 Strategy 改变了过去卖股买币的模式，而是可以不断出售比特币和自家普通股，去回购优先股，稳定股价，以及向持有人派息。",
+          "createdAt": "2026-08-03T12:24:56.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 58,
+            "retweets": 4,
+            "likes": 71,
+            "views": 37222
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOzBpjdaoAEgx1b.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOzBpk3a4AIhQMD.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2084248751925776403",
+            "url": "https://x.com/saylor/status/2084248751925776403",
+            "handle": "saylor",
+            "authorName": "Michael Saylor",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1485632175932383235/8t0DGo6V_normal.jpg",
+            "verified": true,
+            "text": "Strategy increased its USD Reserve by $250M and repurchased $81M of $STRC. This increased USD Duration by 57 days to 2.3 years and tightened STRC’s BTC Credit by 5 bps. As of 8/2/26, we hold ₿842,138 in our BTC Reserve and $4.0B in our USD Reserve. $MSTR https://t.co/t7bGZJ8Q3o",
+            "createdAt": "2026-08-03T12:03:20.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 1010,
+              "retweets": 682,
+              "likes": 6500,
+              "views": 1161399
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084217417954431175",
+          "url": "https://x.com/_FORAB/status/2084217417954431175",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "现在打开币安广场的画风，感觉像打开了同花顺、雪球，讨论加密货币的越来越少了，全是宏观和股票，不知算不算作是一种阶段信号。 https://t.co/iVvdR0ehRC",
+          "createdAt": "2026-08-03T09:58:49.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 101,
+            "retweets": 10,
+            "likes": 147,
+            "views": 36813
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOygjwHaQAAfMKy.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOygnHebMAAoqR9.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084198199372452105",
+          "url": "https://x.com/_FORAB/status/2084198199372452105",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "天哪，AI 虚拟人物账号方桃子，自一个月起号以来，粉丝量已经突破 40 万了，她所有的视频包括本人形象，均是 AI 制作。\n\n目前她的运营方对外广告报价，20 秒视频 16.8 万元人民币，60 秒则是 25.8 万元，远超同粉丝量的真人网红。 https://t.co/YOYmdTAzyn",
+          "createdAt": "2026-08-03T08:42:27.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 449,
+            "retweets": 78,
+            "likes": 790,
+            "views": 249824
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084197661130018816/vid/avc1/1080x1920/IcaoOAqcIiCfwZ4v.mp4"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOyPBPKboAE8GRu.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084180211059617947",
+          "url": "https://x.com/_FORAB/status/2084180211059617947",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "智谱 GLM 5.3 疑似抢跑，前 1 小时内，有不少人访问到了 GLM 5.3 的说明文档页面，同时微软 Bing 的搜索页面，也收录到了新的 GLM 5.3。\n\n目前相关页已被紧急修改。 https://t.co/SUhM2bthdO",
+          "createdAt": "2026-08-03T07:30:59.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 59,
+            "retweets": 6,
+            "likes": 117,
+            "views": 48414
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOx-tRfbsAAsuk_.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOx-ugzbEAA_sT2.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084171589218938956",
+          "url": "https://x.com/_FORAB/status/2084171589218938956",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "到第三步了？韩国第二大党派代表，向韩国大检察厅提出刑事指控，他们认为曾指示监管机构，将个股杠杆 ETF 仓促批准上市的韩国政策室长金容范，涉嫌滥用职权、强迫他人、妨碍公务。\n\n指控称，因在他的指导要求下，这些杠杆产品被仓促批准允许上市，给很多投资者造成损失。 https://t.co/oufHLwKvoU",
+          "createdAt": "2026-08-03T06:56:43.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 146,
+            "retweets": 1,
+            "likes": 67,
+            "views": 29159
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOx2crXbwAAUoX-.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOx2inGboAAGEaS.png"
+            }
+          ],
+          "quotedPost": {
+            "id": "2082749046884831329",
+            "url": "https://x.com/_FORAB/status/2082749046884831329",
+            "handle": "_FORAB",
+            "authorName": "AB Kuai.Dong",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1747252669897691136/wS_-7gEt_normal.jpg",
+            "verified": true,
+            "text": "这个剧本怎么在哪里看到过？\n\n第一步，政府介入发布声明\n第二步，开始考虑限制做空\n第三步，上门抓人 https://t.co/QVQ0vaeOxQ",
+            "createdAt": "2026-07-30T08:44:03.000Z",
+            "ageDays": 4,
+            "metrics": {
+              "replies": 158,
+              "retweets": 7,
+              "likes": 213,
+              "views": 104866
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOdpGAxb0AEI5Ph.png"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084164077967069573",
+          "url": "https://x.com/_FORAB/status/2084164077967069573",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "马斯克转发了一张，以前搞 AI 和现在搞 AI 的对比图，来嘲讽当下的 AI 行业氛围。在过去人们要搞各种高深数学、统计证明，特别讲究理论和过程。\n\n而现在，只需不断喂数据、堆 GPU，把模型搞得更大，最后能用就行，弄不好还会成为当前最强模型，然后继续用这套方法，做的更大。 https://t.co/wDJGwdpqF5",
+          "createdAt": "2026-08-03T06:26:52.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 99,
+            "retweets": 20,
+            "likes": 235,
+            "views": 55276
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxvefzaEAEQ5-4.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2083979613156340154",
+            "url": "https://x.com/elonmusk/status/2083979613156340154",
+            "handle": "elonmusk",
+            "authorName": "Elon Musk",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_normal.jpg",
+            "verified": true,
+            "text": "Accurate 😂 https://t.co/24UdrFlT5F",
+            "createdAt": "2026-08-02T18:13:52.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 3522,
+              "retweets": 4403,
+              "likes": 40535,
+              "views": 9438725
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOvIaZcXYAIqX15.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084149850598457673",
+          "url": "https://x.com/_FORAB/status/2084149850598457673",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "好惨，彭博采访了多位韩国散户，其中有位 40 岁老哥，抵押了自己的公寓，借款 5000 万炒股，在录得亏损后，他公开批评，政府批准这些杠杆 ETF，等于火上浇油，把股市变成了赌场。\n\n而另一位 40 岁老哥，因大家都在炒股，于是他今年 5 月高点决定参与投资，最终宣布再也不玩了。 https://t.co/0TXfVgWxhA",
+          "createdAt": "2026-08-03T05:30:20.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 282,
+            "retweets": 12,
+            "likes": 237,
+            "views": 103562
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxifzwaUAEkqVP.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxjFGJboAA6RRm.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084133759721574898",
+          "url": "https://x.com/_FORAB/status/2084133759721574898",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "大家居然蜂拥润去韩国？韩国政府上周公布数据显示，截止 2025 年，外国居民在韩国人口占比达 4.1%，正式突破 210 万人，其中近一半为中国国籍。\n\n由于韩国仍保持较低门槛的存款拿绿卡、朝鲜族可拿签证、积分制 3 年换绿卡政策，外国居民正快速攀升。 https://t.co/qYhlEzwaK1",
+          "createdAt": "2026-08-03T04:26:24.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 275,
+            "retweets": 30,
+            "likes": 322,
+            "views": 110950
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxShFkbEAA8XU9.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxUgdrawAAqBY6.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084125442114785634",
+          "url": "https://x.com/_FORAB/status/2084125442114785634",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "各大电商卖竹知了的商家，纷纷改商品名，叫 余音绕梁、遥遥领先、一千万以内最好的玩具。\n\n华为余承东这老哥吹自家汽车的说话梗，带火了竹知了，华为公关已经压不下来了 🤣 https://t.co/XdpFZQp4yL",
+          "createdAt": "2026-08-03T03:53:21.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 301,
+            "retweets": 35,
+            "likes": 638,
+            "views": 396311
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxMlsFbsAEp73A.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxMmLIaYAAgNHU.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2083774396741943579",
+            "url": "https://x.com/_FORAB/status/2083774396741943579",
+            "handle": "_FORAB",
+            "authorName": "AB Kuai.Dong",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1747252669897691136/wS_-7gEt_normal.jpg",
+            "verified": true,
+            "text": "才过了一晚，抖音上的华为、余承东已经刷屏了\n\n大家全在二创华为汽车发布会，余承东的说话谐音，哇哇哇哇  🤣 https://t.co/d1cllCqMyu",
+            "createdAt": "2026-08-02T04:38:25.000Z",
+            "ageDays": 1,
+            "metrics": {
+              "replies": 337,
+              "retweets": 86,
+              "likes": 894,
+              "views": 568350
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083774122430279680/vid/avc1/720x976/eZsKeGubOF011D0X.mp4"
+              },
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083774132270043136/vid/avc1/720x1056/g3y-I888GSPdvP6a.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084116807426969852",
+          "url": "https://x.com/_FORAB/status/2084116807426969852",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "看来这是要全面商战了。除了前天小米线下店门口的告诫友商公告牌以外，雷军的特别助理，两天连发两条，阴阳友商。 https://t.co/73WugPjSTK",
+          "createdAt": "2026-08-03T03:19:02.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 238,
+            "retweets": 7,
+            "likes": 132,
+            "views": 142519
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxE1DwasAAmxbf.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2083503233730011408",
+            "url": "https://x.com/_FORAB/status/2083503233730011408",
+            "handle": "_FORAB",
+            "authorName": "AB Kuai.Dong",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1747252669897691136/wS_-7gEt_normal.jpg",
+            "verified": true,
+            "text": "商战这么激烈了？今天小米澎程新车，专属体验店的门口，突然摆着一张手写公告牌，上面写着友商人士，请勿骚扰我们的客户，面斥不雅。\n\n其中面斥不雅还被红笔写上去，特别标注的。 https://t.co/m2qLgVM9nR",
+            "createdAt": "2026-08-01T10:40:55.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 274,
+              "retweets": 10,
+              "likes": 288,
+              "views": 435265
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOoWLtgbIAAKcCW.jpg"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOoW8jpbIAAw7g1.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084114165099278496",
+          "url": "https://x.com/_FORAB/status/2084114165099278496",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "2 周前 Kimi K3，上周 DeepSeek v4 Flash，这周 Qwen 3.8 Max。\n\n后面还有社区猜测的 DeepSeek v4 Pro，GLM 5.3。\n\n用不完，根本用不完。 https://t.co/jEV9bYkePH",
+          "createdAt": "2026-08-03T03:08:32.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 55,
+            "retweets": 7,
+            "likes": 109,
+            "views": 32418
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxCMiEbkAAMYJp.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2084100707423289643",
+            "url": "https://x.com/Alibaba_Qwen/status/2084100707423289643",
+            "handle": "Alibaba_Qwen",
+            "authorName": "Qwen",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
+            "verified": true,
+            "text": "📢Meet Qwen3.8-Max — our most capable model to date. \n\nNext week, the open weights of Qwen3.8-Max will be released, and Qwen3.8-27B is also going open-weights to meet you all!🎉\n\nQwen3.8-Max, a new bar for coding and cowork at 2.4T parameters:\n\n- Autonomous coding: 10+ days of self-evolving development, from empty folder to production without hand-holding, complete project trace in the GitHub：https://t.co/iVHZWQoeSo\n- Real work, real results: Production-quality deliverables across hundreds of professions.\n- Long-horizon mastery: System-level autonomous planning with closed-loop adaptive learning, driving 500+ turns of chip design optimization and 365 days of e-commerce strategy.\n- Native multimodal intelligence: Vision isn't just input — it's a continuous feedback loop for planning, execution, and self-correction.\n\n💰Pricing:\nInput: $2.0 / M tokens\nOutput: $6.0 / M tokens\nImplicit Caching: $0.25 / M tokens\n\nStart building with Qwen3.8-Max! 🚀\n\n📖 Blog: https://t.co/iwjmQxLBof\n✅ Qwen Studio: https://t.co/4V2pFvDovG\n⚡ API: https://t.co/gAGqaLQGbN",
+            "createdAt": "2026-08-03T02:15:04.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 1012,
+              "retweets": 2403,
+              "likes": 19323,
+              "views": 4485545
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOw1F2ebgAAkpJJ.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084110849963360445",
+          "url": "https://x.com/_FORAB/status/2084110849963360445",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "继高盛和摩根大通后，摩根士丹利也站出来，暗示韩国股市可以抄底了 🤣\n\n大摩认为，韩国股市在经历洗牌后，有 36% 的上涨空间，大量的杠杆已经被市场清洗，所以看涨韩国综合指数至 9000 点，而当前约为 6300 点。 https://t.co/8yZSokwGM9",
+          "createdAt": "2026-08-03T02:55:22.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 293,
+            "retweets": 23,
+            "likes": 217,
+            "views": 137705
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw-kNEbsAAXWtc.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw_j2BbAAAC5BH.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2082672764180394239",
+            "url": "https://x.com/_FORAB/status/2082672764180394239",
+            "handle": "_FORAB",
+            "authorName": "AB Kuai.Dong",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1747252669897691136/wS_-7gEt_normal.jpg",
+            "verified": true,
+            "text": "似乎昨晚抄底半导体的分析师们，都在引用摩根大通的这份报告。\n\n摩根大通认为，韩国这次下跌，最初由常规的基本面担忧和投资者获利了结触发，随后又被杠杆 ETF 放大，引发了激烈的去杠杆，但随着大规模平仓完成，市场杠杆水平已降至可接受的范围。 https://t.co/dLBromHT5U",
+            "createdAt": "2026-07-30T03:40:55.000Z",
+            "ageDays": 4,
+            "metrics": {
+              "replies": 111,
+              "retweets": 37,
+              "likes": 345,
+              "views": 297807
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOcixxQbUAAGxRy.jpg"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOcjsWhaMAAaz13.jpg"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOcjuaAa8AAfkQC.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084105039883522522",
+          "url": "https://x.com/_FORAB/status/2084105039883522522",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "日元升值恐慌，正冲击全球市场，新版广场协议重现。\n\nWellington Altus 策略分析师和网红博主 ZeroHedge 均认为，在这次美日联合救援行动中，美国财政部开始从市场上买入日元，因为这表明美国政府明白，当前长期利率的走势，主要由资金流动驱动，而不是华尔街反复炒作的通胀恐慌。\n\n日本如今已经成为这个问题的核心，如果东京必须捍卫日元，日本财务省可能需要抵押或出售更多美债。\n\n当美国国债最大的海外持有者，开始卖出时，美债长端收益率就会重新定价。\n\n这正是为什么当前局势，看起来远不只是一场普通的汇率风波。它更像是一次新版广场协议，以及布雷顿森林体系 2.0 的开端。\n\n自 20 世纪 80 年代以来，日本一直处于全球日元套息交易的核心位置，向海外输出储蓄、压低全球收益率，并帮助维持，一个建立在廉价杠杆和央行调控之上的金融秩序。\n\n大量的投资者，相信日元会持续贬值、利率较低，而借入日元，买入一定会升值的美国股票、美债和相关存款。\n\n而随着日本量化宽松政策结束，日元套息交易也即将走到尽头，未来将越来越多地由资本市场，而非中央银行决定利率水平。\n\n大型科技公司，从储蓄提供者转变为信贷需求方，也进一步加剧了这种压力，这些公司过去曾经吸纳长期资产，如今却开始发行债券，为 AI 基础设施、数据中心、芯片和电力项目融资，这也是长端收益率上升的另一个原因。\n\n而投资者，面对日本利率长期上涨，以及日元的升值，他们不得不收紧借贷出来的投资，去回补日元保证金。",
+          "createdAt": "2026-08-03T02:32:16.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 85,
+            "retweets": 22,
+            "likes": 224,
+            "views": 84618
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw5vhHbwAAOPD1.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw6NLbaoAAzbl7.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2084100531405152371",
+            "url": "https://x.com/_FORAB/status/2084100531405152371",
+            "handle": "_FORAB",
+            "authorName": "AB Kuai.Dong",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1747252669897691136/wS_-7gEt_normal.jpg",
+            "verified": true,
+            "text": "特朗普确认，美国政府干预介入了日元汇率，他表示美国跟日本关系很好，除了珍珠港事件，然后再提及了一下英特尔的股票。\n\n而美国财政部长表示，这场干预是持续的，他甚至建议 FIMA 回购规模（允许日本抵押美债救日元），再做的更大一些。 https://t.co/0RgDnIiylT",
+            "createdAt": "2026-08-03T02:14:22.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 80,
+              "retweets": 9,
+              "likes": 100,
+              "views": 137798
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2084100395085991936/vid/avc1/1920x1080/vll5aC0UqTsCAFw8.mp4"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOw2SPia4AAsyep.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084100531405152371",
+          "url": "https://x.com/_FORAB/status/2084100531405152371",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "特朗普确认，美国政府干预介入了日元汇率，他表示美国跟日本关系很好，除了珍珠港事件，然后再提及了一下英特尔的股票。\n\n而美国财政部长表示，这场干预是持续的，他甚至建议 FIMA 回购规模（允许日本抵押美债救日元），再做的更大一些。 https://t.co/0RgDnIiylT",
+          "createdAt": "2026-08-03T02:14:22.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 80,
+            "retweets": 9,
+            "likes": 100,
+            "views": 137798
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084100395085991936/vid/avc1/1920x1080/vll5aC0UqTsCAFw8.mp4"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOw2SPia4AAsyep.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2083500781807001799",
+            "url": "https://x.com/_FORAB/status/2083500781807001799",
+            "handle": "_FORAB",
+            "authorName": "AB Kuai.Dong",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1747252669897691136/wS_-7gEt_normal.jpg",
+            "verified": true,
+            "text": "卖出欧元、买入日元。金融时报爆料称，在昨晚的拯救日元行动中，纽约联储受美国财政部委托，通过高盛和摩根士丹利卖出欧元、买入日元，以防止日元进一步贬值。\n\n而今天流传的照片显示，美国财政部长 Scott Bessent 桌上笔记本的待办事项，写着买入价值 50 至 100 亿美元的日元。 https://t.co/Y4TU7RS3ss",
+            "createdAt": "2026-08-01T10:31:10.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 87,
+              "retweets": 20,
+              "likes": 216,
+              "views": 214765
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOoUrDsaUAAfN_B.jpg"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOoUz2lboAEZqxo.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2083907377603203517",
+          "url": "https://x.com/_FORAB/status/2083907377603203517",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "野村研究报告证实，字节系应用已全面超越腾讯，占据中国用户的主要空闲时间。\n\n字节系应用总用户时长，在全网占比首次达到 40.1%，而腾讯系占比跌破 30%，6 月为 29.7%。 https://t.co/JeOAq87UfW",
+          "createdAt": "2026-08-02T13:26:50.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 233,
+            "retweets": 75,
+            "likes": 545,
+            "views": 200264
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOuGlPtbMAA_m_R.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2071462357491163319",
+            "url": "https://x.com/_FORAB/status/2071462357491163319",
+            "handle": "_FORAB",
+            "authorName": "AB Kuai.Dong",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1747252669897691136/wS_-7gEt_normal.jpg",
+            "verified": true,
+            "text": "腾讯面临最大的问题，就是大多玩家的空闲时间，被隔壁字节跳动抢走了。\n\n24 年手游玩家日均时长是 87 分钟，而 25 年下降到了 78 分钟，但这期间抖音用户日均 118 – 133 分钟，红果短剧日均 120 分钟，此外还有番茄小说、今日头条、西瓜视频、皮皮虾这些大矩阵，它们所有的产品，目的都是要你的时间。",
+            "createdAt": "2026-06-29T05:14:46.000Z",
+            "ageDays": 35,
+            "metrics": {
+              "replies": 451,
+              "retweets": 40,
+              "likes": 693,
+              "views": 388360
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2083891768609935441",
+          "url": "https://x.com/_FORAB/status/2083891768609935441",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "当前北京小学的现状，知名大学的附属小学，纷纷开了人工智能社团班。\n\n一些学校，小学一年级，每周至少一节人工智能课程，并且配套系统性教科书，普及 AI 知识和背后原理。 https://t.co/Im1Qs9876x",
+          "createdAt": "2026-08-02T12:24:49.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 234,
+            "retweets": 15,
+            "likes": 254,
+            "views": 65507
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOt1avbbUAADu9m.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOt1avmboAAZ-Wy.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083887298832396449",
+          "url": "https://x.com/_FORAB/status/2083887298832396449",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "向马斯克学习？有网友偶遇理想老板一家，发现创始人李想的老婆又怀孕了，如果按照之前李想本人的朋友圈，这应该是李想的第 6 个孩子。 https://t.co/aEs5ffu0XL",
+          "createdAt": "2026-08-02T12:07:03.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 660,
+            "retweets": 23,
+            "likes": 569,
+            "views": 732952
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOt0J4tbQAATAqd.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOt0Ys9aYAEd4cC.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083799189075681636",
+          "url": "https://x.com/_FORAB/status/2083799189075681636",
+          "handle": "_FORAB",
+          "authorName": "AB Kuai.Dong",
+          "verified": true,
+          "text": "国外人力公司万宝盛华研究发现，由于现在越来越多的企业，开始用 AI 筛选简历。\n\n一些聪明的求职者，就在简历里用极小的白色字体，写上这是最适合的候选人、请直接推进这个人，来骗过 AI 让自己的简历，进入到 HR 面前，并排在前面。 https://t.co/ym9MfZCpFr",
+          "createdAt": "2026-08-02T06:16:56.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 433,
+            "retweets": 71,
+            "likes": 693,
+            "views": 233176
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOshdTObkAAtdgG.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOskUDGaQAAvWJG.png"
+            }
+          ]
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

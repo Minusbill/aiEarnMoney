@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "Uniswap 又往“链上金融 App”走了一步 👀\n\n新上线的 Earn，把 USDC、USDT 和 ETH 的借贷收益直接放进 Web App 与钱包。底层由 Morpho 提供金库基础设施、Gauntlet 负责策略策展；首批支持以太坊主网。\n\n用户少跳一个页面，Uniswap 多拿一层分发入口。DEX 的竞争已经从换币，扩到钱包、收益和资产看板。\n\n不过，随时可提不等于无风险：收益会变，合约和借贷市场风险也还在。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

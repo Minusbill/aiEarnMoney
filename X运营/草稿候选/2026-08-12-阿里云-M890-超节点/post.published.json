@@ -1,0 +1,25 @@
+{
+  "public_url": "https://x.com/memegoai/status/2087432218818039846",
+  "body_text": "AI 算力竞争开始比交付速度了。\n\nTechNode 报道，阿里云的 Lingjun Zhenwu M890 超节点实例已经在中国投入服务，首个部署区域是乌兰察布；另一篇报道提到，阿里云把模块化数据中心的交付时间压到 100 天。\n\n这两条信息目前都来自媒体报道，不是阿里云正式公告。能确认的是，讨论重点正在从“有多少 GPU”转向“多久能把一套可用的算力基础设施交到客户手里”。\n\n来源：https://technode.com/2026/08/12/alibaba-cloud-makes-its-m890-ai-supernode-available-in-china/ https://technode.com/2026/08/12/the-ai-race-is-moving-into-data-centers-as-alibaba-cloud-cuts-delivery-time-to-100-days/",
+  "verifiedAt": "2026-08-12T06:53:30.918Z",
+  "textMatch": true,
+  "linkMap": [
+    {
+      "placeholder": "<URL_1>",
+      "sourceUrl": "https://technode.com/2026/08/12/alibaba-cloud-makes-its-m890-ai-supernode-available-in-china/",
+      "publishedUrl": "https://t.co/eXEExEe6or",
+      "platformRewritten": true
+    },
+    {
+      "placeholder": "<URL_2>",
+      "sourceUrl": "https://technode.com/2026/08/12/the-ai-race-is-moving-into-data-centers-as-alibaba-cloud-cuts-delivery-time-to-100-days/",
+      "publishedUrl": "https://t.co/Xpr67TAOh4",
+      "platformRewritten": true
+    }
+  ],
+  "verificationSource": "apidance:UserTweetsAndReplies",
+  "verificationFallback": {
+    "from": "TweetDetail",
+    "error": "apidance graphql/TweetDetail 422: {\"errors\":[{\"code\":\"GRAPHQL_VALIDATION_FAILED\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"},\"message\":\"must be defined\",\"path\":[\"variable\",\"includePromoted"
+  }
+}

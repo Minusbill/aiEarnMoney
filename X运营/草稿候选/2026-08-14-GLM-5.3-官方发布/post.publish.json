@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-14T07:05:00.000Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-GLM-5.3-官方发布/post.md",
+    "sha256": "0a2824b8197f858f9939bce4c89fa462b2fcd06d2c04b7e4436a1a65d3fe7210"
+  },
+  "content": {
+    "kind": "quote-post",
+    "title": "GLM-5.3 官方发布",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "346335980ff62c6110b6f1871be0ad8d7d194da274659761ef752a771cf403f0",
+    "body_start_sentinel": "GLM-5.3 首发最该分开看：今天能用的是 GLM Coding Plan 和 ZCode；API 与开放权重仍会分阶段推出，并要先完成严格安全评估。",
+    "body_end_sentinel": "智谱称，它在 743B 基座上通过后训练强化了编程、Agent 和网络防御能力。性能主张目前都来自官方材料，尚未独立复现。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/Zai_org/status/2088132965922476159",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-14T07:05:59.409Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

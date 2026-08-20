@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T17:54:58+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/2026-08-03-NASA-八月天象/post.md",
+    "sha256": "ae94d0866f63b0aa2ea79c05d3a9c8fe9ab36724213f8dfeb31a2530efa4b475"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "8 月夜空提醒",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "fb73d8ac3f302fb1006d6bbd67ba4af16e50b46ac583a61531d87b72ee3d53de",
+    "body_start_sentinel": "8 月夜空可以先存个提醒 🌙",
+    "body_end_sentinel": "这种天象，错过一晚的云，就得等下一年。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

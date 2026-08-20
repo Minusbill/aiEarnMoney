@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-08-19T14:18:54.911Z",
+  "claims": {
+    "d97059c9e2d84ac8ab1a9b4e7f3fa8bd7068d71034e1b2ba79f04ac5a7e7ea14": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Nikita-Bier-X产品交棒",
+      "claimedAt": "2026-08-06T02:53:51.377Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085197843942519223",
+      "committedAt": "2026-08-06T02:54:52.845Z",
+      "abandonReason": null
+    },
+    "ca84c004f4a0dc39b976400dad2aa3078d1981df821052485964158f58faac7c": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Cloudflare-Wallets-x402",
+      "claimedAt": "2026-08-06T03:04:02.106Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085201572653564178",
+      "committedAt": "2026-08-06T03:09:40.766Z",
+      "abandonReason": null
+    },
+    "e3bcdaf85cf6b9806455e170e5fc36b8784f2c6447777db80386f3548d4831d9": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-NASA-Falcon9-月球撞击确认",
+      "claimedAt": "2026-08-06T03:22:47.135Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085206405682958633",
+      "committedAt": "2026-08-06T03:29:20.548Z",
+      "abandonReason": null
+    },
+    "6bbbdb2f6fca200c6936817b9e89f53ae1dbf6ecaf6a1274767a948ce683907f": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-SpaceX-Q2-2026-results",
+      "claimedAt": "2026-08-06T04:35:33.053Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085223529558286805",
+      "committedAt": "2026-08-06T04:36:57.178Z",
+      "abandonReason": null
+    },
+    "fdc9450989e0d97ea5b5eb2532c24191a3840fae2b71828d037cf93ec7b1a510": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Apple-CEO交接",
+      "claimedAt": "2026-08-06T04:51:21.631Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085228033410248974",
+      "committedAt": "2026-08-06T04:54:48.337Z",
+      "abandonReason": null
+    },
+    "e8f1c0086d928c19e08c32f632d7b89c68636302c64f9da6e5aa2e15111c6b42": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Kimi-Code-0.33.0",
+      "claimedAt": "2026-08-06T05:02:23.198Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085230207456452728",
+      "committedAt": "2026-08-06T05:03:25.315Z",
+      "abandonReason": null
+    },
+    "e9dacbc5b29882f23cb20a44e429d3d8ff36c6cc17ddc2ce954c939d286e2098": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Lucid-Cosmos-EV延期",
+      "claimedAt": "2026-08-06T05:12:59.586Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085233405558755527",
+      "committedAt": "2026-08-06T05:16:48.735Z",
+      "abandonReason": null
+    },
+    "3438f8f7f45c0f0eb950b9741b97a06a2d5bfaf115ff8e6e163abc566e258d99": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Kimi-K3-Harvey-LAB-AA",
+      "claimedAt": "2026-08-06T05:24:35.587Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085236003921609123",
+      "committedAt": "2026-08-06T05:26:28.190Z",
+      "abandonReason": null
+    },
+    "3d56676bed538bd02ba083e564a41f7485601287674d08f48df59a1e17b76368": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-宇树IPO-发行定价",
+      "claimedAt": "2026-08-06T12:26:31.960Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085342402060165178",
+      "committedAt": "2026-08-06T12:29:30.318Z",
+      "abandonReason": null
+    },
+    "85930d004f5623f19d49eb437ca77e443e56270d55d26de9d2631d395bdd7c91": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-PokeBot-PreA融资",
+      "claimedAt": "2026-08-06T12:29:44.570Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085342871381832011",
+      "committedAt": "2026-08-06T12:31:07.346Z",
+      "abandonReason": null
+    },
+    "46792f315d38f23d04be336f286832f7920b720b2400a81af6b159e61418d222": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Shaquille-ONeal-Google投资回忆",
+      "claimedAt": "2026-08-06T14:07:48.024Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085367804740698594",
+      "committedAt": "2026-08-06T14:10:12.335Z",
+      "abandonReason": null
+    },
+    "c59faa1de2a2434676533146797c8dd4bc5959620d02fc0482b864fb6a169610": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab",
+      "claimedAt": "2026-08-06T14:20:43.489Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085371176717840677",
+      "committedAt": "2026-08-06T14:23:37.361Z",
+      "abandonReason": null
+    },
+    "da9603ba927d767d50cbd70142f5c5c74a6ba10843c923aed25fa31ee460d81b": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Qwen-Wan3.0-公测",
+      "claimedAt": "2026-08-06T14:43:12.588Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085377024202555769",
+      "committedAt": "2026-08-06T14:46:51.414Z",
+      "abandonReason": null
+    },
+    "d0768aea8a26ab8ab5b9afd75490d05c53bf4b96a879880241b0e5cf0556ac84": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章",
+      "claimedAt": "2026-08-06T16:21:18.283Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085405925498925374",
+      "committedAt": "2026-08-06T16:41:56.605Z",
+      "abandonReason": null
+    },
+    "49adc2eff9c9f177725dd78a3dcc63dc4e78a29732907e38c9bf36865fbb65e9": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章",
+      "claimedAt": "2026-08-06T17:04:03.439Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085405925498925374",
+      "committedAt": "2026-08-06T17:04:35.365Z",
+      "abandonReason": null
+    },
+    "8f89c29917079fd58ff48a9c23ff071953bec08bd8606960a298b5f89417dfb6": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版",
+      "claimedAt": "2026-08-06T18:59:32.655Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085405925498925374",
+      "committedAt": "2026-08-06T19:00:07.276Z",
+      "abandonReason": null
+    },
+    "7a23b31dcf1d60264fbd7a9c737ac64bacebc5c71df6df112f6d7a4c15fc6706": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版-v2",
+      "claimedAt": "2026-08-06T19:27:33.488Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085405925498925374",
+      "committedAt": "2026-08-06T19:28:05.163Z",
+      "abandonReason": null
+    },
+    "2d8dcfc966a0cd3e26043006192c7e17608ad569e77e3866445fb5d9b4c63a17": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-OpenAI-ChatGPT-Think按钮",
+      "claimedAt": "2026-08-06T19:57:13.498Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085456127052099621",
+      "committedAt": "2026-08-06T20:01:11.030Z",
+      "abandonReason": null
+    },
+    "76010ea13b1a5b734f92d8f73f7fad98556e31ec869ec03cba598ec79f93d45e": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-Codex-付费重置线索",
+      "claimedAt": "2026-08-06T23:40:56.759Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085511653941273050",
+      "committedAt": "2026-08-06T23:41:49.074Z",
+      "abandonReason": null
+    },
+    "0fd8951ada91ff54508a6ed037a17a885db6e244785e87dffdf28719e0fad824": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-NVIDIA-Vera-Rubin-Compute-Tray",
+      "claimedAt": "2026-08-07T01:58:45.869Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085546581886140517",
+      "committedAt": "2026-08-07T02:00:39.505Z",
+      "abandonReason": null
+    },
+    "d09f26c052da8dde1d2aeb377f6ea016ca2085d7dea289102d8bbbffd7e792c0": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-软银-AI位置-X文章",
+      "claimedAt": "2026-08-07T02:10:52.181Z",
+      "state": "abandoned",
+      "publicUrl": null,
+      "committedAt": null,
+      "abandonReason": "发布记录仍为 draft，目录无 post.md 与公开 URL，确认未发出"
+    },
+    "0ff3ee5e88cfd4593c904e7357b5aa6ed8f5da31ada573491db197309e67e4c4": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-Google-WeatherNext开放权重",
+      "claimedAt": "2026-08-07T03:47:00.747Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085574148861096341",
+      "committedAt": "2026-08-07T03:50:55.285Z",
+      "abandonReason": null
+    },
+    "fe2fa65a6630a63ab502b0f9ba35cd43c93ae4277ab5b5456e8ccbe92416631b": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-Kimi-K3-GitHub-Copilot",
+      "claimedAt": "2026-08-07T05:55:26.113Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085607224374898705",
+      "committedAt": "2026-08-07T06:01:52.130Z",
+      "abandonReason": null
+    },
+    "a776b0274659dee69efab760d8fd27bdb0701e52097366c9bb09507e2c4ae2c4": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-宇树-UNITREE-Hyperliquid-盘前价格",
+      "claimedAt": "2026-08-07T06:36:50.415Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085616695734096301",
+      "committedAt": "2026-08-07T06:39:12.716Z",
+      "abandonReason": null
+    },
+    "d8fcfd429e4a07791ef30f95bff98ab2101cbaa7c243bcd85319394c0d56953b": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-视频模型-低频事件计数",
+      "claimedAt": "2026-08-07T08:12:59.527Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085641193170653593",
+      "committedAt": "2026-08-07T08:16:33.488Z",
+      "abandonReason": null
+    },
+    "9b6548d8e36cbac792567517d42726799bf2a3c8c2ed0dccba29022500b66864": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-ByteDance-10T模型",
+      "claimedAt": "2026-08-07T08:49:18.288Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085648540995579951",
+      "committedAt": "2026-08-07T08:49:24.190Z",
+      "abandonReason": null
+    },
+    "d52f5604d4c30915532a26610a279db1e0ffef6f4050934260ccfbaa4c92a22b": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-07-美国7月非农-美股反应",
+      "claimedAt": "2026-08-07T14:00:42.218Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085727607602204717",
+      "committedAt": "2026-08-07T14:06:24.868Z",
+      "abandonReason": null
+    },
+    "ea74a17fab7c88699f8290623fe7a3ac63969ad296539455375ea24f532a991f": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-Noa-Claude-转行程序员",
+      "claimedAt": "2026-08-08T03:07:14.043Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085929657765896682",
+      "committedAt": "2026-08-08T03:22:54.711Z",
+      "abandonReason": null
+    },
+    "8ab5991a916b3372bcfcfe263857f3e6c0f62363c8c8fe89c9c07ef63e9ad4cc": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-Noa-Claude-转行程序员-修订版",
+      "claimedAt": "2026-08-08T07:23:25.959Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2085929657765896682",
+      "committedAt": "2026-08-08T07:28:51.968Z",
+      "abandonReason": null
+    },
+    "f2f7c6ce3a5acc1d3cd860d397d1701d719b1f3485352c8d6d1c0aa355221d5b": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-程序化工具调用-BFCLv4",
+      "claimedAt": "2026-08-08T13:43:36.350Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086086293067309522",
+      "committedAt": "2026-08-08T13:45:17.614Z",
+      "abandonReason": null
+    },
+    "858ce6e3cf8ad040e8d17331ff0fcce3a16f502a847f5bcfb6cb38df5daa343e": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-DGX-Spark-DeepSeek-V4-Flash双机部署",
+      "claimedAt": "2026-08-08T15:45:09.207Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086116323629691375",
+      "committedAt": "2026-08-08T15:45:21.372Z",
+      "abandonReason": null
+    },
+    "c6c9e7277713ff5fa6c13e73cf84fbc317b89cef1c4ad5768ca8767334d35580": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-08-DGX-Spark-DeepSeek-V4-Flash双机部署",
+      "claimedAt": "2026-08-09T02:33:02.315Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086116323629691375",
+      "committedAt": "2026-08-09T02:35:55.697Z",
+      "abandonReason": null
+    },
+    "aaabd0459097050c45fc68b7e840fd5e69e5d56c429d2b5d1ded0fe3a0ce82ad": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0",
+      "claimedAt": "2026-08-09T02:56:58.587Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086286970003575201",
+      "committedAt": "2026-08-09T03:02:42.107Z",
+      "abandonReason": null
+    },
+    "c8bfa2b882bb16dc234bd0c235e35f6672ea2e628ef2f51884967d49f6672b78": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-Grok-Imagine-Image-2.0-详解",
+      "claimedAt": "2026-08-09T06:38:05.446Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086341477286699265",
+      "committedAt": "2026-08-09T06:39:28.864Z",
+      "abandonReason": null
+    },
+    "0e233cc6698b82fba1a7bff9260d542e47c603000814a47b65c2250bd0941198": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史",
+      "claimedAt": "2026-08-09T15:38:10.223Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086611098325934192",
+      "committedAt": "2026-08-10T00:30:27.857Z",
+      "abandonReason": null
+    },
+    "bcba5bae73335d7f24e4c6957c53c63eadfcb9c7dda26db9a582f2760862b47a": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-09-三版蜘蛛侠-电影史",
+      "claimedAt": "2026-08-10T00:30:04.094Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086611098325934192",
+      "committedAt": "2026-08-10T00:30:46.361Z",
+      "abandonReason": null
+    },
+    "bbefcf38159b4cc7f368c7331c61dc7d775bb2b2fdcaeb9634983a8add279589": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Cloudflare-非人类流量超过人类",
+      "claimedAt": "2026-08-10T03:17:53.884Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086653281787633751",
+      "committedAt": "2026-08-10T03:18:19.971Z",
+      "abandonReason": null
+    },
+    "01fa3efb8dde5ced94679352fad581f266563632211a8374c93bdcc3c4fa7884": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-社交交易App",
+      "claimedAt": "2026-08-10T03:36:31.545Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086658922014974349",
+      "committedAt": "2026-08-10T03:41:16.301Z",
+      "abandonReason": null
+    },
+    "bc05baae7bec7704923d975b50c786e0ce9a18c82330e03213bb4b5661548e38": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-社交交易App-重写版",
+      "claimedAt": "2026-08-10T03:54:39.818Z",
+      "state": "abandoned",
+      "publicUrl": null,
+      "committedAt": null,
+      "abandonReason": "发布记录仍为 draft，索引无公开 URL，确认未发出"
+    },
+    "4236611dc17c672dc6eebdd8c1aada8b2f8ffc9fc1878db76d29d7d4fe4f4300": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-GMGN-X文章",
+      "claimedAt": "2026-08-10T04:18:09.297Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086680937774100923",
+      "committedAt": "2026-08-10T05:08:24.569Z",
+      "abandonReason": null
+    },
+    "4270ebeffde1cfd4cc0b44af534da62f240122561accbfc36b0eb06b0bbbbfc8": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读",
+      "claimedAt": "2026-08-10T05:55:58.316Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086701118709772673",
+      "committedAt": "2026-08-10T06:28:10.389Z",
+      "abandonReason": null
+    },
+    "fa04fabcb80b5d7fe1c75d16599dd8d931b6454c4026b1fbbbdeca087411579d": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读",
+      "claimedAt": "2026-08-10T06:15:09.317Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086701118709772673",
+      "committedAt": "2026-08-10T06:28:26.545Z",
+      "abandonReason": null
+    },
+    "261b7fd8a0c19004c497419349e73a8f5deef45f5e783141b826b2ea796deb08": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-诺兰-奥德赛-观影前导读",
+      "claimedAt": "2026-08-10T07:47:04.929Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086701118709772673",
+      "committedAt": "2026-08-10T07:48:25.319Z",
+      "abandonReason": null
+    },
+    "d4905acfba1e3da65dbf3d31757ede7c17af1aa4467516441a4e2d6ed34a00ea": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-豆包-酒店订单抽佣",
+      "claimedAt": "2026-08-10T12:02:59.201Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086786863529148424",
+      "committedAt": "2026-08-10T12:09:03.004Z",
+      "abandonReason": null
+    },
+    "44f7f4f98ac0f386c3229daf8e8857ffbb34463d896bda9b6febc6664227a06f": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-SK海力士-重庆封测厂回应",
+      "claimedAt": "2026-08-10T12:14:30.479Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086788700420342070",
+      "committedAt": "2026-08-10T12:16:20.913Z",
+      "abandonReason": null
+    },
+    "2111c84f02446f476ed2ded14b6d3914ba721a7c300957c167aa66bb4103145e": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Apple-Qwen-支持页",
+      "claimedAt": "2026-08-10T12:16:34.975Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086789078121689505",
+      "committedAt": "2026-08-10T12:17:51.178Z",
+      "abandonReason": null
+    },
+    "d9d8fc9d9629f0606cb594f947f935081a70a70a8131e375b35884e71b8610cb": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Meta-Muse-Glimmer",
+      "claimedAt": "2026-08-10T13:25:46.485Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086806665144471688",
+      "committedAt": "2026-08-10T13:27:43.312Z",
+      "abandonReason": null
+    },
+    "86925beb36330272d65f81f597f6c2b4e257d62b48371b0fa2a2b63c6a3bbeef": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Google-Gemini-Omni-Flash",
+      "claimedAt": "2026-08-10T14:29:30.765Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086822862103760990",
+      "committedAt": "2026-08-10T14:32:10.188Z",
+      "abandonReason": null
+    },
+    "37b0891620c2e7160b7e962d94f5b4d3f53c6c59f067466393daa60918bac1f5": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Alex-Atallah-OpenSea-OpenRouter-X文章",
+      "claimedAt": "2026-08-10T16:36:17.051Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086870078113603940",
+      "committedAt": "2026-08-10T17:39:45.697Z",
+      "abandonReason": null
+    },
+    "b8f3358edd832acf1d710b196b8410a7e8ad08698fd99e63e4e2e44a5ac446e7": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Anthropic-Claude-黎曼ζ函数",
+      "claimedAt": "2026-08-10T18:05:46.175Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086876724214878449",
+      "committedAt": "2026-08-10T18:06:55.624Z",
+      "abandonReason": null
+    },
+    "581f174fe71d198715646df1fd772976ce5fc7ebc91d2fd1461ca06c32454503": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-OpenAI-GPT-5.6-Cyber",
+      "claimedAt": "2026-08-10T18:25:37.144Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086881702484578460",
+      "committedAt": "2026-08-10T18:25:56.989Z",
+      "abandonReason": null
+    },
+    "9244de4b190332339d39f18c011a03fb2f6e059864112f4d91ed7fb694275dc2": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Grok-Voice-Connector",
+      "claimedAt": "2026-08-10T22:17:38.668Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086940898571739437",
+      "committedAt": "2026-08-10T22:21:15.683Z",
+      "abandonReason": null
+    },
+    "a5d8a092bfcef7b27ff2654ba7a3dbb5605db975531f249ca94b519590cbeb04": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-antirez-H3-Mac推理引擎",
+      "claimedAt": "2026-08-10T22:42:08.736Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086946678960185360",
+      "committedAt": "2026-08-10T22:44:05.625Z",
+      "abandonReason": null
+    },
+    "24a9fc1e1dc0e4763bfcc79d65f44df504dffffabf1737da938a1366237c309b": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Composio-DeepSeek-V4-Flash-Harness",
+      "claimedAt": "2026-08-11T01:39:55.912Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086992323326759346",
+      "committedAt": "2026-08-11T01:46:25.575Z",
+      "abandonReason": null
+    },
+    "5235baf465f1daebbba49962f37914f4d71283322c92e25785e492fe25f99b42": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Motif-3-开放权重",
+      "claimedAt": "2026-08-11T01:57:48.562Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2086996029057159527",
+      "committedAt": "2026-08-11T02:01:07.711Z",
+      "abandonReason": null
+    },
+    "68a68fa30c7ade03b455761507e2a9b5b9ccd963630198d5900755849cfc2fc1": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Anthropic-IPO-WSJ",
+      "claimedAt": "2026-08-11T02:52:03.523Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087009675116187832",
+      "committedAt": "2026-08-11T02:54:38.546Z",
+      "abandonReason": null
+    },
+    "43cf478666d6f0a96a74eb5b868b3360a493fb3853c2db58a64aeea8cda69e84": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-拼多多-最快明日达",
+      "claimedAt": "2026-08-11T03:45:27.482Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087023824089084146",
+      "committedAt": "2026-08-11T03:50:53.834Z",
+      "abandonReason": null
+    },
+    "b8768fb928ebe79aab0221315dba56eac4ac36a9a20ad09b7c96dd03ff1b71bb": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Aptoide-Google-Play",
+      "claimedAt": "2026-08-11T04:22:24.626Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087032496907321819",
+      "committedAt": "2026-08-11T04:25:09.471Z",
+      "abandonReason": null
+    },
+    "a2ac2e5b6bddf5256f76f333ce7b94f5afbc4d75ee277ed3b9e08fd073b9fb4d": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-Sony-TSMC-图像传感器合资",
+      "claimedAt": "2026-08-11T14:00:28.724Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087178001939316845",
+      "committedAt": "2026-08-11T14:04:03.602Z",
+      "abandonReason": null
+    },
+    "9b0200f984b97887a85e61bdc4ef97e4acdaaa5fb1c025eb4a977cd383b8c98f": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-11-NVIDIA-六大机构-AI算力融资",
+      "claimedAt": "2026-08-11T14:33:27.249Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087185522783596850",
+      "committedAt": "2026-08-11T14:33:32.775Z",
+      "abandonReason": null
+    },
+    "a9943b389ef695db345d679d44c77296fd3be55d3d2d0e075b1d82ca47849b8f": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Grok-Bot-早期测试",
+      "claimedAt": "2026-08-11T20:42:40.938Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087279281915506973",
+      "committedAt": "2026-08-11T20:45:35.239Z",
+      "abandonReason": null
+    },
+    "944925e5ba99f349299125958a3546c11d4a28c5e14adf45f34c9b74ed470bb4": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Grok-Bot-早期测试",
+      "claimedAt": "2026-08-11T20:44:45.505Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087279281915506973",
+      "committedAt": "2026-08-11T20:45:57.461Z",
+      "abandonReason": null
+    },
+    "7ae3486737d830c76413051ede29a074ffa317f4ce1c95879dda57e50589715a": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Google-TV-Freeplay-免费点播",
+      "claimedAt": "2026-08-11T23:46:41.241Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087325584032690417",
+      "committedAt": "2026-08-11T23:49:47.965Z",
+      "abandonReason": null
+    },
+    "588dcf607f4be0e90370b92c62915cedce1501644a0d231b9c43bd67af6b3ff9": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Mistral-GLM-5.2-第三方模型平台",
+      "claimedAt": "2026-08-12T00:07:59.424Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087331854798258236",
+      "committedAt": "2026-08-12T00:14:43.032Z",
+      "abandonReason": null
+    },
+    "ec3ab8e17a25f6e19d3352283fac85545089fe555a0a7b204537f7712a5311c1": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Mitsubishi-Electric-卫星产能",
+      "claimedAt": "2026-08-12T00:42:59.431Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087339660100223077",
+      "committedAt": "2026-08-12T00:45:43.068Z",
+      "abandonReason": null
+    },
+    "7e2ca31c6cb86ddbb47e847c09f451d3f11625b3e43cefb006d43688dc76846b": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Manus-独立运营-数据迁移",
+      "claimedAt": "2026-08-12T06:51:22.099Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087431604922875938",
+      "committedAt": "2026-08-12T06:51:25.764Z",
+      "abandonReason": null
+    },
+    "858480e0b92694377c5e17f0a75005830ea2a946d7f62ad4cb7fdd3131aa9b41": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-DeepSeek-数据中心招聘",
+      "claimedAt": "2026-08-12T06:51:50.773Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087431815741202673",
+      "committedAt": "2026-08-12T06:51:56.208Z",
+      "abandonReason": null
+    },
+    "33396717831af80fd07e5116f35cff2a7b21e087d533d24fc5fed39885700bbb": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-C919-北京乌兰巴托",
+      "claimedAt": "2026-08-12T06:52:25.121Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087431959480053791",
+      "committedAt": "2026-08-12T06:52:29.481Z",
+      "abandonReason": null
+    },
+    "fb5efa0c0857914b7a87d19b439bec285fdad9653b01a0f25db3df46a0d51e05": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-HONOR-Robot-Phone",
+      "claimedAt": "2026-08-12T06:52:54.367Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087432083014926512",
+      "committedAt": "2026-08-12T06:52:58.766Z",
+      "abandonReason": null
+    },
+    "fddfc0609b5215f252562634b6059dc2bde277148faa56d70b98463c34dff6e7": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-阿里云-M890-超节点",
+      "claimedAt": "2026-08-12T06:53:27.370Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087432218818039846",
+      "committedAt": "2026-08-12T06:53:30.958Z",
+      "abandonReason": null
+    },
+    "1aa722c7d7fc07d89c44439a96322bbf90d80d101924f0eaf2ee0927afd928ed": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-Tencent-Q2-AI资本开支",
+      "claimedAt": "2026-08-12T10:42:33.165Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087489554538193350",
+      "committedAt": "2026-08-12T10:42:33.203Z",
+      "abandonReason": null
+    },
+    "d65b11d0e589168663976968d4d07f1d451b9769b486ba495570d4d89032e3b1": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-Intel-xAI算力扩张",
+      "claimedAt": "2026-08-12T17:28:37.911Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087591595080364253",
+      "committedAt": "2026-08-12T17:28:56.820Z",
+      "abandonReason": null
+    },
+    "8ada2863506813a6498e8516202ba2ce8ea26c495e5bbca50e0b486e21c4500a": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-闪迪-投资者日-长期合同",
+      "claimedAt": "2026-08-13T15:44:15.955Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087932235559407681",
+      "committedAt": "2026-08-13T16:00:37.022Z",
+      "abandonReason": null
+    },
+    "81a9d986fcd9061d33df17ce79df00e869cd6da71970920395a29ef0c5552fb3": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-X-ForYou算法开源",
+      "claimedAt": "2026-08-13T19:16:27.475Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2087982102142976250",
+      "committedAt": "2026-08-13T19:19:37.364Z",
+      "abandonReason": null
+    },
+    "8ce9486314f0861ec88ae15364bbd04b90ff17806f28694b39ffe746951589a1": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-13-Gemini-3.7-Flash",
+      "claimedAt": "2026-08-13T22:35:42.667Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2088032820388327683",
+      "committedAt": "2026-08-13T22:41:10.837Z",
+      "abandonReason": null
+    },
+    "42807c8969f87da98073f997eeadd3fdc4b2bf019ccffc6b1b4820d4f22d9346": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-SPCX-马斯克绩效股与流通",
+      "claimedAt": "2026-08-14T00:39:09.588Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2088063610455195687",
+      "committedAt": "2026-08-14T00:43:02.271Z",
+      "abandonReason": null
+    },
+    "d656af708cc2c878f5fea04618342e05dbae8372bcc759c8422d5bec1b073faf": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-币安-港股TradFi永续合约",
+      "claimedAt": "2026-08-14T01:43:59.532Z",
+      "state": "abandoned",
+      "publicUrl": null,
+      "committedAt": null,
+      "abandonReason": "正文在发布前更新并新增原创数据图"
+    },
+    "dcf51ee9b80b8de516f461cfa63eebbd768430dd2e1edf552d71d10d171650c0": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-币安-港股TradFi永续合约",
+      "claimedAt": "2026-08-14T01:53:22.863Z",
+      "state": "abandoned",
+      "publicUrl": null,
+      "committedAt": null,
+      "abandonReason": "图的 Markdown 位置调整以确保线上正文回读一致"
+    },
+    "d6c409f0799fd4444560fb6b00be851de5ecb10bb4b301ee8b0c252a90e92a14": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-币安-港股TradFi永续合约",
+      "claimedAt": "2026-08-14T01:57:07.149Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2088082542775939108",
+      "committedAt": "2026-08-14T01:58:10.853Z",
+      "abandonReason": null
+    },
+    "8f18501d77239b01b25a43b0791f454d13d5e506e185cce6951658a9c07afdb2": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-币安-HK-EQUITY公司名版",
+      "claimedAt": "2026-08-14T02:12:14.079Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2088087297476751611",
+      "committedAt": "2026-08-14T02:17:08.409Z",
+      "abandonReason": null
+    },
+    "4e43872b9c65e166921dffbc6a44d0589eb10ff2ad7b32cb771a4d75ae979c33": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-DeepSeek-Harness-多图科普",
+      "claimedAt": "2026-08-14T03:37:49.649Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2088108934217519137",
+      "committedAt": "2026-08-14T03:42:38.898Z",
+      "abandonReason": null
+    },
+    "346335980ff62c6110b6f1871be0ad8d7d194da274659761ef752a771cf403f0": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-GLM-5.3-官方发布",
+      "claimedAt": "2026-08-14T07:06:11.764Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2088160744038957275",
+      "committedAt": "2026-08-14T07:08:55.155Z",
+      "abandonReason": null
+    },
+    "65c3fbbb9a443798c050a37cb9f548f57258029b36f8b2d972ea921885238f19": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-14-乔丹詹姆斯-GOAT-权重之争",
+      "claimedAt": "2026-08-14T14:44:16.225Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2088275860055036385",
+      "committedAt": "2026-08-14T14:46:46.179Z",
+      "abandonReason": null
+    },
+    "39db5847c93cdd67a2ea6b148096c6bcc12cf97cf8453beb6418c1bf7395de1c": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-16-牛来-互联网观影现象",
+      "claimedAt": "2026-08-16T08:17:35.774Z",
+      "state": "abandoned",
+      "publicUrl": null,
+      "committedAt": null,
+      "abandonReason": "用户要求补充三张原创概念插图，需要重建媒体清单与发布校验"
+    },
+    "2af15a49a09968c13abe2095c1903a712869f02622d105938977ba13294f45a6": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-17-Stripe-OpenRouter-收购协议报道",
+      "claimedAt": "2026-08-17T02:36:12.654Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2089180677266973033",
+      "committedAt": "2026-08-17T02:41:21.483Z",
+      "abandonReason": null
+    },
+    "c69ce685842889cb72849b0aca2a882f22b192c3bba759147aa51d0d3a8b25b9": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-17-NVIDIA-OpenAI-PORTS-Pike-LPS",
+      "claimedAt": "2026-08-17T13:36:04.947Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2089345559278874738",
+      "committedAt": "2026-08-17T13:36:48.684Z",
+      "abandonReason": null
+    },
+    "0ea137ddfa4fa844479ced32a60ecf6323d4489ee66f19e5d9e303ce5779773b": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-19-个体化mRNA黑色素瘤辅助治疗",
+      "claimedAt": "2026-08-19T14:18:54.911Z",
+      "state": "claimed",
+      "publicUrl": null,
+      "committedAt": null,
+      "abandonReason": null
+    }
+  }
+}

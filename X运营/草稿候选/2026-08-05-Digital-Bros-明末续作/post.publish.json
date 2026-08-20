@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T16:45:21+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-Digital-Bros-明末续作/post.md",
+    "sha256": "201c6713c51b5b81c3e0108f93c58c123811f59a4c8afc6bbff074c37e71ccf7",
+    "body_sha256": "2b5bf0a0d81f413ea07872072223a44c67687655a05ae4524b36c10f30eb5e0d"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Digital Bros 与《明末》续作",
+    "summary": "游戏科技/数字娱乐产业观察：IP 所有权、原主创与发行资金重新组合",
+    "body_heading": "X正文",
+    "body_start_sentinel": "《明末：渊虚之羽》续作最有意思的，不是“又投了 1.66 亿”，而是 IP、原主创和发行资金重新拼到了一起。",
+    "body_end_sentinel": "看起来是游戏续作，实际更像一个观察样本：IP 所有权、原主创和发行资金分开之后，能不能重新组合成一支能交付的团队。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.297Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

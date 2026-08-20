@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T17:36:59.464Z",
+  "handle": "deepseek_ai",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 10,
+      "returned": 16,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2048440764368347611",
+          "url": "https://x.com/deepseek_ai/status/2048440764368347611",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "🔥DeepSeek Input Cache Price Drop!\n\nEffective immediately, the price for input cache hits across the ENTIRE DeepSeek API series is reduced to just 1/10th of the original price! Build more efficiently for less.\n\n📌Reminder: The DeepSeek-V4-Pro 75% OFF promotion is still active until May 5th, 2026, 15:59 (UTC Time).",
+          "createdAt": "2026-04-26T16:35:11.000Z",
+          "ageDays": 99,
+          "metrics": {
+            "replies": 598,
+            "retweets": 781,
+            "likes": 8818,
+            "views": 1609885
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HG2Fzg4bUAAXN5S.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083084415157022911",
+          "url": "https://x.com/deepseek_ai/status/2083084415157022911",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "🚀 DeepSeek-V4-Flash Official API is now LIVE in public beta!\n\n🔷 We’ve massively upgraded its Agent capabilities—benchmark scores are now far surpassing the V4-Pro-Preview. Check out the massive performance leap below! 👇\n🔷 The official V4-Flash now natively supports the Responses API format and is fully adapted for Codex!\n\nCheck out the configuration details in our official API docs: https://t.co/smCwQZMeiq",
+          "createdAt": "2026-07-31T06:56:41.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 1581,
+            "retweets": 3474,
+            "likes": 29171,
+            "views": 8457979
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOiZba2aYAAozFz.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2083084419515220191",
+          "url": "https://x.com/deepseek_ai/status/2083084419515220191",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "⚠️ Note\n\n🔷 DeepSeek-V4-Flash-0731 keeps the exact same model architecture and size as the preview version.\n🔷 Today's upgrade applies ONLY to the DeepSeek-V4-Flash API. The DeepSeek-V4-Pro API and App/Web models remain unchanged for now.\n\nThe official release of DeepSeek-V4-Pro is coming ASAP! Stay tuned.",
+          "createdAt": "2026-07-31T06:56:42.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 77,
+            "retweets": 136,
+            "likes": 3689,
+            "views": 450948
+          },
+          "media": []
+        },
+        {
+          "id": "2057854261699195173",
+          "url": "https://x.com/deepseek_ai/status/2057854261699195173",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "We are making our discount permanent! 🎉\n\nEnjoy building with DeepSeek-V4-Pro and bring your innovative ideas to life! 🚀 https://t.co/V8atbTaogH",
+          "createdAt": "2026-05-22T16:01:03.000Z",
+          "ageDays": 73,
+          "metrics": {
+            "replies": 1480,
+            "retweets": 2765,
+            "likes": 24355,
+            "views": 6953457
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HI7xPnWbgAAW4UO.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2049312932014813344",
+            "url": "https://x.com/deepseek_ai/status/2049312932014813344",
+            "handle": "deepseek_ai",
+            "authorName": "DeepSeek",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1717417613775757312/Uk1zNOj4_normal.jpg",
+            "verified": true,
+            "text": "The DeepSeek-V4-Pro discount has been extended until May 31, 2026, 15:59 UTC!",
+            "createdAt": "2026-04-29T02:20:52.000Z",
+            "ageDays": 96,
+            "metrics": {
+              "replies": 320,
+              "retweets": 556,
+              "likes": 6811,
+              "views": 2552668
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HHCeB16bIAAGQeE.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2049312932014813344",
+          "url": "https://x.com/deepseek_ai/status/2049312932014813344",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "The DeepSeek-V4-Pro discount has been extended until May 31, 2026, 15:59 UTC!",
+          "createdAt": "2026-04-29T02:20:52.000Z",
+          "ageDays": 96,
+          "metrics": {
+            "replies": 320,
+            "retweets": 556,
+            "likes": 6811,
+            "views": 2552668
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HHCeB16bIAAGQeE.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2048062777357750316",
+            "url": "https://x.com/deepseek_ai/status/2048062777357750316",
+            "handle": "deepseek_ai",
+            "authorName": "DeepSeek",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1717417613775757312/Uk1zNOj4_normal.jpg",
+            "verified": true,
+            "text": "🔥DeepSeek-V4-Pro API is 75% OFF until May 5th, 2026, 15:59 (UTC Time)! Don't miss out on this massive discount.\n\n🛠️Integration Updates:\n🔹Claude Code: Set model to deepseek-v4-pro[1m]  to unlock 1M context!\n🔹OpenCode: Update to v1.14.24+\n🔹OpenClaw: Update to v2026.4.24+\n\nCheck the latest official API docs for full details: https://t.co/9J9ZedDpyU",
+            "createdAt": "2026-04-25T15:33:11.000Z",
+            "ageDays": 100,
+            "metrics": {
+              "replies": 354,
+              "retweets": 891,
+              "likes": 9330,
+              "views": 1350079
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HGwt-7VasAAPM7i.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2048062777357750316",
+          "url": "https://x.com/deepseek_ai/status/2048062777357750316",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "🔥DeepSeek-V4-Pro API is 75% OFF until May 5th, 2026, 15:59 (UTC Time)! Don't miss out on this massive discount.\n\n🛠️Integration Updates:\n🔹Claude Code: Set model to deepseek-v4-pro[1m]  to unlock 1M context!\n🔹OpenCode: Update to v1.14.24+\n🔹OpenClaw: Update to v2026.4.24+\n\nCheck the latest official API docs for full details: https://t.co/9J9ZedDpyU",
+          "createdAt": "2026-04-25T15:33:11.000Z",
+          "ageDays": 100,
+          "metrics": {
+            "replies": 354,
+            "retweets": 891,
+            "likes": 9330,
+            "views": 1350079
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HGwt-7VasAAPM7i.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2047516922263285776",
+          "url": "https://x.com/deepseek_ai/status/2047516922263285776",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "🚀 DeepSeek-V4 Preview is officially live & open-sourced! Welcome to the era of cost-effective 1M context length.\n\n🔹 DeepSeek-V4-Pro: 1.6T total / 49B active params. Performance rivaling the world's top closed-source models.\n🔹 DeepSeek-V4-Flash: 284B total / 13B active params. Your fast, efficient, and economical choice.\n\nTry it now at https://t.co/GCdiMzk1Dl via Expert Mode / Instant Mode. API is updated & available today!\n\n📄 Tech Report: https://t.co/drlDrxkYtp\n🤗 Open Weights: https://t.co/T13Y8i7SDM\n\n1/n",
+          "createdAt": "2026-04-24T03:24:09.000Z",
+          "ageDays": 101,
+          "metrics": {
+            "replies": 1676,
+            "retweets": 7560,
+            "likes": 45928,
+            "views": 10057651
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HGo9ronbUAAKlRk.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2047516945466188072",
+          "url": "https://x.com/deepseek_ai/status/2047516945466188072",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "API is Available Today!\n\n🔹 Keep base_url, just update model to deepseek-v4-pro or deepseek-v4-flash.\n🔹 Supports OpenAI ChatCompletions & Anthropic APIs.\n🔹 Both models support 1M context & dual modes (Thinking / Non-Thinking): https://t.co/MUPiwkDI8T\n\n⚠️ Note: deepseek-chat & deepseek-reasoner will be fully retired and inaccessible after Jul 24th, 2026, 15:59 (UTC Time). (Currently routing to deepseek-v4-flash non-thinking/thinking).\n\n6/n",
+          "createdAt": "2026-04-24T03:24:15.000Z",
+          "ageDays": 101,
+          "metrics": {
+            "replies": 31,
+            "retweets": 128,
+            "likes": 2103,
+            "views": 430630
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HGo4pxoaIAALIVc.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2047516948611960897",
+          "url": "https://x.com/deepseek_ai/status/2047516948611960897",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "🔹 Amid recent attention, a quick reminder: please rely only on our official accounts for DeepSeek news. Statements from other channels do not reflect our views.\n🔹 Thank you for your continued trust. We remain committed to longtermism, advancing steadily toward our ultimate goal of AGI.\n\n7/n",
+          "createdAt": "2026-04-24T03:24:16.000Z",
+          "ageDays": 101,
+          "metrics": {
+            "replies": 33,
+            "retweets": 87,
+            "likes": 2190,
+            "views": 327420
+          },
+          "media": []
+        },
+        {
+          "id": "1995452641430651132",
+          "url": "https://x.com/deepseek_ai/status/1995452641430651132",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "🚀 Launching DeepSeek-V3.2 & DeepSeek-V3.2-Speciale — Reasoning-first models built for agents!\n\n🔹 DeepSeek-V3.2: Official successor to V3.2-Exp. Now live on App, Web & API.\n🔹 DeepSeek-V3.2-Speciale: Pushing the boundaries of reasoning capabilities. API-only for now.\n\n📄 Tech report: https://t.co/7EyydyNuG0\n\n1/n",
+          "createdAt": "2025-12-01T11:19:18.000Z",
+          "ageDays": 245,
+          "metrics": {
+            "replies": 953,
+            "retweets": 2420,
+            "likes": 16091,
+            "views": 5311560
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G7FDq18aMAAWWvh.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1995452654659805334",
+          "url": "https://x.com/deepseek_ai/status/1995452654659805334",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "💻 API Update\n\n🔹 V3.2: Same usage pattern as V3.2-Exp.\n🔹 V3.2-Speciale: Served via a temporary endpoint: base_url=\"https://t.co/VfiTuW4Lbm\". Same pricing as V3.2, no tool calls, available until Dec 15th, 2025, 15:59 (UTC Time).\n💡 V3.2 now supports Thinking in Tool-Use — details: https://t.co/MUPiwkDI8T\n\n4/n",
+          "createdAt": "2025-12-01T11:19:21.000Z",
+          "ageDays": 245,
+          "metrics": {
+            "replies": 40,
+            "retweets": 77,
+            "likes": 1254,
+            "views": 423833
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G7FENmjbYAAkEr8.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1995452658149405148",
+          "url": "https://x.com/deepseek_ai/status/1995452658149405148",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "🛠 Open Source Release\n\n📦 DeepSeek-V3.2 Model: https://t.co/nYTctrIx1i\n📦 DeepSeek-V3.2-Speciale Model: https://t.co/TM3dMFK12s\n📄 Tech report: https://t.co/7EyydyO2vy\n\n5/n",
+          "createdAt": "2025-12-01T11:19:22.000Z",
+          "ageDays": 245,
+          "metrics": {
+            "replies": 49,
+            "retweets": 133,
+            "likes": 1571,
+            "views": 306294
+          },
+          "media": []
+        },
+        {
+          "id": "1990616182161068094",
+          "url": "https://x.com/deepseek_ai/status/1990616182161068094",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "⚠️ Heads-up to anyone using the DeepSeek-V3.2-Exp inference demo: earlier versions had a RoPE implementation mismatch in the indexer module that could degrade performance. Indexer RoPE expects non-interleaved input, MLA RoPE expects interleaved. Fixed in https://t.co/2BDzSyt1cW.",
+          "createdAt": "2025-11-18T03:00:56.000Z",
+          "ageDays": 258,
+          "metrics": {
+            "replies": 228,
+            "retweets": 167,
+            "likes": 2249,
+            "views": 730491
+          },
+          "media": []
+        },
+        {
+          "id": "1972604768309871061",
+          "url": "https://x.com/deepseek_ai/status/1972604768309871061",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "🚀 Introducing DeepSeek-V3.2-Exp — our latest experimental model!\n\n✨ Built on V3.1-Terminus, it debuts DeepSeek Sparse Attention(DSA) for faster, more efficient training & inference on long context.\n👉 Now live on App, Web, and API.\n💰 API prices cut by 50%+!\n\n1/n",
+          "createdAt": "2025-09-29T10:10:00.000Z",
+          "ageDays": 308,
+          "metrics": {
+            "replies": 323,
+            "retweets": 876,
+            "likes": 6958,
+            "views": 1414862
+          },
+          "media": []
+        },
+        {
+          "id": "1972604777474458033",
+          "url": "https://x.com/deepseek_ai/status/1972604777474458033",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "💻 API Update\n\n🎉 Lower costs, same access!\n💰 DeepSeek API prices drop 50%+, effective immediately.\n\n🔹 For comparison testing, V3.1-Terminus remains available via a temporary API until Oct 15th, 2025, 15:59 (UTC Time). Details: https://t.co/KHpCpeKylK\n🔹 Feedback welcome: https://t.co/hKxEi7FDPr\n\n3/n",
+          "createdAt": "2025-09-29T10:10:02.000Z",
+          "ageDays": 308,
+          "metrics": {
+            "replies": 33,
+            "retweets": 91,
+            "likes": 1069,
+            "views": 392008
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/G2AYVdfbUAEYoCI.jpg"
+            }
+          ]
+        },
+        {
+          "id": "1972604780469239843",
+          "url": "https://x.com/deepseek_ai/status/1972604780469239843",
+          "handle": "deepseek_ai",
+          "authorName": "DeepSeek",
+          "verified": true,
+          "text": "🛠 Open Source Release\n\n🔗 Model: https://t.co/nQ8PpM1e4S\n🔗 Tech report: https://t.co/N2b2yZn3qY\n🔗 Key GPU kernels in TileLang & CUDA (use TileLang for rapid research prototyping!)\n\n4/n",
+          "createdAt": "2025-09-29T10:10:03.000Z",
+          "ageDays": 308,
+          "metrics": {
+            "replies": 26,
+            "retweets": 103,
+            "likes": 875,
+            "views": 234535
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "purpose": "用正式 B 旁白的估值边界段，分开融资投后估值、发行时市值、静态市销率和公告列示的两家可比公司均值；不展示二级市场价格，不给交易判断。",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 55.138,
+  "timingAuthority": {
+    "file": "audio/pilots/valuation-chapter-v1-301.683-356.821.wav",
+    "sha256": "6596e6ffb2e6d23c65e7573ee399e6135357f762dbd6e67cab4fb4328634099b",
+    "durationSec": 55.138,
+    "sourceRangeSec": { "start": 301.683, "end": 356.821 },
+    "sourceAudio": "audio/narration.mp3",
+    "sourceAudioSha256": "18b3da2988648e44a050b422758739a041ec9650684c2c2833df5714ca0f7461",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "performance": "B：成熟、亲近、思路型科技讲解。"
+  },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "sourceRole": "reviewed_narration",
+    "authoritativeText": "production-docs/narration.txt",
+    "authoritativeTextSha256": "6ff4f8810b195c74b77c06fd8211a063a806dc3251a2820d5e824e961e9f15c5",
+    "captionsFile": "production-docs/captions.json",
+    "asr": { "role": "timing_only", "file": "audio/auditions/single-request-v4-listener-package/timing-only.json" }
+  },
+  "renderer": "remotion:UnitreeValuationBoundaryPilotV1",
+  "beats": [
+    {
+      "id": "valuation-time-basis",
+      "startSec": 0,
+      "endSec": 17.525,
+      "intent": "两份原始披露短暂建立出处后，分别建立 2025 年 6 月融资投后 127 亿元和 2026 年 8 月发行定价对应约 610 亿元上市时市值。"
+    },
+    {
+      "id": "valuation-multiple-boundary",
+      "startSec": 17.525,
+      "endSec": 31.49,
+      "intent": "建立 35.89 倍静态市销率和公告列示的优必选、越疆 19.74 倍均值，并锁定只是一组定价时部分可比边界。"
+    },
+    {
+      "id": "valuation-to-observation",
+      "startSec": 31.49,
+      "endSec": 55.138,
+      "intent": "把定价边界交给人形产品组合、四足持续交付、利润现金和研发销售投入四项待验证条件，最后回扣春晚画面不能替代经营证明。"
+    }
+  ]
+}

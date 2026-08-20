@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "仅供当前逐字稿开场代表段的视觉和节奏审看；不是正式旁白、正式选声或盲听候选。",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-opening-v1.txt",
+  "sourceDerivation": "exact-opening-excerpt-from-production-docs/narration.txt@2026-08-19",
+  "audioFile": "audio/pilot/liangwenfeng-opening-v1-xiaohe2.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "performance": {
+    "delivery": "自然、成熟、有热度的成年女性科技人物讲解者。第一句把 2025 年 1 月 27 日和 5930 亿美元讲得沉稳，数字后留一个短气口；“同一天”和“一周前”带一点向前的推进感；最后一句在“梁文锋”处收住，像把喧闹的结果带回一个具体的人。不要新闻播报、朗诵、带货、整段同一语速或每句都重新起势。",
+    "emphasisPhrases": [
+      "5930 亿美元",
+      "超过 ChatGPT",
+      "R1",
+      "梁文锋"
+    ],
+    "pausePolicy": "第一句数字落下后短停；第二、三句之间留自然换气；最后一句后至少留半秒，不拖尾音、不吞英文产品名。",
+    "pitchRatio": 1,
+    "sectionId": "liangwenfeng-opening-pilot-v1",
+    "contextTexts": [
+      "自然、成熟、有热度的成年女性科技人物讲解者。第一句把 2025 年 1 月 27 日和 5930 亿美元讲得沉稳，数字后留一个短气口；“同一天”和“一周前”带一点向前的推进感；最后一句在“梁文锋”处收住，像把喧闹的结果带回一个具体的人。不要新闻播报、朗诵、带货、整段同一语速或每句都重新起势。",
+      "需要自然强调的词语：5930 亿美元、超过 ChatGPT、R1、梁文锋。",
+      "停顿策略：第一句数字落下后短停；第二、三句之间留自然换气；最后一句后至少留半秒，不拖尾音、不吞英文产品名。"
+    ]
+  },
+  "sourceTextSha256": "2e4a464111573ba04bc14e3be961b3efd2b1acdbf695dec75c01b86ae51d7c0f",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "4e9f8230c47690cf7e7685383ebe25acfc98811a2709c5cfe815ba8e4ca4e77b",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "146b0748b51ef29af2b223c59f5bb4de0fda8883465f6dae295a3cee806ab1c6"
+  },
+  "status": "generated_unreviewed",
+  "measured": {
+    "durationSec": 21.768,
+    "sha256": "05f92fc60fb9bc639483162dad2dc28f5457634a878ac2d9d8c3ea45b8ae312d",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-18T23:30:06.144Z",
+  "ttsChars": 139,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "2e4a464111573ba04bc14e3be961b3efd2b1acdbf695dec75c01b86ae51d7c0f",
+    "reconstructedTextSha256": "2e4a464111573ba04bc14e3be961b3efd2b1acdbf695dec75c01b86ae51d7c0f",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 139,
+      "sourceSegmentSha256": "2e4a464111573ba04bc14e3be961b3efd2b1acdbf695dec75c01b86ae51d7c0f",
+      "requestChars": 139,
+      "requestText": "2025 年 1 月 27 日，英伟达一天损失了 5930 亿美元市值，创下华尔街单家公司单日纪录。\n\n同一天，DeepSeek 的 App 在美国苹果应用商店下载量超过 ChatGPT。\n\n一周前，这家杭州公司刚刚发布推理模型 R1。\n\n很多人第一次听到梁文锋，就是在这一周。",
+      "requestTextSha256": "2e4a464111573ba04bc14e3be961b3efd2b1acdbf695dec75c01b86ae51d7c0f",
+      "ttsChars": 139,
+      "sectionId": "liangwenfeng-opening-pilot-v1"
+    }
+  ]
+}

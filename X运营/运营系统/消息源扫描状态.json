@@ -1,0 +1,629 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-08-17T13:29:28.902Z",
+  "sources": {
+    "primary-openai": {
+      "lastAttemptAt": "2026-08-17T13:27:50.575Z",
+      "lastStatus": "success",
+      "lastItemCount": 42,
+      "lastNote": "4/4 routes completed",
+      "lastPartialAt": "2026-08-17T01:53:44.418Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T13:27:50.575Z",
+      "lastFailureAt": "2026-08-08T15:00:53.628Z"
+    },
+    "primary-anthropic": {
+      "lastAttemptAt": "2026-08-17T01:59:15.844Z",
+      "lastStatus": "success",
+      "lastItemCount": 37,
+      "lastNote": "4/4 routes completed",
+      "lastPartialAt": "2026-08-14T06:53:00.475Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:59:15.844Z",
+      "lastFailureAt": "2026-08-08T15:00:53.730Z"
+    },
+    "primary-google-ai": {
+      "lastAttemptAt": "2026-08-17T13:28:25.041Z",
+      "lastStatus": "success",
+      "lastItemCount": 40,
+      "lastNote": "4/4 routes completed",
+      "lastPartialAt": "2026-08-15T12:46:44.560Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T13:28:25.041Z",
+      "lastFailureAt": "2026-08-08T15:00:53.904Z"
+    },
+    "primary-xai-grok": {
+      "lastAttemptAt": "2026-08-17T01:59:29.006Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "3/3 routes completed",
+      "lastPartialAt": "2026-08-10T22:59:39.746Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:59:29.006Z",
+      "lastFailureAt": "2026-08-08T15:00:54.008Z"
+    },
+    "primary-qwen": {
+      "lastAttemptAt": "2026-08-16T16:16:26.224Z",
+      "lastStatus": "success",
+      "lastItemCount": 62,
+      "lastNote": "4/4 routes completed",
+      "lastPartialAt": "2026-08-14T14:50:01.274Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-16T16:16:26.224Z",
+      "lastFailureAt": "2026-08-08T15:00:54.112Z"
+    },
+    "primary-deepseek": {
+      "lastAttemptAt": "2026-08-16T16:16:30.198Z",
+      "lastStatus": "success",
+      "lastItemCount": 56,
+      "lastNote": "4/4 routes completed",
+      "lastPartialAt": "2026-08-14T14:50:25.052Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-16T16:16:30.198Z",
+      "lastFailureAt": "2026-08-08T15:00:54.217Z"
+    },
+    "primary-kimi": {
+      "lastAttemptAt": "2026-08-17T01:58:52.484Z",
+      "lastStatus": "success",
+      "lastItemCount": 39,
+      "lastNote": "3/3 routes completed",
+      "lastPartialAt": "2026-08-13T19:43:28.954Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:58:52.484Z",
+      "lastFailureAt": "2026-08-08T15:00:54.322Z"
+    },
+    "primary-minimax": {
+      "lastAttemptAt": "2026-08-17T01:58:56.910Z",
+      "lastStatus": "success",
+      "lastItemCount": 40,
+      "lastNote": "3/3 routes completed",
+      "lastPartialAt": "2026-08-13T19:43:37.380Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:58:56.910Z",
+      "lastFailureAt": "2026-08-08T15:00:54.424Z"
+    },
+    "primary-nvidia": {
+      "lastAttemptAt": "2026-08-17T01:59:24.897Z",
+      "lastStatus": "success",
+      "lastItemCount": 49,
+      "lastNote": "4/4 routes completed",
+      "lastPartialAt": "2026-08-13T19:43:47.587Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:59:24.897Z"
+    },
+    "primary-tesla-spacex": {
+      "lastAttemptAt": "2026-08-17T13:28:40.740Z",
+      "lastStatus": "partial",
+      "lastItemCount": 42,
+      "lastNote": "3/4 routes completed",
+      "lastPartialAt": "2026-08-17T13:28:40.740Z",
+      "consecutiveFailures": 0,
+      "lastFailureAt": "2026-08-08T15:00:54.590Z"
+    },
+    "primary-us-ai-regulation": {
+      "lastAttemptAt": "2026-08-17T13:29:10.773Z",
+      "lastStatus": "partial",
+      "lastItemCount": 21,
+      "lastNote": "2/4 routes completed",
+      "lastPartialAt": "2026-08-17T13:29:10.773Z",
+      "consecutiveFailures": 0
+    },
+    "primary-china-regulation": {
+      "lastAttemptAt": "2026-08-17T13:29:11.508Z",
+      "lastStatus": "success",
+      "lastItemCount": 4,
+      "lastNote": "4/4 routes completed",
+      "lastPartialAt": "2026-08-04T15:01:29.521Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T13:29:11.508Z"
+    },
+    "primary-us-filings": {
+      "lastAttemptAt": "2026-08-17T13:29:16.671Z",
+      "lastStatus": "partial",
+      "lastItemCount": 22,
+      "lastNote": "3/4 routes completed",
+      "lastPartialAt": "2026-08-17T13:29:16.671Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-13T20:13:54.553Z"
+    },
+    "primary-china-disclosures": {
+      "lastAttemptAt": "2026-08-17T01:55:25.449Z",
+      "lastStatus": "partial",
+      "lastItemCount": 2,
+      "lastNote": "2/3 routes completed",
+      "lastPartialAt": "2026-08-17T01:55:25.449Z",
+      "consecutiveFailures": 0
+    },
+    "x-elonmusk": {
+      "lastAttemptAt": "2026-08-16T16:15:44.712Z",
+      "lastStatus": "success",
+      "lastItemCount": 21,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T14:47:28.504Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-16T16:15:44.712Z",
+      "lastFailureAt": "2026-08-13T21:00:01.073Z"
+    },
+    "x-reuters": {
+      "lastAttemptAt": "2026-08-17T01:55:34.545Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T15:01:30.390Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:55:34.545Z"
+    },
+    "x-bloomberg-technology": {
+      "lastAttemptAt": "2026-08-17T01:59:03.913Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T14:31:55.580Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:59:03.913Z",
+      "lastFailureAt": "2026-08-05T20:50:31.638Z"
+    },
+    "x-the-information": {
+      "lastAttemptAt": "2026-08-17T01:59:06.330Z",
+      "lastStatus": "success",
+      "lastItemCount": 21,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T14:31:55.615Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:59:06.330Z"
+    },
+    "x-techcrunch": {
+      "lastAttemptAt": "2026-08-17T01:59:08.667Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T14:31:55.649Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:59:08.667Z"
+    },
+    "x-nikkei-asia": {
+      "lastAttemptAt": "2026-08-17T01:59:10.931Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T14:31:55.686Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:59:10.931Z",
+      "lastFailureAt": "2026-08-13T20:45:16.618Z"
+    },
+    "primary-meta-ai": {
+      "lastAttemptAt": "2026-08-16T16:15:49.983Z",
+      "lastStatus": "success",
+      "lastItemCount": 40,
+      "lastNote": "3/3 routes completed",
+      "lastPartialAt": "2026-08-14T14:36:54.331Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-16T16:15:49.983Z",
+      "lastFailureAt": "2026-08-08T15:00:54.801Z"
+    },
+    "primary-mistral": {
+      "lastAttemptAt": "2026-08-17T01:59:01.098Z",
+      "lastStatus": "success",
+      "lastItemCount": 34,
+      "lastNote": "3/3 routes completed",
+      "lastPartialAt": "2026-08-13T19:43:40.809Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:59:01.098Z"
+    },
+    "primary-china-ai-projects": {
+      "lastAttemptAt": "2026-08-16T16:16:15.903Z",
+      "lastStatus": "success",
+      "lastItemCount": 61,
+      "lastNote": "4/4 routes completed",
+      "lastSuccessAt": "2026-08-16T16:16:15.903Z",
+      "consecutiveFailures": 0,
+      "lastPartialAt": "2026-08-14T14:49:12.529Z"
+    },
+    "primary-amd-intel": {
+      "lastAttemptAt": "2026-08-16T16:16:09.660Z",
+      "lastStatus": "partial",
+      "lastItemCount": 37,
+      "lastNote": "3/4 routes completed",
+      "lastPartialAt": "2026-08-16T16:16:09.660Z",
+      "consecutiveFailures": 0,
+      "lastFailureAt": "2026-08-08T15:00:54.969Z"
+    },
+    "primary-foundry-memory": {
+      "lastAttemptAt": "2026-08-17T01:55:53.154Z",
+      "lastStatus": "partial",
+      "lastItemCount": 61,
+      "lastNote": "3/4 routes completed",
+      "lastPartialAt": "2026-08-17T01:55:53.154Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-14T14:49:28.450Z"
+    },
+    "primary-datacenter-infrastructure": {
+      "lastAttemptAt": "2026-08-17T01:55:42.279Z",
+      "lastStatus": "partial",
+      "lastItemCount": 3,
+      "lastNote": "3/4 routes completed",
+      "lastPartialAt": "2026-08-17T01:55:42.279Z",
+      "consecutiveFailures": 0,
+      "lastFailureAt": "2026-08-05T14:59:42.335Z"
+    },
+    "primary-autonomy-robotics": {
+      "lastAttemptAt": "2026-08-14T17:02:40.088Z",
+      "lastStatus": "success",
+      "lastItemCount": 62,
+      "lastNote": "4/4 routes completed",
+      "lastPartialAt": "2026-08-08T12:48:28.308Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-14T17:02:40.088Z"
+    },
+    "primary-eu-ai-regulation": {
+      "lastAttemptAt": "2026-08-17T01:55:31.358Z",
+      "lastStatus": "success",
+      "lastItemCount": 12,
+      "lastNote": "3/3 routes completed",
+      "lastPartialAt": "2026-08-14T14:50:11.531Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:55:31.358Z"
+    },
+    "primary-asia-disclosures": {
+      "lastAttemptAt": "2026-08-17T01:56:00.186Z",
+      "lastStatus": "success",
+      "lastItemCount": 2,
+      "lastNote": "2/2 routes completed",
+      "lastPartialAt": "2026-08-12T07:05:49.533Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:56:00.186Z",
+      "lastFailureAt": "2026-08-08T10:15:09.214Z"
+    },
+    "primary-arxiv-ai": {
+      "lastAttemptAt": "2026-08-17T01:56:15.170Z",
+      "lastStatus": "partial",
+      "lastItemCount": 20,
+      "lastNote": "1/2 routes completed",
+      "lastPartialAt": "2026-08-17T01:56:15.170Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-14T15:01:10.307Z"
+    },
+    "primary-model-hubs": {
+      "lastAttemptAt": "2026-08-14T17:02:41.784Z",
+      "lastStatus": "success",
+      "lastItemCount": 22,
+      "lastNote": "3/3 routes completed",
+      "lastSuccessAt": "2026-08-14T17:02:41.784Z",
+      "consecutiveFailures": 0,
+      "lastPartialAt": "2026-08-08T12:48:45.979Z",
+      "lastFailureAt": "2026-08-06T13:16:59.166Z"
+    },
+    "x-alphaguytrading": {
+      "lastAttemptAt": "2026-08-17T01:56:26.097Z",
+      "lastStatus": "success",
+      "lastItemCount": 21,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T14:47:28.540Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:56:26.097Z",
+      "lastFailureAt": "2026-08-04T21:19:32.787Z"
+    },
+    "x-web3annie": {
+      "lastAttemptAt": "2026-08-17T13:29:28.900Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T14:47:28.576Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T13:29:28.900Z"
+    },
+    "x-public-trends-tech": {
+      "lastAttemptAt": "2026-08-17T13:29:26.137Z",
+      "lastStatus": "success",
+      "lastItemCount": 80,
+      "lastNote": "4/4 routes completed",
+      "lastPartialAt": "2026-08-17T01:54:32.953Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T13:29:26.137Z",
+      "lastFailureAt": "2026-08-05T21:11:19.429Z"
+    },
+    "x-semafor": {
+      "lastAttemptAt": "2026-08-13T19:13:30.793Z",
+      "lastStatus": "success",
+      "lastItemCount": 21,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T14:47:28.648Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-13T19:13:30.793Z"
+    },
+    "x-the-verge": {
+      "lastAttemptAt": "2026-08-13T19:13:33.289Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T14:47:28.685Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-13T19:13:33.289Z"
+    },
+    "x-the-register": {
+      "lastAttemptAt": "2026-08-13T17:01:26.416Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastPartialAt": "2026-08-04T14:47:28.721Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-13T17:01:26.416Z"
+    },
+    "x-serve-the-home": {
+      "lastAttemptAt": "2026-08-13T17:01:28.686Z",
+      "lastStatus": "success",
+      "lastItemCount": 19,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-13T17:01:28.686Z",
+      "consecutiveFailures": 0
+    },
+    "primary-cohere": {
+      "lastAttemptAt": "2026-08-13T17:01:24.043Z",
+      "lastStatus": "success",
+      "lastItemCount": 22,
+      "lastNote": "3/3 routes completed",
+      "lastSuccessAt": "2026-08-13T17:01:24.043Z",
+      "consecutiveFailures": 0
+    },
+    "primary-mlcommons": {
+      "lastAttemptAt": "2026-08-13T17:01:35.979Z",
+      "lastStatus": "success",
+      "lastItemCount": 1,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-13T17:01:35.979Z",
+      "consecutiveFailures": 0
+    },
+    "primary-nasa-science": {
+      "lastAttemptAt": "2026-08-13T17:01:39.839Z",
+      "lastStatus": "success",
+      "lastItemCount": 24,
+      "lastNote": "3/3 routes completed",
+      "lastSuccessAt": "2026-08-13T17:01:39.839Z",
+      "consecutiveFailures": 0
+    },
+    "discovery-mainstream-tech-media": {
+      "lastAttemptAt": "2026-08-13T19:13:28.206Z",
+      "lastStatus": "partial",
+      "lastItemCount": 2,
+      "lastNote": "2/4 routes completed",
+      "lastPartialAt": "2026-08-13T19:13:28.206Z",
+      "consecutiveFailures": 0
+    },
+    "discovery-security-engineering-media": {
+      "lastAttemptAt": "2026-08-13T17:12:34.459Z",
+      "lastStatus": "success",
+      "lastItemCount": 3,
+      "lastNote": "3/3 routes completed",
+      "lastSuccessAt": "2026-08-13T17:12:34.459Z",
+      "consecutiveFailures": 0
+    },
+    "discovery-semiconductor-media": {
+      "lastAttemptAt": "2026-08-13T17:01:30.464Z",
+      "lastStatus": "success",
+      "lastItemCount": 2,
+      "lastNote": "2/2 routes completed",
+      "lastSuccessAt": "2026-08-13T17:01:30.464Z",
+      "consecutiveFailures": 0,
+      "lastPartialAt": "2026-08-06T01:17:35.891Z"
+    },
+    "primary-crypto-exchanges": {
+      "lastAttemptAt": "2026-08-13T17:12:49.753Z",
+      "lastStatus": "partial",
+      "lastItemCount": 1,
+      "lastNote": "2/4 routes completed",
+      "lastPartialAt": "2026-08-13T17:12:49.753Z",
+      "consecutiveFailures": 0
+    },
+    "x-bwenews": {
+      "lastAttemptAt": "2026-08-13T21:45:42.715Z",
+      "lastStatus": "success",
+      "lastItemCount": 21,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-13T21:45:42.715Z",
+      "consecutiveFailures": 0
+    },
+    "discovery-openai-status": {
+      "lastAttemptAt": "2026-08-14T17:02:43.223Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-14T17:02:43.223Z",
+      "consecutiveFailures": 0,
+      "lastFailureAt": "2026-08-11T03:54:56.706Z"
+    },
+    "discovery-gemini-pricing": {
+      "lastAttemptAt": "2026-08-17T01:56:16.930Z",
+      "lastStatus": "success",
+      "lastItemCount": 1,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-17T01:56:16.930Z",
+      "consecutiveFailures": 0,
+      "lastFailureAt": "2026-08-08T09:11:02.056Z"
+    },
+    "community-hacker-news": {
+      "lastAttemptAt": "2026-08-16T16:14:24.557Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-16T16:14:24.557Z",
+      "consecutiveFailures": 0
+    },
+    "community-reddit-localllama": {
+      "lastAttemptAt": "2026-08-16T16:16:34.239Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-16T16:16:34.239Z",
+      "consecutiveFailures": 0,
+      "lastFailureAt": "2026-08-05T09:39:40.178Z"
+    },
+    "community-huggingface-forum": {
+      "lastAttemptAt": "2026-08-17T01:54:33.610Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-17T01:54:33.610Z",
+      "consecutiveFailures": 0
+    },
+    "adoption-huggingface-downloads": {
+      "lastAttemptAt": "2026-08-17T01:59:29.466Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-17T01:59:29.466Z",
+      "consecutiveFailures": 0,
+      "lastFailureAt": "2026-08-14T15:01:21.639Z"
+    },
+    "adoption-github-llm-stars": {
+      "lastAttemptAt": "2026-08-17T01:56:23.496Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-17T01:56:23.496Z",
+      "consecutiveFailures": 0,
+      "lastFailureAt": "2026-08-05T09:40:20.369Z"
+    },
+    "discovery-latent-space-podcast": {
+      "lastAttemptAt": "2026-08-13T21:45:43.483Z",
+      "lastStatus": "success",
+      "lastItemCount": 0,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-13T21:45:43.483Z",
+      "consecutiveFailures": 0
+    },
+    "discovery-anthropic-careers": {
+      "lastAttemptAt": "2026-08-13T17:12:56.146Z",
+      "lastStatus": "success",
+      "lastItemCount": 1,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-13T17:12:56.146Z",
+      "consecutiveFailures": 0
+    },
+    "adoption-npm-langchain-core": {
+      "lastAttemptAt": "2026-08-13T22:46:17.784Z",
+      "lastStatus": "success",
+      "lastItemCount": 1,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-13T22:46:17.784Z",
+      "consecutiveFailures": 0
+    },
+    "x-yicai-global": {
+      "lastAttemptAt": "2026-08-17T01:55:45.131Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-17T01:55:45.131Z",
+      "consecutiveFailures": 0
+    },
+    "discovery-technode-china": {
+      "lastAttemptAt": "2026-08-17T01:56:22.539Z",
+      "lastStatus": "success",
+      "lastItemCount": 41,
+      "lastNote": "3/3 routes completed",
+      "lastPartialAt": "2026-08-13T16:43:38.706Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T01:56:22.539Z"
+    },
+    "x-jukan05": {
+      "lastAttemptAt": "2026-08-17T01:59:31.798Z",
+      "lastStatus": "success",
+      "lastItemCount": 21,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-17T01:59:31.798Z",
+      "consecutiveFailures": 0
+    },
+    "discovery-game-tech-media": {
+      "lastAttemptAt": "2026-08-13T17:01:35.082Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "3/3 routes completed",
+      "lastSuccessAt": "2026-08-13T17:01:35.082Z",
+      "consecutiveFailures": 0
+    },
+    "primary-xiaomi-robotics": {
+      "lastAttemptAt": "2026-08-16T16:16:31.650Z",
+      "lastStatus": "success",
+      "lastItemCount": 16,
+      "lastNote": "3/3 routes completed",
+      "lastSuccessAt": "2026-08-16T16:16:31.650Z",
+      "consecutiveFailures": 0,
+      "lastPartialAt": "2026-08-14T14:49:45.867Z"
+    },
+    "x-polymarket": {
+      "lastAttemptAt": "2026-08-13T22:46:20.417Z",
+      "lastStatus": "success",
+      "lastItemCount": 21,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-13T22:46:20.417Z",
+      "consecutiveFailures": 0
+    },
+    "x-polymarketmoney": {
+      "lastAttemptAt": "2026-08-13T18:58:35.595Z",
+      "lastStatus": "success",
+      "lastItemCount": 21,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-13T18:58:35.595Z",
+      "consecutiveFailures": 0
+    },
+    "self-memegoai-timeline": {
+      "lastAttemptAt": "2026-08-17T13:28:55.072Z",
+      "lastStatus": "success",
+      "lastItemCount": 19,
+      "lastNote": "1/1 routes completed",
+      "lastSuccessAt": "2026-08-17T13:28:55.072Z",
+      "consecutiveFailures": 0
+    },
+    "self-memegoai-mentions": {
+      "lastAttemptAt": "2026-08-17T13:29:01.113Z",
+      "lastStatus": "success",
+      "lastItemCount": 20,
+      "lastNote": "1/1 routes completed",
+      "lastFailureAt": "2026-08-16T08:04:45.899Z",
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-08-17T13:29:01.113Z"
+    },
+    "self-memegoai-profile": {
+      "lastAttemptAt": "2026-08-13T17:12:56.826Z",
+      "lastStatus": "skipped",
+      "lastItemCount": 0,
+      "lastNote": "0/1 routes completed; APIDANCE_PROFILE_UNAVAILABLE",
+      "lastFailureAt": "2026-08-12T14:11:32.555Z",
+      "consecutiveFailures": 0,
+      "lastSkippedAt": "2026-08-13T17:12:56.826Z"
+    },
+    "primary-consumer-platforms": {
+      "lastAttemptAt": "2026-08-17T13:28:43.520Z",
+      "lastStatus": "success",
+      "lastItemCount": 30,
+      "lastNote": "4/4 routes completed",
+      "lastSuccessAt": "2026-08-17T13:28:43.520Z",
+      "consecutiveFailures": 0,
+      "lastPartialAt": "2026-08-16T08:04:45.107Z"
+    },
+    "primary-game-platforms": {
+      "lastAttemptAt": "2026-08-17T13:29:05.951Z",
+      "lastStatus": "success",
+      "lastItemCount": 21,
+      "lastNote": "4/4 routes completed",
+      "lastSuccessAt": "2026-08-17T13:29:05.951Z",
+      "consecutiveFailures": 0,
+      "lastPartialAt": "2026-08-15T12:47:29.594Z"
+    },
+    "primary-china-consumer-hardware": {
+      "lastAttemptAt": "2026-08-16T16:16:18.283Z",
+      "lastStatus": "success",
+      "lastItemCount": 4,
+      "lastNote": "4/4 routes completed",
+      "lastSuccessAt": "2026-08-16T16:16:18.283Z",
+      "consecutiveFailures": 0
+    },
+    "primary-space-engineering": {
+      "lastAttemptAt": "2026-08-16T16:15:41.526Z",
+      "lastStatus": "success",
+      "lastItemCount": 46,
+      "lastNote": "4/4 routes completed",
+      "lastSuccessAt": "2026-08-16T16:15:41.526Z",
+      "consecutiveFailures": 0
+    }
+  }
+}

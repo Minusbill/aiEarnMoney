@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T19:43:43+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Apple-Qwen-支持页/post.md",
+    "sha256": "fdcf41eab6a11d1688f199257ea3ea20a4850e92a8a379f3d48e608772a5ddd9"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "苹果中国支持渠道短暂出现 Qwen 指南",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "2111c84f02446f476ed2ded14b6d3914ba721a7c300957c167aa66bb4103145e",
+    "body_start_sentinel": "苹果中国支持渠道短暂出现了一份 Qwen 指南，随后被撤下。",
+    "body_end_sentinel": "这还不是国行 Apple Intelligence 正式上线公告。现在能确认的进展，是 Qwen 已经出现在苹果支持内容里。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/appleinsider/status/2086773056714793319",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T12:17:34.404Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

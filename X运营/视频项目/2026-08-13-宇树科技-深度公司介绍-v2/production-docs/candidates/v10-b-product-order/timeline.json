@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "1.2",
+  "candidate": "v10-b-product-order",
+  "status": "candidate_not_for_release",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationSec": 382.08,
+  "clock": {
+    "audioFile": "audio/auditions/v10-b-product-order.mp3",
+    "audioSha256": "fb5a454996c365f0ce4d70513f7cd2d8bfc3d82f6be27ca202b5289e063122ef",
+    "durationSec": 382.08,
+    "voiceId": "xiaohe2",
+    "speedRatio": -5,
+    "sourceRequestTextSha256": "d5f031b12e3a675bf6c783235b97207f84cbe58cfb8f77037834fe417441bc03"
+  },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "sourceRole": "reviewed_narration",
+    "authoritativeText": "production-docs/narration.txt",
+    "captionsFile": "production-docs/candidates/v10-b-product-order/captions.json",
+    "asr": {
+      "role": "timing_only",
+      "file": "production-docs/alignment/v10-b-product-order-whisper-small.json"
+    }
+  },
+  "beats": [
+    {
+      "id": "beat-01-stage-question",
+      "startSec": 0,
+      "endSec": 16.446,
+      "caption": "春晚舞台之外，宇树到底是一家什么公司？",
+      "visual": { "kind": "rebuild_pending", "subject": "H1 春晚公开表演与编辑性问题" }
+    },
+    {
+      "id": "beat-02-three-questions",
+      "startSec": 16.446,
+      "endSec": 25.722,
+      "caption": "卖什么、生意跑得怎样、还要证明什么？",
+      "visual": { "kind": "rebuild_pending", "subject": "三问与产品线入口" }
+    },
+    {
+      "id": "beat-03-products",
+      "startSec": 25.722,
+      "endSec": 49.357,
+      "caption": "G1、Go2、B2：先看真实产品，再看定位。",
+      "visual": { "kind": "rebuild_pending", "subject": "G1、Go2、B2 真实产品" }
+    },
+    {
+      "id": "beat-04-revenue-mix",
+      "startSec": 49.357,
+      "endSec": 68.378,
+      "caption": "三类产品如何进入收入结构？",
+      "visual": { "kind": "rebuild_pending", "subject": "人形、四足与组件收入结构" }
+    },
+    {
+      "id": "beat-05-quadruped-volume-price",
+      "startSec": 68.378,
+      "endSec": 94.552,
+      "caption": "四足销量增加，产品组合均价下降。",
+      "visual": { "kind": "rebuild_pending", "subject": "四足销量与组合均价关系" }
+    },
+    {
+      "id": "beat-06-humanoid-shipments",
+      "startSec": 94.552,
+      "endSec": 106.441,
+      "caption": "人形销量和出货量，不能混着听。",
+      "visual": { "kind": "rebuild_pending", "subject": "人形销量与出货量" }
+    },
+    {
+      "id": "beat-07-founder-xdog",
+      "startSec": 106.441,
+      "endSec": 152.129,
+      "caption": "从 XDog 到今天：产品路线从哪里来？",
+      "visual": { "kind": "rebuild_pending", "subject": "王兴兴、XDog、学校记录与公司设立" }
+    },
+    {
+      "id": "beat-08-operating-quality",
+      "startSec": 152.129,
+      "endSec": 195.61,
+      "caption": "收入增长之后，归母和扣非要分开看。",
+      "visual": { "kind": "rebuild_pending", "subject": "2025 经营质量与 2026Q1 反差" }
+    },
+    {
+      "id": "beat-09-domestic-peers",
+      "startSec": 195.61,
+      "endSec": 245.181,
+      "caption": "先看同行做什么产品，再看经营口径。",
+      "visual": { "kind": "rebuild_pending", "subject": "Walker S、CRA、绝影 X30、KUAVO 与经营比较" }
+    },
+    {
+      "id": "beat-10-overseas-routes",
+      "startSec": 245.181,
+      "endSec": 270.355,
+      "caption": "海外各自解决什么任务，不做经营排名。",
+      "visual": { "kind": "rebuild_pending", "subject": "Atlas、Optimus、Figure 与公开路线" }
+    },
+    {
+      "id": "beat-11-industry-conditions",
+      "startSec": 270.355,
+      "endSec": 302.458,
+      "caption": "行业空间不是订单，关键还在任务、成本和复购。",
+      "visual": { "kind": "rebuild_pending", "subject": "人形和四足行业预测及商业化条件" }
+    },
+    {
+      "id": "beat-12-valuation-boundary",
+      "startSec": 302.458,
+      "endSec": 336.63,
+      "caption": "融资、发行市值和估值倍数，不能混成一个数字。",
+      "visual": { "kind": "rebuild_pending", "subject": "融资估值、发行市值、市销率与可比边界" }
+    },
+    {
+      "id": "beat-13-observation",
+      "startSec": 336.63,
+      "endSec": 382.08,
+      "caption": "从舞台到市场，最终要看收入和利润能否继续对上。",
+      "visual": { "kind": "rebuild_pending", "subject": "产品、经营与收入利润观察轴" }
+    }
+  ]
+}

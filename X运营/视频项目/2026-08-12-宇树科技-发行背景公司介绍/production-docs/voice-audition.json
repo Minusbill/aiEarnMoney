@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.1",
+  "purpose": "同稿盲听选择已授权成年女声；仅用于选声，不替换正式旁白。",
+  "input": "production-docs/narration.txt",
+  "baseManifest": "production-docs/narration.json",
+  "speedRatio": -2,
+  "output": "audio/auditions/index.json",
+  "takes": [
+    {
+      "id": "xiaohe-directed",
+      "label": "E",
+      "voice": "xiaohe2",
+      "performance": {
+        "delivery": "自然、专业、有好奇心的成年女性科技讲解者。像向朋友解释刚公开的机器人公司文件；开场轻微上扬，数字清楚，比较段平实，不做宣传腔。",
+        "emphasisPhrases": ["到底是什么公司", "四足、人形和组件", "23,037 台", "Boston Dynamics 不是马斯克的公司"],
+        "pausePolicy": "问句和出货/销量对照后留 0.25–0.45 秒短气口；结论不拖字。"
+      }
+    },
+    {
+      "id": "linjianvhai-directed",
+      "label": "F",
+      "voice": "linjianvhai2",
+      "performance": {
+        "delivery": "自然、专业、有好奇心的成年女性科技讲解者。像向朋友解释刚公开的机器人公司文件；开场轻微上扬，数字清楚，比较段平实，不做宣传腔。",
+        "emphasisPhrases": ["到底是什么公司", "四足、人形和组件", "23,037 台", "Boston Dynamics 不是马斯克的公司"],
+        "pausePolicy": "问句和出货/销量对照后留 0.25–0.45 秒短气口；结论不拖字。"
+      }
+    },
+    {
+      "id": "nuanyang-directed",
+      "label": "G",
+      "voice": "nuanyangnv2",
+      "performance": {
+        "delivery": "自然、专业、有好奇心的成年女性科技讲解者。像向朋友解释刚公开的机器人公司文件；开场轻微上扬，数字清楚，比较段平实，不做宣传腔。",
+        "emphasisPhrases": ["到底是什么公司", "四足、人形和组件", "23,037 台", "Boston Dynamics 不是马斯克的公司"],
+        "pausePolicy": "问句和出货/销量对照后留 0.25–0.45 秒短气口；结论不拖字。"
+      }
+    }
+  ]
+}

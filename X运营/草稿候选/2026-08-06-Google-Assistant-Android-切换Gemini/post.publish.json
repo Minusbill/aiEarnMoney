@@ -1,0 +1,73 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "draft",
+  "account": "@memegoai",
+  "title": "Google Assistant 逐步切换 Gemini",
+  "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Google-Assistant-Android-切换Gemini/post.md",
+  "source_urls": [
+    "https://www.theverge.com/tech/975516/google-assistant-android-phones-tablets-shutdown",
+    "https://x.com/verge/status/2085046316565172617"
+  ],
+  "body_start_sentinel": "Google Assistant 在 Android 手机上的倒计时，可能只剩一个月。",
+  "body_end_sentinel": "来源：https://www.theverge.com/tech/975516/google-assistant-android-phones-tablets-shutdown",
+  "media": [],
+  "publish_gate": "DRAFT_REVIEW_REQUIRED",
+  "reason": "单一具名媒体报道，Google 尚未独立确认邮件真实性、推送范围和正式时间表。",
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "required_gates",
+        "detail": "required_gates must be an array"
+      },
+      {
+        "gate": "source_hash_exact",
+        "detail": "source.markdown is required"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "cannot extract body without source.markdown"
+      },
+      {
+        "gate": "body_start_present",
+        "detail": "cannot check without body Markdown"
+      },
+      {
+        "gate": "body_end_present",
+        "detail": "cannot check without body Markdown"
+      },
+      {
+        "gate": "zero_placeholders",
+        "detail": "cannot check without body text"
+      },
+      {
+        "gate": "zero_local_or_base64_references",
+        "detail": "cannot check without body text"
+      },
+      {
+        "gate": "image_hashes_exact",
+        "detail": "content.images must be an array"
+      },
+      {
+        "gate": "image_count_exact",
+        "detail": "content.images must be an array"
+      },
+      {
+        "gate": "section_order_preserved",
+        "detail": "content.sections must be an array"
+      },
+      {
+        "gate": "account_exact",
+        "detail": "targets must be a non-empty array"
+      },
+      {
+        "gate": "authorized_mode_exact",
+        "detail": "targets must be a non-empty array"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:57.088Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

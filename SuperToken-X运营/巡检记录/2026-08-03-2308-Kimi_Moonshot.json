@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T23:08:15.789Z",
+  "handle": "Kimi_Moonshot",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 10,
+      "returned": 16,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2081760186235289764",
+          "url": "https://x.com/Kimi_Moonshot/status/2081760186235289764",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "Releasing the model weights and technical report of Kimi K3.\n\nKimi K3 is our most capable model: a 2.8T MoE model with native visual understanding and a 1M-token context window.\n\nNew model architecture: 2.5x the intelligence per unit of compute, not just more params.\n\nAlongside Kimi K3, we're opening up more of the stack behind it — high-performance attention kernels, MoE communication library, and infrastructure for running agent environments at scale.\n\nModel weights: https://t.co/7m7eEg6Y0B\nTech report:  https://t.co/yeu6cjpMCT\nTech blog: https://t.co/YTfiMSNM1f",
+          "createdAt": "2026-07-27T15:14:40.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 1506,
+            "retweets": 7266,
+            "likes": 46069,
+            "views": 14263687
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOPlk-WbQAAMkwd.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084245860339298423",
+          "url": "https://x.com/Kimi_Moonshot/status/2084245860339298423",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "Build Slides with Kimi Work - Tutorial #1.\n\nKimi Slides handles the entire slide-building process:\n- Clear structure and research, powered by Kimi K3\n- Cohesive design, including polished charts and SmartArts\n- Editable and ready to download\n\nLet us know what you'd like to see next in the comments!",
+          "createdAt": "2026-08-03T11:51:51.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 106,
+            "retweets": 147,
+            "likes": 1943,
+            "views": 108952
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084245813782585345/vid/avc1/1920x1080/7aonjSxFUGzF7XBa.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082346140738129938",
+          "url": "https://x.com/Kimi_Moonshot/status/2082346140738129938",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "RT @arena: Code Arena now measures fullstack capabilities!\n\nView overall rankings across AI models on full-stack web development tasks: mul…",
+          "createdAt": "2026-07-29T06:03:02.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 244,
+            "likes": 0,
+            "views": 4011
+          },
+          "media": []
+        },
+        {
+          "id": "2082118893741490284",
+          "url": "https://x.com/Kimi_Moonshot/status/2082118893741490284",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "It takes a crew to land a moonshot. Join the Kimi Ambassador Program.\n\nAnyone who's turned an untested idea into reality knows: moonshots are never a solo mission. It takes a crew.\n\nThe Kimi Global Ambassador Program finds likeminded individuals on the same path, bringing the crew together. We hope that you:\n\n🌙 Are influential in your own community, whether it be in tech, entrepreneurship, content creation, or on campus\n🌙 Have implemented Kimi K3 into products, agents, workflows, teams, and communities\n🌙 Are willing to share your experiences and passions to a broader community\n\nApply here: https://t.co/4IqlGEbfIx",
+          "createdAt": "2026-07-28T15:00:02.000Z",
+          "ageDays": 6,
+          "metrics": {
+            "replies": 176,
+            "retweets": 186,
+            "likes": 2284,
+            "views": 200213
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOT6SihakAATaWn.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2081813202514681878",
+          "url": "https://x.com/Kimi_Moonshot/status/2081813202514681878",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "We are releasing PerceptionBench, a benchmark that isolates visual perception and evaluates it as a set of atomic capabilities - discovered from how today's models fail, rather than defined in advance. \n\nFrom frontier-model failures across 42 benchmarks, we derive 10 atomic perceptual capabilities and construct 3,000 verified questions, each isolating a single capability and answerable by looking, with no reasoning or external knowledge required.  \n\nBlog: https://t.co/I1QU83CiYv \nGitHub: https://t.co/F5E0VjYgh0\nHugingface: https://t.co/zMdyQD8HO4",
+          "createdAt": "2026-07-27T18:45:20.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 72,
+            "retweets": 228,
+            "likes": 2441,
+            "views": 135163
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOQVg7tasAAVpoo.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2081807244010868851",
+          "url": "https://x.com/Kimi_Moonshot/status/2081807244010868851",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "RT @arena: Big update: Among open-weight models, Kimi K3 (Max) is #1 in the Agent Arena with +9.75% net-improvement, surpassing GLM-5.2 (Ma…",
+          "createdAt": "2026-07-27T18:21:39.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 0,
+            "retweets": 138,
+            "likes": 0,
+            "views": 3765
+          },
+          "media": []
+        },
+        {
+          "id": "2081804933188501886",
+          "url": "https://x.com/Kimi_Moonshot/status/2081804933188501886",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "Kimi K3 is now live on @togethercompute!  \n\nHappy to have Together AI as our day0 launch partner, giving developers immediate access to K3 through high-throughput inference optimized for coding agents and production workloads.  \n\nA huge thank-you to the Together AI team for moving fast and making this launch possible!",
+          "createdAt": "2026-07-27T18:12:28.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 42,
+            "retweets": 107,
+            "likes": 1458,
+            "views": 114766
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOQOiH-awAAGNhs.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2081803869491716390",
+            "url": "https://x.com/togethercompute/status/2081803869491716390",
+            "handle": "togethercompute",
+            "authorName": "Together AI",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2028879663221882886/sMzEKnKc_normal.jpg",
+            "verified": false,
+            "text": "Kimi K3 is now live on Together AI.  We’re proud to be a Day 0 launch partner for\n\n@Kimi_Moonshot’s open frontier model, built for long-running agentic workflows across code, tools, vision, and research. https://t.co/OcsTUTtS3l",
+            "createdAt": "2026-07-27T18:08:15.000Z",
+            "ageDays": 7,
+            "metrics": {
+              "replies": 18,
+              "retweets": 23,
+              "likes": 144,
+              "views": 136857
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOQNaD4WEAA5ioA.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2081778998494007793",
+          "url": "https://x.com/Kimi_Moonshot/status/2081778998494007793",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "Kimi K3 is now available on @digitalocean 's Serverless Inference!  \nDevelopers can start building with our most capable model in minutes. https://t.co/mDDv2zBpJg",
+          "createdAt": "2026-07-27T16:29:25.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 28,
+            "retweets": 68,
+            "likes": 902,
+            "views": 88670
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOP0U09bEAQxPxh.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2081773627477786747",
+            "url": "https://x.com/digitalocean/status/2081773627477786747",
+            "handle": "digitalocean",
+            "authorName": "DigitalOcean",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2050225101212123136/2fGuxzWh_normal.jpg",
+            "verified": true,
+            "text": ".@Kimi_Moonshot K3 from Moonshot AI is now live on DigitalOcean Inference Engine.\n\n1M-token context, native vision, built to run agentic tasks for hours. Supported on Inference Router and model synthesis to maximize intelligence per dollar. No setup, no model ops. https://t.co/k6IUa4yhJg",
+            "createdAt": "2026-07-27T16:08:04.000Z",
+            "ageDays": 7,
+            "metrics": {
+              "replies": 12,
+              "retweets": 28,
+              "likes": 159,
+              "views": 529308
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2081773543063166976/vid/avc1/720x720/m3n39WWUCMM908sn.mp4?tag=14"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2081771462676123810",
+          "url": "https://x.com/Kimi_Moonshot/status/2081771462676123810",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "Kimi K3 is now available on @nebiustf!\n\nExcited to have Nebius as our Day 0 launch partner and bring fast, reliable access to Kimi K3 to more users. https://t.co/0GgBHGYaSL",
+          "createdAt": "2026-07-27T15:59:28.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 27,
+            "retweets": 98,
+            "likes": 1490,
+            "views": 129782
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOPsQVWawAACQEC.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2081760731444183126",
+            "url": "https://x.com/nebiustf/status/2081760731444183126",
+            "handle": "nebiustf",
+            "authorName": "Nebius Token Factory",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1986038143338815488/AaTihSPo_normal.png",
+            "verified": true,
+            "text": "Kimi K3 is now available on Token Factory.\n\nWe’re excited to announce that Nebius Token Factory is an official Day 0 partner for @Kimi_Moonshot's Kimi K3.\n\nKimi K3 is the first open-weight model to reach frontier-level performance, a major step forward for open models.\n\nIt is built for long-horizon coding, knowledge work and reasoning, with native vision and up to 1M tokens of context. Artificial Analysis scores it at 57 on its Intelligence Index, just two points behind GPT-5.6 Sol (max). That puts Kimi K3 at the top of the open-weight field and firmly among today’s frontier models.\n\nDevelopers can access K3 through Token Factory’s OpenAI-compatible API and console today.\n\nGive K3 the hard problem.\n\nBuild with Kimi K3: https://t.co/olJZmAvmDh",
+            "createdAt": "2026-07-27T15:16:50.000Z",
+            "ageDays": 7,
+            "metrics": {
+              "replies": 41,
+              "retweets": 85,
+              "likes": 607,
+              "views": 382823
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOPmWaFXwAAYgZx.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2081767950588223507",
+          "url": "https://x.com/Kimi_Moonshot/status/2081767950588223507",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "Happy to have @FireworksAI_HQ as our day0 launch partner and bring Kimi K3 to more developers.\n\nWith Fireworks, you can now deploy and fine-tune the 2.8T Kimi K3 model with just a few clicks! https://t.co/mwQKjvXGdl",
+          "createdAt": "2026-07-27T15:45:31.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 34,
+            "retweets": 111,
+            "likes": 1620,
+            "views": 139828
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOPs6S-asAAyqgh.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2081764187827847654",
+            "url": "https://x.com/FireworksAI_HQ/status/2081764187827847654",
+            "handle": "FireworksAI_HQ",
+            "authorName": "Fireworks",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1776371265839980544/PUpa_Ui0_normal.jpg",
+            "verified": true,
+            "text": "Kimi K3 is live on Fireworks. Day 0, inference and training. US-hosted, and zero data retention.\n\nThis is the first frontier open model in the 3 trillion parameter class. It sports 1M context, native vision, and reasoning that rivals the top closed models.\n\nBoom. https://t.co/ItU3KAKt61",
+            "createdAt": "2026-07-27T15:30:34.000Z",
+            "ageDays": 7,
+            "metrics": {
+              "replies": 53,
+              "retweets": 71,
+              "likes": 984,
+              "views": 1194842
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOPoTz5aoAAGT_t.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2081767800419520647",
+          "url": "https://x.com/Kimi_Moonshot/status/2081767800419520647",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "Excited to have @baseten as our Day 0 launch partner and bring K3 to more users!\n\nBaseten's Model APIs provide fast, reliable access to Kimi K3. https://t.co/2il914s8hb",
+          "createdAt": "2026-07-27T15:44:55.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 17,
+            "retweets": 50,
+            "likes": 845,
+            "views": 77573
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOPsxk1acAEkgnh.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2081760458747318359",
+            "url": "https://x.com/baseten/status/2081760458747318359",
+            "handle": "baseten",
+            "authorName": "Baseten",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1924485072801140736/VyZekL_z_normal.jpg",
+            "verified": true,
+            "text": "Kimi K3 is now live on our Model APIs, day 0. https://t.co/Itz5SDiEYz",
+            "createdAt": "2026-07-27T15:15:45.000Z",
+            "ageDays": 7,
+            "metrics": {
+              "replies": 33,
+              "retweets": 48,
+              "likes": 601,
+              "views": 139457
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOPas-cW0AEUw5u.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2081767591887122564",
+          "url": "https://x.com/Kimi_Moonshot/status/2081767591887122564",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "Excited to have @modal as Day 0 launch partner for Kimi K3!\n\nThey trained a custom DFlash speculator for K3's architecture, delivering faster inference with no quality loss. https://t.co/AnimaEaadx",
+          "createdAt": "2026-07-27T15:44:05.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 25,
+            "retweets": 88,
+            "likes": 1630,
+            "views": 122441
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOPslU9bAAAm2OK.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2081763806774989112",
+            "url": "https://x.com/modal/status/2081763806774989112",
+            "handle": "modal",
+            "authorName": "Modal",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1899521344766627840/3lInURMw_normal.jpg",
+            "verified": false,
+            "text": "Kimi K3 is live on Modal. \n\nMoonshot has shipped the world's first open 3T-class model, and we're a day zero launch partner. \n\nWe trained a custom DFlash speculator for K3's novel architecture so you can run it faster, losslessly. The most capable open model we've worked with by far.",
+            "createdAt": "2026-07-27T15:29:03.000Z",
+            "ageDays": 7,
+            "metrics": {
+              "replies": 31,
+              "retweets": 56,
+              "likes": 674,
+              "views": 352279
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2081762525910065152/vid/avc1/1920x1080/Rkpg0eZ2WLXKD4Lg.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2081763086281973847",
+          "url": "https://x.com/Kimi_Moonshot/status/2081763086281973847",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "We've open-sourced MoonEP, our high-performance communication library for distributed MoE workloads.\n \nBuilt to make expert-parallel communication more efficient at scale, MoonEP helps reduce communication overhead in large MoE training and inference systems.\n\nExplore on GitHub: \nhttps://t.co/h2Rcwg88dQ",
+          "createdAt": "2026-07-27T15:26:11.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 65,
+            "retweets": 482,
+            "likes": 4050,
+            "views": 399019
+          },
+          "media": []
+        },
+        {
+          "id": "2081762978391843020",
+          "url": "https://x.com/Kimi_Moonshot/status/2081762978391843020",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "We've open-sourced AgentENV in collaboration with kvcache-ai.\n\nAgentENV is a distributed system for running agent environments at scale. Its components power agentic RL training for Kimi K3, with fast snapshot, resume, and fork support for large-scale parallel agent workflows.\n\nExplore on GitHub: \nhttps://t.co/Dsxyw5rLqm",
+          "createdAt": "2026-07-27T15:25:45.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 63,
+            "retweets": 477,
+            "likes": 3722,
+            "views": 184473
+          },
+          "media": []
+        },
+        {
+          "id": "2081762799202746420",
+          "url": "https://x.com/Kimi_Moonshot/status/2081762799202746420",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "We've open-sourced FlashKDA, our high-performance CUTLASS-based implementation of Kimi Delta Attention kernels.\n\nIt delivers 1.72×–2.22× prefill speedup over the flash-linear-attention baseline on H20, and works as a drop-in backend for flash-linear-attention.\n\nExplore on GitHub: \nhttps://t.co/QScjWsJqSy",
+          "createdAt": "2026-07-27T15:25:03.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 56,
+            "retweets": 415,
+            "likes": 4123,
+            "views": 169849
+          },
+          "media": []
+        },
+        {
+          "id": "2081757327146045450",
+          "url": "https://x.com/Kimi_Moonshot/status/2081757327146045450",
+          "handle": "Kimi_Moonshot",
+          "authorName": "Kimi.ai",
+          "verified": false,
+          "text": "Kimi K3 (open weights, coming soon) https://t.co/paxyDz2pEv",
+          "createdAt": "2026-07-27T15:03:18.000Z",
+          "ageDays": 7,
+          "metrics": {
+            "replies": 433,
+            "retweets": 1019,
+            "likes": 13850,
+            "views": 1086680
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2081756084549906432/vid/avc1/3840x2160/C6oIpUF6DR4s9mrv.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

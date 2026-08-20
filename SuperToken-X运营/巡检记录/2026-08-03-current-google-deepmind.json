@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T16:31:38.839Z",
+  "handle": "GoogleDeepMind",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 15,
+      "returned": 18,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2082844162928381956",
+          "url": "https://x.com/GoogleDeepMind/status/2082844162928381956",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "One brain. For any robot. 🤖\n\nWe’re launching Gemini Robotics 2: our next-generation physical AI bringing full body intelligence to humanoids, advanced dexterity, multi-robot teamwork and more.",
+          "createdAt": "2026-07-30T15:02:00.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 314,
+            "retweets": 823,
+            "likes": 5043,
+            "views": 1653165
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082842377991933952/vid/avc1/1536x1920/JX40LwH70XgCH5n5.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2083139795128054208",
+          "url": "https://x.com/GoogleDeepMind/status/2083139795128054208",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "RT @bousmalis: Here’s a first look at Gemini Robotics 2 from @GoogleDeepMind on the FR3 Duo: 20 minutes of uninterrupted, real-time tool ki…",
+          "createdAt": "2026-07-31T10:36:44.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 0,
+            "retweets": 43,
+            "likes": 0,
+            "views": 9018
+          },
+          "media": []
+        },
+        {
+          "id": "2082904276293062994",
+          "url": "https://x.com/GoogleDeepMind/status/2082904276293062994",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "This is how Gemini Robotics 2 helps @Apptronik’s Apollo 2 use whole body intelligence to pack for a sports game ↓ https://t.co/rPYsclzJHR",
+          "createdAt": "2026-07-30T19:00:52.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 73,
+            "retweets": 153,
+            "likes": 1110,
+            "views": 120980
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082902922375901184/vid/avc1/1080x1080/PU9jUBuQunt8Q8vV.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082904278461469091",
+          "url": "https://x.com/GoogleDeepMind/status/2082904278461469091",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "To be truly useful, a robot needs the dexterity that humans take for granted. But asking AI models to coordinate these motions is incredibly complicated.\n\nIn this demo, we pushed Apollo 2 to master fine motor skills and complete tricky kitchen chores ↓ https://t.co/vb8wGHfpJ5",
+          "createdAt": "2026-07-30T19:00:53.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 6,
+            "retweets": 20,
+            "likes": 129,
+            "views": 23516
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082903401789001729/vid/avc1/1080x1080/UwYuB91zn5qEcbEJ.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082904281838227562",
+          "url": "https://x.com/GoogleDeepMind/status/2082904281838227562",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "Teamwork makes the dream work.\n\nTo test multi-robot collaboration with Gemini Robotics 2, we challenged our Apollo and Duo robots to tidy up a messy garage. The high-level reasoning model breaks down what to do, where to go, and identifies the exact moment to hand over control ↓ https://t.co/7OnXEpTIxF",
+          "createdAt": "2026-07-30T19:00:53.000Z",
+          "ageDays": 3,
+          "metrics": {
+            "replies": 8,
+            "retweets": 12,
+            "likes": 78,
+            "views": 18950
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082903814575722496/vid/avc1/1080x1080/AIV6vpIIFFpWSEiD.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082844168154435957",
+          "url": "https://x.com/GoogleDeepMind/status/2082844168154435957",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "Gemini Robotics 2 moves physical AI beyond tabletop tasks, enabling intelligent whole-body control for humanoids.\n\nWatch @Apptronik's Apollo 2 process a single prompt to reach, bend, and pick up a watering can ↓ https://t.co/nBm3IEoI7i",
+          "createdAt": "2026-07-30T15:02:01.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 10,
+            "retweets": 44,
+            "likes": 376,
+            "views": 36873
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082842601078591489/vid/avc1/1080x1080/INQYWkaQTp48jDm5.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082844170998182350",
+          "url": "https://x.com/GoogleDeepMind/status/2082844170998182350",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "To be genuinely useful in our homes and workplaces, robots need finesse.\n\nGemini Robotics 2 equips different hardware platforms with high dexterity. It can control a five-fingered hand to tie a knot or screw in a lightbulb - while also managing parallel grippers for complex packing tasks.\n\nWe’re additionally introducing multi-robot collaboration so completely different types of robots can communicate and work together to solve problems a single robot couldn’t do alone. 🤝\n\nFind out more → https://t.co/P1BJRWSx9U",
+          "createdAt": "2026-07-30T15:02:02.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 14,
+            "retweets": 28,
+            "likes": 233,
+            "views": 37519
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOe_LfAWwAA__0J.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082541871612449180",
+          "url": "https://x.com/GoogleDeepMind/status/2082541871612449180",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "https://t.co/51C2lyfTCM",
+          "createdAt": "2026-07-29T19:00:48.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 73,
+            "retweets": 201,
+            "likes": 2249,
+            "views": 372196
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082541786841395200/vid/avc1/1920x1080/JwBIlB1UUiGKs0i2.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082501383744364724",
+          "url": "https://x.com/GoogleDeepMind/status/2082501383744364724",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "RT @googleflowmusic: Meet Lyria 3.5, the newest music model from @GoogleDeepMind, now powering Flow Music:\n\n🎤 Vocals: More expressive, dyna…",
+          "createdAt": "2026-07-29T16:19:55.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 0,
+            "retweets": 163,
+            "likes": 0,
+            "views": 8714
+          },
+          "media": []
+        },
+        {
+          "id": "2080321516814647630",
+          "url": "https://x.com/GoogleDeepMind/status/2080321516814647630",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "Gemini 3.5 Flash Cyber is our specialized, lightweight model built to help security teams spot and patch vulnerabilities before they can be exploited. 🧵 https://t.co/XpiKcvwjeI",
+          "createdAt": "2026-07-23T15:57:54.000Z",
+          "ageDays": 11,
+          "metrics": {
+            "replies": 99,
+            "retweets": 119,
+            "likes": 1113,
+            "views": 124841
+          },
+          "media": [
+            {
+              "type": "animated_gif",
+              "url": "https://video.twimg.com/tweet_video/HN7JFpBW4AA65NI.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2080321519952056441",
+          "url": "https://x.com/GoogleDeepMind/status/2080321519952056441",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "By combining speed and efficiency, 3.5 Flash Cyber lets defense specialists check significantly more code paths.\n\nIn testing on our own codebases – including @googlechrome and @Android – it consistently caught complex, unique vulnerabilities that standard models missed. https://t.co/JKvamuRevz",
+          "createdAt": "2026-07-23T15:57:55.000Z",
+          "ageDays": 11,
+          "metrics": {
+            "replies": 9,
+            "retweets": 12,
+            "likes": 88,
+            "views": 24994
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HN7JKNPWUAAYqbM.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2080321522040807769",
+          "url": "https://x.com/GoogleDeepMind/status/2080321522040807769",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "To ensure this model is deployed responsibly, we’re starting with a limited-access pilot for governments and trusted partners. → https://t.co/7DwOw7OKN8",
+          "createdAt": "2026-07-23T15:57:56.000Z",
+          "ageDays": 11,
+          "metrics": {
+            "replies": 8,
+            "retweets": 6,
+            "likes": 71,
+            "views": 20925
+          },
+          "media": []
+        },
+        {
+          "id": "2079925576077324552",
+          "url": "https://x.com/GoogleDeepMind/status/2079925576077324552",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "We’re expanding our work with the US Dept. of @ENERGY on the Genesis Mission – an initiative to double the pace of scientific discovery within a decade. 🧪\n\nBy committing $40M in AI tokens and @GoogleCloud credits, more lab researchers will gain access to Gemini and other AI models. → https://t.co/FBA5iCtTED",
+          "createdAt": "2026-07-22T13:44:35.000Z",
+          "ageDays": 12,
+          "metrics": {
+            "replies": 49,
+            "retweets": 70,
+            "likes": 411,
+            "views": 62711
+          },
+          "media": [
+            {
+              "type": "animated_gif",
+              "url": "https://video.twimg.com/tweet_video/HN1hA97WoAALAhX.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2079919503287239130",
+          "url": "https://x.com/GoogleDeepMind/status/2079919503287239130",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "RT @pushmeet: Fascinating application of @GoogleDeepMind's  AlphaFold in protein engineering! 🧬\n\nAs we approach 5 years since the AlphaFold…",
+          "createdAt": "2026-07-22T13:20:27.000Z",
+          "ageDays": 12,
+          "metrics": {
+            "replies": 0,
+            "retweets": 42,
+            "likes": 0,
+            "views": 8931
+          },
+          "media": []
+        },
+        {
+          "id": "2079653799602368604",
+          "url": "https://x.com/GoogleDeepMind/status/2079653799602368604",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "Gemini 3.5 Flash-Lite is our fast, cost-effective model for scaling repetitive use cases like sorting tickets and extracting data.\n\nWatch how it performs against 3.5 Flash on a series of high volume tasks ↓ https://t.co/km2wa21mUJ",
+          "createdAt": "2026-07-21T19:44:38.000Z",
+          "ageDays": 12,
+          "metrics": {
+            "replies": 51,
+            "retweets": 53,
+            "likes": 565,
+            "views": 72117
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2079651613765976064/vid/avc1/1920x1080/wS8Ib0WvpAAh4Czx.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2079653801502380543",
+          "url": "https://x.com/GoogleDeepMind/status/2079653801502380543",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "It even outperforms 3 Flash on many agentic and coding benchmarks.\n\n3.5 Flash-Lite is rolling out in the @GeminiApp and @Google Search, with API access in @GoogleAIStudio and @AndroidStudio.\n\nFind out more → https://t.co/oa7uvBIu0N https://t.co/7z1EAzkwkl",
+          "createdAt": "2026-07-21T19:44:39.000Z",
+          "ageDays": 12,
+          "metrics": {
+            "replies": 8,
+            "retweets": 7,
+            "likes": 57,
+            "views": 21751
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HNxpE8VXMAA_psJ.png"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HNxpE8kW0AA4cP1.png"
+            }
+          ]
+        },
+        {
+          "id": "2079615466356580535",
+          "url": "https://x.com/GoogleDeepMind/status/2079615466356580535",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "Gemini 3.6 Flash builds directly on feedback from 3.5 Flash.\n\nWatch how it compares on quality and token usage ↓ https://t.co/UsVzHv0VOQ",
+          "createdAt": "2026-07-21T17:12:19.000Z",
+          "ageDays": 12,
+          "metrics": {
+            "replies": 48,
+            "retweets": 58,
+            "likes": 718,
+            "views": 121170
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2079614096748564480/vid/avc1/1920x1080/QEn_xKW9wQ4PgmqQ.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2079615468294320365",
+          "url": "https://x.com/GoogleDeepMind/status/2079615468294320365",
+          "handle": "GoogleDeepMind",
+          "authorName": "Google DeepMind",
+          "verified": false,
+          "text": "It’s much better at writing production-ready code faster without getting stuck in loops.\n\nPlus, it excels at multimodal tasks like analyzing charts, understanding documents, and report drafting.\n\n3.6 Flash is rolling out in the @GeminiApp and developers can start building in @Antigravity, with API access in @GoogleAIStudio and @AndroidStudio.\n\nFind out more → https://t.co/FBrcCm2oLM",
+          "createdAt": "2026-07-21T17:12:19.000Z",
+          "ageDays": 12,
+          "metrics": {
+            "replies": 8,
+            "retweets": 7,
+            "likes": 90,
+            "views": 20146
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HNxGPRPXQAAI4AX.png"
+            }
+          ]
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

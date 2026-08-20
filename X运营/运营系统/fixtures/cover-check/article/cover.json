@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "channel": "article",
+  "topicClass": "light_product",
+  "headline": "一个长文封面",
+  "subtitle": "一条可核验的解释",
+  "layout": {"kind": "product_explainer", "headlineLines": ["一个长文", "封面"]},
+  "visualMetaphor": "用两层视觉区分概念和事实。",
+  "verifiedClaims": [
+    {"claim": "官方产品页公开展示该功能。", "source": "https://example.com/product", "sourceType": "official"}
+  ],
+  "characterMode": "none",
+  "officialAssets": [
+    {"file": "images/official.png", "source": "https://example.com/product", "role": "官方事实画面"}
+  ],
+  "conceptAssets": [],
+  "evidenceBoundary": "这张封面不证明产品实际效果。",
+  "output": {"file": "images/cover-article.png", "width": 2400, "height": 960},
+  "qa": {"sha256": "c095bdb66bc35416ee628cb34e7881359445b14df8cd1c08d82bbc8c07ddc412", "status": "pending_human_review"}
+}

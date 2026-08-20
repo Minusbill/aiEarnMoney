@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T13:30:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Kimi-K3-Harvey-LAB-AA/post.md",
+    "sha256": "d224b1229c156f059b4e7eecc68c8aa039982781f3bb98425ab8701674f63d45"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Kimi K3：Harvey LAB-AA 结果中的异常高分",
+    "summary": "Kimi 官方转发 Together AI 关于 Harvey LAB-AA 的结果；正文保留 benchmark 口径边界。",
+    "body_heading": "X正文",
+    "body_sha256": "882deaadb0aed365700f956f679f791b02cd44f125d8f410a2a6205909f32766",
+    "body_start_sentinel": "Kimi 官方转发的一条结果：Kimi K3 在 Harvey LAB-AA 的“高难度自主法律任务”上，得分接近 Claude Fable 5 的两倍。",
+    "body_end_sentinel": "来源：Kimi 官方转发：https://x.com/Kimi_Moonshot/status/2085232673807794219",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/Kimi_Moonshot/status/2085232673807794219",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T05:32:18.217Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "审核规则改了，先别急着重训。\n\nShieldstral 把审核策略做成自然语言问题：文本、图片和图文都能判断，Apache 2.0 开放权重。\n\n做 Agent 或社区工具，先改策略和阈值再复验。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

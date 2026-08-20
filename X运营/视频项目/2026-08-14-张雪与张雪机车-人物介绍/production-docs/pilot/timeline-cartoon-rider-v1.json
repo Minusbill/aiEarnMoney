@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.3",
+  "title": "张雪人物片中段代表段：二维骑手路线",
+  "status": "candidate_pending_human_review",
+  "timingAuthority": "production-docs/pilot/timeline-rebuild-v2.json",
+  "captionMapFile": "production-docs/pilot/captions-rebuild-v2.json",
+  "audioFile": "audio/pilot/person-story-rebuild-v2-xiaohe2.mp3",
+  "durationSec": 19.248,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "visualContract": {
+    "mainMotion": "同一路线上，少年推车、青年骑车、当前阶段骑车依次向右前进；每个事实节点以旗标落定，Race 2 资料窗从终点节点展开。",
+    "conceptBoundary": "人物与通用摩托均为 A57/A58 概念动画，不表示张雪在对应年份的真实外貌、服装、车辆或活动。",
+    "factualBoundary": "2017、2023、2024.04 与 2026.01 只由来源旗标的文字和 claim-ledger 建立；2026.03.28–29 的事件对象由 WorldSBK 官方赛报和必要 Race 2 资料窗建立。",
+    "captionBoundary": "常态字幕固定底部深底白字。赛事资料窗打开后，本片字幕放到右侧，不进入源视频左侧排名或底部原有字幕。"
+  },
+  "beats": [
+    {
+      "id": "cartoon-rider-kove",
+      "startSec": 0,
+      "endSec": 4.2,
+      "caption": "2017 年，他和合伙人共同创立凯越机车。",
+      "visual": "少年概念骑手从修车起点推车至 2017 凯越旗标，来源牌稳定停住。",
+      "evidence": "C12 / A41；无 2017 同年影像。"
+    },
+    {
+      "id": "cartoon-rider-dakar",
+      "startSec": 4.2,
+      "endSec": 9.72,
+      "caption": "2023 年，凯越第一次参加达喀尔，三辆赛车全部完赛。",
+      "visual": "青年概念骑手接力骑向 2023 达喀尔旗标，路线连续，不使用后年赛事照片。",
+      "evidence": "C30；Dakar 官网 2025 回顾，无 2023 同届影像。"
+    },
+    {
+      "id": "cartoon-rider-chongqing",
+      "startSec": 9.72,
+      "endSec": 13.25,
+      "caption": "2024 年，他在重庆创立张雪机车。",
+      "visual": "当前阶段概念骑手接手道路，经过 2024.04 重庆 / ZXMOTO 旗标。",
+      "evidence": "C14 / C27；无成立当天影像。"
+    },
+    {
+      "id": "cartoon-rider-worldssp",
+      "startSec": 13.25,
+      "endSec": 19.248,
+      "caption": "不到两年，法国车手德比斯驾驶 820RR，在葡萄牙站连赢两场。",
+      "visual": "2026.01 A 轮窄旗标后，当前阶段概念骑手抵达 WorldSSP 节点；Race 2 资料窗展开并稳定观看。",
+      "evidence": "C16、C17、C18；V05 仅内部试片，未获转载授权。"
+    }
+  ],
+  "reviewFrames": [
+    48,
+    175,
+    318,
+    412,
+    470,
+    548
+  ]
+}

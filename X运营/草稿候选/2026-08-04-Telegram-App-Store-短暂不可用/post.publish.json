@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T10:32:13+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-Telegram-App-Store-短暂不可用/post.md",
+    "sha256": "7c4645e433ba63eb346a343d60c0a7b20a5f9f9004b37c2e765309de57b27ba8"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Telegram 短暂不可用后恢复",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "5e579fbeb82f687af10d6b2f0e2132ea7ef3656a4173ad353dc3480cd7ae8160",
+    "body_start_sentinel": "Telegram 刚从苹果 App Store “消失”过一次，又回来了。",
+    "body_end_sentinel": "能确认的只有这次短暂不可用；原因和地区范围仍未公开。",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "Telegram 在 Apple App Store 的短暂不可用与恢复时间线，SuperToken 原创制图",
+        "source": "images/telegram-app-store-timeline.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-Telegram-App-Store-短暂不可用/images/telegram-app-store-timeline.png",
+        "exists": true,
+        "sha256": "ff76ca6674ef0ddf9bc47a8076351cb34e148ddb899c844d7a0bc30b826f1d21"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.019Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

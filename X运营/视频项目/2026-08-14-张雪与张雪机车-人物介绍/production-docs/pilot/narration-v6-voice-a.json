@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v6_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v6-internal-pilot-a",
+    "delivery": "自然、成熟、有温度的成年人讲述。像把一段旧影像里的愿望轻轻接住，先有年轻人的急切，再平静落回修车和练车的日子。不要播报，不刻意煽情。",
+    "emphasisPhrases": [
+      "有车队能看见自己",
+      "一次比赛的机会"
+    ],
+    "pausePolicy": "原声资料段结束后再开始讲述。“镜头只是他找到车队的一扇门”后留自然气口；年龄节点顺着叙事读，不逐项播报。",
+    "contextTexts": [
+      "自然、成熟、有温度的成年人讲述。像把一段旧影像里的愿望轻轻接住，先有年轻人的急切，再平静落回修车和练车的日子。不要播报，不刻意煽情。",
+      "需要自然强调的词语：有车队能看见自己、一次比赛的机会。",
+      "停顿策略：原声资料段结束后再开始讲述。“镜头只是他找到车队的一扇门”后留自然气口；年龄节点顺着叙事读，不逐项播报。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v6-voice-a.txt",
+  "sourceTextSha256": "ab2b31dfe520975f17048b470b9cca31e9de815148fcd2cdb263a3e7cb3df90d",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "a82f827a715105c93f967c130e260312d872f353a458bdbf8d3bb84b24a8108f",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v6-voice-a.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "06d90f370040174c3dbde3f605548bdbc1f234194889355ebb005fbb6c941c9e"
+  },
+  "measured": {
+    "durationSec": 20.904,
+    "sha256": "31c5d9f9bdde9c6f10fba31362df5fd831d7f355de55723e61ada897a7525656",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T15:29:17.586Z",
+  "ttsChars": 103,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "ab2b31dfe520975f17048b470b9cca31e9de815148fcd2cdb263a3e7cb3df90d",
+    "reconstructedTextSha256": "ab2b31dfe520975f17048b470b9cca31e9de815148fcd2cdb263a3e7cb3df90d",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 103,
+      "sourceSegmentSha256": "ab2b31dfe520975f17048b470b9cca31e9de815148fcd2cdb263a3e7cb3df90d",
+      "requestChars": 103,
+      "requestText": "2006 年，十九岁的张雪在怀化开着一家摩托车修理店。\n\n镜头只是他找到车队的一扇门。他盼着有车队能看见自己，给他一次比赛的机会。\n\n那几年，他修车，也练车。十四岁开始独立生活，十六岁修车，十七岁开起车行。",
+      "requestTextSha256": "ab2b31dfe520975f17048b470b9cca31e9de815148fcd2cdb263a3e7cb3df90d",
+      "ttsChars": 103,
+      "sectionId": "zhangxue-v6-internal-pilot-a"
+    }
+  ]
+}

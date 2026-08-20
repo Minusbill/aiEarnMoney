@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T08:35:31+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-Mistral-Shieldstral-开放权重/post.md",
+    "sha256": "10405453debb9821222c48b4cc89e7839fb6468c98ded4c41a2154127ddbdb72"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Mistral Shieldstral 开放权重",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "0bee67c7ce12bfb74f7c39c9b0a0a729a4e8eb5143bdeee602065b3a5d2e37d7",
+    "body_start_sentinel": "审核规则改了，先别急着重训。",
+    "body_end_sentinel": "做 Agent 或社区工具，先改策略和阈值再复验。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:55.899Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

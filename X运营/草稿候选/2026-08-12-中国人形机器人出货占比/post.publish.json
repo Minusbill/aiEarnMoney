@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T15:14:25+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-中国人形机器人出货占比/post.md",
+    "sha256": "6bd873083660abf3667f4b681a859f6c542577889b3fc605cfafaa0c8fa600c8"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "中国人形机器人出货结构",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "8249ca5da1724d2610f3f41d071dd110e8215cd4f4510c488074bc7c6ac63a68",
+    "body_start_sentinel": "今年上半年，全球人形机器人出货约 1.91 万台，中国厂商贡献了 97% 以上。",
+    "body_end_sentinel": "来源：https://www.ithome.com/0/987/989.htm https://technode.com/2026/08/11/chinese-makers-accounted-for-more-than-97-of-global-humanoid-robot-shipments-in-h1-2026/",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-12T07:16:52.034Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

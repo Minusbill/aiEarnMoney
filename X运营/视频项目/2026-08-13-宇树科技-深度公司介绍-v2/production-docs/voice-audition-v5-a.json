@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.2",
+  "purpose": "成年女声池音色盲听第一包。固定同稿、语速与真人思路型科技讲解表演意图，仅比较音色；不模仿、复刻或训练任何第三方创作者声纹，不替换正式旁白、字幕或时间线。",
+  "input": "production-docs/voice-audition-v4.txt",
+  "baseManifest": "production-docs/voice-audition-v5-base-manifest.json",
+  "speedRatio": -5,
+  "output": "audio/auditions/voice-audition-v5-a/index.json",
+  "takes": [
+    { "id": "v5a-zhixing", "label": "A", "voice": "zhixingnv2" },
+    { "id": "v5a-vivi", "label": "B", "voice": "vivi2" },
+    { "id": "v5a-nuanyang", "label": "C", "voice": "nuanyangnv2" },
+    { "id": "v5a-wenrou", "label": "D", "voice": "wenroushunv2" },
+    { "id": "v5a-linjia", "label": "E", "voice": "linjianvhai2" }
+  ]
+}

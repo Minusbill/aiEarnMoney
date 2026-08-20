@@ -1,0 +1,1012 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-05T06:38:01.955Z",
+  "handle": "wangchangfu88",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 50,
+      "returned": 19,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084835537563922628",
+          "url": "https://x.com/wangchangfu88/status/2084835537563922628",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "X 运营培训计划：\n\n内容包括：\n1. 跑通 X 创作收益全流程\n2. 实操步骤讲解和注意事项\n3. 高效自媒体完整工作流\n4. 流量提升与爆款制造技巧\n5. 如何防暂停收益/防封号\n\n模式：直播 + 社群 + 一对一规划\n\n时间：为期一个月\n\n费用：2000 元\n仅限 20 个名额\n\n报名联系：\nTelegram： wangchangfu88",
+          "createdAt": "2026-08-05T02:55:01.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 28,
+            "retweets": 0,
+            "likes": 33,
+            "views": 9340
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084097414307426494",
+            "url": "https://x.com/wangchangfu88/status/2084097414307426494",
+            "handle": "wangchangfu88",
+            "authorName": "王长富",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2038198296771248128/ra3vBm-h_normal.jpg",
+            "verified": true,
+            "text": "单次收益破 2000 美金后\n\n我要执行新的计划，开始做 X 运营培训\n\n目前的想法有：\n1. 专门针对 X 创作收益\n2. 直播 + 社群 + 一对一规划\n3. 人数限制在 15-20\n4. 更注重实操，更具开放性\n\n大家有好的想法和建议，都可以在评论区留言，一经采用，奖励星巴克下午茶！ https://t.co/mZOi6RVEtl",
+            "createdAt": "2026-08-03T02:01:58.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 152,
+              "retweets": 1,
+              "likes": 106,
+              "views": 31453
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOwzjMwaEAAUToM.jpg"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOwzjMkbgAA3tnW.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084882091762909551",
+          "url": "https://x.com/wangchangfu88/status/2084882091762909551",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "这个不是导师了\n\n是人生导师 https://t.co/JANkQrs3q6",
+          "createdAt": "2026-08-05T06:00:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 23,
+            "retweets": 1,
+            "likes": 15,
+            "views": 1131
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO78BfraYAA1eWI.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084851894854328470",
+          "url": "https://x.com/wangchangfu88/status/2084851894854328470",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "他怀疑你的那一刻\n\n你就已经输了\n\n疑人不用 https://t.co/H1v16XeSFy",
+          "createdAt": "2026-08-05T04:00:01.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 37,
+            "retweets": 2,
+            "likes": 23,
+            "views": 23474
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084848525561712640/vid/avc1/720x1280/9Uhh_d4_M46ir01X.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084845153722982799",
+          "url": "https://x.com/wangchangfu88/status/2084845153722982799",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "现在我深谙“纯欲风”的精髓：\n\n就是长相越清纯\n\n就越穿露肤度高的衣服\n\n比如抹胸、吊带",
+          "createdAt": "2026-08-05T03:33:13.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 120,
+            "retweets": 0,
+            "likes": 28,
+            "views": 17329
+          },
+          "media": []
+        },
+        {
+          "id": "2084837660942868555",
+          "url": "https://x.com/wangchangfu88/status/2084837660942868555",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "普通人说几句话\n\n就能让几十万人看到\n\n这种奇迹只会发生在 X https://t.co/M9922x0tqY",
+          "createdAt": "2026-08-05T03:03:27.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 63,
+            "retweets": 0,
+            "likes": 33,
+            "views": 6972
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO7UzQwbsAE4cuF.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2084542351750664650",
+            "url": "https://x.com/wangchangfu88/status/2084542351750664650",
+            "handle": "wangchangfu88",
+            "authorName": "王长富",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2038198296771248128/ra3vBm-h_normal.jpg",
+            "verified": true,
+            "text": "冷知识：\n\n濑户环奈比桥本环奈还难约",
+            "createdAt": "2026-08-04T07:30:00.000Z",
+            "ageDays": 0,
+            "metrics": {
+              "replies": 639,
+              "retweets": 9,
+              "likes": 442,
+              "views": 364949
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084829243415175581",
+          "url": "https://x.com/wangchangfu88/status/2084829243415175581",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "中国皇帝的罪己诏\n\n几千年来独一份 https://t.co/Zvl7l92eK8",
+          "createdAt": "2026-08-05T02:30:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 57,
+            "retweets": 2,
+            "likes": 40,
+            "views": 8858
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO7G8PuakAAvOJ0.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084814142448537621",
+          "url": "https://x.com/wangchangfu88/status/2084814142448537621",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "阿赛败姜🤣 https://t.co/ckKcR4S7gB",
+          "createdAt": "2026-08-05T01:30:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 47,
+            "retweets": 0,
+            "likes": 70,
+            "views": 13002
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO66E0VaUAA6WIe.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084808062096044326",
+          "url": "https://x.com/wangchangfu88/status/2084808062096044326",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "又要到饭了，兄弟们！\n\nX 低保到账港卡，两周 20000 港币\n\n每天在 X 吹水装逼就有钱收，太爽了！\n\n大家都来薅 X 羊毛，让马斯克倾家荡产 https://t.co/yxWpPLSfM2",
+          "createdAt": "2026-08-05T01:05:50.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 119,
+            "retweets": 0,
+            "likes": 97,
+            "views": 20508
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO654XAb0AA4U2s.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2083343213994394013",
+            "url": "https://x.com/wangchangfu88/status/2083343213994394013",
+            "handle": "wangchangfu88",
+            "authorName": "王长富",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2038198296771248128/ra3vBm-h_normal.jpg",
+            "verified": true,
+            "text": "这两周 X 创作收益 2626 美金\n\n感谢马克思，感谢大家的走面儿～\n\nGrok 抽 10 个和我交流最频繁的朋友\n\n三连此推，再 Grok 随机抽 5 个粉丝\n\n每人送一份星巴克下午茶，48 小时开 https://t.co/TXia2jaXY1",
+            "createdAt": "2026-08-01T00:05:03.000Z",
+            "ageDays": 4,
+            "metrics": {
+              "replies": 460,
+              "retweets": 75,
+              "likes": 379,
+              "views": 87847
+            },
+            "media": [
+              {
+                "type": "video",
+                "url": "https://video.twimg.com/amplify_video/2083343157555814400/vid/avc1/1180x2556/abqbyDECf1YESAEO.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084799294935089531",
+          "url": "https://x.com/wangchangfu88/status/2084799294935089531",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "原来如此\n\n解决了我多年的困惑\n\n之前还以为是拆开后进去拼的 https://t.co/jPkapA8fm1",
+          "createdAt": "2026-08-05T00:31:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 47,
+            "retweets": 1,
+            "likes": 30,
+            "views": 5441
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO6xbO7boAEs4eP.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084792331333775582",
+          "url": "https://x.com/wangchangfu88/status/2084792331333775582",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "Good morning, my neighbors !\n\n又是朴实无华且枯燥速通 5M 的一天\n\n我的两周总流量也来到了 5700 万\n\n保持自律，不断进步，干就完了～ https://t.co/reSCPquhhW",
+          "createdAt": "2026-08-05T00:03:20.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 132,
+            "retweets": 1,
+            "likes": 72,
+            "views": 8837
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO6rkoXbYAAV_Fs.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2084429947335295377",
+            "url": "https://x.com/wangchangfu88/status/2084429947335295377",
+            "handle": "wangchangfu88",
+            "authorName": "王长富",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2038198296771248128/ra3vBm-h_normal.jpg",
+            "verified": true,
+            "text": "又是单日速通 500M \n\n朴实无华且枯燥 https://t.co/mu3reIMmIs",
+            "createdAt": "2026-08-04T00:03:20.000Z",
+            "ageDays": 1,
+            "metrics": {
+              "replies": 206,
+              "retweets": 0,
+              "likes": 101,
+              "views": 18916
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HO1h-yrboAAxla5.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084640499168641183",
+          "url": "https://x.com/wangchangfu88/status/2084640499168641183",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "地铁偷拍的\n\n这身材我叹为观止 https://t.co/btMnh1E1A3",
+          "createdAt": "2026-08-04T14:00:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 526,
+            "retweets": 18,
+            "likes": 782,
+            "views": 56868
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084618158376390657/vid/avc1/720x1280/DIiA2QKVjbQsDJfN.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084632949341737433",
+          "url": "https://x.com/wangchangfu88/status/2084632949341737433",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "旅行后，你对哪个城市祛魅了？ https://t.co/6zkYrrfKYD",
+          "createdAt": "2026-08-04T13:30:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 180,
+            "retweets": 27,
+            "likes": 115,
+            "views": 69307
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO4C3HobkAAOrXv.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084625406666449402",
+          "url": "https://x.com/wangchangfu88/status/2084625406666449402",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "虽然是 AI\n\n但真的很美 https://t.co/OZF27JBQhC",
+          "createdAt": "2026-08-04T13:00:02.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 293,
+            "retweets": 10,
+            "likes": 72,
+            "views": 15133
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO4Cxe3bgAAkuhN.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO4CxfraIAAtIWO.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084617851642487070",
+          "url": "https://x.com/wangchangfu88/status/2084617851642487070",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "人间清醒👍 https://t.co/hlRF1OJHF0",
+          "createdAt": "2026-08-04T12:30:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 53,
+            "retweets": 4,
+            "likes": 87,
+            "views": 10928
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO4CdGJbUAAe_36.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084610304290201742",
+          "url": "https://x.com/wangchangfu88/status/2084610304290201742",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "蒸馏的保姆级教程 https://t.co/p9bsCyrLrt",
+          "createdAt": "2026-08-04T12:00:01.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 145,
+            "retweets": 354,
+            "likes": 1497,
+            "views": 81710
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084603089475317760/vid/avc1/1080x1440/A-FBvDaOzDSio__z.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084602750906831039",
+          "url": "https://x.com/wangchangfu88/status/2084602750906831039",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "仙人跳的新变化\n\n各位散帅要小心了 https://t.co/ceS1Ef2NLi",
+          "createdAt": "2026-08-04T11:30:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 71,
+            "retweets": 6,
+            "likes": 75,
+            "views": 15983
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO3_HcbbYAACxG8.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084595201771995543",
+          "url": "https://x.com/wangchangfu88/status/2084595201771995543",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "如何看待年轻人对马斯克的崇拜？ https://t.co/1AA2Fb2n7i",
+          "createdAt": "2026-08-04T11:00:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 70,
+            "retweets": 0,
+            "likes": 55,
+            "views": 9448
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO3277ZbgAAmzLZ.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084588798802063715",
+          "url": "https://x.com/wangchangfu88/status/2084588798802063715",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "又搞了个 100 万爆款\n\nX 的核心玩法：短推为王！ https://t.co/sk4TDjB8fg",
+          "createdAt": "2026-08-04T10:34:34.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 53,
+            "retweets": 1,
+            "likes": 31,
+            "views": 9984
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO3ydS9awAEixxI.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2083870426296631504",
+            "url": "https://x.com/wangchangfu88/status/2083870426296631504",
+            "handle": "wangchangfu88",
+            "authorName": "王长富",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2038198296771248128/ra3vBm-h_normal.jpg",
+            "verified": true,
+            "text": "很早就提醒过了\n\n不要打飞机！不要打飞机！\n\n每两天做爱一次，才是最健康的 https://t.co/VkaJbaEw1D",
+            "createdAt": "2026-08-02T11:00:00.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 657,
+              "retweets": 126,
+              "likes": 2365,
+              "views": 1040099
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOtJxYjbMAA0Z9A.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2084580112360775738",
+          "url": "https://x.com/wangchangfu88/status/2084580112360775738",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "她这胸型是真的漂亮 https://t.co/HvKmuqIbWU",
+          "createdAt": "2026-08-04T10:00:03.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 123,
+            "retweets": 0,
+            "likes": 94,
+            "views": 8617
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084552616177184768/vid/avc1/720x1280/O6x4Mfythlgc6Jtb.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "SearchTimeline",
+      "requested": 50,
+      "returned": 20,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2084247923295203404",
+          "url": "https://x.com/wangchangfu88/status/2084247923295203404",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "这是我见过最漂亮的户型\n\n没有之一 https://t.co/vFJgp0vpKT",
+          "createdAt": "2026-08-03T12:00:03.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 1486,
+            "retweets": 148,
+            "likes": 3717,
+            "views": 2735246
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOypKuRboAAIs_o.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084640499168641183",
+          "url": "https://x.com/wangchangfu88/status/2084640499168641183",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "地铁偷拍的\n\n这身材我叹为观止 https://t.co/btMnh1E1A3",
+          "createdAt": "2026-08-04T14:00:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 527,
+            "retweets": 18,
+            "likes": 782,
+            "views": 56868
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084618158376390657/vid/avc1/720x1280/DIiA2QKVjbQsDJfN.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2069260405072134352",
+          "url": "https://x.com/wangchangfu88/status/2069260405072134352",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "你们发现没有？\n\n中国科技公司，全是抄袭国外的：\n\nDeepseek 抄袭 ChatGPT\n淘宝抄袭亚马逊\n百度抄袭谷歌\n滴滴抄袭 Uber\n手机抄袭 iPhone\n优酷抄袭 YouTube\n美团抄袭 Groupon\n微博抄袭推特\n新能源抄袭特斯拉\n腾讯抄遍天下无敌手\n\n还他妈有什么是原创的 ？？",
+          "createdAt": "2026-06-23T03:25:00.000Z",
+          "ageDays": 43,
+          "metrics": {
+            "replies": 1494,
+            "retweets": 103,
+            "likes": 1379,
+            "views": 546191
+          },
+          "media": []
+        },
+        {
+          "id": "2083343213994394013",
+          "url": "https://x.com/wangchangfu88/status/2083343213994394013",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "这两周 X 创作收益 2626 美金\n\n感谢马克思，感谢大家的走面儿～\n\nGrok 抽 10 个和我交流最频繁的朋友\n\n三连此推，再 Grok 随机抽 5 个粉丝\n\n每人送一份星巴克下午茶，48 小时开 https://t.co/TXia2jaXY1",
+          "createdAt": "2026-08-01T00:05:03.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 460,
+            "retweets": 75,
+            "likes": 379,
+            "views": 87847
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2083343157555814400/vid/avc1/1180x2556/abqbyDECf1YESAEO.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084542351750664650",
+          "url": "https://x.com/wangchangfu88/status/2084542351750664650",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "冷知识：\n\n濑户环奈比桥本环奈还难约",
+          "createdAt": "2026-08-04T07:30:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 639,
+            "retweets": 9,
+            "likes": 442,
+            "views": 364949
+          },
+          "media": []
+        },
+        {
+          "id": "2072521895895855156",
+          "url": "https://x.com/wangchangfu88/status/2072521895895855156",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "日本，叫鬼子\n韩国，叫棒子\n台湾，叫台蛙\n香港，叫港灿\n印度，叫阿三\n越南，叫猴子\n澳洲，叫土澳\n欧美，叫白皮\n新加坡，叫坡县\n俄罗斯，叫毛子\n\n我他妈就想知道\n\n在中国大陆的舆论环境里\n\n有哪个国家，是被正常称呼或赞美的？",
+          "createdAt": "2026-07-02T03:25:00.000Z",
+          "ageDays": 34,
+          "metrics": {
+            "replies": 1474,
+            "retweets": 94,
+            "likes": 2333,
+            "views": 846796
+          },
+          "media": []
+        },
+        {
+          "id": "2081718747979747442",
+          "url": "https://x.com/wangchangfu88/status/2081718747979747442",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "A 片搜索技巧：\n\n想看日本或台湾，就去 missav\n\n想看欧美的，就去 pornhub\n\n想看中国的，就去 google 或 X\n\n网站如果进不了，就换个节点 https://t.co/TPy4zLPpmz",
+          "createdAt": "2026-07-27T12:30:00.000Z",
+          "ageDays": 8,
+          "metrics": {
+            "replies": 77,
+            "retweets": 13,
+            "likes": 369,
+            "views": 169039
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOOp4wRbwAE6SJU.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOOp4x6aAAEeBKj.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOOp4xibAAA163j.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOOp4xzb0AAh45h.jpg"
+            }
+          ],
+          "quotedPost": {
+            "id": "2080986429203849580",
+            "url": "https://x.com/wangchangfu88/status/2080986429203849580",
+            "handle": "wangchangfu88",
+            "authorName": "王长富",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2038198296771248128/ra3vBm-h_normal.jpg",
+            "verified": true,
+            "text": "讲个事实：\n\n一个男人如果连搜 A 片都不会\n\n那这个人基本上就是废物\n\n不会有什么大作为的",
+            "createdAt": "2026-07-25T12:00:02.000Z",
+            "ageDays": 10,
+            "metrics": {
+              "replies": 57,
+              "retweets": 1,
+              "likes": 17,
+              "views": 211585
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2084625406666449402",
+          "url": "https://x.com/wangchangfu88/status/2084625406666449402",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "虽然是 AI\n\n但真的很美 https://t.co/OZF27JBQhC",
+          "createdAt": "2026-08-04T13:00:02.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 293,
+            "retweets": 10,
+            "likes": 72,
+            "views": 15133
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO4Cxe3bgAAkuhN.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO4CxfraIAAtIWO.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2071934276006756664",
+          "url": "https://x.com/wangchangfu88/status/2071934276006756664",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "小红书关键词合集：\n\n完美身材\n朋友圈吃不了的细糠\n审核员你好\n海边正常穿搭\n无不良暗示\n微胖穿搭\n拍照姿势不重样\n温柔穿搭\n朋友圈不敢发\n拍出氛围感\n吊带睡衣\n夏季穿搭\n无不良引导\n牛仔短裤\n对镜拍\n肉腿/肉肉腿\n海边拍照\n显瘦裙子\nOOTD每日穿搭\n旅行碎片\n拍照姿势\n人像摄影\n腰臀比\n日常拍照\n来拍照了\nCOS正片\n三亚拍照\n\n欢迎补充",
+          "createdAt": "2026-06-30T12:30:00.000Z",
+          "ageDays": 35,
+          "metrics": {
+            "replies": 281,
+            "retweets": 334,
+            "likes": 4168,
+            "views": 399278
+          },
+          "media": []
+        },
+        {
+          "id": "2083870426296631504",
+          "url": "https://x.com/wangchangfu88/status/2083870426296631504",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "很早就提醒过了\n\n不要打飞机！不要打飞机！\n\n每两天做爱一次，才是最健康的 https://t.co/VkaJbaEw1D",
+          "createdAt": "2026-08-02T11:00:00.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 657,
+            "retweets": 126,
+            "likes": 2365,
+            "views": 1040099
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOtJxYjbMAA0Z9A.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2084632949341737433",
+          "url": "https://x.com/wangchangfu88/status/2084632949341737433",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "旅行后，你对哪个城市祛魅了？ https://t.co/6zkYrrfKYD",
+          "createdAt": "2026-08-04T13:30:00.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 180,
+            "retweets": 27,
+            "likes": 115,
+            "views": 69307
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HO4C3HobkAAOrXv.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2080971322432340179",
+          "url": "https://x.com/wangchangfu88/status/2080971322432340179",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "教大家在小红书约炮的方法\n\n把 X 的美股内容洗稿到小红书\n\n再分享一些高品味生活照\n\n就会陆续有人来留言私信了\n\n挑一些年轻漂亮、离你位置近的",
+          "createdAt": "2026-07-25T11:00:00.000Z",
+          "ageDays": 10,
+          "metrics": {
+            "replies": 215,
+            "retweets": 16,
+            "likes": 291,
+            "views": 94596
+          },
+          "media": []
+        },
+        {
+          "id": "2084610304290201742",
+          "url": "https://x.com/wangchangfu88/status/2084610304290201742",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "蒸馏的保姆级教程 https://t.co/p9bsCyrLrt",
+          "createdAt": "2026-08-04T12:00:01.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 145,
+            "retweets": 354,
+            "likes": 1497,
+            "views": 81710
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2084603089475317760/vid/avc1/1080x1440/A-FBvDaOzDSio__z.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084195065250075102",
+          "url": "https://x.com/wangchangfu88/status/2084195065250075102",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "真诚的建议：\n\n还是少在 X 上发黄色、擦边内容\n\n为啥？因为这些东西流量很好，很容易发上瘾\n\n形成路径依赖，你的号就有可能慢慢变成黄推号\n\n我之前测试算法就发过一些，后面就好像上瘾了，有时候不知不觉就发了，因为根本管不住自己的手",
+          "createdAt": "2026-08-03T08:30:00.000Z",
+          "ageDays": 1,
+          "metrics": {
+            "replies": 128,
+            "retweets": 1,
+            "likes": 76,
+            "views": 20360
+          },
+          "media": []
+        },
+        {
+          "id": "2084835537563922628",
+          "url": "https://x.com/wangchangfu88/status/2084835537563922628",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "X 运营培训计划：\n\n内容包括：\n1. 跑通 X 创作收益全流程\n2. 实操步骤讲解和注意事项\n3. 高效自媒体完整工作流\n4. 流量提升与爆款制造技巧\n5. 如何防暂停收益/防封号\n\n模式：直播 + 社群 + 一对一规划\n\n时间：为期一个月\n\n费用：2000 元\n仅限 20 个名额\n\n报名联系：\nTelegram： wangchangfu88",
+          "createdAt": "2026-08-05T02:55:01.000Z",
+          "ageDays": 0,
+          "metrics": {
+            "replies": 28,
+            "retweets": 0,
+            "likes": 33,
+            "views": 9340
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2084097414307426494",
+            "url": "https://x.com/wangchangfu88/status/2084097414307426494",
+            "handle": "wangchangfu88",
+            "authorName": "王长富",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/2038198296771248128/ra3vBm-h_normal.jpg",
+            "verified": true,
+            "text": "单次收益破 2000 美金后\n\n我要执行新的计划，开始做 X 运营培训\n\n目前的想法有：\n1. 专门针对 X 创作收益\n2. 直播 + 社群 + 一对一规划\n3. 人数限制在 15-20\n4. 更注重实操，更具开放性\n\n大家有好的想法和建议，都可以在评论区留言，一经采用，奖励星巴克下午茶！ https://t.co/mZOi6RVEtl",
+            "createdAt": "2026-08-03T02:01:58.000Z",
+            "ageDays": 2,
+            "metrics": {
+              "replies": 152,
+              "retweets": 1,
+              "likes": 106,
+              "views": 31453
+            },
+            "media": [
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOwzjMwaEAAUToM.jpg"
+              },
+              {
+                "type": "photo",
+                "url": "https://pbs.twimg.com/media/HOwzjMkbgAA3tnW.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "2070781679208144939",
+          "url": "https://x.com/wangchangfu88/status/2070781679208144939",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "他妈的\n\n长见识了\n\n我刚刚才知道\n\n原来国内约炮都用小红书了",
+          "createdAt": "2026-06-27T08:10:00.000Z",
+          "ageDays": 38,
+          "metrics": {
+            "replies": 1057,
+            "retweets": 85,
+            "likes": 2433,
+            "views": 5370164
+          },
+          "media": []
+        },
+        {
+          "id": "2063961742154084501",
+          "url": "https://x.com/wangchangfu88/status/2063961742154084501",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "国内顶级商 K 会所 ！！！\n\n1. 杭州：in11、天际线、曼哈顿、NOC\n\n2. 长春：盛世芳华、和悦塘、锦绣里、溪塘、鲸派\n\n3. 上海：星辉、金玉兰（原天地汇）、缤纷、one pro\n\n4. 广州：天德荟、穗金、伯爵、W经典\n\n5. 深圳：BayLounge、XPARTY、TMPL、锦秀荟\n\n6. 成都：费尔蒙、NPC、KING派、JW万豪、明宇豪雅\n\n7. 重庆：山茶花、长江汇‌、‌天空之城‌\n\n还有什么好推荐？欢迎补充",
+          "createdAt": "2026-06-08T12:30:00.000Z",
+          "ageDays": 57,
+          "metrics": {
+            "replies": 497,
+            "retweets": 177,
+            "likes": 1492,
+            "views": 611442
+          },
+          "media": []
+        },
+        {
+          "id": "2081733845804532160",
+          "url": "https://x.com/wangchangfu88/status/2081733845804532160",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "这视频尺度太大了\n\n小红书最近监管变松了吗 https://t.co/hZJo82kAUY",
+          "createdAt": "2026-07-27T13:30:00.000Z",
+          "ageDays": 8,
+          "metrics": {
+            "replies": 589,
+            "retweets": 116,
+            "likes": 1230,
+            "views": 271654
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2081700226830843905/vid/avc1/514x868/K76E4vFXN1xEsktZ.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2084157320628740159",
+          "url": "https://x.com/wangchangfu88/status/2084157320628740159",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "这才是真相 ！！ https://t.co/e62JDZy5PQ",
+          "createdAt": "2026-08-03T06:00:01.000Z",
+          "ageDays": 2,
+          "metrics": {
+            "replies": 936,
+            "retweets": 157,
+            "likes": 5779,
+            "views": 1244311
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOxnWe6bEAAtr3i.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2076217497070469457",
+          "url": "https://x.com/wangchangfu88/status/2076217497070469457",
+          "handle": "wangchangfu88",
+          "authorName": "王长富",
+          "verified": true,
+          "text": "大家别去商 K 了\n\n直接开个公司吧\n\n然后去 BOSS 直聘，美女随便选\n\n干净又卫生，几千块花出几万块的效果 https://t.co/v04edjY3rv",
+          "createdAt": "2026-07-12T08:10:00.000Z",
+          "ageDays": 23,
+          "metrics": {
+            "replies": 771,
+            "retweets": 111,
+            "likes": 2643,
+            "views": 2740722
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HNAwNTxbMAA8SVS.jpg"
+            },
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HNAwNazbMAAFARz.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "evidenceGaps": []
+}

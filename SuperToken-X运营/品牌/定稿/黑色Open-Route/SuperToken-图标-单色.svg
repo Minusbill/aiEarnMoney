@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">SuperToken monochrome mark</title>
+  <desc id="desc">A one-color SuperToken Open Route mark for stamps and watermarks.</desc>
+  <path d="M205 498V350C205 250 286 169 386 169H735C787 169 829 211 829 263V313C829 365 787 407 735 407H430C406 407 386 427 386 451V498H205Z" fill="#121715"/>
+  <path d="M819 526V674C819 774 738 855 638 855H289C237 855 195 813 195 761V711C195 659 237 617 289 617H594C618 617 638 597 638 573V526H819Z" fill="#121715"/>
+  <path d="M512 416L608 512L512 608L416 512L512 416Z" fill="#121715"/>
+</svg>

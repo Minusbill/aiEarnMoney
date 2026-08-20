@@ -1,0 +1,176 @@
+{
+  "version": "2.2",
+  "methodology": "科普视频口播方法论-v2.7.0",
+  "techTier": "A",
+  "topic": "张雪与张雪机车：从修车少年到再次创业和参加世界级赛事",
+  "contentType": "person_intro",
+  "audience": "对中国摩托车、创业人物和制造业故事感兴趣，但不了解张雪经历的普通观众",
+  "durationSecTarget": 210,
+  "durationProfile": "standard_feature",
+  "durationRationale": "本片需要区分张雪本人、凯越时期、张雪机车公司、车手与车队五个主体，并让 2006 年原始采访、凯越达喀尔、2024 年再创业和 2026 年赛事逐段推进。约 190–210 秒为六章保留事实对象与停顿，避免把年龄、赛事归因和公司边界压成口号。",
+  "chapterPlan": [
+    {
+      "id": "ch01-same-person",
+      "question": "2006 年争取车队机会的张雪，与 2026 年 WorldSSP 双胜之间有什么可验证的关系？",
+      "evidenceGoal": "用 WorldSBK 官方赛果与湖南卫视 2006 年采访原片建立二十年时间跨度。",
+      "visibleChange": "从 V3 标题概念首帧切到 2006 年采访中的年轻张雪，再切到 Debise 驾驶 820RR 的公开赛事画面。",
+      "durationSec": 18
+    },
+    {
+      "id": "ch02-seek-entry",
+      "question": "年轻的张雪怎样把“被车队看见”变成一个具体的行动目标？",
+      "evidenceGoal": "用原片逐字内容证明他的目标是被车队看见、获得参赛入口，而不是泛化成想出名。",
+      "visibleChange": "修理店、短信年龄证据、沙洲练车和愿意在车队修车做饭的原话依次把目标具体化。",
+      "durationSec": 28
+    },
+    {
+      "id": "ch03-build-capability",
+      "question": "车队、维修和工厂的经历，后来怎样进入凯越的达喀尔阶段？",
+      "evidenceGoal": "用具名时间线、达喀尔官方回顾和 2024 SS1 报道，建立共同创业和凯越团队成绩。",
+      "visibleChange": "人物行动从车队与工厂，推进为凯越共同创业、2023 三车完赛与 2024 SS1 第三。",
+      "durationSec": 35
+    },
+    {
+      "id": "ch04-start-again",
+      "question": "2024 年重新创业时，张雪机车与凯越之间的边界是什么？",
+      "evidenceGoal": "确认离开、重庆成立张雪机车、ZXMOTO 品牌和 820RR 的产品关系；离开原因保持未知。",
+      "visibleChange": "凯越达喀尔赛车从时间线上退出，2024 重庆 / ZXMOTO / 820RR 另起节点。",
+      "durationSec": 34
+    },
+    {
+      "id": "ch05-race-proof",
+      "question": "WorldSSP 双胜究竟是谁、骑什么车、为谁赢下的？",
+      "evidenceGoal": "按 WorldSBK 官方赛果明确 Valentin Debise、ZXMOTO 820RR、ZXMOTO Factory Evan Bros Racing 与葡萄牙站两场胜利的归属。",
+      "visibleChange": "编辑关系图把张雪、品牌、车手、赛车和车队分层，再落到两场官方赛果。",
+      "durationSec": 42
+    },
+    {
+      "id": "ch06-not-finish",
+      "question": "回看二十年，张雪故事可以留下什么，不该夸张成什么？",
+      "evidenceGoal": "A 轮只作为独立节点；回到 2006 年原片，把结论收束为持续争取下一次上场。",
+      "visibleChange": "融资来源退出，2006 年采访与 2026 官方赛事图交替后停在年轻张雪。",
+      "durationSec": 30
+    }
+  ],
+  "splitDecision": {
+    "requiredAboveSec": 900,
+    "decision": "single",
+    "rationale": "目标低于强制拆分阈值，六章共同回答同一个人物问题；凯越与 ZXMOTO 作为连续行动线，拆开会削弱 2006 年与 2026 年的首尾照应。",
+    "standaloneChapterIds": [
+      "ch05-race-proof"
+    ]
+  },
+  "format": "16:9 横版讲解，画面 + 中文口播",
+  "fourSignatures": {
+    "question": "2006 年那个争取车队机会的修车少年，怎样经历车队、工厂、共同创业与重新创业，最终让 ZXMOTO 进入 WorldSSP？",
+    "viewerDecision": "观众看完能区分张雪的行动线、凯越的达喀尔成绩、ZXMOTO 的 WorldSSP 成绩与各自的参与者。",
+    "motionThesis": "见 motion-thesis.md",
+    "factBoundary": [
+      "2006 年原片支持的是 14 岁开始独立生活、16 岁放弃读书开始修车、17 岁自己开车行；不得合并成 14 岁辍学。",
+      "2026 年 3 月 28 日和 29 日的成绩是法国车手 Valentin Debise 驾驶 ZXMOTO 820RR 为车队赢得 WorldSSP 葡萄牙站两场比赛；不是张雪本人驾驶夺冠，也不是赛季总冠军。",
+      "2017 年创立凯越属于张雪与合伙人的共同创业阶段；凯越时期的产品和成绩不能全部归到张雪个人或 2024 年成立的 ZXMOTO 名下。",
+      "张雪 2024 年离开原企业的具体原因存在不同叙述，本片只确认离开与重新创业，不裁定分歧。",
+      "浙创投 A 轮只按具名媒体确认月份与领投关系，不采用金额或估值；它发生在葡萄牙站双胜之前，不建立赛事融资因果。",
+      "本版不使用红杉中国投资段，直到拥有同源可审阅事实画面才另行评估。",
+      "抖音与小红书账号数据是 2026-08-14 页面观察值，不据此推断长期增长、销量、品牌影响力或平台传播效果。",
+      "本片不证明坚持必然成功，也不把融资和赛事结果写成单一因果。"
+    ]
+  },
+  "videoGoal": "用可核验行动与时间线介绍张雪本人和张雪机车的励志故事，并拆清个人、公司、产品、车手和车队的归因",
+  "contentContract": {
+    "factProtagonist": "张雪在 2006 至 2026 年间可核验的决定和行动，以及这些行动与职业车队、凯越时期、ZXMOTO 产品和赛事结果的明确关系。",
+    "openingEvidenceObject": "开场先以 V3 标题概念首帧提出问题；8 秒内切入湖南卫视 2006 年采访中的年轻张雪，随后以公开 WorldSSP 赛事短引建立 Debise 驾驶 820RR 的结果。概念首帧不得充当张雪、820RR 或赛果事实，第三方画面仍须遵守必要短引与授权边界。",
+    "evidenceChain": [
+      {
+        "claim": "2006 年的张雪明确说，上电视不重要，被车队看到并获得比赛机会才重要。",
+        "evidenceObject": "湖南卫视原片 00:45–00:55 的人物原话。",
+        "source": "https://www.douyin.com/video/7623071503642266920",
+        "sourceType": "primary"
+      },
+      {
+        "claim": "原片中的年龄链是 14 岁开始独立生活、16 岁放弃读书开始修车、17 岁自己开车行。",
+        "evidenceObject": "湖南卫视原片 08:55–09:13 与 16:24–16:41 的字幕、短信和节目旁白。",
+        "source": "https://www.douyin.com/video/7623071503642266920",
+        "sourceType": "primary"
+      },
+      {
+        "claim": "张雪后来经历职业车队、浙江工厂和重庆造车，并在 2017 年与合伙人创立凯越，2024 年离开后重新创业。",
+        "evidenceObject": "中国青年网转述总台报道中的具名时间线。",
+        "source": "https://news.youth.cn/zc/202603/t20260331_16583586.htm",
+        "sourceType": "named_reliable_media"
+      },
+      {
+        "claim": "凯越 2023 年首次参加达喀尔时三辆赛车均抵达终点。",
+        "evidenceObject": "达喀尔官方回顾。",
+        "source": "https://www.dakar.com/en/news//kove-and-hoto-rise-of-the-dragon/191908",
+        "sourceType": "official"
+      },
+      {
+        "claim": "2024 年 SS1，Mason Klein 驾驶 KOVE 450 Rally EX 获第三。",
+        "evidenceObject": "MEGA CHINAMOTOR 的车手、车型和赛段报道。",
+        "source": "https://chinamotorworld.com/2024-dakar-rally-kove-moto-shines-in-stage1/",
+        "sourceType": "named_reliable_media"
+      },
+      {
+        "claim": "张雪机车成立于 2024 年 4 月，早期经历工资与研发投入压力，并于 2026 年 1 月完成浙创投领投的 A 轮。",
+        "evidenceObject": "福建省国资委转载《证券日报》的公司与融资报道。",
+        "source": "https://gzw.fj.gov.cn/zwgk/gzdt/gzyw/zbyyc_31473/202604/t20260407_7119953.htm",
+        "sourceType": "named_reliable_media"
+      },
+      {
+        "claim": "Valentin Debise 驾驶 ZXMOTO 820RR 赢得 2026 年 WorldSSP 葡萄牙站第一场比赛。",
+        "evidenceObject": "WorldSBK 2026-03-28 官方 Race 1 赛报。",
+        "source": "https://www.worldsbk.com/en/news/2026/03/28/history-makers-debise-gives-zxmoto-first-worldssp-win-after-oncu-crashes-from-p1-at-portimao/1014351",
+        "sourceType": "official"
+      },
+      {
+        "claim": "Debise 与 ZXMOTO 在同一分站第二场再胜，形成葡萄牙站两场胜利。",
+        "evidenceObject": "WorldSBK 2026-03-29 官方 Race 2 赛报。",
+        "source": "https://www.worldsbk.com/en/news/2026/03/29/debises-double-two-races-in-portimao-two-wins-for-zxmoto-while-masia-makes-a-miraculous-podium-comeback/1014564",
+        "sourceType": "official"
+      }
+    ],
+    "closingBoundary": "结尾只确认张雪二十年间反复争取下一次上场：先争取职业入口，再积累工程能力、参与共同创业、重新创业并让产品进入赛事检验；不保证坚持必然成功，也不把凯越、分站胜利或融资写成个人神话。",
+    "timeSensitivity": "dated_background",
+    "observedAt": "2026-08-14T00:00:00+08:00",
+    "typeSpecificPlan": "人物介绍采用行动原片开场，以有日期的决定和作品推进；人物肖像只做上下文，结论回到原话、时间线、产品和官方赛果。未核实的离职动机、融资条款、私生活与性格标签全部留在边界层。"
+  },
+  "comparisonContract": {
+    "applicable": false,
+    "subjectsOrGeographies": [],
+    "dimensions": [],
+    "comparableMetrics": [],
+    "nonComparableItems": [],
+    "conclusionBoundary": "本片不做公司、车型或国家间优劣比较；赛事成绩只按同一分站的官方赛果陈述。"
+  },
+  "sources": [
+    "https://www.douyin.com/video/7623071503642266920",
+    "https://news.youth.cn/zc/202603/t20260331_16583586.htm",
+    "https://gzw.fj.gov.cn/zwgk/gzdt/gzyw/zbyyc_31473/202604/t20260407_7119953.htm",
+    "https://www.worldsbk.com/en/news/2026/03/28/history-makers-debise-gives-zxmoto-first-worldssp-win-after-oncu-crashes-from-p1-at-portimao/1014351",
+    "https://www.worldsbk.com/en/news/2026/03/29/debises-double-two-races-in-portimao-two-wins-for-zxmoto-while-masia-makes-a-miraculous-podium-comeback/1014564",
+    "https://www.dakar.com/en/news//kove-and-hoto-rise-of-the-dragon/191908",
+    "https://chinamotorworld.com/2024-dakar-rally-kove-moto-shines-in-stage1/"
+  ],
+  "cannotClaim": [
+    "张雪本人获得或驾驶赢得世界冠军",
+    "ZXMOTO 已获得 2026 WorldSSP 赛季总冠军",
+    "14 岁辍学",
+    "打破欧美日百年垄断",
+    "夺冠直接带来融资",
+    "红杉中国官方披露投资 1.5 亿元或投后估值 60 亿元",
+    "离开凯越的单方原因已经查明",
+    "平台粉丝数证明产品销量或商业成功"
+  ],
+  "trialRulesThisFilm": [
+    "motion-thesis",
+    "beat-map",
+    "state-change-ratio-80",
+    "effective-type-size"
+  ],
+  "status": {
+    "runbookStep": 1,
+    "pilotPassed": false,
+    "publishBlocked": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.3",
+  "status": "ready_to_render",
+  "purpose": "用当前正式 B 旁白的收入结构与四足量价段，验证数据不再以完整静态图承载长口播：收入按产品逐项建立，量价只用受限 3D 表达两条已披露关系。",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 44.2,
+  "timingAuthority": {
+    "file": "audio/pilots/data-chapter-v1-50.354-94.535.wav",
+    "sha256": "3bf7b775f860f3db1fd22e1f95bed9d37a7ab5742e324e2dab2b42dac6bfc84e",
+    "durationSec": 44.2,
+    "sourceRangeSec": { "start": 50.354, "end": 94.535 },
+    "sourceAudio": "audio/narration.mp3",
+    "sourceAudioSha256": "18b3da2988648e44a050b422758739a041ec9650684c2c2833df5714ca0f7461",
+    "voice": "xiaohe2",
+    "speedRatio": -5,
+    "performance": "B：成熟、亲近、思路型科技讲解。"
+  },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "sourceRole": "reviewed_narration",
+    "authoritativeText": "production-docs/narration.txt",
+    "captionsFile": "production-docs/pilot-data/rebuild-v1/captions.json",
+    "asr": { "role": "timing_only", "file": "production-docs/captions.json" }
+  },
+  "renderer": "remotion:UnitreeDataChapterPilotV1",
+  "beats": [
+    { "id": "revenue-mix-build", "startSec": 0, "endSec": 18.437, "intent": "用 2025 年主营收入构成，把人形、四足、组件及其他按口播依次建立。" },
+    { "id": "quadruped-volume-price-3d", "startSec": 18.437, "endSec": 44.2, "intent": "用受限 3D 柱体表示四足销量，红线以独立单位表示产品组合平均售价，明确不等于同型号统一降价。" }
+  ]
+}

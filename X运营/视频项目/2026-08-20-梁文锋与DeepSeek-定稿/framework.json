@@ -1,0 +1,80 @@
+{
+  "version": "2.5",
+  "methodology": "科普视频口播方法论-v2.10.1",
+  "techTier": "A",
+  "topic": "梁文锋与 DeepSeek：一支中国团队的崛起",
+  "contentType": "person_intro",
+  "audience": "听说过 DeepSeek，但不了解梁文锋、幻方量化和深度求索关系的普通科技观众",
+  "format": "16:9 horizontal explainer",
+  "videoGoal": "让观众理解梁文锋的能力与关键决定，看清 DeepSeek 从 V2 到 R1 再到 DeepSeek 时刻的崛起节点，以及这条路线怎样让中国 AI 进入全球原创讨论。",
+  "durationSecTarget": 180,
+  "durationProfile": "short_explainer",
+  "durationRationale": "崛起主线版旁白约 924 字，按 xiaohe2 实测语速约 165–178 秒；正式时长以定稿后的单轨旁白实测为准。",
+  "chapterPlan": [
+    { "id": "ch00-global-view", "question": "做出 DeepSeek 的人，是谁？", "evidenceGoal": "以 Reuters 的应用下载报道和 R1 官方标题建立冲击，再落到人物问题。", "visibleChange": "市场反应和 R1 标题收束为梁文锋的公开照片与片名。", "durationSec": 22 },
+    { "id": "ch01-study-and-quant", "question": "机器视觉和自动化交易怎样成为他的起点？", "evidenceGoal": "用浙江大学资料和幻方官网历程确认求学、机器视觉与 2008 至 2014 年的自动化交易探索。", "visibleChange": "校方资料中的机器视觉被抽成一条金融数据路线。", "durationSec": 23 },
+    { "id": "ch02-high-flyer-infra", "question": "幻方时期留下了哪些能被带入研究的积累？", "evidenceGoal": "确认共同创立、策略 AI 化、团队、训练系统和算力积累。", "visibleChange": "量化数据线增厚为团队、系统和算力总线，抵达 2023 年。", "durationSec": 20 },
+    { "id": "ch03-independent-choice", "question": "已有量化业务以后，为什么还要独立成立深度求索？", "evidenceGoal": "以梁文锋访谈确认独立公司、幻方出资方之一和研究优先的选择。", "visibleChange": "持续运行的幻方主线只在 2023 年分出一条蓝色研究支线。", "durationSec": 31 },
+    { "id": "ch04-team-and-open-source", "question": "这项选择怎样变成一支团队的工作方式？", "evidenceGoal": "以本人访谈建立年轻本土团队、自下而上研究和公开成果的组织关系。", "visibleChange": "人物方向节点退后，研究节点聚拢并打开论文、代码和权重。", "durationSec": 30 },
+    { "id": "ch05-v2-v3-r1", "question": "DeepSeek 怎样在一周之内进入全球讨论中心？", "evidenceGoal": "用 V2、V3 发布节点、R1 发布与 2025 年 1 月的全球反应（英伟达单日市值、Andreessen 比喻、媒体称呼）建立 DeepSeek 时刻。", "visibleChange": "版本路线点亮 V2、V3、R1，再放大到 2025 年 1 月 27 日的市场数据与 DeepSeek 时刻字样。", "durationSec": 40 },
+    { "id": "ch06-one-route", "question": "这条路线怎样让中国 AI 被世界看见？", "evidenceGoal": "以开发者接住、Nature 发表、融资与估值状态和 V4 榜单分层回应，最后落在中国 AI 的崛起。", "visibleChange": "外部回应逐层退场，只留下继续向右的公开研究路线。", "durationSec": 42 }
+  ],
+  "splitDecision": { "decision": "single", "rationale": "全片围绕一次人物选择展开；将幻方积累和 DeepSeek 成果拆开会破坏资源、组织与成果之间的可见因果。" },
+  "fourSignatures": {
+    "question": "梁文锋如何带出 DeepSeek，DeepSeek 又如何在一周之内让世界看到中国 AI 的力量？",
+    "viewerDecision": "观众能说清梁文锋的能力与关键决定、DeepSeek 从 V2 到 R1 再到 DeepSeek 时刻的崛起节点，以及这条路线如何让中国 AI 进入全球原创讨论。",
+    "motionThesis": "一条横向计算路线从机器视觉、量化数据和算力积累连续推到 2023 年唯一分岔，再成为公开模型与代码路线。",
+    "factBoundary": [
+      "幻方量化、幻方 AI 和深度求索是不同主体；梁文锋与浙大校友共同创立幻方。",
+      "梁文锋负责方向、组织与资源选择；模型、论文、代码属于 DeepSeek 团队成果。",
+      "出口管制只作为高端算力获取环境更受约束的背景，不写成 DeepSeek 已证实的直接动机。",
+      "V3 的约 560 万美元只对应一次正式训练估算；R1 同表关系不是独立盲测，也不说明全面超越。",
+      "V4-Flash 与 V4-Pro 只以截至资料截点官方文档所列版本出现；不以榜单、价格或公司 benchmark 证明能力。",
+      "融资是外部资本状态，不能证明模型能力、盈利能力或商业模式。",
+      "结尾的“中国 AI 的崛起”与“DeepSeek 时刻”媒体称呼，不写成中国 AI 已全面领先或 DeepSeek 全面超越任何对手；估值 4500 亿与 5000 亿是媒体口径和目标估值，分别标注，不合并成一个“最新估值”。"
+    ]
+  },
+  "contentContract": {
+    "factProtagonist": "梁文锋从机器视觉学习、共同创立幻方量化，到 2023 年独立成立深度求索并选择基础模型研究的可核验行动。",
+    "openingEvidenceObject": "开场八秒内只出现 Reuters 所述的 2025 年应用下载变化和 DeepSeek-R1 官方技术报告标题区，随后落到梁文锋公开照片。",
+    "evidenceChain": [
+      { "claim": "梁文锋 17 岁进入浙江大学电子信息工程专业，后来获得信息与通信工程硕士学位，研究涉及机器视觉。", "evidenceObject": "浙江大学信息与通信工程系校友资料。", "source": "http://www.ice.zju.edu.cn/redir.php?catalog_id=9&object_id=686299", "sourceType": "official" },
+      { "claim": "幻方创始团队在 2008 至 2014 年探索全自动化交易，2015 年由梁文锋与浙大校友共同创立幻方量化。", "evidenceObject": "幻方官网年度历程。", "source": "https://www.high-flyer.cn/history/", "sourceType": "official" },
+      { "claim": "梁文锋称深度求索是独立新公司，幻方是出资方之一，目标是做研究和探索。", "evidenceObject": "2023 年梁文锋访谈文字记录。", "source": "http://czifi.org/newsinfo/8048360.html", "sourceType": "primary" },
+      { "claim": "梁文锋在 2024 年访谈中解释了年轻本土团队、热爱和好奇心、自下而上研究与开源取向。", "evidenceObject": "2024 年梁文锋访谈原文。", "source": "https://baijiahao.baidu.com/s?id=1805244984030096186&wfr=spider&for=pc", "sourceType": "primary" },
+      { "claim": "V3 官方技术报告给出一次正式训练的 GPU 小时和对应估算边界。", "evidenceObject": "DeepSeek-V3 官方仓库与技术报告。", "source": "https://github.com/deepseek-ai/DeepSeek-V3", "sourceType": "official" },
+      { "claim": "R1 技术报告在同一张表中同时呈现接近或略高与落后的任务结果。", "evidenceObject": "DeepSeek-R1 官方技术报告 Table 4。", "source": "https://github.com/deepseek-ai/DeepSeek-R1/blob/main/DeepSeek_R1.pdf", "sourceType": "official" },
+      { "claim": "2025 年 1 月 27 日 DeepSeek 应用在美国苹果应用商店下载量超过 ChatGPT。", "evidenceObject": "Reuters 对应用下载与市场反应的报道。", "source": "https://www.reuters.com/technology/chinas-deepseek-sets-off-ai-market-rout-2025-01-27/", "sourceType": "named_reliable_media" },
+      { "claim": "R1 训练方法论文于 2025 年 9 月在 Nature 发表。", "evidenceObject": "Nature 论文页面与发表日期。", "source": "https://www.nature.com/articles/s41586-025-09422-z", "sourceType": "primary" },
+      { "claim": "2026 年 DeepSeek 首轮外部融资已完成，第二轮仍在推进。", "evidenceObject": "Reuters 对融资状态的报道。", "source": "https://www.reuters.com/world/asia-pacific/deepseek-resumes-funding-round-seeking-nearly-8-billion-bloomberg-news-reports-2026-08-06/", "sourceType": "named_reliable_media" }
+      ,{ "claim": "截至 2026 年 8 月，DeepSeek 官方 API 文档列出 V4-Flash 与 V4-Pro。", "evidenceObject": "DeepSeek API 文档与 V4-Pro 发布公告。", "source": "https://api-docs.deepseek.com/news/news260813", "sourceType": "official" }
+    ],
+    "closingBoundary": "片尾确认梁文锋把量化时期积累的资源交给长期基础研究，DeepSeek 团队以论文、代码和模型走到全球同行面前；最后落在“让世界看到中国 AI 的崛起和更多可能性”，不宣布国别胜负，也不将融资写成技术证明。",
+    "timeSensitivity": "dated_background",
+    "observedAt": "2026-08-19T00:00:00+08:00",
+    "typeSpecificPlan": "人物介绍以 2025 年可见结果倒回一次，随后按求学、自动化交易、共同创业、算力积累、独立成立公司和团队成果向前推进。R1 只作有边界的里程碑，市场、Nature 与资本均留在回应层。"
+  },
+  "comparisonContract": { "applicable": false, "reason": "本片不是模型横评；R1 的同表关系只建立其进入头部模型讨论的事实边界，不呈现可供选型的比较结论。" },
+  "sources": [
+    "http://www.ice.zju.edu.cn/redir.php?catalog_id=9&object_id=686299",
+    "https://www.high-flyer.cn/history/",
+    "http://czifi.org/newsinfo/8048360.html",
+    "https://baijiahao.baidu.com/s?id=1805244984030096186&wfr=spider&for=pc",
+    "https://github.com/deepseek-ai/DeepSeek-V3",
+    "https://github.com/deepseek-ai/DeepSeek-R1",
+    "https://www.reuters.com/technology/chinas-deepseek-sets-off-ai-market-rout-2025-01-27/",
+    "https://www.nature.com/articles/s41586-025-09422-z"
+  ],
+  "cannotClaim": [
+    "梁文锋单独创立幻方或独自完成 DeepSeek 模型",
+    "幻方量化、幻方 AI 与深度求索是同一个法律主体",
+    "出口管制是 DeepSeek 已证实的直接起因，或高端 GPU 已全面断供",
+    "DeepSeek-V3 的约 560 万美元是全部研发成本",
+    "R1 在所有任务上全面超越 OpenAI o1",
+    "市场下载、融资或 Nature 发表证明模型在所有任务技术领先",
+    "第二轮融资已经完成，或融资证明公司盈利与商业模式成立",
+    "中国 AI 已全面超越美国"
+  ],
+  "trialRulesThisFilm": ["motion-thesis", "beat-map", "state-change-ratio-80", "effective-type-size"],
+  "status": { "runbookStep": 3, "pilotPassed": false, "publishBlocked": true }
+}

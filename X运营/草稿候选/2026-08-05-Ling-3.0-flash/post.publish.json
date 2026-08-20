@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T14:46:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-Ling-3.0-flash/post.md",
+    "sha256": "847323eea8ca85a889eadccea69c9cdc85289ba82450425b89fc1134c1d2dcc6"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Ling-3.0-flash 权重公开",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "93eaa478fe3b43b597e1f0600387d26615cb8e3f17484d506c94ad867a3a51b1",
+    "body_start_sentinel": "Ling-3.0-flash 的权重已经落到 Hugging Face。",
+    "body_end_sentinel": "我还没跑过：https://huggingface.co/inclusionAI/Ling-3.0-flash",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "post.published.json exists but body_text is missing"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.417Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

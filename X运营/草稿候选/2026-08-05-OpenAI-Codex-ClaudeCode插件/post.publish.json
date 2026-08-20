@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T14:19:59+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-OpenAI-Codex-ClaudeCode插件/post.md",
+    "sha256": "7844af2d2146ee7da49ae637e7057f84170b68ec8902d4525e408a9fe1406b57"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "OpenAI Codex 插件接入 Claude Code",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "70cd10ddb54de8d452ae4fdb748d268da53b0627a02b5a303566000913cbeea5",
+    "body_start_sentinel": "OpenAI 官方仓库刚更新了一个 Claude Code 插件：可以在 Claude Code 里调用 Codex 做代码审查，或把任务委托到后台。",
+    "body_end_sentinel": "README 写明了前置条件：ChatGPT 订阅或 OpenAI API Key、Node.js 18.18+，用量会计入 Codex 限额。插件命令和流程我还没实际跑过，先把它看成一个新的工作流入口。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.654Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

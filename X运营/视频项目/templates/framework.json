@@ -1,0 +1,63 @@
+{
+  "version": "2.2",
+  "methodology": "科普视频口播方法论-v2.7.0",
+  "techTier": "A",
+  "topic": "",
+  "contentType": "product_intro | person_intro | technology_explainer | tech_hotspot_explainer | company_deep_dive",
+  "audience": "",
+  "durationSecTarget": 90,
+  "durationProfile": "short_explainer | standard_feature | deep_dive",
+  "durationRationale": "用信息点、证据量和必要停留说明目标时长；不得用平台惯例倒推压缩口播。",
+  "chapterPlan": [],
+  "splitDecision": {
+    "requiredAboveSec": 900,
+    "decision": "not_applicable | single | series | modular_master",
+    "rationale": "",
+    "standaloneChapterIds": []
+  },
+  "format": "16:9 横版讲解，画面 + 中文口播",
+  "fourSignatures": {
+    "question": "",
+    "viewerDecision": "",
+    "motionThesis": "见 motion-thesis.md",
+    "factBoundary": []
+  },
+  "videoGoal": "解释机制 | 上手教程 | 产品比较 | 新闻背景",
+  "contentContract": {
+    "factProtagonist": "本片必须持续可见、可核验的对象；按题材填写产品/人物的已核验决定或作品/技术的输入输出或失效/带时间戳的科技变化。",
+    "openingEvidenceObject": "开场 8 秒内出现的真实界面、实物、原始材料、实验结果或带时间戳的更新证据。",
+    "evidenceChain": [
+      {
+        "claim": "",
+        "evidenceObject": "",
+        "source": "",
+        "sourceType": "official | primary | named_reliable_media | editorial_diagram"
+      }
+    ],
+    "closingBoundary": "何时值得采用、这一人物的哪项选择确有证据、技术在哪些条件下失效，或热点中什么仍未知。",
+    "timeSensitivity": "not_applicable | current_event | dated_background",
+    "observedAt": "",
+    "typeSpecificPlan": "按方法论 §3.2.2 选择本题材的开场、证据推进、收束与禁区。"
+  },
+  "comparisonContract": {
+    "applicable": false,
+    "subjectsOrGeographies": [],
+    "dimensions": [],
+    "comparableMetrics": [],
+    "nonComparableItems": [],
+    "conclusionBoundary": ""
+  },
+  "sources": [],
+  "cannotClaim": [],
+  "trialRulesThisFilm": [
+    "motion-thesis",
+    "beat-map",
+    "state-change-ratio-80",
+    "effective-type-size"
+  ],
+  "status": {
+    "runbookStep": 0,
+    "pilotPassed": false,
+    "publishBlocked": true
+  }
+}

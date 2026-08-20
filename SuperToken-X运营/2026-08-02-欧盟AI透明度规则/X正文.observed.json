@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "从今天起，欧洲的聊天机器人要先“报身份”了。\n\n欧盟 AI 法案的新透明度规则 8 月 2 日开始适用：聊天机器人要说明用户正在与 AI 互动，AI 生成或修改的内容要加机器可读标记，深度伪造也要标注。\n\n对面向欧盟用户的中国团队，这会直接变成一张产品改造清单：身份提示、内容标记和投诉处理，都要重新核对。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

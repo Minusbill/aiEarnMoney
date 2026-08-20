@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0",
+  "channel": "video",
+  "topicClass": "serious_fact",
+  "headline": "一个严肃事实问题",
+  "subtitle": "一条可核验的解释",
+  "layout": {"kind": "evidence", "headlineLines": ["一个严肃", "事实问题"]},
+  "visualMetaphor": "用两层视觉区分概念和事实。",
+  "verifiedClaims": [
+    {"claim": "官方产品页公开展示该功能。", "source": "https://example.com/product", "sourceType": "official"}
+  ],
+  "characterMode": "chunchun",
+  "officialAssets": [
+    {"file": "valid/assets/official.png", "source": "https://example.com/product", "role": "官方事实画面"}
+  ],
+  "conceptAssets": [
+    {"file": "valid/assets/cover.png", "role": "无字概念层，不是事实证据"}
+  ],
+  "evidenceBoundary": "这张封面不证明产品实际效果。",
+  "output": {"file": "valid/assets/cover.png", "width": 1920, "height": 1080},
+  "qa": {"sha256": "470b2585cbe9f50d52d746c52c2d91478a668609fa6c08c906e90eb2ff18f822", "status": "pending_human_review"}
+}

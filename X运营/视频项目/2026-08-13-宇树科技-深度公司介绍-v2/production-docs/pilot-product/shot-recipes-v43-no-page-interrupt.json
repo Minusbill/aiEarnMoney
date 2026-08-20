@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.3",
+  "status": "pending_human_review",
+  "timelineAuthority": "production-docs/pilot-product/timeline-v43-no-page-interrupt.json",
+  "renderer": "remotion:UnitreeProductMotionMontageV3",
+  "scopeBoundary": "Silent factual-product montage only. Product pages, specifications, price, narration, captions and parameter evidence are intentionally absent here and must be added only at the corresponding explanatory beat in the measured full-film timeline.",
+  "candidate": {
+    "file": "final/pilot-product/unitree-product-motion-montage-v43-no-page-interrupt.mp4",
+    "fileSha256": "30b3534636b1cf9cf05103381c4db0cb5fcd92f44e3ba163075fb27bda6ac10b",
+    "durationSec": 23.509333,
+    "qaFile": "final/pilot-product/unitree-product-motion-montage-v43-no-page-interrupt-qa.json",
+    "visualFlashReport": "final/pilot-product/unitree-product-motion-montage-v43-no-page-interrupt-qa-visual-flash-scan.json",
+    "motionReview": "final/pilot-product/motion-review-v43-no-page-interrupt/motion-review.json"
+  },
+  "shots": [
+    {
+      "id": "v43-g1-official-action",
+      "timelineBeatIds": ["v43-g1-official-action"],
+      "narrativeAction": "Establish the G1 factual product object through a single uninterrupted official action take.",
+      "mainMotion": "continuous_official_action",
+      "sourceAssets": [
+        {
+          "file": "assets/official-video/g1-learning.mp4",
+          "kind": "official_product_video",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree G1 人形机器人官网公开动作",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "50c7396cac40c59d3ca6b83a3262261e015831409dd23ae92160e2abc93f08e1",
+          "source": "https://www.unitree.com/g1",
+          "rightsBoundary": "官网公开视频的编辑性引用；只证明官网公开展示的产品动作，不证明客户任务、第三方性能或工业验收。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/pilot-product/source-qa/g1-learning-product-v40-visual-flash-scan.json",
+            "reportSha256": "fa15baa7db8e089a7c1b6eff049be4840a29245571e5def0878845b205d42ed1",
+            "sourceSha256": "50c7396cac40c59d3ca6b83a3262261e015831409dd23ae92160e2abc93f08e1",
+            "usedRange": { "startSec": 0, "endSec": 7.2 },
+            "entryStrategy": "direct_real_action_opening",
+            "exitStrategy": "direct_model_cut_after_action",
+            "sustainedChanges": [],
+            "humanReview": "pending"
+          }
+        }
+      ],
+      "startState": "G1 官网公开动作是唯一主要可读状态。",
+      "endState": "G1 动作结束后直接切到不同型号的 Go2 官网公开动作。",
+      "cameraVector": "No synthetic camera move; source remains at native framing.",
+      "handoff": "Hard cut between distinct models. No shared-object Morph, page insertion or dual readable state.",
+      "hold": { "minSec": 7.2, "reviewFrames": [0, 20, 196, 215] }
+    },
+    {
+      "id": "v43-go2-rocky-terrain",
+      "timelineBeatIds": ["v43-go2-rocky-terrain"],
+      "narrativeAction": "Let the Go2 rocky-terrain demonstration play before introducing the next model.",
+      "mainMotion": "continuous_official_rocky_terrain_action",
+      "sourceAssets": [
+        {
+          "file": "assets/official-video/go2-rocky-terrain.mp4",
+          "kind": "official_product_video",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree Go2 四足机器人岩石地形演示",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "ec1145940369fe383f005bf92ad6c008b7174a955b18b474fc3f80fa88f742b0",
+          "source": "https://www.unitree.com/go2",
+          "rightsBoundary": "官网公开视频的编辑性引用；只证明岩石地形中的官网演示，不写成爬山能力、客户任务、第三方性能或工业验收。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/pilot-product/source-qa/go2-rocky-terrain-raw-visual-flash-scan.json",
+            "reportSha256": "e8df1aee54ee1d6da970d381eabc7c0079154e6d9c709770d630c632718246d4",
+            "sourceSha256": "ec1145940369fe383f005bf92ad6c008b7174a955b18b474fc3f80fa88f742b0",
+            "usedRange": { "startSec": 0, "endSec": 5.2 },
+            "entryStrategy": "direct_model_cut_after_G1",
+            "exitStrategy": "direct_model_cut_before_B2",
+            "sustainedChanges": [
+              {
+                "scope": "all_4_in_range_source_scan_findings",
+                "classification": "sustained_change",
+                "reason": "All findings are inside one continuous official rocky-terrain action take, not at a source or model handoff.",
+                "handoffMechanism": "none_inside_source",
+                "disposition": "pending_human_review"
+              }
+            ],
+            "humanReview": "pending"
+          }
+        }
+      ],
+      "startState": "Go2 官网岩石地形演示是唯一主要可读状态。",
+      "endState": "Go2 动作结束后直接切到 B2 官网公开楼梯演示。",
+      "cameraVector": "No synthetic camera move; source remains at native framing.",
+      "handoff": "Hard cut between distinct models. The labels establish product identity; a public page is reserved for its explanatory narration beat.",
+      "hold": { "minSec": 5.2, "reviewFrames": [216, 236, 352, 371] }
+    },
+    {
+      "id": "v43-b2-stairs",
+      "timelineBeatIds": ["v43-b2-stairs"],
+      "narrativeAction": "Let the complete B2 stair demonstration play and stay within its same-source safe ending.",
+      "mainMotion": "single_continuous_official_stair_demonstration",
+      "sourceAssets": [
+        {
+          "file": "assets/official-video/b2-stairs-continuous-safe-hold-v1.mp4",
+          "kind": "official_product_video_safe_derivative",
+          "evidenceRole": "factual_subject",
+          "subject": "Unitree B2 四足机器人楼梯演示",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "a58b57a9c26743389ad91b2167fb601b39dd7012964295a63634c4873703e7d2",
+          "source": "https://www.unitree.com/b2",
+          "rightsBoundary": "官网公开视频的编辑性引用。画面可见工作人员和牵引线；只称为官网公开演示，不称为自主楼梯作业、客户任务或第三方性能。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/pilot-product/source-qa/b2-stairs-continuous-safe-hold-v1-visual-flash-scan.json",
+            "reportSha256": "771627fb14505bbb97581114d9b92a19557092d4177aed22eae4a736b8777336",
+            "sourceSha256": "a58b57a9c26743389ad91b2167fb601b39dd7012964295a63634c4873703e7d2",
+            "usedRange": { "startSec": 0, "endSec": 11.06 },
+            "entryStrategy": "direct_model_cut_after_Go2",
+            "exitStrategy": "same_source_safe_final_hold",
+            "sustainedChanges": [
+              {
+                "scope": "all_27_in_range_source_scan_findings",
+                "classification": "sustained_change",
+                "reason": "The findings occur within the same continuous B2 stair demonstration; the source contains no cut to another factual state.",
+                "handoffMechanism": "none_inside_source",
+                "disposition": "pending_human_review"
+              }
+            ],
+            "humanReview": "pending"
+          }
+        }
+      ],
+      "startState": "B2 楼梯演示是唯一主要可读状态。",
+      "endState": "同一 B2 安全派生的末态稳定可读，不切到静帧、黑帧或其他解码源。",
+      "cameraVector": "No synthetic camera move; source remains at native framing.",
+      "handoff": "The montage ends within the same B2 source rather than adding a product page after the action.",
+      "hold": { "minSec": 0.6, "reviewFrames": [372, 392, 526, 620, 680, 700, 703] }
+    }
+  ]
+}

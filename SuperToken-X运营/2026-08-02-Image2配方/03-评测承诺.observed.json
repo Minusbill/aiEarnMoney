@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "一张惊艳的 AI 输出，适合展示；一组失败样本，才更接近真实决策。\n\n之后我们做模型评测，会把任务边界写清楚：同一份输入、具体模型版本、运行轮次、成功条件，以及最关键的失败条件。\n\n写作、代码、研究和生图不是同一道题。我们不会给模型做一个脱离场景的“总榜”，而是回答更实际的问题：这件事交给谁，返工会更少？\n\n能复现的结论，才值得拿来选工具。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

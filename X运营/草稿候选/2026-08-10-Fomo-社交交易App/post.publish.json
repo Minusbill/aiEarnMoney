@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-10T11:34:42+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-10-Fomo-社交交易App/post.md",
+    "sha256": "e4e5eb06471b262b74fa3621c4039ac146f0f1a2f7adda0d0a4cdb6ffb344109"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Fomo：把链上交易终端做成社交网络",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "01fa3efb8dde5ced94679352fad581f266563632211a8374c93bdcc3c4fa7884",
+    "body_start_sentinel": "625,000 名用户、40 亿美元累计交易量、1.1 亿次社交互动。Fomo 在 6 月 22 日披露这些数字时，上线约一年，也刚拿到由 Index Ventures 领投的 7500 万美元 B 轮。",
+    "body_end_sentinel": "官方数据与融资：https://fomo.family/blog/fomo-series-b\n数据口径：https://defillama.com/fees\n服务条款：https://fomo.family/terms",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/fomo/status/2085109405415063668",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T03:40:13.971Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

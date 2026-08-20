@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/narration.txt",
+  "sourceScript": "production-docs/script.md",
+  "sourceDerivation": "narration-from-script@1",
+  "audioFile": "audio/narration.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -3,
+  "performance": {
+    "delivery": "自然、有力量的成年女性中文讲解。开场 K3 引爆处干脆有力，倒叙经历平稳清晰，K2 登顶与 K3 回归逐句抬起，结尾摇滚记忆点收得轻而有余味。不喊口号，不播音腔。",
+    "emphasisPhrases": [
+      "K3",
+      "跑分，超过 GPT",
+      "马斯克",
+      "黄仁勋",
+      "十万次",
+      "杨立昆",
+      "更大的声音"
+    ],
+    "pausePolicy": "每个时间节点后稍作停顿；句号后自然停顿；结尾最后一句放缓。",
+    "pitchRatio": 0,
+    "contextTexts": [
+      "自然、有力量的成年女性中文讲解。开场 K3 引爆处干脆有力，倒叙经历平稳清晰，K2 登顶与 K3 回归逐句抬起，结尾摇滚记忆点收得轻而有余味。不喊口号，不播音腔。",
+      "需要自然强调的词语：K3、跑分，超过 GPT、马斯克、黄仁勋、十万次、杨立昆、更大的声音。",
+      "停顿策略：每个时间节点后稍作停顿；句号后自然停顿；结尾最后一句放缓。"
+    ],
+    "sectionId": ""
+  },
+  "measured": {
+    "durationSec": 100.728,
+    "sha256": "bbca547cb4541b5e33fd057ecb031b6751a640e213edea36f630641da794fc2e",
+    "codec": "mp3"
+  },
+  "beats": [],
+  "sourceTextSha256": "ee9c3b27254e2bfea0bc4fd241abc4a3e40ae82e0a07bd5619f8c2bd4e8c267a",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "d0c4a22aa8066cb79569eab1b032206624adf2fc8a77cbd8b369b35fb4a0e1e7",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "c9997d43a67ee3c5be075a30846aca985a4a829b9952b091ae181172499d7051"
+  },
+  "status": "generated_unreviewed",
+  "generatedAt": "2026-08-19T22:09:26.323Z",
+  "ttsChars": 552,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "ee9c3b27254e2bfea0bc4fd241abc4a3e40ae82e0a07bd5619f8c2bd4e8c267a",
+    "reconstructedTextSha256": "ee9c3b27254e2bfea0bc4fd241abc4a3e40ae82e0a07bd5619f8c2bd4e8c267a",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 552,
+      "sourceSegmentSha256": "ee9c3b27254e2bfea0bc4fd241abc4a3e40ae82e0a07bd5619f8c2bd4e8c267a",
+      "requestChars": 552,
+      "requestText": "2026 年 7 月，Kimi K3 发布。跑分，超过 GPT。\n\n马斯克点赞。黄仁勋点赞。美国科技股，跟着集体下跌。\n\n做出它的公司，叫月之暗面。创始人，叫杨植麟。\n\n1992 年，杨植麟出生在广东。高中才零基础进信息学奥赛班，三年后保送清华。\n\n清华特等奖学金。卡内基梅隆博士。Transformer-XL、XLNet，一作。\n\n博士毕业前，苹果的 offer 摆在他面前。他拒绝了。\n\n回国，联合创立循环智能。2023 年，创办月之暗面——月球永远背对地球的那一面。\n\n同年 10 月，Kimi 上线，一口气能读二十万字上下文。\n\n2024 年 5 月，阿里投资 8 亿美元。\n\n2026 年 5 月，美团龙珠领投 20 亿美元。半年，估值翻了四倍。\n\n2025 年 7 月，Kimi K2 开源，数学推理等多项榜单，登顶全球第一。\n\n2026 年 7 月，K3 来了。全球媒体把这一刻叫作：Kimi 时刻。\n\n开源的权重，不到两天被下载十万次，冲进最受欢迎前三。图灵奖得主杨立昆，转发推荐。\n\n月之暗面启动上市，媒体称 Pre-IPO 估值约 500 亿美元。\n\n中国 AI 的每一次发布，开始让全世界认真对待。\n\n大学时，杨植麟组过摇滚乐队。\n\n十几年后，他用一个模型，让硅谷听见了更大的声音。",
+      "requestTextSha256": "ee9c3b27254e2bfea0bc4fd241abc4a3e40ae82e0a07bd5619f8c2bd4e8c267a",
+      "ttsChars": 552,
+      "sectionId": "",
+      "speedRatio": -3
+    }
+  ]
+}

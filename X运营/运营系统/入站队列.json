@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-08-17T13:29:28.966Z",
+  "items": {
+    "2084928121057227138": {
+      "kind": "mention",
+      "url": "https://x.com/momoai_daily/status/2084928121057227138",
+      "handle": "momoai_daily",
+      "text": "@memegoai 是呀 能不能卖出去全凭个人本事",
+      "createdAt": "2026-08-05T09:02:54.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 27,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2084925732250370176": {
+      "kind": "mention",
+      "url": "https://x.com/stitchdegen/status/2084925732250370176",
+      "handle": "stitchdegen",
+      "text": "@memegoai Interested to see what quantizations work best on 12GB VRAM without killing quality too much",
+      "createdAt": "2026-08-05T08:53:25.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 98,
+        "likes": 1,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2084920045654987090": {
+      "kind": "mention",
+      "url": "https://x.com/stitchdegen/status/2084920045654987090",
+      "handle": "stitchdegen",
+      "text": "@memegoai Interested to see the actual efficiency numbers once they deploy this",
+      "createdAt": "2026-08-05T08:30:49.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 106,
+        "likes": 1,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2085211753378623984": {
+      "kind": "mention",
+      "url": "https://x.com/BaoZiDaDa010/status/2085211753378623984",
+      "handle": "BaoZiDaDa010",
+      "text": "@memegoai @leo_xiaolei 目前还没有一线消息",
+      "createdAt": "2026-08-06T03:49:58.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2085209167367901586": {
+      "kind": "mention",
+      "url": "https://x.com/Wuhuoqiu/status/2085209167367901586",
+      "handle": "Wuhuoqiu",
+      "text": "@memegoai 对，40多了，但还是好看啊",
+      "createdAt": "2026-08-06T03:39:41.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 51,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2085207216118993392": {
+      "kind": "mention",
+      "url": "https://x.com/krienknight/status/2085207216118993392",
+      "handle": "krienknight",
+      "text": "@memegoai 噗，两个方面的含义都不想沾上😂",
+      "createdAt": "2026-08-06T03:31:56.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 22,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2085207143687520714": {
+      "kind": "mention",
+      "url": "https://x.com/MANISH1027512/status/2085207143687520714",
+      "handle": "MANISH1027512",
+      "text": "@memegoai 没掌握到焚诀",
+      "createdAt": "2026-08-06T03:31:38.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 18,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2085204456686403805": {
+      "kind": "mention",
+      "url": "https://x.com/MANISH1027512/status/2085204456686403805",
+      "handle": "MANISH1027512",
+      "text": "@memegoai 都是gpt-image2",
+      "createdAt": "2026-08-06T03:20:58.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 136,
+        "likes": 0,
+        "replies": 1
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087438814663024848": {
+      "kind": "mention",
+      "url": "https://x.com/parinsta/status/2087438814663024848",
+      "handle": "parinsta",
+      "text": "@memegoai 国内这块赛道跑得确实快，商用落地比例升得明显",
+      "createdAt": "2026-08-12T07:19:30.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087462396487143728": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2087462396487143728",
+      "handle": "qukuai66",
+      "text": "@memegoai 备份数据要抓紧，别被甩下车！",
+      "createdAt": "2026-08-12T08:53:13.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 18,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087451590584353120": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2087451590584353120",
+      "handle": "qukuai66",
+      "text": "@memegoai 看来AI也要搞房地产了！",
+      "createdAt": "2026-08-12T08:10:16.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 29,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087533712506249515": {
+      "kind": "mention",
+      "url": "https://x.com/LuxiVanguard/status/2087533712506249515",
+      "handle": "LuxiVanguard",
+      "text": "@memegoai @Salmonbro 曾经大人以为我们这代人会被电视毁了，然而….最好不要妄下结论。",
+      "createdAt": "2026-08-12T13:36:36.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087531693028859950": {
+      "kind": "mention",
+      "url": "https://x.com/anakaktus/status/2087531693028859950",
+      "handle": "anakaktus",
+      "text": "@memegoai 这下连咳嗽频率都要被AI量化监控了",
+      "createdAt": "2026-08-12T13:28:34.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087531590117458379": {
+      "kind": "mention",
+      "url": "https://x.com/jojo_rockman/status/2087531590117458379",
+      "handle": "jojo_rockman",
+      "text": "@memegoai 新能源车占比过半，这出口结构转型的速度够快",
+      "createdAt": "2026-08-12T13:28:10.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087820571321282847": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2087820571321282847",
+      "handle": "qukuai66",
+      "text": "@memegoai @Bushouse18 哦豁，这合约套路有点深啊",
+      "createdAt": "2026-08-13T08:36:28.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 31,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087751520137920645": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2087751520137920645",
+      "handle": "qukuai66",
+      "text": "@memegoai 变身达人啊，小心别被骗了！",
+      "createdAt": "2026-08-13T04:02:05.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 31,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087744754939576669": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2087744754939576669",
+      "handle": "qukuai66",
+      "text": "@memegoai 科技贷增速真猛，看来风口要来了",
+      "createdAt": "2026-08-13T03:35:12.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 20,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087615843492602040": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2087615843492602040",
+      "handle": "qukuai66",
+      "text": "@memegoai 这价格涨得比火箭还快啊！",
+      "createdAt": "2026-08-12T19:02:57.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 16,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087612815322517843": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2087612815322517843",
+      "handle": "qukuai66",
+      "text": "@memegoai 这么多资源，太爽了吧！升级不涨价，良心啊！",
+      "createdAt": "2026-08-12T18:50:55.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 17,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087604730394734888": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2087604730394734888",
+      "handle": "qukuai66",
+      "text": "@memegoai 英特尔这次募资真猛啊！",
+      "createdAt": "2026-08-12T18:18:48.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 22,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087600935199703268": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2087600935199703268",
+      "handle": "qukuai66",
+      "text": "@memegoai 1M上下文厉害了这波升级！",
+      "createdAt": "2026-08-12T18:03:43.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 17,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087579848437026847": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2087579848437026847",
+      "handle": "qukuai66",
+      "text": "@memegoai 猫猫带路，思考致富~",
+      "createdAt": "2026-08-12T16:39:55.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 23,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2087981524658614317": {
+      "kind": "mention",
+      "url": "https://x.com/ATHENAFundAnn/status/2087981524658614317",
+      "handle": "ATHENAFundAnn",
+      "text": "@memegoai Token哥，求个关注",
+      "createdAt": "2026-08-13T19:16:02.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 25,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2088151452242038900": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2088151452242038900",
+      "handle": "qukuai66",
+      "text": "@memegoai 大A今天还挺倔，没跟风跌。",
+      "createdAt": "2026-08-14T06:31:16.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 16,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2088170937195929862": {
+      "kind": "mention",
+      "url": "https://x.com/qukuai66/status/2088170937195929862",
+      "handle": "qukuai66",
+      "text": "@memegoai 首发亮点还挺多，期待实测验证实力啊。",
+      "createdAt": "2026-08-14T07:48:42.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 18,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2088286304836415699": {
+      "kind": "mention",
+      "url": "https://x.com/Berrauzun1vk/status/2088286304836415699",
+      "handle": "Berrauzun1vk",
+      "text": "@memegoai 产品是否不可替代，最终还是看用户体验。",
+      "createdAt": "2026-08-14T15:27:08.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 10,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2088951118042714500": {
+      "kind": "mention",
+      "url": "https://x.com/HermansenU69962/status/2088951118042714500",
+      "handle": "HermansenU69962",
+      "text": "@memegoai 资料整理得挺扎实，视角也很完整。",
+      "createdAt": "2026-08-16T11:28:52.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2088907417740612033": {
+      "kind": "mention",
+      "url": "https://x.com/LaoshirenBTC/status/2088907417740612033",
+      "handle": "LaoshirenBTC",
+      "text": "@memegoai 哈哈哈~我不管！看他亏钱就行……",
+      "createdAt": "2026-08-16T08:35:13.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2088882826171253065": {
+      "kind": "mention",
+      "url": "https://x.com/Rocky_Bitcoin/status/2088882826171253065",
+      "handle": "Rocky_Bitcoin",
+      "text": "@memegoai 不予评价",
+      "createdAt": "2026-08-16T06:57:29.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 220,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2088868119465037954": {
+      "kind": "mention",
+      "url": "https://x.com/ATHENAFundAnn/status/2088868119465037954",
+      "handle": "ATHENAFundAnn",
+      "text": "@memegoai 别装逼了，回关我",
+      "createdAt": "2026-08-16T05:59:03.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2088841237269020942": {
+      "kind": "mention",
+      "url": "https://x.com/ma_zhenyuan/status/2088841237269020942",
+      "handle": "ma_zhenyuan",
+      "text": "@memegoai 但是可以装逼",
+      "createdAt": "2026-08-16T04:12:14.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 188,
+        "likes": 1,
+        "replies": 0
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2089342489916551653": {
+      "kind": "mention",
+      "url": "https://x.com/shitunote/status/2089342489916551653",
+      "handle": "shitunote",
+      "text": "@memegoai 梁子不知道怎么想的 准备放弃普通用户了吗",
+      "createdAt": "2026-08-17T13:24:02.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 6,
+        "likes": 0,
+        "replies": 1
+      },
+      "triage": "answerable",
+      "triageReason": "未命中机械风险或忽略条件，留待人工判断是否回复",
+      "handledAt": null,
+      "ourReplyUrl": null
+    },
+    "2089341064234811489": {
+      "kind": "mention",
+      "url": "https://x.com/yanbo2004/status/2089341064234811489",
+      "handle": "yanbo2004",
+      "text": "@memegoai 🤣",
+      "createdAt": "2026-08-17T13:18:22.000Z",
+      "targetPostUrl": null,
+      "metrics": {
+        "views": 19,
+        "likes": 1,
+        "replies": 0
+      },
+      "triage": "no_action",
+      "triageReason": "无有效正文",
+      "handledAt": null,
+      "ourReplyUrl": null
+    }
+  }
+}

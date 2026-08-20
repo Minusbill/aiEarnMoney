@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v8r4_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v8r4-wish",
+    "delivery": "接住 2006 年张雪想进车队的原声，落回修车和练车的日常。语气平实，结尾让“上场机会”有分量。",
+    "emphasisPhrases": [
+      "想进车队",
+      "修车行",
+      "上场的机会"
+    ],
+    "pausePolicy": "第一句后留短停；“白天修车，江边练车”分开说；末句放稳。",
+    "contextTexts": [
+      "接住 2006 年张雪想进车队的原声，落回修车和练车的日常。语气平实，结尾让“上场机会”有分量。",
+      "需要自然强调的词语：想进车队、修车行、上场的机会。",
+      "停顿策略：第一句后留短停；“白天修车，江边练车”分开说；末句放稳。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v8r4-voice-a.txt",
+  "sourceTextSha256": "d441f6a70d281ba4c3e0933bdab5204b585fea1c7545a8934e80f92dd186fe30",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "7a09efc256fe28a48aef5a995d30d95f801bdaa4ef08598b3c063062f28641fd",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v8r4-voice-a.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "da2cde8b5e64aa6dff9e6f31eed7337fc6a1f7f8ced9324a7de9dfcb2f92b0d1"
+  },
+  "measured": {
+    "durationSec": 13.32,
+    "sha256": "3218194b166d431f6c12b6b550413ee61859526097c9e3406635bd4b4853a67e",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T18:24:32.452Z",
+  "ttsChars": 67,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "d441f6a70d281ba4c3e0933bdab5204b585fea1c7545a8934e80f92dd186fe30",
+    "reconstructedTextSha256": "d441f6a70d281ba4c3e0933bdab5204b585fea1c7545a8934e80f92dd186fe30",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 67,
+      "sourceSegmentSha256": "d441f6a70d281ba4c3e0933bdab5204b585fea1c7545a8934e80f92dd186fe30",
+      "requestChars": 67,
+      "requestText": "2006 年，十九岁的张雪想进车队。起点在湖南怀化的一间修车行：白天修车，江边练车。他先把眼前每一台车弄明白，再去争取一次上场的机会。",
+      "requestTextSha256": "d441f6a70d281ba4c3e0933bdab5204b585fea1c7545a8934e80f92dd186fe30",
+      "ttsChars": 67,
+      "sectionId": "zhangxue-v8r4-wish"
+    }
+  ]
+}

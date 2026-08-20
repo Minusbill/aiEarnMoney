@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "source": "apidance-twitter-posts",
+  "collectedAt": "2026-08-03T17:37:01.187Z",
+  "handle": "OpenAI",
+  "includeReplies": false,
+  "pools": {
+    "recent": {
+      "endpoint": "UserTweets",
+      "requested": 10,
+      "returned": 16,
+      "cursorAvailable": true,
+      "posts": [
+        {
+          "id": "2082878156483219672",
+          "url": "https://x.com/OpenAI/status/2082878156483219672",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "We are committed to pushing the model frontier across cost efficiency, capability, and speed.\n\nStarting today, we are reducing prices for GPT-5.6 Luna by 80% and GPT-5.6 Terra by 20% , and offering a faster option for GPT-5.6 Sol in the API.\n\nLuna and Terra’s lower prices are reflected in how usage is counted in Codex and ChatGPT Work, so your usage goes further.",
+          "createdAt": "2026-07-30T17:17:05.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 1286,
+            "retweets": 1922,
+            "likes": 18983,
+            "views": 13523743
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOfepUra4AAUEZi.png"
+            }
+          ]
+        },
+        {
+          "id": "2082878192390689147",
+          "url": "https://x.com/OpenAI/status/2082878192390689147",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "Making advanced intelligence more abundant and affordable is central to our mission to ensure AGI benefits all of humanity.\n\nWith the help of GPT-5.6 Sol, we have made leaps in efficiency.\n\nToday, we are passing those gains on in the API with lower prices for Luna and Terra, and providing faster performance to Sol.\n\nThese updates help everyone get more useful work from every dollar and move faster when time matters.\n\nhttps://t.co/TieMXHtxSd",
+          "createdAt": "2026-07-30T17:17:13.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 29,
+            "retweets": 31,
+            "likes": 1017,
+            "views": 270497
+          },
+          "media": [],
+          "quotedPost": {
+            "id": "2082577277246972300",
+            "url": "https://x.com/OpenAI/status/2082577277246972300",
+            "handle": "OpenAI",
+            "authorName": "OpenAI",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_normal.jpg",
+            "verified": true,
+            "text": "After deployment, we applied GPT-5.6 Sol to advance the frontier of efficiency by making itself more efficient to run. \n\nThe results:\n- 20% lower serving costs from production GPU kernel improvements.\n- 15%+ better token-generation efficiency from improved speculative decoding.",
+            "createdAt": "2026-07-29T21:21:29.000Z",
+            "ageDays": 4,
+            "metrics": {
+              "replies": 578,
+              "retweets": 917,
+              "likes": 17197,
+              "views": 4938546
+            },
+            "media": []
+          }
+        },
+        {
+          "id": "2082879614532370847",
+          "url": "https://x.com/OpenAI/status/2082879614532370847",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "https://t.co/bqoF4ftCpT",
+          "createdAt": "2026-07-30T17:22:52.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 22,
+            "retweets": 21,
+            "likes": 616,
+            "views": 147278
+          },
+          "media": []
+        },
+        {
+          "id": "2082866778774921261",
+          "url": "https://x.com/OpenAI/status/2082866778774921261",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "RT @jxnlco: one of the most beautiful things about OpenAI is that every employee really has a voice.\n\ni wanted to capture what it feels lik…",
+          "createdAt": "2026-07-30T16:31:52.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 0,
+            "retweets": 221,
+            "likes": 0,
+            "views": 47695
+          },
+          "media": []
+        },
+        {
+          "id": "2082616636989952217",
+          "url": "https://x.com/OpenAI/status/2082616636989952217",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "GPT-5.6 Sol has been used to solve open problems in mathematics. So why was it struggling with ARC-AGI-3, a benchmark of 2D puzzle games?\n\nWe investigated. The harness was not letting it remember what it had learned. \n\nWe found that enabling two API settings tripled our scores with 6x fewer output tokens.",
+          "createdAt": "2026-07-29T23:57:54.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 379,
+            "retweets": 582,
+            "likes": 9379,
+            "views": 1163505
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082615246855053312/vid/avc1/1920x1080/Fz1gCO95eEaN_qPu.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082616641834422740",
+          "url": "https://x.com/OpenAI/status/2082616641834422740",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "A benchmark score reflects the model as well as the harness and settings used to run it.\n\nFor long-running agents, retaining reasoning and compacting context lets the model build on what it has already learned. https://t.co/JBIKCKrUfw",
+          "createdAt": "2026-07-29T23:57:55.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 25,
+            "retweets": 34,
+            "likes": 705,
+            "views": 117728
+          },
+          "media": []
+        },
+        {
+          "id": "2082616643394703682",
+          "url": "https://x.com/OpenAI/status/2082616643394703682",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "We hope these experiments serve as a reminder that evals rarely measure models in isolation—they also measure a bundle of less visible choices about API settings, harness design, and prompting.\n\nIf you’re an API developer trying to maximize performance, we recommend using the same settings that we deploy in our own products:\n- Use our Responses API, not our legacy Chat \n- Completions API\n- Retain reasoning\n- Use compaction\n\nIf you want to test your own mettle against frontier models, try the public games yourself at https://t.co/Q4yvJr1yZm",
+          "createdAt": "2026-07-29T23:57:55.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 28,
+            "retweets": 31,
+            "likes": 743,
+            "views": 108100
+          },
+          "media": []
+        },
+        {
+          "id": "2082577277246972300",
+          "url": "https://x.com/OpenAI/status/2082577277246972300",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "After deployment, we applied GPT-5.6 Sol to advance the frontier of efficiency by making itself more efficient to run. \n\nThe results:\n- 20% lower serving costs from production GPU kernel improvements.\n- 15%+ better token-generation efficiency from improved speculative decoding.",
+          "createdAt": "2026-07-29T21:21:29.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 578,
+            "retweets": 917,
+            "likes": 17197,
+            "views": 4938546
+          },
+          "media": []
+        },
+        {
+          "id": "2082577278450676080",
+          "url": "https://x.com/OpenAI/status/2082577278450676080",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "These optimizations across our stack compound to unlock the most performant models at every point in the cost-intelligence curve. \nhttps://t.co/tcv8oo0z7G",
+          "createdAt": "2026-07-29T21:21:30.000Z",
+          "ageDays": 4,
+          "metrics": {
+            "replies": 19,
+            "retweets": 69,
+            "likes": 1645,
+            "views": 375641
+          },
+          "media": []
+        },
+        {
+          "id": "2082516370949062989",
+          "url": "https://x.com/OpenAI/status/2082516370949062989",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "We’re giving scientists, mathematicians, and engineers free access to our frontier models—starting with 10,000 researchers and expanding to 100,000 through 2027.\n\nChatGPT for Academic Researchers is built to accelerate discovery across disciplines. https://t.co/nrHn1no0wQ",
+          "createdAt": "2026-07-29T17:19:28.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 662,
+            "retweets": 1237,
+            "likes": 10174,
+            "views": 3310868
+          },
+          "media": [
+            {
+              "type": "video",
+              "url": "https://video.twimg.com/amplify_video/2082514978586963969/vid/avc1/3840x2160/VcCS2D8-dGb0odps.mp4"
+            }
+          ]
+        },
+        {
+          "id": "2082516372656111654",
+          "url": "https://x.com/OpenAI/status/2082516372656111654",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "We believe the benefits of frontier AI should not be concentrated in a few companies and well-resourced labs. Researchers know their fields best. Our role is to put powerful tools in their hands and help accelerate their work.\n\nThe program will help researchers take on the hardest problems, accelerate discovery, and improve productivity across their work, from preparing grant applications to testing hypotheses.",
+          "createdAt": "2026-07-29T17:19:29.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 46,
+            "retweets": 46,
+            "likes": 845,
+            "views": 195573
+          },
+          "media": []
+        },
+        {
+          "id": "2082516374010974228",
+          "url": "https://x.com/OpenAI/status/2082516374010974228",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "Participants will receive access to our frontier models, including our GPT-5.6 family of models. \n\nEach workspace includes business-grade privacy and security protections. Researcher data is not used to train our models by default, and participants can invite up to four collaborators.\n\nThe program also includes training, hands-on support, and opportunities to learn from other researchers. https://t.co/CFit8f79Nw",
+          "createdAt": "2026-07-29T17:19:29.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 89,
+            "retweets": 72,
+            "likes": 959,
+            "views": 210013
+          },
+          "media": []
+        },
+        {
+          "id": "2082263717916586117",
+          "url": "https://x.com/OpenAI/status/2082263717916586117",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "We quietly released the open-source Codex Security CLI, but Hacker News found it before we had a chance to share it here...\n\nYou can now use it to scan repositories, track findings across runs, verify fixes, and add security checks to CI/CD. \n\nThis is an early release, and we're listening to your feedback as we continue improving it.",
+          "createdAt": "2026-07-29T00:35:31.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 457,
+            "retweets": 1213,
+            "likes": 13637,
+            "views": 1306224
+          },
+          "media": [
+            {
+              "type": "photo",
+              "url": "https://pbs.twimg.com/media/HOWvAa-bAAAw2hd.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2082263719460094127",
+          "url": "https://x.com/OpenAI/status/2082263719460094127",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "Install the open-source Codex Security CLI,:\nnpm install @OpenAI/codex-security\n\nOr start with:\n\nnpx @OpenAI/codex-security@latest --help\n\nNPM: https://t.co/6HyE4QU7rv",
+          "createdAt": "2026-07-29T00:35:31.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 22,
+            "retweets": 44,
+            "likes": 562,
+            "views": 153298
+          },
+          "media": []
+        },
+        {
+          "id": "2082263720777101505",
+          "url": "https://x.com/OpenAI/status/2082263720777101505",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "Source + docs: https://t.co/vdxdROAl9O",
+          "createdAt": "2026-07-29T00:35:32.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 21,
+            "retweets": 45,
+            "likes": 507,
+            "views": 125931
+          },
+          "media": []
+        },
+        {
+          "id": "2082208694142730340",
+          "url": "https://x.com/OpenAI/status/2082208694142730340",
+          "handle": "OpenAI",
+          "authorName": "OpenAI",
+          "verified": true,
+          "text": "At the core of our mission is working through how to ensure increasingly powerful AI benefits everyone. \n\nWe believe that, at some point in the future, AI acceleration for frontier model development may be so high that the world will need to pace the rate of AI advancement. \n\nWe hope to contribute to work led by the U.S. government, alongside other labs and the open-source community, to develop the tools and mechanisms that could make that possible.\n\nhttps://t.co/pMCtiQjMoo",
+          "createdAt": "2026-07-28T20:56:52.000Z",
+          "ageDays": 5,
+          "metrics": {
+            "replies": 806,
+            "retweets": 481,
+            "likes": 4121,
+            "views": 1904616
+          },
+          "media": []
+        }
+      ]
+    },
+    "top": {
+      "endpoint": "skipped",
+      "requested": 0,
+      "returned": 0,
+      "cursorAvailable": false,
+      "posts": []
+    }
+  },
+  "evidenceGaps": [
+    "No exact-handle Top posts returned."
+  ]
+}

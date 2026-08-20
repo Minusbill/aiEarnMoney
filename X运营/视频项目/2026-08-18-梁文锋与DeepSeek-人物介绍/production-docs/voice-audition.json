@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.2",
+  "purpose": "当前定稿的同稿二选一盲听：比较 pitch 0 与 pitch -1 两种音色亮度；只用于等响度盲听，不替代正式旁白。",
+  "generationGate": {
+    "pilotReviewFile": "production-docs/pilot/pilot-review.json",
+    "coverContractFile": "production-docs/cover.json"
+  },
+  "input": "production-docs/narration.txt",
+  "baseManifest": "production-docs/narration.json",
+  "speedRatio": -3,
+  "output": "audio/auditions/2026-08-19-final-2way/index.json",
+  "takes": [
+    {
+      "id": "candidate-a-pitch0",
+      "label": "A",
+      "voice": "xiaohe2",
+      "performance": {
+        "delivery": "自然、有力量的成年女性中文讲解。开场从结果切入，干脆利落；人物经历平稳清晰；2023 年的决定处放慢；V2、V3、R1 逐步抬起；讲到 DeepSeek 时刻是全片最高点，语速稍快、力度最强；结尾三句逐步抬高，最后一句“只是开始”收在余劲里。不喊口号，不播音腔。",
+        "emphasisPhrases": [
+          "DeepSeek 时刻",
+          "做研究，做探索",
+          "首先是敢",
+          "R1",
+          "AI 的 Sputnik moment",
+          "不可能永远处在跟随的位置",
+          "中国 AI 的崛起",
+          "只是开始"
+        ],
+        "pausePolicy": "每个时间节点后稍作停顿；DeepSeek 时刻前后留白半拍；句号后自然停顿；“只是开始”前留一拍。",
+        "pitchRatio": 0
+      }
+    },
+    {
+      "id": "candidate-b-pitch-1",
+      "label": "B",
+      "voice": "xiaohe2",
+      "performance": {
+        "delivery": "自然、有力量的成年女性中文讲解。开场从结果切入，干脆利落；人物经历平稳清晰；2023 年的决定处放慢；V2、V3、R1 逐步抬起；讲到 DeepSeek 时刻是全片最高点，语速稍快、力度最强；结尾三句逐步抬高，最后一句“只是开始”收在余劲里。不喊口号，不播音腔。",
+        "emphasisPhrases": [
+          "DeepSeek 时刻",
+          "做研究，做探索",
+          "首先是敢",
+          "R1",
+          "AI 的 Sputnik moment",
+          "不可能永远处在跟随的位置",
+          "中国 AI 的崛起",
+          "只是开始"
+        ],
+        "pausePolicy": "每个时间节点后稍作停顿；DeepSeek 时刻前后留白半拍；句号后自然停顿；“只是开始”前留一拍。",
+        "pitchRatio": -1
+      }
+    }
+  ]
+}

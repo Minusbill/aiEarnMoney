@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "silent_visual_assembly_pilot",
+  "status": "pending_human_review",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "frameLockedDurationSec": 28.266667,
+  "renderedMediaDurationSec": 28.309333,
+  "timingAuthority": "frame_locked_visual_timeline",
+  "renderer": "remotion:UnitreeProductMotionBridgeV2",
+  "candidate": {
+    "file": "final/pilot-product/unitree-product-motion-bridge-v42-extended-continuity.mp4",
+    "fileSha256": "315264ebb0c1c198c8418a4ccb9b0d7e2875a338f2154a3f87336009e89ce402",
+    "qaFile": "final/pilot-product/unitree-product-motion-bridge-v42-extended-continuity-qa.json",
+    "motionReview": "final/pilot-product/motion-review-v42-extended-continuity/motion-review.json"
+  },
+  "narrationBoundary": "This silent candidate verifies extended factual product motion only. It is not mapped to the final narration, captions, or production-docs/timeline.json and cannot be published or substituted for the final product chapter.",
+  "beats": [
+    {
+      "id": "v42-g1-official-action",
+      "startFrame": 0,
+      "endFrame": 216,
+      "startSec": 0,
+      "endSec": 7.2,
+      "caption": "",
+      "intent": "Give the real G1 action enough uninterrupted viewing time before any product-page context."
+    },
+    {
+      "id": "v42-g1-public-page",
+      "startFrame": 216,
+      "endFrame": 288,
+      "startSec": 7.2,
+      "endSec": 9.6,
+      "caption": "",
+      "intent": "Briefly establish the actual public G1 product page without invented UI or post-capture camera drift."
+    },
+    {
+      "id": "v42-go2-rocky-terrain",
+      "startFrame": 288,
+      "endFrame": 444,
+      "startSec": 9.6,
+      "endSec": 14.8,
+      "caption": "",
+      "intent": "Hold the official Go2 rocky-terrain demonstration long enough to observe the product action."
+    },
+    {
+      "id": "v42-go2-public-page",
+      "startFrame": 444,
+      "endFrame": 516,
+      "startSec": 14.8,
+      "endSec": 17.2,
+      "caption": "",
+      "intent": "Briefly establish the actual public Go2 product page before changing to B2."
+    },
+    {
+      "id": "v42-b2-stairs",
+      "startFrame": 516,
+      "endFrame": 848,
+      "startSec": 17.2,
+      "endSec": 28.266667,
+      "caption": "",
+      "intent": "Let the complete B2 stair demonstration play, then remain on its same-source safe ending instead of cutting to a still or a black frame."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0",
+  "verdict": "review_required",
+  "humanReviewed": false,
+  "reviewer": "",
+  "reviewedAt": "",
+  "scope": "internal_v7_story_documentary_pilot",
+  "video": "final/pilot/story-documentary-v7/candidate-story-spine-v2-continuous.mp4",
+  "videoSha256": "c523a8a58f4ae0ba331d96412090e15966ae28b69162c17e662f2aa250b46612",
+  "replacedCandidate": {
+    "video": "final/pilot/story-documentary-v7/candidate-story-spine-v1.mp4",
+    "reason": "章节之间存在 0.4 秒全屏空白，不能作为连续人物片候选。"
+  },
+  "qa": {
+    "file": "final/pilot/story-documentary-v7/qa-v2-continuous.json",
+    "sha256": "d77d1941b480887f0bc94259db5b8c9f9b9b991316456515875815ff8f56ba85",
+    "fullDecode": "pass",
+    "durationSec": 124.288,
+    "transientVisualFlash": "pass",
+    "sustainedVisualChanges": {
+      "count": 31,
+      "status": "pending_human_review",
+      "note": "包括章节不透明切换及已登记的源内连续构图变化。"
+    }
+  },
+  "motionReview": {
+    "reportFile": "final/pilot/story-documentary-v7/motion-review-v2-continuous/motion-review.json",
+    "reportSha256": "dcb991e72d915af749d426325b297f1c4023577e1744058b2532581bb62fb100",
+    "reviewStatus": "pending_human_review"
+  },
+  "requiredHumanChecks": [
+    "不看文稿，能否复述同一条变化：2006 年想争取上场机会，后来让自己创办品牌做出的车上场。",
+    "凯越段是否读成共同创业后的团队经历和达喀尔结果，而不是张雪个人或 ZXMOTO 的成绩。",
+    "重庆工厂与 820RR 是否自然承接到 WorldSSP，且 Debise、Evan Bros、820RR 的角色没有被混淆。",
+    "2006 年节目片尾的“有梦想就去追”是否只作为原片情绪回扣，不会被理解为张雪本人语录。",
+    "逐帧检查所有直接切换：没有全屏空白、两个可读状态重叠、抖动、焦点漂移或字幕压住源片文字。",
+    "确认临时 TTS 只用于 V7 编排试听，不构成现稿盲听选声或正式旁白。",
+    "确认 2006 节目、凯越视频和 WorldSBK 视频仍只用于内部候选，未获转载授权前不进入正式母版或发布版本。"
+  ]
+}

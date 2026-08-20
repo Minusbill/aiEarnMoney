@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0",
+  "purpose": "silent_visual_assembly_pilot",
+  "status": "pending_human_review",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 20,
+  "timingAuthority": "frame_locked_visual_timeline",
+  "narrationBoundary": "This silent pilot verifies factual product-motion assembly only. It is not mapped to the final narration and cannot substitute for production-docs/timeline.json.",
+  "beats": [
+    {
+      "id": "motion-01-g1-official-action",
+      "startFrame": 0,
+      "endFrame": 108,
+      "startSec": 0,
+      "endSec": 3.6,
+      "caption": "",
+      "intent": "Establish the real G1 action before any product-page explanation."
+    },
+    {
+      "id": "motion-02-g1-opaque-bridge",
+      "startFrame": 108,
+      "endFrame": 126,
+      "startSec": 3.6,
+      "endSec": 4.2,
+      "caption": "",
+      "intent": "Make the prior action unreadable before revealing the G1 public page."
+    },
+    {
+      "id": "motion-03-g1-public-page",
+      "startFrame": 126,
+      "endFrame": 180,
+      "startSec": 4.2,
+      "endSec": 6,
+      "caption": "",
+      "intent": "Hold the actual G1 public-page state without synthetic UI or camera drift."
+    },
+    {
+      "id": "motion-04-go2-opaque-bridge",
+      "startFrame": 180,
+      "endFrame": 198,
+      "startSec": 6,
+      "endSec": 6.6,
+      "caption": "",
+      "intent": "Separate the G1 page from the distinct Go2 product."
+    },
+    {
+      "id": "motion-05-go2-official-action",
+      "startFrame": 198,
+      "endFrame": 280,
+      "startSec": 6.6,
+      "endSec": 9.333333,
+      "caption": "",
+      "intent": "Establish the existing continuous Go2 official action and its same-file held end state."
+    },
+    {
+      "id": "motion-06-go2-page-opaque-bridge",
+      "startFrame": 280,
+      "endFrame": 298,
+      "startSec": 9.333333,
+      "endSec": 9.933333,
+      "caption": "",
+      "intent": "Separate Go2 action from the public page with one opaque readable state."
+    },
+    {
+      "id": "motion-07-go2-public-page",
+      "startFrame": 298,
+      "endFrame": 384,
+      "startSec": 9.933333,
+      "endSec": 12.8,
+      "caption": "",
+      "intent": "Hold the real Go2 public-page state."
+    },
+    {
+      "id": "motion-08-b2-opaque-bridge",
+      "startFrame": 384,
+      "endFrame": 402,
+      "startSec": 12.8,
+      "endSec": 13.4,
+      "caption": "",
+      "intent": "Separate Go2 from the B2 public outdoor run."
+    },
+    {
+      "id": "motion-09-b2-public-outdoor-run",
+      "startFrame": 402,
+      "endFrame": 600,
+      "startSec": 13.4,
+      "endSec": 20,
+      "caption": "",
+      "intent": "Use the v33 single-state B2 outdoor source through its same-file safe ending."
+    }
+  ]
+}

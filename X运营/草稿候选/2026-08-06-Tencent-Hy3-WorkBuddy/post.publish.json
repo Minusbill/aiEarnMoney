@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T03:50:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tencent-Hy3-WorkBuddy/post.md",
+    "sha256": "57be3aae4a0926201085c06380c4fe32b1d205866f4985589f8576b949101269"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Tencent Hy3 接入 WorkBuddy 国际版",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "f799919aa9648159e18cafac7f0cff9d6df8d8557be3cc122c5dd035579b16c9",
+    "body_start_sentinel": "TechNode 报道，腾讯把 Hy3 接进了 WorkBuddy 国际版，全球用户可限时免费使用到 8 月 31 日（太平洋时间）。",
+    "body_end_sentinel": "来源：https://technode.com/2026/08/05/tencent-rolls-out-hy3-in-workbuddys-international-edition-with-limited-time-free-access/",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:57.400Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration.txt",
+  "audioFile": "audio/auditions/unitree-deep-pilot-minus5.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 48000,
+  "performance": {
+    "delivery": "自然、有好奇心的成年女性科技讲解者，像纯纯AI向朋友解释一个被春晚标签遮住的机器人公司。第一句平稳，问句轻微上扬，‘按下暂停’有动作感，不用播音腔。",
+    "emphasisPhrases": [
+      "关键节点",
+      "真的只会跳秧歌吗",
+      "按下暂停",
+      "究竟是一家什么公司"
+    ],
+    "pausePolicy": "‘只会跳秧歌吗’后留 0.3–0.45 秒，‘按下暂停’后留短气口；不拖字、不吞字。",
+    "sectionId": "unitree-deep-pilot-xiaohe-minus5-v1",
+    "contextTexts": [
+      "自然、有好奇心的成年女性科技讲解者，像纯纯AI向朋友解释一个被春晚标签遮住的机器人公司。第一句平稳，问句轻微上扬，‘按下暂停’有动作感，不用播音腔。",
+      "需要自然强调的词语：关键节点、真的只会跳秧歌吗、按下暂停、究竟是一家什么公司。",
+      "停顿策略：‘只会跳秧歌吗’后留 0.3–0.45 秒，‘按下暂停’后留短气口；不拖字、不吞字。"
+    ]
+  },
+  "measured": {
+    "durationSec": 11.616,
+    "sha256": "a4143da6ed4b03760923ffe33f395302e275f9fca0fb02891283dda9ec410139",
+    "codec": "mp3"
+  },
+  "beats": [],
+  "sourceTextSha256": "1e452ce73a0161ee5a750275b6c6311f07ae6ddf5093daf1f2bdfe7dc00c041a",
+  "generatedAt": "2026-08-13T01:35:45.419Z",
+  "ttsChars": 62
+}

@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "status": "active",
+  "policy": "relative_to_shot_start",
+  "bgm": null,
+  "events": [
+    {
+      "id": "threejs-kove-branch-whoosh",
+      "scope": "final/pilot/threejs-timeline-v3/candidate-v4-racing.mp4",
+      "shot": "凯越共同创业至达喀尔支线",
+      "relativeFrame": 142,
+      "file": "audio/sfx/threejs-timeline-kove-branch-whoosh.mp3",
+      "action": "铜色支线的三段加速脉冲开始时，以短促掠过声强调路径推进。",
+      "license": "Pixabay Content License；随 media-use 工具提供。",
+      "nonDiegetic": true
+    },
+    {
+      "id": "threejs-worldssp-riser",
+      "scope": "final/pilot/threejs-timeline-v3/candidate-v4-racing.mp4",
+      "shot": "ZXMOTO 支线进入 WorldSSP",
+      "relativeFrame": 278,
+      "file": "audio/sfx/threejs-timeline-worldssp-riser.mp3",
+      "action": "从重庆节点之后开始低音量抬升，在 2026 年节点落点前达到峰值。",
+      "license": "Pixabay Content License；随 media-use 工具提供。",
+      "nonDiegetic": true
+    },
+    {
+      "id": "threejs-worldssp-impact",
+      "scope": "final/pilot/threejs-timeline-v3/candidate-v4-racing.mp4",
+      "shot": "WorldSSP 节点落点",
+      "relativeFrame": 438,
+      "file": "audio/sfx/threejs-timeline-worldssp-impact.mp3",
+      "action": "2026 年终点节点与赛事事实窗口建立时，以低频落点收住画面。",
+      "license": "Pixabay Content License；随 media-use 工具提供。",
+      "nonDiegetic": true
+    }
+  ],
+  "notes": "仅用于 Three.js 代表段赛车节奏试验，全部为非同期声，不代表发动机、赛场、观众或赛事转播音。当前没有 BGM；BGM 必须先完成授权与人声遮蔽试听，再进入正式片。"
+}

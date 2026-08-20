@@ -1,0 +1,12 @@
+{
+  "platform": "x",
+  "account": "@memegoai",
+  "content_kind": "quote-post",
+  "published_at": "2026-08-03T09:37:00+08:00",
+  "published_url": "https://x.com/memegoai/status/2084091154434490541",
+  "quoted_status_url": "https://x.com/SakanaAILabs/status/2084078649062641773",
+  "official_source_url": "https://sakana.ai/namazu/",
+  "attached_media_count": 0,
+  "quoted_official_media_preserved": true,
+  "prepublish_gate": "PASS"
+}

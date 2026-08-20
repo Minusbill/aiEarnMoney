@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T11:33:36+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/Kimi-K3-DeepSeek-V4-中国大模型国际地位-2026-08-03/公众号文章.md",
+    "sha256": "d8b8974b4c9bd6df469559fcc4e67f074bdc98f7cd03d821fc63504f215ec9cd"
+  },
+  "content": {
+    "kind": "report",
+    "title": "X上刷屏后，Kimi K3、DeepSeek V4把中国大模型推到了哪？",
+    "summary": "",
+    "body_heading": "公众号正文",
+    "body_sha256": "7a30bab8fab2ef942b3b0c4c7e02aa08c46630823c047c29d4922b24156df671",
+    "body_start_sentinel": "过去一周，X 上关于中国大模型的讨论很难错过。",
+    "body_end_sentinel": "信息截止：2026 年 8 月 3 日 10:40，Asia/Shanghai。模型、页面下载量、API 状态与 X 互动数据会继续变化。",
+    "sections": [
+      "一、X为什么会被这两款中国模型点燃",
+      "二、已经进入第一排，但还没有统一的世界第一",
+      "三、下载、量化和API上架，比一次刷榜更重要",
+      "四、最值得看的信号：外国团队开始拿中国模型做底座",
+      "五、中国大模型现在到底站在哪",
+      "主要资料"
+    ],
+    "expected_image_count": 5,
+    "images": [
+      {
+        "index": 1,
+        "alt": "Kimi K3 官方技术报告与基准概览",
+        "source": "images/02-Kimi-K3-官方技术报告.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/Kimi-K3-DeepSeek-V4-中国大模型国际地位-2026-08-03/images/02-Kimi-K3-官方技术报告.jpg",
+        "exists": true,
+        "sha256": "1057308f82a14dfa2bcc6c81799a92221c4ac7d6766bf4a7fcc0b2bfe64bf160"
+      },
+      {
+        "index": 2,
+        "alt": "DeepSeek V4-Flash 0731 官方评测表",
+        "source": "images/03-DeepSeek-V4-Flash-官方评测.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/Kimi-K3-DeepSeek-V4-中国大模型国际地位-2026-08-03/images/03-DeepSeek-V4-Flash-官方评测.jpg",
+        "exists": true,
+        "sha256": "d957a79db49c9295d6f3838831c0ba4fe03079ea2968a16867134aefcb3816af"
+      },
+      {
+        "index": 3,
+        "alt": "Together AI 上的 Kimi K3 产品页官方卡片",
+        "source": "images/04-Together-Kimi-K3.jpeg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/Kimi-K3-DeepSeek-V4-中国大模型国际地位-2026-08-03/images/04-Together-Kimi-K3.jpeg",
+        "exists": true,
+        "sha256": "eac4ddcf16fce8e49b833110ca5f57dc05dc88fcc89508a16baeec8d49b5195e"
+      },
+      {
+        "index": 4,
+        "alt": "Together AI 上的 DeepSeek V4 Pro 产品页官方卡片",
+        "source": "images/05-Together-DeepSeek-V4-Pro.jpeg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/Kimi-K3-DeepSeek-V4-中国大模型国际地位-2026-08-03/images/05-Together-DeepSeek-V4-Pro.jpeg",
+        "exists": true,
+        "sha256": "b1a8e50f65dee3c18b6544b6b3efb703c79794855070f766d57de92ed0226684"
+      },
+      {
+        "index": 5,
+        "alt": "Sakana Namazu 官方产品图",
+        "source": "images/06-Sakana-Namazu.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/Kimi-K3-DeepSeek-V4-中国大模型国际地位-2026-08-03/images/06-Sakana-Namazu.png",
+        "exists": true,
+        "sha256": "c53d660eab6a8b7452ad42abb3a89c07049851806c87df65b42c2377047be422"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "wechat",
+      "mode": "publish",
+      "account": "纯纯AI"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "title_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

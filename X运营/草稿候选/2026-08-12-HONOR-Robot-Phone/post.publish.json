@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-12T14:23:37+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-12-HONOR-Robot-Phone/post.md",
+    "sha256": "eda13d05868882f2d89ae457c5560404ae247912126e52e6e45d660c50f0327d"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "荣耀 Robot Phone",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "fb5efa0c0857914b7a87d19b439bec285fdad9653b01a0f25db3df46a0d51e05",
+    "body_start_sentinel": "荣耀今天发布 Robot Phone，手机开始长出一套会转动的镜头结构。",
+    "body_end_sentinel": "官网：https://www.honor.com/cn/phones/honor-robot-phone/ 发布会：https://www.honor.com/cn/activity/honor-robotphone-launch/",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-12T06:36:35.882Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

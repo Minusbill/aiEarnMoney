@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-04T23:20:23+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-04-Anthropic-Volta算力合同/post.md",
+    "sha256": "c4b98f83a2d649169729918da30b5802d0b5e063a7f366507156d7c411ae37f7"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Anthropic 与 Volta：钱的方向别看反",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "f0a6efec0b4cdac407c4bbfa928f528724931d84ce81fa98bf8551ae94b8432e",
+    "body_start_sentinel": "这不是 Anthropic 再融资。",
+    "body_end_sentinel": "钱的方向变了：模型公司先锁机房和芯片。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:55.819Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

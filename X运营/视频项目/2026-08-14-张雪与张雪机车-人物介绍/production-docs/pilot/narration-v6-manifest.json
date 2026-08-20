@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v6_story_documentary_pilot",
+  "status": "planned",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v6-internal-pilot",
+    "delivery": "自然、成熟、有温度的成年人讲述。语速稳，不播报，不激昂喊口号。原声资料段前后留气口，让观众先看清事实。",
+    "emphasisPhrases": ["进入车队", "与合伙人共同创立凯越", "三辆赛车全部抵达终点", "两场分站胜利"],
+    "pausePolicy": "每个年份和主体关系读清；资料段前后留自然停顿；型号、车手和车队不要吞读。"
+  },
+  "takes": [
+    {"id": "a", "input": "production-docs/pilot/narration-v6-voice-a.txt", "output": "audio/pilot/v6-voice-a.mp3", "manifest": "production-docs/pilot/narration-v6-voice-a.json"},
+    {"id": "b", "input": "production-docs/pilot/narration-v6-voice-b.txt", "output": "audio/pilot/v6-voice-b.mp3", "manifest": "production-docs/pilot/narration-v6-voice-b.json"},
+    {"id": "c", "input": "production-docs/pilot/narration-v6-voice-c.txt", "output": "audio/pilot/v6-voice-c.mp3", "manifest": "production-docs/pilot/narration-v6-voice-c.json"},
+    {"id": "d", "input": "production-docs/pilot/narration-v6-voice-d.txt", "output": "audio/pilot/v6-voice-d.mp3", "manifest": "production-docs/pilot/narration-v6-voice-d.json"},
+    {"id": "e", "input": "production-docs/pilot/narration-v6-voice-e.txt", "output": "audio/pilot/v6-voice-e.mp3", "manifest": "production-docs/pilot/narration-v6-voice-e.json"}
+  ],
+  "boundary": "五段均是代表段临时口播，不是正式旁白，不触碰 production-docs/narration.txt 或 audio/narration.mp3。"
+}

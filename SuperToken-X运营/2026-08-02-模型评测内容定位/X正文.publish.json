@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-02T22:11:31+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-模型评测内容定位/X正文.md",
+    "sha256": "e0058345425d9f1c40fd56c785fa086ca517b118577b5120147cf14d98b5eb13"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "SuperToken 模型观察：评测方法",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "e03e512a2b694c709e2f0721338a975bdf0fab03da1f7ccf1c1fa6bb104b12cd",
+    "body_start_sentinel": "AI 评测最容易误导人的地方：同一个模型，只跑一遍，就开始排座次。",
+    "body_end_sentinel": "不急着说谁最强。先把每个任务该从谁开始试，说清楚。",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "SuperToken 模型观察方法卡",
+        "source": "模型评测方法卡-v2.png",
+        "role": "editorial_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/SuperToken-X运营/2026-08-02-模型评测内容定位/模型评测方法卡-v2.png",
+        "exists": true,
+        "sha256": "b0b335905424241751f72155991f3a20ff6256e4140c9cc60bffad8754cd51dc"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

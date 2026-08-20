@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0",
+  "status": "machine_aligned_pending_human_review",
+  "method": "whisper.cpp small zh sentence timestamps, then editorial sentence grouping",
+  "source": {
+    "audioFile": "audio/narration.mp3",
+    "audioSha256": "9c645ad81ee461eb28784bfbe563e8aac3ee21f6e685aa0f8c7aeeb57a89091d",
+    "audioDurationSec": 101.112,
+    "asrArtifact": "production-docs/alignment/whisper-small.json",
+    "asrModel": "ggml-small.bin",
+    "asrModelSha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b"
+  },
+  "rules": {
+    "captionStart": "aligned sentence start",
+    "captionEnd": "aligned sentence end; the final line may include tail silence",
+    "sceneBoundary": "the end of a completed narration thought, not an estimated duration",
+    "keyVisualAnchor": "never before the matching narrated phrase starts",
+    "knownAsrLimit": "ASR may normalize a few homophones; timestamps are used only after comparison with the authoritative narration text."
+  },
+  "changesFromReviewV3": [
+    {
+      "range": "00:03.10-00:17.30",
+      "finding": "Models, relation graph and entry scene were based on estimated cuts. The real sentences end at 00:03.36, 00:05.96, 00:13.84 and 00:17.12.",
+      "action": "Moved all three scene boundaries and captions to the measured sentence endpoints."
+    },
+    {
+      "range": "00:17.30-00:31.80",
+      "finding": "About scene began before the preceding entry sentence ended, and the numerical callouts could precede the stated numbers.",
+      "action": "About starts at 00:17.12; the numeric phrase is 00:22.44-00:26.48 and callouts are delayed into that phrase."
+    },
+    {
+      "range": "00:31.80-00:101.11",
+      "finding": "Pricing, decision, funding and close captions were grouped by planned beat lengths rather than spoken sentence boundaries.",
+      "action": "Rebuilt captions and scene boundaries from the ASR sentence map."
+    }
+  ],
+  "postRenderVerification": {
+    "status": "machine_aligned_pending_human_review",
+    "reviewCandidate": "final/review-v6/openrouter-full-review-v6.mp4",
+    "videoSha256": "e0c598a8dd2b9d143cc14991648a0658e15f578824e82089378c89580456dcbd",
+    "audioPackaging": "Remotion visual render followed by a fresh AAC encode from the approved Volcengine source narration; the packaged audio is not reused from the Remotion render.",
+    "audioSync": {
+      "verifier": "X运营/视频项目/verify-video.mjs --reference-audio",
+      "toleranceMs": 20,
+      "windows": 5,
+      "maxAbsoluteOffsetMs": 0,
+      "offsetRangeMs": 0,
+      "sourceNarrationSha256": "9c645ad81ee461eb28784bfbe563e8aac3ee21f6e685aa0f8c7aeeb57a89091d"
+    },
+    "regressionEvidence": {
+      "candidate": "final/review-v5/openrouter-full-review-v5.mp4",
+      "finding": "The prior Remotion-packaged AAC audio lagged the approved narration by a constant 2048 samples / 42.667 ms in five windows.",
+      "result": "Rejected by the 20 ms audio-sync threshold."
+    },
+    "transitionFix": "Chapter wipes now begin at the measured previous-sentence endpoint instead of 10 frames early; the opaque wipe lasts 12 frames."
+  },
+  "manualChecksRequired": [
+    "试听 00:03.36、00:13.84、00:17.12、00:31.84、00:47.84、00:69.56、00:86.96 的字幕与画面切点。",
+    "确认字幕没有在一句话尚未说完时切走，也没有在内容说完后滞留超过自然停顿。",
+    "确认 About 和 Pricing 的高亮均在旁白说到对应对象之后出现。"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T13:13:39+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-Qwen-Image-3.0-Pro-fal/post.md",
+    "sha256": "adb68e40d5db585ba7f13dc7f3576ca4ececa1d09d2aabc5d2548d592ffcf50a"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "Qwen-Image-3.0-Pro 接入 fal",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "333e88185f17bbcc22434f63e7c2684a267d4b527577acb5e9e7d7bf3f13acd5",
+    "body_start_sentinel": "Qwen-Image-3.0-Pro 又多了一条可直接试的入口：fal。",
+    "body_end_sentinel": "对开发者更实在的是入口变了：可以从 Qwen Cloud 之外比较 fal 的 API、价格和限额。当前我还没跑这条链路，先把“能在哪调用”和“效果到底怎样”分开。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "draft",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

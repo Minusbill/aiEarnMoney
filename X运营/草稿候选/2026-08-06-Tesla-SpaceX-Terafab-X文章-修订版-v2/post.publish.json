@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-06T19:25:30.146Z",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版-v2/post.md",
+    "sha256": "f4971e0988e864f1609fefe5dd23ceadf35f4097dd73dc58caa2cfe3b52b862e"
+  },
+  "content": {
+    "kind": "report",
+    "title": "Terafab 是什么？Tesla、SpaceX 正在德州规划的芯片制造项目",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "7a23b31dcf1d60264fbd7a9c737ac64bacebc5c71df6df112f6d7a4c15fc6706",
+    "body_start_sentinel": "先纠正一个称呼：Terafab 不是一家独立公司",
+    "body_end_sentinel": "本文中的五张图均来自 Terafab 官方网站公开的项目规划视觉，展示的是设想与规模口径，不是已建成工厂的实拍。",
+    "sections": [],
+    "expected_image_count": 5,
+    "images": [
+      {
+        "index": 1,
+        "alt": "Terafab 官方规划概念图",
+        "source": "images/terafab-site-render.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版-v2/images/terafab-site-render.jpg",
+        "exists": true,
+        "sha256": "4ee7a1f30d218c34d62921778c05671decfb1e9f161bada8e0f272d098591f65"
+      },
+      {
+        "index": 2,
+        "alt": "AI5 官方应用概念图",
+        "source": "images/chip-ai5.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版-v2/images/chip-ai5.png",
+        "exists": true,
+        "sha256": "1760919b13df6876c3ffd492bc9d0f00b5918ab652ebf7eef2fb0b800e79237e"
+      },
+      {
+        "index": 3,
+        "alt": "AI6 官方应用概念图",
+        "source": "images/chip-ai6.png",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版-v2/images/chip-ai6.png",
+        "exists": true,
+        "sha256": "d498c1b48572d476894c214353d4b74f2421e63f57aa86ef01b6f9dec57bc7d9"
+      },
+      {
+        "index": 4,
+        "alt": "Terafab 规划面积对比图",
+        "source": "images/terafab-area-comparison-supertoken.png",
+        "role": "original_data_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版-v2/images/terafab-area-comparison-supertoken.png",
+        "exists": true,
+        "sha256": "95a2abae29b18a529cc58966f1797f6aa6a6629d14cd23818b45f34e38ced8dd"
+      },
+      {
+        "index": 5,
+        "alt": "D3 官方空间计算概念图",
+        "source": "images/chip-d3.jpg",
+        "role": "official_evidence",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Tesla-SpaceX-Terafab-X文章-修订版-v2/images/chip-d3.jpg",
+        "exists": true,
+        "sha256": "8a25f8c27ea97719ce573bb2039c58b287af68c8ab71ad9980683c306eed71a4"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-06T19:30:01.121Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

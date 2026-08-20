@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/narration.txt",
+  "sourceScript": "production-docs/script.md",
+  "sourceDerivation": "narration-from-script@1",
+  "audioFile": "audio/narration.mp3",
+  "provider": "volcengine_seed",
+  "voice": { "id": "xiaohe2", "label": "小何 2.0 / B版自然科技讲解" },
+  "speedRatio": -5,
+  "performance": {
+    "delivery": "自然、成熟、亲近的成年女性科技讲解者。像一位有准备但不背稿的编辑，把复杂操作讲给坐在旁边的观众听。解释句放松展开，短结论清楚落下；不用播音腔、朗诵腔、带货腔和填充口头禅。",
+    "emphasisPhrases": ["SuperToken", "真实请求", "图片", "视频", "后台记录"],
+    "pausePolicy": "问句后留 0.35–0.50 秒；同一观点内自然换气；产品、结果、后台切换处留短气口；章节结尾留 0.55–0.80 秒。不加速赶时间，不拉长尾音。",
+    "contextTexts": ["用 SuperToken 官方产品教程的自然、成熟、亲近的科技讲解语气，先把操作问题讲清，再顺着真实状态推进；数字和配置有停顿但不播报，不把文档说明说成请求成功。"],
+    "sectionId": ""
+  },
+  "measured": { "durationSec": null, "sha256": "", "codec": "" },
+  "beats": []
+}

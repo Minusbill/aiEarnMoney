@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T00:55:41+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/DeepSeek-V4-Flash-公众号与X-2026-08-02/X正文.md",
+    "sha256": "b87096fb25162ed088678a23c37444904e3d68d1d3210edef0fd48f975c14dc8"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "DeepSeek V4-Flash：它先接进了 Codex",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "f4ee0890216107457ba3b0d67859e3b9f6f8acc66c30d257d7fc5fcd4dfeaa8d",
+    "body_start_sentinel": "DeepSeek 这次新 Flash，我更在意的不是 82.7，而是它先接到了 Codex。👀",
+    "body_end_sentinel": "官方来源 DeepSeek API Change Log",
+    "sections": [],
+    "expected_image_count": 1,
+    "images": [
+      {
+        "index": 1,
+        "alt": "图表：DeepSeek V4-Flash 的 Codex 接入字段",
+        "source": "images/02-codex-entry-v3.png",
+        "role": "data_or_boundary_chart",
+        "is_local": true,
+        "absolute_path": "/Users/bill/Documents/AI赚钱/DeepSeek-V4-Flash-公众号与X-2026-08-02/images/02-codex-entry-v3.png",
+        "exists": true,
+        "sha256": "1fc6ee6c7ac4c6a079c133fbc2b61390f44c89a998b2aa06e7005b6901350a54"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  }
+}

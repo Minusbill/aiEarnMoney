@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-05T03:50:14+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-05-SpaceX-NVIDIA-Starmind-AI1/post.md",
+    "sha256": "2ab7798a3218db73f541cc829082ce9d22bfca787601fb79dc128624fe24eafb"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "SpaceX 与 NVIDIA 的 Starmind AI1 卫星计算载荷",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "17114d72776c7bc28eb1986e6bbc96525a3648b393910c00bdba9d93e9b47a16",
+    "body_start_sentinel": "太空数据中心还没上天，GPU 和 CPU 的位置先定了。",
+    "body_end_sentinel": "公开信息目前只到“合作与载荷设计”。发射时间、星座规模和算力怎么对外提供，都还没有答案。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "image_hashes_exact",
+    "account_exact",
+    "authorized_mode_exact",
+    "body_start_present",
+    "body_end_present",
+    "section_order_preserved",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "post_text_exact"
+  ],
+  "validation": {
+    "valid": false,
+    "errors": [
+      {
+        "gate": "body_sha256",
+        "detail": "required_gates is missing this mandatory gate"
+      },
+      {
+        "gate": "body_sha256",
+        "detail": "content.body_sha256 does not match the body Markdown"
+      },
+      {
+        "gate": "post_text_exact",
+        "detail": "x.observed.json body_text does not match post.md"
+      }
+    ],
+    "warnings": [],
+    "validatedAt": "2026-08-06T00:36:56.814Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "internal_v6_story_documentary_pilot",
+  "status": "generated_unreviewed",
+  "voice": {
+    "id": "xiaohe2",
+    "label": "小何 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 24000,
+  "performance": {
+    "sectionId": "zhangxue-v6-internal-pilot-c",
+    "delivery": "自然、成熟、有温度的成年人讲述。凯越段有车走向沙漠赛场的开阔感，随后平静落回凯越车手团队跑出的结果。",
+    "emphasisPhrases": [
+      "与合伙人共同创立凯越",
+      "三辆赛车全部抵达终点"
+    ],
+    "pausePolicy": "“三辆赛车全部抵达终点”后留一拍，资料片播放期间保持连续；主体关系自然带过，不作纠偏式强调。",
+    "contextTexts": [
+      "自然、成熟、有温度的成年人讲述。凯越段有车走向沙漠赛场的开阔感，随后平静落回凯越车手团队跑出的结果。",
+      "需要自然强调的词语：与合伙人共同创立凯越、三辆赛车全部抵达终点。",
+      "停顿策略：“三辆赛车全部抵达终点”后留一拍，资料片播放期间保持连续；主体关系自然带过，不作纠偏式强调。"
+    ]
+  },
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration-v6-voice-c.txt",
+  "sourceTextSha256": "703d5ace5ac828366899529903f141ee7b54f5cec119b57b31159f7a3468bc11",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "8d9cb65901b2f046f8a6f1e899dee2416b190676cb7f922ac13525a8c793616c",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "audioFile": "audio/pilot/v6-voice-c.mp3",
+  "provider": "volcengine_seed",
+  "requestPolicy": {
+    "providerTextCache": false,
+    "performanceRequestFingerprint": "dea5940058b3d9dd0bfe5efe586a65c430bf37f31e24ab8a63a951f680fb4a57"
+  },
+  "measured": {
+    "durationSec": 18.84,
+    "sha256": "7275bb385f51684df6dbfe26c522ab72e69e5e09285a4f4d58a435fba7febb7b",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-17T15:29:17.438Z",
+  "ttsChars": 99,
+  "segmentation": {
+    "schemaVersion": "1.0",
+    "sourceTextSha256": "703d5ace5ac828366899529903f141ee7b54f5cec119b57b31159f7a3468bc11",
+    "reconstructedTextSha256": "703d5ace5ac828366899529903f141ee7b54f5cec119b57b31159f7a3468bc11",
+    "maxChars": 6000,
+    "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
+    "reconstructedMatchesSource": true
+  },
+  "segments": [
+    {
+      "index": 1,
+      "sourceSegmentChars": 99,
+      "sourceSegmentSha256": "703d5ace5ac828366899529903f141ee7b54f5cec119b57b31159f7a3468bc11",
+      "requestChars": 99,
+      "requestText": "2017 年，张雪和合伙人共同创立凯越机车。\n\n2023 年，凯越第一次参加达喀尔，三辆赛车全部抵达终点。\n\n沙漠里的这段路，是凯越车手团队跑出来的。\n\n从修理铺到达喀尔，造车这件事有了更远的去处。",
+      "requestTextSha256": "703d5ace5ac828366899529903f141ee7b54f5cec119b57b31159f7a3468bc11",
+      "ttsChars": 99,
+      "sectionId": "zhangxue-v6-internal-pilot-c"
+    }
+  ]
+}

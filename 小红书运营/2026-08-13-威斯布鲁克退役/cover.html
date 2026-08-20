@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>威斯布鲁克退役</title>
+  <style>
+    :root {
+      --ink: #17120f;
+      --paper: #f3ede2;
+      --cream: #fffaf1;
+      --red: #d74a28;
+      --gold: #b88b2f;
+      --muted: #625a51;
+    }
+    * { box-sizing: border-box; }
+    html, body { width: 1080px; height: 1440px; margin: 0; overflow: hidden; }
+    body { position: relative; background: var(--paper); color: var(--ink); font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; letter-spacing: 0; }
+    body::before { content: ""; position: absolute; inset: 0; opacity: .22; background: repeating-linear-gradient(90deg, transparent 0 53px, rgba(23,18,15,.13) 54px 55px); }
+    .top { position: absolute; z-index: 3; top: 66px; left: 76px; right: 76px; display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 24px; font-weight: 700; }
+    .brand { color: var(--ink); font-size: 28px; font-weight: 800; }
+    .brand::before { content: ""; display: inline-block; width: 13px; height: 13px; margin-right: 10px; border-radius: 50%; background: var(--red); box-shadow: 18px 0 0 #e1b54a, 36px 0 0 #6c9476; }
+    .copy { position: absolute; z-index: 3; top: 174px; left: 76px; right: 76px; }
+    .eyebrow { display: inline-block; margin: 0 0 28px; padding: 11px 17px; border: 2px solid var(--ink); background: var(--cream); font: 800 20px/1 Arial, sans-serif; letter-spacing: .8px; }
+    h1 { margin: 0; max-width: 928px; font-size: 70px; line-height: 1.12; font-weight: 840; }
+    h1 span { display: block; }
+    h1 span:last-child { color: var(--red); }
+    .subtitle { margin: 26px 0 0; max-width: 670px; color: var(--muted); font-size: 28px; line-height: 1.48; font-weight: 610; }
+    .portrait { position: absolute; z-index: 2; left: 76px; right: 76px; top: 570px; height: 625px; overflow: hidden; border: 3px solid var(--ink); background: #4d331d; box-shadow: 17px 17px 0 var(--red); }
+    .portrait img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 29%; }
+    .portrait figcaption { position: absolute; left: 0; top: 0; padding: 12px 16px; background: var(--ink); color: white; font-size: 18px; line-height: 1; font-weight: 750; }
+    .fact { position: absolute; z-index: 4; right: 76px; bottom: 143px; width: 610px; padding: 30px 34px 28px; background: var(--cream); border: 3px solid var(--ink); box-shadow: 14px 14px 0 rgba(23,18,15,.16); }
+    .fact strong { display: block; font-family: Arial, sans-serif; font-size: 82px; line-height: .9; letter-spacing: -1px; }
+    .fact span { display: block; margin-top: 13px; color: var(--muted); font-size: 28px; line-height: 1.25; font-weight: 740; }
+    .foot { position: absolute; z-index: 3; left: 76px; right: 76px; bottom: 58px; display: flex; justify-content: space-between; color: var(--muted); font-size: 17px; font-weight: 620; }
+    .foot b { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <div class="top"><span class="brand">纯纯AI</span><span>人物专题 · 2026.08.13</span></div>
+  <main class="copy">
+    <p class="eyebrow">RUSSELL WESTBROOK · 2008-2026</p>
+    <h1><span>威斯布鲁克退役后，</span><span>三双为什么还会被争论？</span></h1>
+    <p class="subtitle">纪录、效率与胜负，三件事可以同时成立。</p>
+  </main>
+  <figure class="portrait">
+    <img src="images/nba-official-mvp-portrait.jpg" alt="NBA 官方发布的威斯布鲁克 MVP 肖像">
+    <figcaption>NBA 官方人物素材</figcaption>
+  </figure>
+  <aside class="fact"><strong>209 次</strong><span>生涯三双 · NBA 历史第一</span></aside>
+  <footer class="foot"><span>人物素材：NBA 官方</span><span><b>纯纯AI</b>｜原创制图</span></footer>
+</body>
+</html>

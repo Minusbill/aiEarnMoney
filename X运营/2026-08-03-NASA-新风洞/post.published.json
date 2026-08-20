@@ -1,0 +1,16 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "account": "@memegoai",
+  "mode": "publish",
+  "published_at": "2026-08-03T18:44:00+08:00",
+  "public_url": "https://x.com/memegoai/status/2084228817959399761",
+  "image_count": 0,
+  "source_card": "https://www.nasa.gov/news-release/nasa-opens-new-flight-dynamics-research-facility-in-virginia/",
+  "verification": {
+    "visible_account": "@memegoai",
+    "visible_body_start": "飞行器翻滚、失速、再入时偏航，这些不好看的画面，NASA 刚多了一处可以先演练的地方。",
+    "source_link_card_visible": true,
+    "publish_gate": "PASS"
+  }
+}

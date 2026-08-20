@@ -1,0 +1,13 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "title": "",
+  "body_text": "OpenAI 这次没只晒分数。\n\n他们称，下一代主力模型的内部版本，在数学和理论计算机科学的长期未解问题上产出 10 项新结果；按 GPT-5.6 Sol API 费率折算，这轮推理约花了 2000 美元。\n\n论文、Lean 形式化证书和推理过程也一并放出来了。结论还要过同行审，但至少不是让大家只看一张榜单。",
+  "image_count": 0,
+  "placeholder_count": 0,
+  "local_image_reference_count": 0,
+  "base64_image_reference_count": 0,
+  "editor_state": "ready_to_publish"
+}

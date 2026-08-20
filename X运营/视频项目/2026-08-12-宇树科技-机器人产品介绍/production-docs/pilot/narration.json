@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "language": "zh-CN",
+  "trackCount": 1,
+  "sourceText": "production-docs/pilot/narration.txt",
+  "audioFile": "audio/pilot-narration.mp3",
+  "provider": "volcengine_seed",
+  "voice": {
+    "id": "linjianvhai2",
+    "label": "邻家女孩 2.0"
+  },
+  "speedRatio": -5,
+  "audioSampleRate": 48000,
+  "performance": {
+    "delivery": "自然、专业的成年女性科技讲解者，像向朋友解释一个刚看到的产品。开场问题轻微好奇上扬；“四足的 Go2”和“人形的 G1”清楚对照；最后一句平稳落下。不要播音腔、不要拖字、不要逐句重启，也不要抢语速。",
+    "emphasisPhrases": [
+      "什么公司",
+      "四足的 Go2",
+      "人形的 G1",
+      "公开产品线"
+    ],
+    "pausePolicy": "问句后和两种产品形态之间留自然短气口；每句末尾只停 0.2–0.4 秒，不能靠拖长停顿凑时长。",
+    "contextTexts": [
+      "自然、专业的成年女性科技讲解者，像向朋友解释一个刚看到的产品。开场问题轻微好奇上扬；“四足的 Go2”和“人形的 G1”清楚对照；最后一句平稳落下。不要播音腔、不要拖字、不要逐句重启，也不要抢语速。",
+      "需要自然强调的词语：什么公司、四足的 Go2、人形的 G1、公开产品线。",
+      "停顿策略：问句后和两种产品形态之间留自然短气口；每句末尾只停 0.2–0.4 秒，不能靠拖长停顿凑时长。"
+    ],
+    "sectionId": "unitree-product-pilot-female-natural-v1"
+  },
+  "continuity": {
+    "workingVoiceReason": "此前用户反馈 E/F 两条女声可接受；本代表段暂用 F / 邻家女孩 2.0 作为工作声线。此次仍重新生成同稿试听，未把历史试听结论伪装成当前文本的最终人工通过。",
+    "voiceAudition": "production-docs/voice-audition.json"
+  },
+  "measured": {
+    "durationSec": 19.632,
+    "sha256": "b36a96b5ddae0b8d3c1ccd0b7163e5acf16005126221342687079e48a28eac74",
+    "codec": "mp3"
+  },
+  "beats": [],
+  "sourceTextSha256": "11280eee04801a5abf419d577e22a40aa5494aa022800f344c1a1ee809d85e87",
+  "generatedAt": "2026-08-12T11:17:03.269Z",
+  "ttsChars": 97
+}

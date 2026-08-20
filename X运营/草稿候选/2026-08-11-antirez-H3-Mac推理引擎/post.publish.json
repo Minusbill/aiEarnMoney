@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-11T06:41:39+08:00",
+  "source": {
+    "markdown": "post.md",
+    "sha256": "837c3969847d964448d1b95cd2d7a1c04c330cf1113da29ce46dfdb6118dd227"
+  },
+  "content": {
+    "kind": "quote-post",
+    "title": "antirez 为 H3 编写 Mac 推理引擎",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "a5d8a092bfcef7b27ff2654ba7a3dbb5605db975531f249ca94b519590cbeb04",
+    "body_start_sentinel": "Redis 作者 Salvatore Sanfilippo 这次没写数据库，而是给 MiniMax H3 写了一个原生 Mac 推理引擎。",
+    "body_end_sentinel": "https://github.com/antirez/h3.c",
+    "sections": [
+      "antirez 为 H3 编写 Mac 推理引擎",
+      "X正文"
+    ],
+    "expected_image_count": 0,
+    "images": []
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "quoted_post_url": "https://x.com/MiniMax_AI/status/2086940119324565748",
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-10T22:46:59.372Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

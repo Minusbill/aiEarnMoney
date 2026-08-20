@@ -1,0 +1,36 @@
+{
+  "platform": "x",
+  "content_kind": "x-post",
+  "mode": "publish",
+  "account": "@memegoai",
+  "published_at": "2026-08-05T22:48:17.695Z",
+  "public_url": "https://x.com/memegoai/status/2085135835100598289",
+  "body_text_match": true,
+  "image_count": 0,
+  "source_urls": [
+    "https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum/",
+    "https://x.com/JeffDean/status/2085083442669318443",
+    "https://finance.yahoo.com/quote/GOOGL/"
+  ],
+  "publish_gate": "PASS",
+  "postpublish_check": "PASS",
+  "verification": {
+    "visible_account": "@memegoai",
+    "body_matches_post_md": true,
+    "visible_self_uploaded_media_count": 0,
+    "visible_native_quote_source": "https://x.com/JeffDean/status/2085083442669318443",
+    "visible_native_quote_media_count": 2,
+    "apidance_endpoint": "UserTweets",
+    "apidance_raw_count": 21,
+    "apidance_captured_at": "2026-08-05T22:49:02Z",
+    "apidance_metrics": {
+      "views": 6,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "bookmarks": null,
+      "follows": null
+    },
+    "note": "发布约 1 分钟后的初始观测；未到 1 小时，不计入 h1。Jeff Dean 原帖以原生引用卡展开，未下载或重传其图片。"
+  }
+}

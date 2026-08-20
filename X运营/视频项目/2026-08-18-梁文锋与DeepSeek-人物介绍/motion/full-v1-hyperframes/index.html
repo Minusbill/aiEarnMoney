@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>梁文锋与 DeepSeek：十六年的深度求索</title>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <style>
+    :root { --paper:#f4f4ee; --ink:#14201d; --muted:#596a62; --blue:#2f6fdb; --amber:#d6a12f; --red:#a7534b; --caption:#14201d; --line:#9caaa4; }
+    * { box-sizing:border-box; } html,body { width:100%; height:100%; margin:0; overflow:hidden; background:#000; }
+    @font-face { font-family:"PingFang SC"; src:local("PingFang SC"); }
+    @font-face { font-family:"Hiragino Sans GB"; src:local("Hiragino Sans GB"); }
+    @font-face { font-family:"Noto Sans CJK SC"; src:local("Noto Sans CJK SC"); }
+    body { font-family:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC",sans-serif; }
+    #root { position:relative; width:1920px; height:1080px; overflow:hidden; color:var(--ink); }
+    .stage-fill { position:absolute; inset:0; z-index:0; background:var(--paper); }
+    .stage-fill::before { content:""; position:absolute; left:0; right:0; top:95px; height:4px; background:var(--ink); }
+    .stage-fill::after { content:""; position:absolute; left:120px; right:120px; top:852px; height:1px; background:#c6cec9; }
+    .film-meta { position:absolute; z-index:40; top:40px; left:120px; color:var(--muted); font:700 18px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:0; }
+    .film-name { position:absolute; z-index:40; top:40px; right:120px; color:var(--muted); font:700 17px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .route-svg { position:absolute; z-index:40; left:120px; top:785px; width:1680px; height:100px; overflow:visible; }
+    .route-base { fill:none; stroke:#afbbb5; stroke-width:3; }
+    .route-progress { fill:none; stroke:var(--blue); stroke-width:8; stroke-linecap:round; }
+    .route-year { position:absolute; z-index:40; top:752px; color:var(--muted); font:800 18px/1 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .route-year.y1 { left:120px; } .route-year.y2 { left:540px; } .route-year.y3 { left:940px; } .route-year.y4 { left:1335px; } .route-year.y5 { left:1724px; }
+    .beat { position:absolute; z-index:10; inset:0; }
+    .beat-label { position:absolute; z-index:4; top:142px; left:120px; display:flex; align-items:baseline; gap:22px; }
+    .beat-label span { color:var(--blue); font:800 24px/1 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .beat-label b { color:var(--ink); font-size:42px; line-height:1.08; letter-spacing:0; }
+    .beat-index { position:absolute; z-index:4; top:154px; right:120px; color:var(--muted); font:700 17px/1 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .scene-content, .cover-art { position:absolute; z-index:1; top:240px; left:120px; right:120px; height:460px; will-change:transform,opacity; }
+    .cover-art { top:112px; left:0; right:0; height:640px; overflow:hidden; background:#e3e6e2; }
+    .cover-art img { display:block; width:100%; height:100%; object-fit:cover; object-position:center; }
+    .evidence-stage { position:absolute; top:0; left:0; right:0; height:490px; }
+    .evidence-lens { position:absolute; top:0; right:0; width:820px; height:460px; margin:0; overflow:hidden; border:2px solid #adb9b2; border-radius:6px; background:#e8ece7; }
+    .evidence-lens img { display:block; width:100%; height:100%; object-fit:cover; object-position:top center; filter:saturate(.68) contrast(.94); }
+    .evidence-lens figcaption { position:absolute; left:0; bottom:0; right:0; padding:14px 20px; color:var(--paper); background:rgba(20,32,29,.86); font:700 18px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .secondary-evidence { position:absolute; top:160px; right:564px; width:320px; height:210px; object-fit:cover; border:2px solid #adb9b2; border-radius:6px; filter:saturate(.62); }
+    .branch-stage { position:absolute; top:0; left:0; right:0; height:490px; }
+    .branch-mainline { position:absolute; left:80px; top:290px; color:var(--muted); font-size:24px; font-weight:750; }
+    .branch-line { position:absolute; height:0; border-top:8px solid var(--muted); transform-origin:left center; }
+    .branch-main { left:80px; top:338px; width:1600px; } .branch-split { left:760px; top:334px; width:770px; border-color:var(--blue); transform:rotate(-18deg); }
+    .branch-node { position:absolute; left:710px; top:288px; display:grid; place-items:center; width:100px; height:100px; border:8px solid var(--paper); border-radius:50%; color:var(--paper); background:var(--amber); font:900 23px/1 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .resource-chip { position:absolute; display:grid; place-items:center; height:50px; padding:0 18px; border:2px solid var(--blue); border-radius:6px; color:var(--blue); background:var(--paper); font-size:22px; font-weight:800; }
+    .chip-a { left:980px; top:236px; } .chip-b { left:1148px; top:182px; }
+    .branch-target { position:absolute; right:190px; top:48px; width:236px; color:var(--blue); text-align:center; }
+    .branch-target img { display:block; width:145px; height:104px; margin:0 auto 12px; object-fit:contain; } .branch-target b { display:block; font-size:34px; } .branch-target small { color:var(--muted); font:700 16px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .branch-source { position:absolute; left:80px; bottom:8px; color:var(--muted); font:650 16px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .quote-stage { position:absolute; top:0; left:0; right:0; height:490px; }
+    .quote-mark { position:absolute; top:34px; left:36px; color:var(--amber); font:700 92px/.7 Georgia,serif; }
+    .quote-copy { position:absolute; top:92px; left:100px; max-width:1130px; color:var(--ink); font-size:72px; line-height:1.18; font-weight:900; letter-spacing:0; }
+    .quote-rule { position:absolute; top:300px; left:100px; width:800px; height:7px; background:var(--blue); } .quote-source { position:absolute; top:338px; left:100px; color:var(--muted); font:700 20px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .quote-whale { position:absolute; right:70px; top:55px; width:250px; height:220px; object-fit:contain; opacity:.95; }
+    .team-stage { position:absolute; top:0; left:0; right:0; height:490px; }
+    .team-route { position:absolute; left:120px; top:255px; width:1120px; border-top:8px solid var(--blue); } .team-node { position:absolute; display:grid; place-items:center; width:176px; height:80px; border:2px solid #9bb0a7; border-radius:6px; color:var(--ink); background:var(--paper); font-size:23px; font-weight:800; }
+    .n1{left:160px;top:120px}.n2{left:440px;top:300px}.n3{left:735px;top:120px}.team-core{position:absolute;right:115px;top:94px;width:260px;text-align:center;color:var(--blue);font-size:30px;font-weight:900}.team-core img{display:block;width:210px;height:160px;object-fit:contain;margin:auto}.team-core span{display:block;margin-top:6px}
+    .route-stage { position:absolute; top:0; left:0; right:0; height:490px; }
+    .fact-mark { position:absolute; top:54px; left:45px; width:220px; height:160px; object-fit:contain; }
+    .route-diagram { position:absolute; left:330px; right:120px; top:172px; height:150px; }
+    .route-track,.route-current { position:absolute; top:72px; left:0; right:0; height:0; border-top:9px solid #b4c0ba; } .route-current{right:auto;width:68%;border-color:var(--blue)} .route-point{position:absolute;top:43px;left:65%;width:66px;height:66px;border:8px solid var(--paper);border-radius:50%;background:var(--amber)}
+    .route-exits { position:absolute; left:360px; top:350px; display:flex; gap:18px; } .route-exits span { min-width:144px; padding:13px 19px; border:2px solid #aab8b1; border-radius:6px; color:var(--ink); background:var(--paper); font-size:22px; font-weight:800; text-align:center; }
+    .metric-band { position:absolute; left:330px; top:342px; display:flex; align-items:baseline; gap:18px; color:var(--ink); } .metric-band b { color:var(--blue); font:900 44px/1 ui-monospace,SFMono-Regular,Menlo,monospace; } .metric-band span { font-size:23px; font-weight:800; } .metric-band small { position:absolute; top:60px; left:0; color:var(--muted); font-size:18px; font-weight:700; }
+    .small-evidence { position:absolute; right:0; top:12px; width:330px; height:220px; object-fit:cover; object-position:top; border:2px solid #aab8b1; border-radius:6px; filter:saturate(.64); }
+    .benchmark-stage { position:absolute; top:0; left:0; right:0; height:490px; }
+    .paired-bars { position:absolute; top:74px; left:60px; width:650px; color:var(--ink); } .paired-bars>span { color:var(--blue); font:800 20px/1 ui-monospace,SFMono-Regular,Menlo,monospace; }.paired-bars>div{display:inline-flex;align-items:end;gap:12px;width:250px;height:190px;margin:35px 35px 0 0;border-bottom:5px solid #9eaca5}.paired-bars i,.paired-bars em{display:block;width:72px;height:var(--h);background:var(--blue);}.paired-bars em{background:#7e8a85}.paired-bars small{display:block;margin-top:28px;color:var(--muted);font-size:20px;font-weight:700}.benchmark-stage .evidence-lens{width:760px;right:0;top:0}
+    /* Scene-specific selectors define their internals. This rule reserves one shared visual zone beneath the chapter header. */
+    #root .scene-content { top:240px; left:120px; right:120px; height:460px; }
+    .caption-belt { position:absolute; z-index:80; left:0; right:0; bottom:0; height:162px; border-top:6px solid var(--blue); background:var(--caption); }
+    .caption-meta { position:absolute; z-index:82; left:120px; bottom:124px; color:#cbd4ce; font:700 16px/1 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .caption { position:absolute; z-index:85; left:0; right:0; bottom:0; height:162px; display:flex; align-items:center; justify-content:center; padding:34px 130px 20px; color:var(--paper); text-align:center; font-size:43px; font-weight:650; line-height:1.28; letter-spacing:0; }
+    .caption p { max-width:1650px; margin:0; }
+  </style>
+</head>
+<body>
+  <main id="root" data-composition-id="liang-deepseek-full-v1" data-start="0" data-duration="263.568" data-width="1920" data-height="1080">
+    <div class="stage-fill"></div><div class="film-meta">纯纯 AI · 人物故事</div><div class="film-name">梁文锋与 DeepSeek</div>
+    <div class="route-year y1">2008</div><div class="route-year y2">2015</div><div class="route-year y3">2023</div><div class="route-year y4">2025</div><div class="route-year y5">2026</div>
+    <svg class="route-svg" viewBox="0 0 1680 100" aria-hidden="true"><path class="route-base" d="M0 50 H1680"></path><path id="route-progress" class="route-progress" d="M0 50 H1680"></path></svg>
+    <section id="beat-1" class="beat clip" data-start="0" data-duration="7.040" data-track-index="2"><div class="cover-art" id="visual-1"><img src=".media/images/beat-01-cover.png" alt="梁文锋与 DeepSeek 封面"></div></section>
+<section id="beat-2" class="beat clip" data-start="7.06" data-duration="17.520" data-track-index="2">
+    <div class="beat-label"><span>2025 / 01</span><b>R1 让更多人第一次听见</b></div>
+    <div class="beat-index">02/22</div><div class="evidence-stage scene-content" id="visual-2">
+      <figure class="evidence-lens"><img src=".media/images/beat-02-r1Title.png" alt="DeepSeek-R1 官方技术报告标题页"><figcaption>DeepSeek-R1 官方技术报告标题页</figcaption></figure>
+    </div></section>
+<section id="beat-3" class="beat clip" data-start="24.6" data-duration="12.330" data-track-index="2">
+    <div class="beat-label"><span>1985 → 2010</span><b>从机器视觉开始</b></div>
+    <div class="beat-index">03/22</div><div class="evidence-stage scene-content" id="visual-3">
+      <figure class="evidence-lens"><img src=".media/images/beat-03-zju.png" alt="浙江大学资料中的梁文锋学历与机器视觉研究记录"><figcaption>浙江大学资料中的梁文锋学历与机器视觉研究记录</figcaption></figure>
+    </div></section>
+<section id="beat-4" class="beat clip" data-start="36.95" data-duration="12.810" data-track-index="2">
+    <div class="beat-label"><span>2008</span><b>算法进入市场</b></div>
+    <div class="beat-index">04/22</div><div class="route-stage scene-content" id="visual-4"><img class="fact-mark" src=".media/images/beat-04-liang.png" alt="具名媒体报道中的梁文锋公开讲话形象">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="route-exits"><span>研究</span><span>工程</span><span>算力</span></div>
+      
+    </div></section>
+<section id="beat-5" class="beat clip" data-start="49.78" data-duration="10.630" data-track-index="2">
+    <div class="beat-label"><span>2015</span><b>共同创立幻方量化</b></div>
+    <div class="beat-index">05/22</div><div class="evidence-stage scene-content" id="visual-5">
+      <figure class="evidence-lens"><img src=".media/images/beat-05-hf2019.png" alt="幻方官网 2019 年百亿量化与幻方 AI 节点"><figcaption>幻方官网 2019 年百亿量化与幻方 AI 节点</figcaption></figure>
+    </div></section>
+<section id="beat-6" class="beat clip" data-start="60.43" data-duration="10.070" data-track-index="2">
+    <div class="beat-label"><span>2019 → 2021</span><b>量化公司里长出 AI 系统</b></div>
+    <div class="beat-index">06/22</div><div class="evidence-stage scene-content" id="visual-6">
+      <figure class="evidence-lens"><img src=".media/images/beat-06-hf2020.png" alt="幻方官网 2020 年萤火一号节点"><figcaption>幻方官网 2020 年萤火一号节点</figcaption></figure><img class="secondary-evidence" src=".media/images/beat-06-hf2021.png" alt="幻方官网历史页">
+    </div></section>
+<section id="beat-7" class="beat clip" data-start="70.52" data-duration="8.640" data-track-index="2">
+    <div class="beat-label"><span>2022 → 2023</span><b>算力门槛被抬高</b></div>
+    <div class="beat-index">07/22</div><div class="route-stage scene-content" id="visual-7"><img class="fact-mark" src=".media/images/beat-07-whale.png" alt="DeepSeek 官网蓝色鲸鱼图形标识">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="route-exits"><span>研究</span><span>工程</span><span>算力</span></div>
+      
+    </div></section>
+<section id="beat-8" class="beat clip" data-start="79.18" data-duration="12.750" data-track-index="2">
+    <div class="beat-label"><span>2023</span><b>一条路继续，一条路分开</b></div>
+    <div class="beat-index">08/22</div><div class="branch-stage scene-content" id="visual-8">
+      <div class="branch-mainline">幻方量化 · 继续运行</div>
+      <div class="branch-line branch-main"></div><div class="branch-line branch-split"></div>
+      <div class="branch-node">2023</div><div class="resource-chip chip-a">工程师</div><div class="resource-chip chip-b">算力</div>
+      <div class="branch-target"><img src=".media/images/beat-08-whale.png" alt="DeepSeek 官方蓝鲸"><b>深度求索</b><small>独立公司</small></div>
+      <div class="branch-source">幻方官网历史页 / 梁文锋 2023 年访谈 / DeepSeek 官网</div>
+    </div></section>
+<section id="beat-9" class="beat clip" data-start="91.95" data-duration="19.990" data-track-index="2">
+    <div class="beat-label beat-label--quote"><span>2023 / 07</span><b>访谈原话</b></div>
+    <div class="beat-index">09/22</div><div class="quote-stage scene-content" id="visual-9">
+      <div class="quote-mark">“</div><div class="quote-copy">做研究，做探索</div>
+      <div class="quote-rule"></div><div class="quote-source">梁文锋访谈原话 · 文字短引</div>
+      <img class="quote-whale" src=".media/images/beat-09-whale.png" alt="DeepSeek 官方蓝鲸">
+    </div></section>
+<section id="beat-10" class="beat clip" data-start="111.96" data-duration="15.910" data-track-index="2">
+    <div class="beat-label"><span>TEAM</span><b>让年轻团队做难题</b></div>
+    <div class="beat-index">10/22</div><div class="team-stage scene-content" id="visual-10">
+      <div class="team-route"></div><div class="team-node n1">应届生</div><div class="team-node n2">博士</div><div class="team-node n3">年轻研究者</div>
+      <div class="team-core"><img src=".media/images/beat-10-whale.png" alt="DeepSeek 官方蓝鲸"><span>团队成果</span></div>
+    </div></section>
+<section id="beat-11" class="beat clip" data-start="127.89" data-duration="15.230" data-track-index="2">
+    <div class="beat-label"><span>OPEN</span><b>给试错，也把结果公开</b></div>
+    <div class="beat-index">11/22</div><div class="route-stage scene-content" id="visual-11"><img class="fact-mark" src=".media/images/beat-11-r1Title.png" alt="DeepSeek-R1 官方技术报告标题页">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="route-exits"><span>研究</span><span>工程</span><span>算力</span></div>
+      <img class="small-evidence" src=".media/images/beat-11-whale.png" alt="DeepSeek 官网蓝色鲸鱼图形标识">
+    </div></section>
+<section id="beat-12" class="beat clip" data-start="143.14" data-duration="7.450" data-track-index="2">
+    <div class="beat-label"><span>2024 / 05</span><b>V2 先改变了价格</b></div>
+    <div class="beat-index">12/22</div><div class="route-stage scene-content" id="visual-12"><img class="fact-mark" src=".media/images/beat-12-whale.png" alt="DeepSeek 官网蓝色鲸鱼图形标识">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="route-exits"><span>研究</span><span>工程</span><span>算力</span></div>
+      
+    </div></section>
+<section id="beat-13" class="beat clip" data-start="150.61" data-duration="9.670" data-track-index="2">
+    <div class="beat-label"><span>QUESTION</span><b>卡更少，能不能训得足够强</b></div>
+    <div class="beat-index">13/22</div><div class="route-stage scene-content" id="visual-13"><img class="fact-mark" src=".media/images/beat-13-whale.png" alt="DeepSeek 官网蓝色鲸鱼图形标识">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="route-exits"><span>研究</span><span>工程</span><span>算力</span></div>
+      
+    </div></section>
+<section id="beat-14" class="beat clip" data-start="160.3" data-duration="9.820" data-track-index="2">
+    <div class="beat-label"><span>V3</span><b>一次正式训练的边界</b></div>
+    <div class="beat-index">14/22</div><div class="route-stage scene-content" id="visual-14"><img class="fact-mark" src=".media/images/beat-14-whale.png" alt="DeepSeek 官网蓝色鲸鱼图形标识">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="metric-band"><b>278.8 万</b><span>H800 GPU 小时</span><b>约 560 万美元</b><small>一次正式训练 / 非全部投入</small></div>
+      
+    </div></section>
+<section id="beat-15" class="beat clip" data-start="170.14" data-duration="12.500" data-track-index="2">
+    <div class="beat-label"><span>BOUNDARY</span><b>这不是全部成本</b></div>
+    <div class="beat-index">15/22</div><div class="route-stage scene-content" id="visual-15"><img class="fact-mark" src=".media/images/beat-15-whale.png" alt="DeepSeek 官网蓝色鲸鱼图形标识">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="route-exits"><span>研究</span><span>工程</span><span>算力</span></div>
+      
+    </div></section>
+<section id="beat-16" class="beat clip" data-start="182.66" data-duration="11.010" data-track-index="2">
+    <div class="beat-label"><span>2025 / 01 / 20</span><b>R1 走进同一张表</b></div>
+    <div class="beat-index">16/22</div><div class="benchmark-stage scene-content" id="visual-16">
+      <div class="paired-bars"><span>同表比较</span><div><i style="--h:72%"></i><em style="--h:70%"></em></div><div><i style="--h:66%"></i><em style="--h:74%"></em></div><small>R1 蓝 / o1 灰 · 有接近项，也有落后项</small></div>
+      <figure class="evidence-lens"><img src=".media/images/beat-16-r1Table.png" alt="DeepSeek-R1 官方报告同表比较"><figcaption>DeepSeek 技术报告同表比较 / 非独立测评</figcaption></figure>
+    </div></section>
+<section id="beat-17" class="beat clip" data-start="193.69" data-duration="17.190" data-track-index="2">
+    <div class="beat-label"><span>R1</span><b>不是总分，是进入讨论中心</b></div>
+    <div class="beat-index">17/22</div><div class="route-stage scene-content" id="visual-17"><img class="fact-mark" src=".media/images/beat-17-r1Table.png" alt="DeepSeek-R1 官方技术报告 Table 4 同表比较">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="route-exits"><span>研究</span><span>工程</span><span>算力</span></div>
+      <img class="small-evidence" src=".media/images/beat-17-whale.png" alt="DeepSeek 官网蓝色鲸鱼图形标识">
+    </div></section>
+<section id="beat-18" class="beat clip" data-start="210.9" data-duration="8.700" data-track-index="2">
+    <div class="beat-label"><span>2025</span><b>代码和权重，把路线交出去</b></div>
+    <div class="beat-index">18/22</div><div class="route-stage scene-content" id="visual-18"><img class="fact-mark" src=".media/images/beat-18-whale.png" alt="DeepSeek 官网蓝色鲸鱼图形标识">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="route-exits"><span>论文</span><span>代码</span><span>模型权重</span></div>
+      
+    </div></section>
+<section id="beat-19" class="beat clip" data-start="219.62" data-duration="11.820" data-track-index="2">
+    <div class="beat-label"><span>2025 → 2026</span><b>同行讨论与外部下注</b></div>
+    <div class="beat-index">19/22</div><div class="evidence-stage scene-content" id="visual-19">
+      <figure class="evidence-lens"><img src=".media/images/beat-19-nature.png" alt="Nature 页面中的 DeepSeek-R1 论文题名与发表信息"><figcaption>Nature 页面中的 DeepSeek-R1 论文题名与发表信息</figcaption></figure>
+    </div></section>
+<section id="beat-20" class="beat clip" data-start="231.46" data-duration="11.840" data-track-index="2">
+    <div class="beat-label"><span>THE DECISION</span><b>把积累交给基础研究</b></div>
+    <div class="beat-index">20/22</div><div class="route-stage scene-content" id="visual-20"><img class="fact-mark" src=".media/images/beat-20-liang.png" alt="具名媒体报道中的梁文锋公开讲话形象">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="route-exits"><span>研究</span><span>工程</span><span>算力</span></div>
+      <img class="small-evidence" src=".media/images/beat-20-whale.png" alt="DeepSeek 官网蓝色鲸鱼图形标识">
+    </div></section>
+<section id="beat-21" class="beat clip" data-start="243.32" data-duration="5.180" data-track-index="2">
+    <div class="beat-label beat-label--quote"><span>2024 / QUOTE</span><b>访谈原话</b></div>
+    <div class="beat-index">21/22</div><div class="quote-stage scene-content" id="visual-21">
+      <div class="quote-mark">“</div><div class="quote-copy">中国 AI 不可能永远处在跟随的位置</div>
+      <div class="quote-rule"></div><div class="quote-source">梁文锋访谈原话 · 文字短引</div>
+      <img class="quote-whale" src=".media/images/beat-21-liang.png" alt="DeepSeek 官方蓝鲸">
+    </div></section>
+<section id="beat-22" class="beat clip" data-start="248.52" data-duration="15.048" data-track-index="2">
+    <div class="beat-label"><span>2026 / 08</span><b>路线仍在更新</b></div>
+    <div class="beat-index">22/22</div><div class="route-stage scene-content" id="visual-22"><img class="fact-mark" src=".media/images/beat-22-whale.png" alt="DeepSeek 官网蓝色鲸鱼图形标识">
+      <div class="route-diagram"><div class="route-track"></div><div class="route-current"></div><div class="route-point"></div></div><div class="route-exits"><span>V4-Flash</span><span>V4-Pro</span><span>仍在更新</span></div>
+      <img class="small-evidence" src=".media/images/beat-22-r1Title.png" alt="DeepSeek-R1 官方技术报告标题页">
+    </div></section>
+    <div class="caption-belt" data-layout-allow-caption-zone></div><div class="caption-meta" data-layout-allow-caption-zone>NARRATION · 字幕逐字来自审定稿</div>
+    <section id="caption-01" class="caption clip" data-layout-allow-caption-zone data-start="0.32" data-duration="1.840" data-track-index="10"><p>2025 年 1 月 27 日，</p></section>
+<section id="caption-02" class="caption clip" data-layout-allow-caption-zone data-start="2.33" data-duration="4.650" data-track-index="10"><p>DeepSeek 的 App 在美国苹果应用商店下载量超过 ChatGPT</p></section>
+<section id="caption-03" class="caption clip" data-layout-allow-caption-zone data-start="7.16" data-duration="0.830" data-track-index="10"><p>一周前，</p></section>
+<section id="caption-04" class="caption clip" data-layout-allow-caption-zone data-start="8.26" data-duration="2.420" data-track-index="10"><p>这家杭州公司刚发布推理模型 R1</p></section>
+<section id="caption-05" class="caption clip" data-layout-allow-caption-zone data-start="10.86" data-duration="2.220" data-track-index="10"><p>很多人第一次听到梁文锋，</p></section>
+<section id="caption-06" class="caption clip" data-layout-allow-caption-zone data-start="13.15" data-duration="0.750" data-track-index="10"><p>就在这一周</p></section>
+<section id="caption-07" class="caption clip" data-layout-allow-caption-zone data-start="14.08" data-duration="1.020" data-track-index="10"><p>他自己说，</p></section>
+<section id="caption-08" class="caption clip" data-layout-allow-caption-zone data-start="15.25" data-duration="2.570" data-track-index="10"><p>外界看到的是 2015 年以后的幻方，</p></section>
+<section id="caption-09" class="caption clip" data-layout-allow-caption-zone data-start="17.92" data-duration="2.230" data-track-index="10"><p>可他们其实已经做了十六年</p></section>
+<section id="caption-10" class="caption clip" data-layout-allow-caption-zone data-start="20.38" data-duration="1.640" data-track-index="10"><p>一个做量化的人，</p></section>
+<section id="caption-11" class="caption clip" data-layout-allow-caption-zone data-start="22.41" data-duration="1.670" data-track-index="10"><p>为什么转向基础模型研究</p></section>
+<section id="caption-12" class="caption clip" data-layout-allow-caption-zone data-start="24.7" data-duration="0.740" data-track-index="10"><p>1985 年，</p></section>
+<section id="caption-13" class="caption clip" data-layout-allow-caption-zone data-start="25.61" data-duration="1.940" data-track-index="10"><p>梁文锋出生在广东湛江，</p></section>
+<section id="caption-14" class="caption clip" data-layout-allow-caption-zone data-start="27.95" data-duration="1.270" data-track-index="10"><p>父亲是小学老师</p></section>
+<section id="caption-15" class="caption clip" data-layout-allow-caption-zone data-start="29.46" data-duration="3.160" data-track-index="10"><p>十七岁进入浙江大学电子信息工程专业，</p></section>
+<section id="caption-16" class="caption clip" data-layout-allow-caption-zone data-start="32.82" data-duration="2.720" data-track-index="10"><p>后来攻读信息与通信工程硕士，</p></section>
+<section id="caption-17" class="caption clip" data-layout-allow-caption-zone data-start="35.72" data-duration="1.220" data-track-index="10"><p>研究机器视觉</p></section>
+<section id="caption-18" class="caption clip" data-layout-allow-caption-zone data-start="37.05" data-duration="0.380" data-track-index="10"><p>后来，</p></section>
+<section id="caption-19" class="caption clip" data-layout-allow-caption-zone data-start="37.5" data-duration="2.150" data-track-index="10"><p>他把算法带进股票市场，</p></section>
+<section id="caption-20" class="caption clip" data-layout-allow-caption-zone data-start="39.84" data-duration="1.040" data-track-index="10"><p>做量化交易</p></section>
+<section id="caption-21" class="caption clip" data-layout-allow-caption-zone data-start="41.06" data-duration="1.310" data-track-index="10"><p>2008 年起，</p></section>
+<section id="caption-22" class="caption clip" data-layout-allow-caption-zone data-start="42.54" data-duration="2.760" data-track-index="10"><p>创始团队从零摸索全自动化交易，</p></section>
+<section id="caption-23" class="caption clip" data-layout-allow-caption-zone data-start="45.47" data-duration="1.130" data-track-index="10"><p>没有金融履历，</p></section>
+<section id="caption-24" class="caption clip" data-layout-allow-caption-zone data-start="46.87" data-duration="2.820" data-track-index="10"><p>就从数据、模型和程序一点点试</p></section>
+<section id="caption-25" class="caption clip" data-layout-allow-caption-zone data-start="49.88" data-duration="1.190" data-track-index="10"><p>2015 年，</p></section>
+<section id="caption-26" class="caption clip" data-layout-allow-caption-zone data-start="51.36" data-duration="2.690" data-track-index="10"><p>梁文锋和浙大校友共同创立幻方量化</p></section>
+<section id="caption-27" class="caption clip" data-layout-allow-caption-zone data-start="54.25" data-duration="0.380" data-track-index="10"><p>几年里，</p></section>
+<section id="caption-28" class="caption clip" data-layout-allow-caption-zone data-start="54.81" data-duration="2.770" data-track-index="10"><p>量化策略几乎全换成 AI 模型，</p></section>
+<section id="caption-29" class="caption clip" data-layout-allow-caption-zone data-start="57.73" data-duration="2.630" data-track-index="10"><p>算力从一张卡走到万卡规模</p></section>
+<section id="caption-30" class="caption clip" data-layout-allow-caption-zone data-start="60.53" data-duration="2.420" data-track-index="10"><p>外界看到的是一家量化基金</p></section>
+<section id="caption-31" class="caption clip" data-layout-allow-caption-zone data-start="63.16" data-duration="4.600" data-track-index="10"><p>幻方内部却长出了一支 AI 团队、训练系统和实验集群</p></section>
+<section id="caption-32" class="caption clip" data-layout-allow-caption-zone data-start="67.81" data-duration="2.770" data-track-index="10"><p>这些给后来的 DeepSeek 准备了起点</p></section>
+<section id="caption-33" class="caption clip" data-layout-allow-caption-zone data-start="70.63" data-duration="1.510" data-track-index="10"><p>到 2022 年，</p></section>
+<section id="caption-34" class="caption clip" data-layout-allow-caption-zone data-start="72.37" data-duration="2.790" data-track-index="10"><p>美国开始管制部分先进计算芯片出口，</p></section>
+<section id="caption-35" class="caption clip" data-layout-allow-caption-zone data-start="75.34" data-duration="1.660" data-track-index="10"><p>2023 年又收紧</p></section>
+<section id="caption-36" class="caption clip" data-layout-allow-caption-zone data-start="77.32" data-duration="0.950" data-track-index="10"><p>算力的门槛，</p></section>
+<section id="caption-37" class="caption clip" data-layout-allow-caption-zone data-start="78.33" data-duration="0.770" data-track-index="10"><p>被抬高了</p></section>
+<section id="caption-38" class="caption clip" data-layout-allow-caption-zone data-start="79.28" data-duration="1.030" data-track-index="10"><p>2023 年，</p></section>
+<section id="caption-39" class="caption clip" data-layout-allow-caption-zone data-start="80.45" data-duration="1.550" data-track-index="10"><p>量化业务仍在运行，</p></section>
+<section id="caption-40" class="caption clip" data-layout-allow-caption-zone data-start="82.16" data-duration="2.020" data-track-index="10"><p>梁文锋决定再往前走一步</p></section>
+<section id="caption-41" class="caption clip" data-layout-allow-caption-zone data-start="84.42" data-duration="1.320" data-track-index="10"><p>他在采访里说，</p></section>
+<section id="caption-42" class="caption clip" data-layout-allow-caption-zone data-start="85.98" data-duration="2.400" data-track-index="10"><p>团队独立建立了一家新公司，</p></section>
+<section id="caption-43" class="caption clip" data-layout-allow-caption-zone data-start="88.63" data-duration="1.340" data-track-index="10"><p>名字叫深度求索，</p></section>
+<section id="caption-44" class="caption clip" data-layout-allow-caption-zone data-start="90.16" data-duration="1.780" data-track-index="10"><p>幻方是出资方之一</p></section>
+<section id="caption-45" class="caption clip" data-layout-allow-caption-zone data-start="92.05" data-duration="2.710" data-track-index="10"><p>新公司没有先追一款容易变现的应用</p></section>
+<section id="caption-46" class="caption clip" data-layout-allow-caption-zone data-start="94.91" data-duration="1.070" data-track-index="10"><p>目标很直接：</p></section>
+<section id="caption-47" class="caption clip" data-layout-allow-caption-zone data-start="96.16" data-duration="0.620" data-track-index="10"><p>“做研究，</p></section>
+<section id="caption-48" class="caption clip" data-layout-allow-caption-zone data-start="96.97" data-duration="0.730" data-track-index="10"><p>做探索”</p></section>
+<section id="caption-49" class="caption clip" data-layout-allow-caption-zone data-start="97.88" data-duration="0.980" data-track-index="10"><p>梁文锋说，</p></section>
+<section id="caption-50" class="caption clip" data-layout-allow-caption-zone data-start="99.1" data-duration="1.950" data-track-index="10"><p>创新首先是一个信念问题：</p></section>
+<section id="caption-51" class="caption clip" data-layout-allow-caption-zone data-start="101.28" data-duration="1.980" data-track-index="10"><p>“为什么硅谷那么有创新精神</p></section>
+<section id="caption-52" class="caption clip" data-layout-allow-caption-zone data-start="103.44" data-duration="1.100" data-track-index="10"><p>首先是敢”</p></section>
+<section id="caption-53" class="caption clip" data-layout-allow-caption-zone data-start="104.72" data-duration="1.220" data-track-index="10"><p>2023 年 7 月，</p></section>
+<section id="caption-54" class="caption clip" data-layout-allow-caption-zone data-start="106.2" data-duration="1.160" data-track-index="10"><p>深度求索成立</p></section>
+<section id="caption-55" class="caption clip" data-layout-allow-caption-zone data-start="107.42" data-duration="2.000" data-track-index="10"><p>量化业务给了他入场券，</p></section>
+<section id="caption-56" class="caption clip" data-layout-allow-caption-zone data-start="109.56" data-duration="2.300" data-track-index="10"><p>他把这张券押在了研究上</p></section>
+<section id="caption-57" class="caption clip" data-layout-allow-caption-zone data-start="112.06" data-duration="3.180" data-track-index="10"><p>DeepSeek 的成果不是梁文锋一个人做出来的</p></section>
+<section id="caption-58" class="caption clip" data-layout-allow-caption-zone data-start="115.42" data-duration="1.760" data-track-index="10"><p>他定方向、找人、调资源，</p></section>
+<section id="caption-59" class="caption clip" data-layout-allow-caption-zone data-start="117.32" data-duration="2.260" data-track-index="10"><p>给研究留出试错空间</p></section>
+<section id="caption-60" class="caption clip" data-layout-allow-caption-zone data-start="119.76" data-duration="1.020" data-track-index="10"><p>梁文锋说，</p></section>
+<section id="caption-61" class="caption clip" data-layout-allow-caption-zone data-start="120.95" data-duration="2.550" data-track-index="10"><p>做出 V2 的团队没有海外归国成员：</p></section>
+<section id="caption-62" class="caption clip" data-layout-allow-caption-zone data-start="123.68" data-duration="2.020" data-track-index="10"><p>应届生、没毕业的博士，</p></section>
+<section id="caption-63" class="caption clip" data-layout-allow-caption-zone data-start="125.88" data-duration="1.840" data-track-index="10"><p>还有工作才几年的年轻人</p></section>
+<section id="caption-64" class="caption clip" data-layout-allow-caption-zone data-start="127.99" data-duration="2.430" data-track-index="10"><p>他招人只看热爱和好奇心</p></section>
+<section id="caption-65" class="caption clip" data-layout-allow-caption-zone data-start="130.6" data-duration="1.180" data-track-index="10"><p>一个想法出现，</p></section>
+<section id="caption-66" class="caption clip" data-layout-allow-caption-zone data-start="132.08" data-duration="1.620" data-track-index="10"><p>有人愿意做就先聚起来；</p></section>
+<section id="caption-67" class="caption clip" data-layout-allow-caption-zone data-start="133.88" data-duration="1.220" data-track-index="10"><p>显示出潜力，</p></section>
+<section id="caption-68" class="caption clip" data-layout-allow-caption-zone data-start="135.36" data-duration="1.660" data-track-index="10"><p>公司再集中算力和人员</p></section>
+<section id="caption-69" class="caption clip" data-layout-allow-caption-zone data-start="137.2" data-duration="3.160" data-track-index="10"><p>论文、代码和模型权重被陆续公开</p></section>
+<section id="caption-70" class="caption clip" data-layout-allow-caption-zone data-start="140.56" data-duration="2.490" data-track-index="10"><p>他把长期价值放在团队身上</p></section>
+<section id="caption-71" class="caption clip" data-layout-allow-caption-zone data-start="143.24" data-duration="1.340" data-track-index="10"><p>2024 年 5 月，</p></section>
+<section id="caption-72" class="caption clip" data-layout-allow-caption-zone data-start="144.83" data-duration="0.630" data-track-index="10"><p>V2 登场，</p></section>
+<section id="caption-73" class="caption clip" data-layout-allow-caption-zone data-start="145.77" data-duration="1.210" data-track-index="10"><p>API 价格直接压了下来</p></section>
+<section id="caption-74" class="caption clip" data-layout-allow-caption-zone data-start="147.15" data-duration="1.090" data-track-index="10"><p>国内大厂，</p></section>
+<section id="caption-75" class="caption clip" data-layout-allow-caption-zone data-start="148.29" data-duration="2.330" data-track-index="10"><p>一家接一家跟着降价</p></section>
+<section id="caption-76" class="caption clip" data-layout-allow-caption-zone data-start="150.71" data-duration="2.710" data-track-index="10"><p>高端算力的获取环境更受约束</p></section>
+<section id="caption-77" class="caption clip" data-layout-allow-caption-zone data-start="153.6" data-duration="3.170" data-track-index="10"><p>训练效率也成了这条路线绕不开的问题：</p></section>
+<section id="caption-78" class="caption clip" data-layout-allow-caption-zone data-start="157" data-duration="0.940" data-track-index="10"><p>卡更少，</p></section>
+<section id="caption-79" class="caption clip" data-layout-allow-caption-zone data-start="158.13" data-duration="2.030" data-track-index="10"><p>模型能不能照样训得足够强</p></section>
+<section id="caption-80" class="caption clip" data-layout-allow-caption-zone data-start="160.4" data-duration="0.380" data-track-index="10"><p>年底，</p></section>
+<section id="caption-81" class="caption clip" data-layout-allow-caption-zone data-start="160.94" data-duration="1.340" data-track-index="10"><p>V3 用它回答：</p></section>
+<section id="caption-82" class="caption clip" data-layout-allow-caption-zone data-start="162.6" data-duration="1.180" data-track-index="10"><p>一次正式训练，</p></section>
+<section id="caption-83" class="caption clip" data-layout-allow-caption-zone data-start="163.83" data-duration="3.390" data-track-index="10"><p>约 278.8 万 H800 GPU 小时；</p></section>
+<section id="caption-84" class="caption clip" data-layout-allow-caption-zone data-start="167.31" data-duration="0.820" data-track-index="10"><p>按常用估算，</p></section>
+<section id="caption-85" class="caption clip" data-layout-allow-caption-zone data-start="168.18" data-duration="1.960" data-track-index="10"><p>约 560 万美元</p></section>
+<section id="caption-86" class="caption clip" data-layout-allow-caption-zone data-start="170.24" data-duration="2.300" data-track-index="10"><p>这笔钱只算一次正式训练</p></section>
+<section id="caption-87" class="caption clip" data-layout-allow-caption-zone data-start="172.59" data-duration="2.830" data-track-index="10"><p>前期研究、基础设施、人员，</p></section>
+<section id="caption-88" class="caption clip" data-layout-allow-caption-zone data-start="175.47" data-duration="1.310" data-track-index="10"><p>都在另一本账上</p></section>
+<section id="caption-89" class="caption clip" data-layout-allow-caption-zone data-start="176.91" data-duration="2.460" data-track-index="10"><p>但这张账本已经让全世界看见：</p></section>
+<section id="caption-90" class="caption clip" data-layout-allow-caption-zone data-start="179.56" data-duration="0.830" data-track-index="10"><p>训练效率，</p></section>
+<section id="caption-91" class="caption clip" data-layout-allow-caption-zone data-start="180.44" data-duration="2.050" data-track-index="10"><p>能把一支团队推到多远</p></section>
+<section id="caption-92" class="caption clip" data-layout-allow-caption-zone data-start="182.76" data-duration="1.820" data-track-index="10"><p>2025 年 1 月 20 日，</p></section>
+<section id="caption-93" class="caption clip" data-layout-allow-caption-zone data-start="184.8" data-duration="0.820" data-track-index="10"><p>R1 上线</p></section>
+<section id="caption-94" class="caption clip" data-layout-allow-caption-zone data-start="185.8" data-duration="4.580" data-track-index="10"><p>DeepSeek 技术报告把它和 OpenAI 当时的 o1 放在同一张表里：</p></section>
+<section id="caption-95" class="caption clip" data-layout-allow-caption-zone data-start="190.5" data-duration="1.900" data-track-index="10"><p>有的任务接近或略高，</p></section>
+<section id="caption-96" class="caption clip" data-layout-allow-caption-zone data-start="192.66" data-duration="1.000" data-track-index="10"><p>也有项目落后</p></section>
+<section id="caption-97" class="caption clip" data-layout-allow-caption-zone data-start="193.79" data-duration="2.190" data-track-index="10"><p>官方报告没有写“全面超越”，</p></section>
+<section id="caption-98" class="caption clip" data-layout-allow-caption-zone data-start="196.11" data-duration="1.590" data-track-index="10"><p>但这张表足够说明，</p></section>
+<section id="caption-99" class="caption clip" data-layout-allow-caption-zone data-start="197.79" data-duration="3.260" data-track-index="10"><p>这支中国团队走进了头部模型的讨论中心</p></section>
+<section id="caption-100" class="caption clip" data-layout-allow-caption-zone data-start="201.26" data-duration="0.640" data-track-index="10"><p>从一张卡，</p></section>
+<section id="caption-101" class="caption clip" data-layout-allow-caption-zone data-start="201.95" data-duration="1.170" data-track-index="10"><p>到万卡集群，</p></section>
+<section id="caption-102" class="caption clip" data-layout-allow-caption-zone data-start="203.62" data-duration="0.590" data-track-index="10"><p>再到 R1</p></section>
+<section id="caption-103" class="caption clip" data-layout-allow-caption-zone data-start="204.42" data-duration="2.160" data-track-index="10"><p>这条原本藏在量化公司里的研究路线，</p></section>
+<section id="caption-104" class="caption clip" data-layout-allow-caption-zone data-start="206.76" data-duration="1.620" data-track-index="10"><p>真正走到了台前</p></section>
+<section id="caption-105" class="caption clip" data-layout-allow-caption-zone data-start="208.56" data-duration="1.020" data-track-index="10"><p>为了这一天，</p></section>
+<section id="caption-106" class="caption clip" data-layout-allow-caption-zone data-start="209.71" data-duration="0.990" data-track-index="10"><p>他攒了十六年</p></section>
+<section id="caption-107" class="caption clip" data-layout-allow-caption-zone data-start="211" data-duration="1.020" data-track-index="10"><p>2025 年，</p></section>
+<section id="caption-108" class="caption clip" data-layout-allow-caption-zone data-start="212.14" data-duration="3.480" data-track-index="10"><p>下载变化和市场震动让 DeepSeek 被更多人看见，</p></section>
+<section id="caption-109" class="caption clip" data-layout-allow-caption-zone data-start="215.72" data-duration="3.980" data-track-index="10"><p>开发者从公开代码和权重里直接接住了这条路线</p></section>
+<section id="caption-110" class="caption clip" data-layout-allow-caption-zone data-start="219.75" data-duration="0.380" data-track-index="10"><p>同年，</p></section>
+<section id="caption-111" class="caption clip" data-layout-allow-caption-zone data-start="220.18" data-duration="2.800" data-track-index="10"><p>R1 训练方法论文登上《Nature》，</p></section>
+<section id="caption-112" class="caption clip" data-layout-allow-caption-zone data-start="223.03" data-duration="1.500" data-track-index="10"><p>进入正式同行讨论</p></section>
+<section id="caption-113" class="caption clip" data-layout-allow-caption-zone data-start="224.72" data-duration="0.960" data-track-index="10"><p>2026 年，</p></section>
+<section id="caption-114" class="caption clip" data-layout-allow-caption-zone data-start="225.81" data-duration="2.050" data-track-index="10"><p>DeepSeek 完成首轮外部融资，</p></section>
+<section id="caption-115" class="caption clip" data-layout-allow-caption-zone data-start="228.04" data-duration="3.500" data-track-index="10"><p>第二轮仍在推进——外界愿意为这条路线下注</p></section>
+<section id="caption-116" class="caption clip" data-layout-allow-caption-zone data-start="231.59" data-duration="3.190" data-track-index="10"><p>V2、V3、R1 都是团队的成果</p></section>
+<section id="caption-117" class="caption clip" data-layout-allow-caption-zone data-start="234.94" data-duration="1.440" data-track-index="10"><p>梁文锋的关键决定，</p></section>
+<section id="caption-118" class="caption clip" data-layout-allow-caption-zone data-start="236.43" data-duration="3.900" data-track-index="10"><p>是把量化时期攒下的资金、工程能力和算力，</p></section>
+<section id="caption-119" class="caption clip" data-layout-allow-caption-zone data-start="240.43" data-duration="2.990" data-track-index="10"><p>交给短期回报并不清楚的基础研究</p></section>
+<section id="caption-120" class="caption clip" data-layout-allow-caption-zone data-start="243.47" data-duration="2.150" data-track-index="10"><p>他在 2024 年的采访里说：</p></section>
+<section id="caption-121" class="caption clip" data-layout-allow-caption-zone data-start="245.8" data-duration="2.780" data-track-index="10"><p>“中国 AI 不可能永远处在跟随的位置”</p></section>
+<section id="caption-122" class="caption clip" data-layout-allow-caption-zone data-start="248.63" data-duration="1.650" data-track-index="10"><p>到 2026 年 8 月，</p></section>
+<section id="caption-123" class="caption clip" data-layout-allow-caption-zone data-start="250.43" data-duration="3.190" data-track-index="10"><p>V4-Flash 与 V4-Pro 已在官方文档列出，</p></section>
+<section id="caption-124" class="caption clip" data-layout-allow-caption-zone data-start="253.74" data-duration="2.160" data-track-index="10"><p>说明这条路线仍在更新</p></section>
+<section id="caption-125" class="caption clip" data-layout-allow-caption-zone data-start="256.08" data-duration="0.980" data-track-index="10"><p>十六年后，</p></section>
+<section id="caption-126" class="caption clip" data-layout-allow-caption-zone data-start="257.2" data-duration="2.720" data-track-index="10"><p>这支中国团队用论文、代码和模型，</p></section>
+<section id="caption-127" class="caption clip" data-layout-allow-caption-zone data-start="260.05" data-duration="3.518" data-track-index="10"><p>让全球同行认真读一条来自中国的 AI 路线</p></section>
+    <audio id="narration" class="clip" src=".media/audio/narration.mp3" data-start="0" data-duration="263.568" data-track-index="30" data-volume="1"></audio>
+  </main>
+  <script>
+    window.__timelines = window.__timelines || {};
+    const route = document.getElementById("route-progress");
+    const length = route.getTotalLength();
+    route.style.strokeDasharray = length + " " + length;
+    route.style.strokeDashoffset = String(length);
+    const tl = gsap.timeline({ paused: true });
+    tl.to(route, { strokeDashoffset: 0, duration: 262.568, ease: "none" }, 0.4);
+      tl.set("#visual-1", { x: 0, opacity: 1 }, 0);
+      tl.to("#visual-1", { opacity: 0, duration: 0.44, ease: "power1.out" }, 6.580);
+      tl.set("#visual-1", { opacity: 0 }, 7.060);
+      tl.set("#visual-2", { x: 0, opacity: 1 }, 7.060);
+      tl.set("#visual-3", { x: 0, opacity: 1 }, 24.600);
+      tl.set("#visual-4", { x: 0, opacity: 1 }, 36.950);
+      tl.set("#visual-5", { x: 0, opacity: 1 }, 49.780);
+      tl.set("#visual-6", { x: 0, opacity: 1 }, 60.430);
+      tl.set("#visual-7", { x: 0, opacity: 1 }, 70.520);
+      tl.set("#visual-8", { x: 0, opacity: 1 }, 79.180);
+      tl.set("#visual-9", { x: 0, opacity: 1 }, 91.950);
+      tl.set("#visual-10", { x: 0, opacity: 1 }, 111.960);
+      tl.set("#visual-11", { x: 0, opacity: 1 }, 127.890);
+      tl.set("#visual-12", { x: 0, opacity: 1 }, 143.140);
+      tl.set("#visual-13", { x: 0, opacity: 1 }, 150.610);
+      tl.set("#visual-14", { x: 0, opacity: 1 }, 160.300);
+      tl.set("#visual-15", { x: 0, opacity: 1 }, 170.140);
+      tl.set("#visual-16", { x: 0, opacity: 1 }, 182.660);
+      tl.set("#visual-17", { x: 0, opacity: 1 }, 193.690);
+      tl.set("#visual-18", { x: 0, opacity: 1 }, 210.900);
+      tl.set("#visual-19", { x: 0, opacity: 1 }, 219.620);
+      tl.set("#visual-20", { x: 0, opacity: 1 }, 231.460);
+      tl.set("#visual-21", { x: 0, opacity: 1 }, 243.320);
+      tl.set("#visual-22", { x: 0, opacity: 1 }, 248.520);
+    tl.seek(0);
+    window.__timelines["liang-deepseek-full-v1"] = tl;
+  </script>
+</body>
+</html>
