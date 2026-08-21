@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-08-19T14:18:54.911Z",
+  "updatedAt": "2026-08-21T05:04:28.069Z",
   "claims": {
     "d97059c9e2d84ac8ab1a9b4e7f3fa8bd7068d71034e1b2ba79f04ac5a7e7ea14": {
       "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-06-Nikita-Bier-X产品交棒",
@@ -696,6 +696,14 @@
       "state": "claimed",
       "publicUrl": null,
       "committedAt": null,
+      "abandonReason": null
+    },
+    "bde81018694e0deb4d477f6f4e74ae8bcfe183b14e97d672278eacf859039eda": {
+      "artifactDirectory": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-21-梁文锋与DeepSeek-人物视频",
+      "claimedAt": "2026-08-21T05:00:24.675Z",
+      "state": "committed",
+      "publicUrl": "https://x.com/memegoai/status/2090666228218286129",
+      "committedAt": "2026-08-21T05:04:28.068Z",
       "abandonReason": null
     }
   }

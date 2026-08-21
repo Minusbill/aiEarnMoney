@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.3",
+  "id": "full-v10-cinematic",
+  "title": "梁文锋与 DeepSeek：从量化到深度求索",
+  "audioFile": "audio/narration.mp3",
+  "audioSha256": "6af95f74a13df182b11224da4485935eda76ef0c820cd917b244e9b7990c50bc",
+  "durationSec": 134.184,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "clockContract": {
+    "authority": "audio/narration.mp3",
+    "sourceAudioSha256": "6af95f74a13df182b11224da4485935eda76ef0c820cd917b244e9b7990c50bc",
+    "playbackRate": 1,
+    "pitchPreserved": true,
+    "captionTextAuthority": "production-docs/narration.txt",
+    "captionTimingAuthority": "production-docs/captions.json",
+    "timingMethod": "用户选定的 v10 A 正式单轨实测 134.184 秒；字幕由审核稿逐字映射到 Whisper token 时间，ASR 只作 timing-only。"
+  },
+  "captionContract": {
+    "contract": "caption-source-proof@1",
+    "sourceRole": "reviewed_narration",
+    "authoritativeText": "production-docs/narration.txt",
+    "authoritativeTextSha256": "8a188b924be568dabb3b510f4458c7abccf3163de4db7c13b691af07eef5088c",
+    "captionsFile": "production-docs/captions.json",
+    "asr": {
+      "role": "timing_only",
+      "file": "motion/full-v10-cinematic-hyperframes/assets/transcript-detailed-v10.json"
+    }
+  },
+  "transition": {
+    "type": "same_blue_hard_cut_or_named_shared_element",
+    "durationSec": 0,
+    "boundary": "章节切换保持同一深蓝底色；不得使用会穿过标题的整屏擦拭。只有镜头配方明确命名的路线或官方蓝鲸可以承担对象交接。"
+  },
+  "anchors": {
+    "opening": 0,
+    "wallStreetRecord": 6.334,
+    "r1Context": 10.76,
+    "storyRewind": 15.648,
+    "origin": 18.28,
+    "automaticTrading": 26.52,
+    "highFlyer": 31.32,
+    "highFlyerAI": 37.829,
+    "deepSeekFounded": 42.04,
+    "researchQuote": 47.32,
+    "modelRoute": 50.84,
+    "r1Release": 58.04,
+    "responses": 90.68,
+    "openSourcePolicy": 96.04,
+    "v4": 103.48,
+    "financing": 113.32,
+    "routeRecap": 119.88,
+    "liangQuote": 127.56,
+    "answer": 131.56,
+    "end": 134.184
+  },
+  "beats": [
+    {
+      "id": "beat-00-opening",
+      "startSec": 0,
+      "endSec": 18.28,
+      "chapter": "00",
+      "question": "DeepSeek 为什么突然进入全球讨论？",
+      "audioAnchor": "可这个故事，要从更早以前说起。",
+      "visualOnly": ["已签收 16:9 人物封面（0–0.8 秒，无字幕）", "美国 App Store 榜首", "5930 亿美元单日市值变化", "梁文锋公开照片与 DeepSeek 官方蓝鲸"]
+    },
+    {
+      "id": "beat-01-origin",
+      "startSec": 18.28,
+      "endSec": 31.32,
+      "chapter": "01",
+      "question": "梁文锋从哪里开始？",
+      "audioAnchor": "2008 年，梁文锋和几位伙伴开始尝试用程序自动做交易。",
+      "visualOnly": ["1985 湛江", "十七岁进入浙江大学", "机器视觉", "2010 硕士毕业", "2008 程序自动交易"]
+    },
+    {
+      "id": "beat-02-highflyer",
+      "startSec": 31.32,
+      "endSec": 42.04,
+      "chapter": "02",
+      "question": "幻方时期留下了什么？",
+      "audioAnchor": "同一年，幻方 AI 成立，开始推进 AI 基础研究。",
+      "visualOnly": ["2015 共同创立", "2018 私募金牛奖", "2019 百亿私募", "量化策略 AI 化", "单卡到万卡", "萤火集群"]
+    },
+    {
+      "id": "beat-03-choice-and-team",
+      "startSec": 42.04,
+      "endSec": 58.04,
+      "chapter": "03",
+      "question": "为什么成立 DeepSeek？",
+      "audioAnchor": "2024 年，这支年轻的本土团队接连发布 V2 和 V3，并公开论文、代码和模型权重。",
+      "visualOnly": ["量化业务继续运行", "DeepSeek 研究路线分出", "做研究，做探索", "论文、代码、模型权重"]
+    },
+    {
+      "id": "beat-04-r1",
+      "startSec": 58.04,
+      "endSec": 90.68,
+      "chapter": "04",
+      "question": "R1 怎样进入全球讨论？",
+      "audioAnchor": "随后几周，国内外头部科技公司接连跟进。R1 迅速进入搜索、云服务和模型部署生态。",
+      "visualOnly": ["R1 与 o1 同表有胜有负", "国产模型首次站上该水平线", "LMArena 发布期全球第三", "AI 的 Sputnik moment", "DeepSeek 时刻", "头部平台扩散"]
+    },
+    {
+      "id": "beat-05-response-and-closing",
+      "startSec": 90.68,
+      "endSec": 134.184,
+      "chapter": "05",
+      "question": "这条路线后来怎样被看见？",
+      "audioAnchor": "DeepSeek，是他和团队交出的答案。",
+      "visualOnly": ["Nature 同行讨论", "政府工作报告开源表述", "V4 榜单快照", "融资与媒体估值分层", "机器视觉到 R1 的二十多年路线"]
+    }
+  ]
+}

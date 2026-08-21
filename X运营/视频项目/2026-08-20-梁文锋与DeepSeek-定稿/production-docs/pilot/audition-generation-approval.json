@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "scope": "voice_audition_generation_only",
+  "verdict": "passed",
+  "humanReviewed": true,
+  "reviewer": "用户",
+  "reviewedAt": "2026-08-20T16:55:27+08:00",
+  "basis": {
+    "cover": {
+      "file": "assets/cover-single-subject-v5-1920x1080.png",
+      "sha256": "f1c74cca904e2e514a6ee335ded7d454cf5bb719a62a32f6165e10e5dbd7f890"
+    },
+    "r1VisualTrial": {
+      "file": "motion/pilot-r1-spread-v4-hyperframes/renders/r1-spread-v8-tencent-left-grid-sequenced-draft.mp4",
+      "sha256": "a072d4858dd3ead09dc2bb361eb83df63fed9570155340ee08722cc3ef81bf7f"
+    }
+  },
+  "decision": "允许为最新 narration.txt 生成两个完整同稿、同声纹的盲听候选，用于选择正式旁白。",
+  "boundary": "此签收不替代 production-docs/pilot/pilot-review.json 对旧 40.386 秒音画代表段的人工试听，不解锁完整母版渲染或发布。"
+}

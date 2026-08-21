@@ -108,6 +108,36 @@ try {
       coverContractFile: "production-docs/cover.json"
     }
   }));
+  const scopedApprovalGate = {
+    generationGate: {
+      pilotReviewFile: "production-docs/pilot/pilot-review.json",
+      auditionApprovalFile: "production-docs/pilot/audition-generation-approval.json",
+      coverContractFile: "production-docs/cover.json"
+    }
+  };
+  await assert.rejects(
+    () => assertAuditionGenerationGate(root, scopedApprovalGate),
+    /无法读取试听授权/
+  );
+  await writeJson("production-docs/pilot/audition-generation-approval.json", {
+    verdict: "passed",
+    humanReviewed: true,
+    scope: "full_video_render",
+    reviewer: "fixture-reviewer",
+    reviewedAt: "2026-08-12T12:00:00+08:00"
+  });
+  await assert.rejects(
+    () => assertAuditionGenerationGate(root, scopedApprovalGate),
+    /voice_audition_generation_only/
+  );
+  await writeJson("production-docs/pilot/audition-generation-approval.json", {
+    verdict: "passed",
+    humanReviewed: true,
+    scope: "voice_audition_generation_only",
+    reviewer: "fixture-reviewer",
+    reviewedAt: "2026-08-12T12:00:00+08:00"
+  });
+  await assert.doesNotReject(() => assertAuditionGenerationGate(root, scopedApprovalGate));
   await cp(sourceAudio, path.join(root, "audio", "narration.mp3"));
   await cp(sourceAudio, path.join(root, "audio", "auditions", "listener-package", "A.mp3"));
   const audioSha = await hash("audio/narration.mp3");
@@ -360,7 +390,7 @@ try {
   assert.equal(plan.segments[0].boundaryAfter.insertedSilenceSec, 0.42);
   assert.equal(plan.segments.map((segment, index) => `${segment.requestText}${index < plan.segments.length - 1 ? segment.boundaryAfter.sourceWhitespace : ""}`).join(""), boundarySource);
   assert.equal(normalizeNarrationText(`\n${boundarySource}\n\n\n`), boundarySource);
-  console.log("PASS: narration gate requires matching same-text audition, selected adult voice, selected-take TTS performance, three human samples, and lossless cross-request breath preservation");
+  console.log("PASS: audition generation requires scoped human approval; narration gate requires matching same-text audition, selected adult voice, selected-take TTS performance, three human samples, and lossless cross-request breath preservation");
 } finally {
   await rm(root, { recursive: true, force: true });
 }

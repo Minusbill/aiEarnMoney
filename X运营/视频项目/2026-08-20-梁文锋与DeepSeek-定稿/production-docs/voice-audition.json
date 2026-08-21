@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.2",
+  "purpose": "基于当前 903 字定稿生成 v10 同稿盲听。此前 v9 A/B 对应 1265 字旧稿，不能复用。两条候选均使用小何 2.0、相同语速、pitch 0 和同一表演指令，只比较独立生成后的全程声线稳定性与“交出的答案”的自然收束；不覆盖旧正式旁白或 v9 试听资产。",
+  "generationGate": {
+    "auditionApprovalFile": "production-docs/pilot/audition-generation-approval.json",
+    "coverContractFile": "production-docs/cover.json"
+  },
+  "preconditions": [
+    "production-docs/pilot/audition-generation-approval.json 仅授权本次同稿 A/B 试听，不代替代表段或完整成片的人工签收",
+    "production-docs/cover.json 已完成封面视觉签收",
+    "两条候选必须从当前 production-docs/narration.txt 各自完整生成；旧 v9 资产不得拼接或复用"
+  ],
+  "input": "production-docs/narration.txt",
+  "baseManifest": "production-docs/narration.json",
+  "speedRatio": 4,
+  "output": "audio/auditions/2026-08-21-locked-script-v10/index.json",
+  "takes": [
+    {
+      "id": "candidate-a-locked-script-v10",
+      "label": "A",
+      "voice": "xiaohe2",
+      "performance": {
+        "delivery": "整条使用同一成年女性中文讲解声纹，保持稳定的音色、音高和年龄感，清楚、有推进感，像连续讲完一个人物故事。开场直接进入市场冲击；求学、自动化交易和幻方阶段平稳向前；“做研究，做探索”稍微收住。V2、V3 到 R1 逐步抬高，但不切换播报腔；Nature、开源、V4 与融资回到克制说明。结尾的“二十多年”说稳，原话清楚落下，最后“交出的答案”平静而笃定，不拉长、不喊口号。不要添加原稿没有的口头填充词。",
+        "emphasisPhrases": [
+          "5930 亿美元",
+          "创下华尔街纪录",
+          "登顶",
+          "百亿私募",
+          "做研究，做探索",
+          "V2",
+          "V3",
+          "R1",
+          "国产模型第一次站上这条水平线",
+          "AI 的 Sputnik moment",
+          "DeepSeek 时刻",
+          "中国 AI 不可能永远处在跟随的位置",
+          "交出的答案"
+        ],
+        "pausePolicy": "整体保持偏快而稳定的口播速度；逗号只留短气口，句号自然短停；章节边界不重新起势，不因年份或引语改变音色。“做研究，做探索”和“DeepSeek 时刻”前后各留半拍；结尾“二十多年”后自然短停，引语后留半拍，最后一句自然收住。",
+        "pitchRatio": 0
+      }
+    },
+    {
+      "id": "candidate-b-locked-script-v10",
+      "label": "B",
+      "voice": "xiaohe2",
+      "performance": {
+        "delivery": "整条使用同一成年女性中文讲解声纹，保持稳定的音色、音高和年龄感，清楚、有推进感，像连续讲完一个人物故事。开场直接进入市场冲击；求学、自动化交易和幻方阶段平稳向前；“做研究，做探索”稍微收住。V2、V3 到 R1 逐步抬高，但不切换播报腔；Nature、开源、V4 与融资回到克制说明。结尾的“二十多年”说稳，原话清楚落下，最后“交出的答案”平静而笃定，不拉长、不喊口号。不要添加原稿没有的口头填充词。",
+        "emphasisPhrases": [
+          "5930 亿美元",
+          "创下华尔街纪录",
+          "登顶",
+          "百亿私募",
+          "做研究，做探索",
+          "V2",
+          "V3",
+          "R1",
+          "国产模型第一次站上这条水平线",
+          "AI 的 Sputnik moment",
+          "DeepSeek 时刻",
+          "中国 AI 不可能永远处在跟随的位置",
+          "交出的答案"
+        ],
+        "pausePolicy": "整体保持偏快而稳定的口播速度；逗号只留短气口，句号自然短停；章节边界不重新起势，不因年份或引语改变音色。“做研究，做探索”和“DeepSeek 时刻”前后各留半拍；结尾“二十多年”后自然短停，引语后留半拍，最后一句自然收住。",
+        "pitchRatio": 0
+      }
+    }
+  ]
+}

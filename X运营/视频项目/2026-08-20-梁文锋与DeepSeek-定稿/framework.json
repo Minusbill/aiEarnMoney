@@ -1,28 +1,27 @@
 {
-  "version": "2.5",
-  "methodology": "科普视频口播方法论-v2.10.1",
+  "version": "2.6",
+  "methodology": "科普视频口播方法论-v2.10.4",
   "techTier": "A",
-  "topic": "梁文锋与 DeepSeek：一支中国团队的崛起",
+  "topic": "梁文锋与 DeepSeek：从量化到深度求索",
   "contentType": "person_intro",
   "audience": "听说过 DeepSeek，但不了解梁文锋、幻方量化和深度求索关系的普通科技观众",
   "format": "16:9 horizontal explainer",
-  "videoGoal": "让观众理解梁文锋的能力与关键决定，看清 DeepSeek 从 V2 到 R1 再到 DeepSeek 时刻的崛起节点，以及这条路线怎样让中国 AI 进入全球原创讨论。",
-  "durationSecTarget": 180,
+  "videoGoal": "讲清梁文锋如何从机器视觉与量化研究走到基础模型，并让 DeepSeek 团队走进全球 AI 讨论。",
+  "durationSecTarget": 136,
   "durationProfile": "short_explainer",
-  "durationRationale": "崛起主线版旁白约 924 字，按 xiaohe2 实测语速约 165–178 秒；正式时长以定稿后的单轨旁白实测为准。",
+  "durationRationale": "当前用户确认方向的新稿为 903 个请求字符；按上一版同一声线 191.112 秒 / 1265 字符的实测比例，只可粗估约 136 秒。正式时长只以新稿单轨旁白为准。预计低于 180 秒，因此保持 short_explainer；六章仅作为内部叙事节拍，不承担长片章节义务。",
   "chapterPlan": [
-    { "id": "ch00-global-view", "question": "做出 DeepSeek 的人，是谁？", "evidenceGoal": "以 Reuters 的应用下载报道和 R1 官方标题建立冲击，再落到人物问题。", "visibleChange": "市场反应和 R1 标题收束为梁文锋的公开照片与片名。", "durationSec": 22 },
-    { "id": "ch01-study-and-quant", "question": "机器视觉和自动化交易怎样成为他的起点？", "evidenceGoal": "用浙江大学资料和幻方官网历程确认求学、机器视觉与 2008 至 2014 年的自动化交易探索。", "visibleChange": "校方资料中的机器视觉被抽成一条金融数据路线。", "durationSec": 23 },
-    { "id": "ch02-high-flyer-infra", "question": "幻方时期留下了哪些能被带入研究的积累？", "evidenceGoal": "确认共同创立、策略 AI 化、团队、训练系统和算力积累。", "visibleChange": "量化数据线增厚为团队、系统和算力总线，抵达 2023 年。", "durationSec": 20 },
-    { "id": "ch03-independent-choice", "question": "已有量化业务以后，为什么还要独立成立深度求索？", "evidenceGoal": "以梁文锋访谈确认独立公司、幻方出资方之一和研究优先的选择。", "visibleChange": "持续运行的幻方主线只在 2023 年分出一条蓝色研究支线。", "durationSec": 31 },
-    { "id": "ch04-team-and-open-source", "question": "这项选择怎样变成一支团队的工作方式？", "evidenceGoal": "以本人访谈建立年轻本土团队、自下而上研究和公开成果的组织关系。", "visibleChange": "人物方向节点退后，研究节点聚拢并打开论文、代码和权重。", "durationSec": 30 },
-    { "id": "ch05-v2-v3-r1", "question": "DeepSeek 怎样在一周之内进入全球讨论中心？", "evidenceGoal": "用 V2、V3 发布节点、R1 发布与 2025 年 1 月的全球反应（英伟达单日市值、Andreessen 比喻、媒体称呼）建立 DeepSeek 时刻。", "visibleChange": "版本路线点亮 V2、V3、R1，再放大到 2025 年 1 月 27 日的市场数据与 DeepSeek 时刻字样。", "durationSec": 40 },
-    { "id": "ch06-one-route", "question": "这条路线怎样让中国 AI 被世界看见？", "evidenceGoal": "以开发者接住、Nature 发表、融资与估值状态和 V4 榜单分层回应，最后落在中国 AI 的崛起。", "visibleChange": "外部回应逐层退场，只留下继续向右的公开研究路线。", "durationSec": 42 }
+    { "id": "ch00-global-view", "question": "做出 DeepSeek 的人，是谁？", "evidenceGoal": "以 Reuters 的应用下载与英伟达市值报道建立冲击，再落到人物问题。", "visibleChange": "市场反应和 R1 标题收束为梁文锋的公开照片与片名。", "durationSec": 17.7 },
+    { "id": "ch01-study-and-quant", "question": "机器视觉和自动化交易怎样成为他的起点？", "evidenceGoal": "用浙江大学资料和幻方官网历程确认求学、机器视觉与 2008 至 2014 年的自动化交易探索。", "visibleChange": "校方资料中的机器视觉被抽成一条金融数据路线。", "durationSec": 11.2 },
+    { "id": "ch02-high-flyer-infra", "question": "幻方时期留下了哪些能被带入研究的积累？", "evidenceGoal": "口播确认共同创立与幻方 AI；策略 AI 化、训练系统、单卡到万卡和萤火集群降为可见二级信息。", "visibleChange": "量化数据线增厚为系统和算力总线，抵达 2023 年。", "durationSec": 9.8 },
+    { "id": "ch03-independent-choice", "question": "已有量化业务以后，为什么还要独立成立深度求索？", "evidenceGoal": "以梁文锋访谈确认独立公司、幻方出资方之一和研究优先的选择。", "visibleChange": "持续运行的幻方主线在 2023 年分出蓝色研究支线，随后交给 V2、V3、R1 的版本路线。", "durationSec": 7.9 },
+    { "id": "ch04-v2-v3-r1", "question": "DeepSeek 怎样在一周之内进入全球讨论中心？", "evidenceGoal": "用 V2、V3、R1 官方节点，R1 与 o1 的同表边界、国产模型可及性、LMArena 发布期快照、Andreessen 比喻、DeepSeek 时刻与国内外平台扩散建立影响。", "visibleChange": "版本路线点亮 V2、V3、R1，同表结果与外部评价依次建立，再扩散到搜索、云服务和模型部署生态。", "durationSec": 43.2 },
+    { "id": "ch05-one-route", "question": "这条路线怎样让中国 AI 被世界看见？", "evidenceGoal": "以 Nature 发表、政府工作报告的开源社区表述、V4 不同口径榜单快照和融资状态分层回应，再用一周与二十多年的反差回到梁文锋的判断。", "visibleChange": "研究路线向外分出同行讨论、开源议题、榜单与资本状态，最后回收为机器视觉、量化交易、基础模型与 R1。", "durationSec": 46.6 }
   ],
-  "splitDecision": { "decision": "single", "rationale": "全片围绕一次人物选择展开；将幻方积累和 DeepSeek 成果拆开会破坏资源、组织与成果之间的可见因果。" },
+  "splitDecision": { "decision": "single", "rationale": "全片约 136 秒，围绕一次人物选择展开；拆开会破坏幻方积累、独立研究与 DeepSeek 成果之间的可见关系。" },
   "fourSignatures": {
-    "question": "梁文锋如何带出 DeepSeek，DeepSeek 又如何在一周之内让世界看到中国 AI 的力量？",
-    "viewerDecision": "观众能说清梁文锋的能力与关键决定、DeepSeek 从 V2 到 R1 再到 DeepSeek 时刻的崛起节点，以及这条路线如何让中国 AI 进入全球原创讨论。",
+    "question": "梁文锋如何从量化走向基础模型研究，并让 DeepSeek 进入全球 AI 讨论？",
+    "viewerDecision": "观众能说清梁文锋从量化到深度求索的关键选择，以及 DeepSeek 从 V2、V3 到 R1 的崛起路径。",
     "motionThesis": "一条横向计算路线从机器视觉、量化数据和算力积累连续推到 2023 年唯一分岔，再成为公开模型与代码路线。",
     "factBoundary": [
       "幻方量化、幻方 AI 和深度求索是不同主体；梁文锋与浙大校友共同创立幻方。",
@@ -30,6 +29,7 @@
       "出口管制只作为高端算力获取环境更受约束的背景，不写成 DeepSeek 已证实的直接动机。",
       "V3 的约 560 万美元只对应一次正式训练估算；R1 同表关系不是独立盲测，也不说明全面超越。",
       "V4-Flash 与 V4-Pro 只以截至资料截点官方文档所列版本出现；不以榜单、价格或公司 benchmark 证明能力。",
+      "Artificial Analysis、Vals AI 与 LiveBench 的 V4 结果属于不同日期、不同口径的榜单快照；不把它们合成同一天的总分或固定排名。",
       "融资是外部资本状态，不能证明模型能力、盈利能力或商业模式。",
       "结尾的“中国 AI 的崛起”与“DeepSeek 时刻”媒体称呼，不写成中国 AI 已全面领先或 DeepSeek 全面超越任何对手；估值 4500 亿与 5000 亿是媒体口径和目标估值，分别标注，不合并成一个“最新估值”。"
     ]
@@ -49,7 +49,7 @@
       { "claim": "2026 年 DeepSeek 首轮外部融资已完成，第二轮仍在推进。", "evidenceObject": "Reuters 对融资状态的报道。", "source": "https://www.reuters.com/world/asia-pacific/deepseek-resumes-funding-round-seeking-nearly-8-billion-bloomberg-news-reports-2026-08-06/", "sourceType": "named_reliable_media" }
       ,{ "claim": "截至 2026 年 8 月，DeepSeek 官方 API 文档列出 V4-Flash 与 V4-Pro。", "evidenceObject": "DeepSeek API 文档与 V4-Pro 发布公告。", "source": "https://api-docs.deepseek.com/news/news260813", "sourceType": "official" }
     ],
-    "closingBoundary": "片尾确认梁文锋把量化时期积累的资源交给长期基础研究，DeepSeek 团队以论文、代码和模型走到全球同行面前；最后落在“让世界看到中国 AI 的崛起和更多可能性”，不宣布国别胜负，也不将融资写成技术证明。",
+    "closingBoundary": "片尾先用 DeepSeek 一周进入全球视野与梁文锋二十多年路径形成反差，再把梁文锋原话作为观点收束，以“DeepSeek 是他和团队交出的答案”点题。策略 AI 化、单卡到万卡和萤火集群仍只由画面回收；结尾不预测未来成果，不宣布国别胜负，也不将融资写成技术证明。",
     "timeSensitivity": "dated_background",
     "observedAt": "2026-08-19T00:00:00+08:00",
     "typeSpecificPlan": "人物介绍以 2025 年可见结果倒回一次，随后按求学、自动化交易、共同创业、算力积累、独立成立公司和团队成果向前推进。R1 只作有边界的里程碑，市场、Nature 与资本均留在回应层。"

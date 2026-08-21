@@ -86,6 +86,23 @@ export async function assertAuditionGenerationGate(project, spec = {}) {
     }
   }
 
+  const auditionApprovalFile = String(gate.auditionApprovalFile || "").trim();
+  if (auditionApprovalFile) {
+    let approval;
+    try {
+      approval = JSON.parse(await readFile(inside(project, auditionApprovalFile), "utf8"));
+    } catch (error) {
+      throw new Error(`盲听生成前无法读取试听授权：${auditionApprovalFile}（${error.message}）`);
+    }
+    const approved = approval.verdict === "passed" && approval.humanReviewed === true
+      && approval.scope === "voice_audition_generation_only"
+      && typeof approval.reviewer === "string" && approval.reviewer.trim()
+      && typeof approval.reviewedAt === "string" && approval.reviewedAt.trim();
+    if (!approved) {
+      throw new Error("盲听生成前试听授权必须是已签收的 voice_audition_generation_only；当前不得请求 TTS");
+    }
+  }
+
   const coverContractFile = String(gate.coverContractFile || "").trim();
   if (coverContractFile) {
     let cover;

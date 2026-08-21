@@ -297,11 +297,20 @@ body[data-theme="graphite_stage"] h1 .headline-support { display:block; margin-t
 	body[data-theme="photo_editorial"] .eyebrow::before { width:clamp(24px,2vw,38px); height:2px; background:#77a8ff; }
 	body[data-theme="photo_editorial"] h1 { color:#f8fbff; font-size:clamp(48px,4.35vw,83px); line-height:1.1; font-weight:780; text-shadow:0 3px 16px rgba(5,16,34,.18); }
 	body[data-theme="photo_editorial"] h1 span:last-child { color:#b8d4ff; text-decoration:none; }
-	body[data-theme="photo_editorial"] .subtitle { max-width:620px; margin-top:clamp(16px,1.32vw,25px); color:#d8e6f7; font-size:clamp(18px,1.37vw,26px); line-height:1.42; font-weight:560; }
+	body[data-theme="photo_editorial"] .subtitle { max-width:620px; margin-top:clamp(16px,1.32vw,25px); color:#e6f0ff; font-size:clamp(40px,2.5vw,48px); line-height:1.25; font-weight:720; }
 	body[data-theme="photo_editorial"] .fact figcaption, body[data-theme="photo_editorial"] .proof, body[data-theme="photo_editorial"] .footer { display:none; }
 	body[data-theme="photo_editorial"] .fact-secondary { right:5.3%; top:auto; bottom:6%; z-index:6; width:5.7%; height:auto; aspect-ratio:1; overflow:visible; border:0; background:transparent; box-shadow:none; }
 	body[data-theme="photo_editorial"] .fact-secondary img { width:100%; height:100%; object-fit:contain; border-radius:50%; filter:drop-shadow(0 6px 15px rgba(4,17,37,.36)); }
 	body[data-theme="photo_editorial"] .fact-secondary figcaption { display:none; }
+	body[data-shape="landscape"][data-theme="photo_editorial"] h1 { font-size:clamp(98px,6.67vw,128px); line-height:1.04; }
+	body[data-shape="landscape"][data-theme="photo_editorial"] .subtitle { font-size:clamp(58px,3.3vw,64px); line-height:1.16; }
+	body[data-shape="classic"][data-theme="photo_editorial"] h1 { font-size:clamp(94px,7.65vw,110px); line-height:1.05; }
+	body[data-shape="classic"][data-theme="photo_editorial"] .subtitle { font-size:clamp(54px,4.1vw,58px); line-height:1.18; }
+	body[data-shape="portrait"][data-theme="photo_editorial"] .copy { width:min(var(--title-w),46%); }
+	body[data-shape="portrait"][data-theme="photo_editorial"] .eyebrow { font-size:clamp(19px,1.95vw,22px); }
+	body[data-shape="portrait"][data-theme="photo_editorial"] h1 { font-size:clamp(82px,8.15vw,92px); line-height:1.05; }
+	body[data-shape="portrait"][data-theme="photo_editorial"] .subtitle { font-size:clamp(44px,4.65vw,54px); line-height:1.18; }
+	body[data-shape="portrait"][data-theme="photo_editorial"] .fact-secondary { display:block; left:7%; right:auto; top:auto; bottom:5%; width:12%; height:auto; }
 
 	</style></head>
 		<body data-layout="${html(layout.kind)}" data-theme="${html(theme)}" data-shape="${html(definition.shape)}" data-presentation="${html(layout.presentation || "card")}" data-presenter-mode="${html(layout.presenterMode || "cutout")}" data-centerpiece="${html(centerpiece)}" style="${styleVariables}"><div class="brand">${brandMarkup}<span>${brandLabel}</span></div>${conceptLayer}${cutoutLayer}

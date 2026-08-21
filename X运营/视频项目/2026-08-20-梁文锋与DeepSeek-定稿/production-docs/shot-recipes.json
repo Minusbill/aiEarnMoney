@@ -1,0 +1,311 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/timeline.json",
+  "methodBoundary": "正式 A 单轨是唯一主时钟。全片沿用项目用户签收的旧版深蓝视觉系统，不使用论文、研报或新闻截图；章节边界只使用同底硬切或明确命名的对象交接。量化策略 AI 化、单卡到万卡和萤火集群只留在画面。",
+  "shots": [
+    {
+      "id": "shot-opening",
+      "timelineBeatId": "beat-00-opening",
+      "renderer": "hyperframes",
+      "startSec": 0,
+      "durationSec": 18.28,
+      "narrativeAction": "已签收人物封面先建立片名与主角，0.8 秒后美国 App Store 榜首和华尔街纪录建立外部冲击，再收束到 R1 与梁文锋这一人物问题。",
+      "mainMotion": "impact-to-person-route",
+      "startState": "已签收的 v6 梁文锋与 DeepSeek 16:9 封面完整可读，封面期间不叠字幕；0.8 秒后同底硬切到 App Store 榜首。",
+      "endState": "梁文锋公开照片和回到更早以前的研究路线完整可读。",
+      "camera": { "kind": "static", "vector": "榜首数字与市场数字各落位一次；人物照片从右侧建立，路线向左回溯。" },
+      "factualSubjects": [
+        { "id": "liangwenfeng-photo", "label": "梁文锋公开讲话照片", "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png" },
+        { "id": "deepseek-logo", "label": "DeepSeek 官方蓝鲸标识", "assetFile": "assets/deepseek-official-blue-whale-transparent-v1.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "kind": "public_photo",
+          "evidenceRole": "factual_subject",
+          "subjectId": "liangwenfeng-photo",
+          "subject": "具名媒体报道中的梁文锋公开讲话照片",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "rightsBoundary": "公开报道图片仅作身份锚点，不虚构活动时间、地点或同期声。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-transparent-v1.png",
+          "kind": "official_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "deepseek-logo",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "f568df07bc8fed3daae821c87a54635761d0415c86975ecd06bc1a772beac65f",
+          "source": "https://www.deepseek.com/",
+          "rightsBoundary": "官方公开标识仅作公司身份锚点，不改绘或暗示品牌背书。"
+        }
+      ],
+      "visualOnly": ["已签收 16:9 人物封面（0–0.8 秒）", "美国 App Store 榜首", "5930 亿美元", "创下华尔街纪录"],
+      "sharedObjectIds": ["research-route"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "research-route", "reason": "同一条研究路线从人物问题回溯到湛江、浙大和机器视觉起点。" },
+      "hold": { "minSec": 0.7, "reviewFrames": [45, 210, 360, 500, 545] },
+      "audioAnchor": { "kind": "narration", "cue": "可这个故事，要从更早以前说起。" }
+    },
+    {
+      "id": "shot-origin",
+      "timelineBeatId": "beat-01-origin",
+      "renderer": "hyperframes",
+      "startSec": 18.28,
+      "durationSec": 13.04,
+      "narrativeAction": "湛江、浙大、机器视觉和程序自动交易依次建立，求学节点转成数据路线。",
+      "mainMotion": "education-to-data-route",
+      "startState": "梁文锋正确公开照片和 1985 湛江身份节点可读。",
+      "endState": "2008 程序自动交易节点、数据流和伙伴节点稳定可读。",
+      "camera": { "kind": "static", "vector": "年份与学业节点由左至右建立；机器视觉网格一次转成交易数据流。" },
+      "factualSubjects": [
+        { "id": "liangwenfeng-photo", "label": "梁文锋公开讲话照片", "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "kind": "public_photo",
+          "evidenceRole": "factual_subject",
+          "subjectId": "liangwenfeng-photo",
+          "subject": "具名媒体报道中的梁文锋公开讲话照片",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "rightsBoundary": "照片只确认人物身份，画面明确不把它当作求学时期肖像。求学年份和机器视觉方向按浙江大学公开资料制作文字化时间轴，论文履历截图不入镜。"
+        }
+      ],
+      "visualOnly": ["1985 湛江", "十七岁进入浙江大学", "机器视觉", "2010 硕士毕业", "2008 程序自动交易"],
+      "sharedObjectIds": ["research-route"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "research-route", "reason": "程序交易的数据路线继续进入 2015 年共同创立幻方量化。" },
+      "hold": { "minSec": 0.7, "reviewFrames": [570, 690, 790, 875, 935] },
+      "audioAnchor": { "kind": "narration", "cue": "2008 年，梁文锋和几位伙伴开始尝试用程序自动做交易。" }
+    },
+    {
+      "id": "shot-highflyer",
+      "timelineBeatId": "beat-02-highflyer",
+      "renderer": "hyperframes",
+      "startSec": 31.32,
+      "durationSec": 10.72,
+      "narrativeAction": "量化路线经过共同创立、行业节点和百亿私募，再打开 AI 基础研究与算力积累。",
+      "mainMotion": "quant-route-build",
+      "startState": "2015 共同创立和幻方量化主体标签完整可读。",
+      "endState": "2019 百亿私募、幻方 AI、策略 AI 化、萤火集群和单卡到万卡分层可读。",
+      "camera": { "kind": "static", "vector": "年份主线由左至右点亮；三项技术积累在下方一次展开后保持。" },
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "assets/source-record-highflyer-history-v1.json",
+          "kind": "source_record",
+          "evidenceRole": "evidence_context",
+          "subject": "幻方官网历程的本地来源记录",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "ea1a0994e312634e4d6d5213975107f17ce235514c4fc5a19dfedae6afbd0f42",
+          "source": "https://www.high-flyer.cn/history/",
+          "rightsBoundary": "本记录支撑编辑时间线和画面信息，不入镜；百亿私募、奖项、策略 AI 化和算力规模不得写成收益或技术胜负。"
+        }
+      ],
+      "visualOnly": ["2018 私募金牛奖", "量化策略几乎全部采用 AI 模型", "单卡到万卡", "萤火集群"],
+      "sharedObjectIds": ["research-route"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "research-route", "reason": "量化路线继续向右，同时在 2023 年分出独立的基础模型研究路线。" },
+      "hold": { "minSec": 0.65, "reviewFrames": [955, 1050, 1135, 1210, 1255] },
+      "audioAnchor": { "kind": "narration", "cue": "同一年，幻方 AI 成立，开始推进 AI 基础研究。" }
+    },
+    {
+      "id": "shot-choice-and-team",
+      "timelineBeatId": "beat-03-choice-and-team",
+      "renderer": "hyperframes",
+      "startSec": 42.04,
+      "durationSec": 16,
+      "narrativeAction": "2023 年量化主线继续运行，DeepSeek 研究路线从中分出；目标短引和年轻本土团队随后收为 V2、V3 版本路线。",
+      "mainMotion": "continued-route-and-branch",
+      "startState": "灰色量化继续线、2023 决策点和 DeepSeek 分支可区分。",
+      "endState": "官方蓝鲸、年轻本土团队、论文/代码/模型权重和 V2/V3 节点稳定可读。",
+      "camera": { "kind": "static", "vector": "灰线继续向右；蓝线从决策点分出，团队节点向中心聚拢，成果再收进版本路线。" },
+      "factualSubjects": [
+        { "id": "deepseek-logo", "label": "DeepSeek 官方蓝鲸标识", "assetFile": "assets/deepseek-official-blue-whale-transparent-v1.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-transparent-v1.png",
+          "kind": "official_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "deepseek-logo",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "f568df07bc8fed3daae821c87a54635761d0415c86975ecd06bc1a772beac65f",
+          "source": "https://www.deepseek.com/",
+          "rightsBoundary": "官方公开标识只用于独立公司身份锚点，不表示幻方量化停止运行。"
+        },
+        {
+          "file": "assets/source-record-liang-interview-2024-v1.json",
+          "kind": "source_record",
+          "evidenceRole": "evidence_context",
+          "subject": "梁文锋 2024 年公开访谈的本地来源记录",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "774a1ea21a27bdda8d728d01eca0129d4b6c8c03700d7f8cdfbf728a8c3a8b5b",
+          "source": "https://baijiahao.baidu.com/s?id=1805244984030096186&wfr=spider&for=pc",
+          "rightsBoundary": "来源记录只支撑“做研究，做探索”和团队描述，不入镜，不伪装为同期采访画面。"
+        }
+      ],
+      "visualOnly": ["量化业务继续运行", "DeepSeek 研究路线", "年轻本土团队", "论文、代码、模型权重"],
+      "sharedObjectIds": ["research-route", "deepseek-branch", "model-route"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "V2/V3 版本路线读完后在相同深蓝底色上硬切到已签收 R1 代表段，不使用整屏擦拭。" },
+      "hold": { "minSec": 0.7, "reviewFrames": [1270, 1405, 1490, 1595, 1715, 1735] },
+      "audioAnchor": { "kind": "narration", "cue": "2024 年，这支年轻的本土团队接连发布 V2 和 V3，并公开论文、代码和模型权重。" }
+    },
+    {
+      "id": "shot-r1",
+      "timelineBeatId": "beat-04-r1",
+      "renderer": "hyperframes",
+      "startSec": 58.04,
+      "durationSec": 32.64,
+      "narrativeAction": "复用项目用户签收的 R1 代表段：从官方发布信息图和 o1 同表边界，推进到水平线、发布期榜单、具名评价、DeepSeek 时刻和平台扩散。",
+      "mainMotion": "approved-pilot-playback",
+      "startState": "2025 年 1 月 20 日、R1 和官方报告标题组成的编辑信息图完整建立。",
+      "endState": "搜索、云服务和模型部署关系图完整可读，旁白结束后在同一深蓝底色上切入后续回应。",
+      "camera": { "kind": "static", "vector": "沿用已签收代表段内部运动，不叠加全片相机或遮罩。" },
+      "factualSubjects": [
+        { "id": "deepseek-whale", "label": "DeepSeek 官方蓝鲸标识", "assetFile": "assets/deepseek-official-blue-whale-transparent-v1.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-transparent-v1.png",
+          "kind": "official_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "deepseek-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "f568df07bc8fed3daae821c87a54635761d0415c86975ecd06bc1a772beac65f",
+          "source": "https://www.deepseek.com/",
+          "rightsBoundary": "官方标识只用于 DeepSeek 身份锚点和对象交接，不暗示品牌背书。"
+        },
+        {
+          "file": "motion/full-v10-cinematic-hyperframes/assets/r1-approved-pilot.mp4",
+          "kind": "editorial_motion_graphic",
+          "evidenceRole": "editorial_explanation",
+          "subject": "项目用户签收的 R1 深蓝代表段冻结视觉源",
+          "sourceAuthenticity": "authorized_internal",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "0d2bd3a0917811f79abf910d64f2bd2bfcc2b13b92ecb89bdd43241aa28d2e19",
+          "source": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.mp4",
+          "sourceContract": "production-docs/pilot/pilot-review.json",
+          "sourceContractSha256": "c7c8c42d6b2dd43876355c63d2db42cf5971359ac587006b951f65d692cfecd2",
+          "rightsBoundary": "只复用已签收视觉和已登记事实边界；在全片中静音播放，不重复其音轨，不外推到其他章节。",
+          "visualFlashSource": {
+            "reportFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa-visual-flash-scan.json",
+            "reportSha256": "90703a94dfc572328bf5d4dbf5a411e7a663944f7fb377b31761e20194c3cc20",
+            "sourceSha256": "0d2bd3a0917811f79abf910d64f2bd2bfcc2b13b92ecb89bdd43241aa28d2e19",
+            "usedRange": { "startSec": 0, "endSec": 32.64 },
+            "entryStrategy": "direct_safe_range",
+            "entryStrategyNote": "58.040 秒在同一深蓝底色上硬切到冻结代表段首帧；前一镜 V2/V3 状态已完整退出。",
+            "exitStrategy": "opaque_bridge",
+            "exitStrategyNote": "90.680 秒在同一深蓝底色上硬切到 Nature 回应卡；平台关系图和字幕已完成，不叠加两套文字。",
+            "sustainedChanges": [
+              {
+                "startFrame": 430,
+                "endFrame": 430,
+                "midpointFrame": 430,
+                "status": "pass",
+                "narrativeReason": "从国产模型站上水平线切到 LMArena 发布期榜单快照，叙事由能力水平进入外部评测结果。",
+                "handoffMechanism": "同一深蓝底上的不透明硬切；前镜标题和关系线已退出，新镜首帧直接建立 03。",
+                "reviewer": "项目用户",
+                "reviewedAt": "2026-08-21T04:12:40+08:00"
+              },
+              {
+                "startFrame": 557,
+                "endFrame": 557,
+                "midpointFrame": 557,
+                "status": "pass",
+                "narrativeReason": "榜单结果读完后切到 Marc Andreessen 的具名公开评价，把结果推进为当时的外部反应。",
+                "handoffMechanism": "同一深蓝底上的不透明硬切；榜单完整退出后，评价文字和圆环共同建立。",
+                "reviewer": "项目用户",
+                "reviewedAt": "2026-08-21T04:12:40+08:00"
+              },
+              {
+                "startFrame": 759,
+                "endFrame": 759,
+                "midpointFrame": 759,
+                "status": "pass",
+                "narrativeReason": "DeepSeek 时刻收束后进入平台扩散关系图，叙事由社会关注推进到实际接入动作。",
+                "handoffMechanism": "官方蓝鲸缩到中心，再由同位置的 R1 核心节点承接；标题已经退出。",
+                "reviewer": "项目用户",
+                "reviewedAt": "2026-08-21T04:12:40+08:00"
+              }
+            ],
+            "humanReview": "passed_by_project_user_2026-08-21_for_layout_coverage_pacing_and_direction"
+          }
+        }
+      ],
+      "visualOnly": ["R1/o1 同表有胜有负", "LMArena 发布期全球第三", "AI 的 Sputnik moment", "DeepSeek 时刻", "头部平台扩散"],
+      "sharedObjectIds": ["approved-r1-pilot"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "平台关系图完整退出后在相同深蓝底色上硬切到 Nature，不使用遮罩覆盖标题。" },
+      "hold": { "minSec": 0.5, "reviewFrames": [1758, 1985, 2250, 2485, 2708] },
+      "audioAnchor": { "kind": "narration", "cue": "随后几周，国内外头部科技公司接连跟进。R1 迅速进入搜索、云服务和模型部署生态。" }
+    },
+    {
+      "id": "shot-response-and-closing",
+      "timelineBeatId": "beat-05-response-and-closing",
+      "renderer": "hyperframes",
+      "startSec": 90.68,
+      "durationSec": 43.504,
+      "narrativeAction": "Nature、政府工作报告、V4 和融资分层回应，随后全部退场，回到机器视觉、量化交易、基础模型和 R1 的二十多年路线，再以人物原话和团队答案收束。",
+      "mainMotion": "responses-to-route-and-answer",
+      "startState": "Nature、2025.09 和正式同行讨论完整可读。",
+      "endState": "梁文锋照片、DeepSeek 官方蓝鲸、团队节点和“交出的答案”稳定同框。",
+      "camera": { "kind": "static", "vector": "四类回应按旁白逐项硬切；路线节点由左至右点亮，人物与团队在结尾一次汇合。" },
+      "factualSubjects": [
+        { "id": "liangwenfeng-photo", "label": "梁文锋公开讲话照片", "assetFile": "assets/liangwenfeng-blue-podium-ifeng-source.png" },
+        { "id": "deepseek-logo", "label": "DeepSeek 官方蓝鲸标识", "assetFile": "assets/deepseek-official-blue-whale-transparent-v1.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+          "kind": "public_photo",
+          "evidenceRole": "factual_subject",
+          "subjectId": "liangwenfeng-photo",
+          "subject": "具名媒体报道中的梁文锋公开讲话照片",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1",
+          "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+          "rightsBoundary": "只作人物身份锚点，不据此虚构同期时间、地点或声音。"
+        },
+        {
+          "file": "assets/deepseek-official-blue-whale-transparent-v1.png",
+          "kind": "official_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "deepseek-logo",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "f568df07bc8fed3daae821c87a54635761d0415c86975ecd06bc1a772beac65f",
+          "source": "https://www.deepseek.com/",
+          "rightsBoundary": "官方公开标识只用于公司身份和团队答案收束，不把融资或榜单写成品牌能力证明。"
+        }
+      ],
+      "visualOnly": ["Nature 正式同行讨论", "2026 政府工作报告", "V4 全球前十与两项开源榜首", "首轮融资与约 4500 亿元媒体估值", "机器视觉→量化交易→基础模型→R1"],
+      "sharedObjectIds": ["research-route", "deepseek-logo"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "最后一句开始前完成汇合，旁白结束时保持同一可读状态，不切黑。" },
+      "hold": { "minSec": 1.4, "reviewFrames": [2740, 2920, 3100, 3300, 3470, 3650, 3820, 3970, 4020] },
+      "audioAnchor": { "kind": "narration", "cue": "DeepSeek，是他和团队交出的答案。" }
+    }
+  ]
+}

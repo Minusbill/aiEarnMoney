@@ -5,124 +5,914 @@
     "id": "ke-pu-koubo-runbook",
     "version": "2.9.9"
   },
-  "checkedAt": "2026-08-20T02:42:16.940Z",
-  "currentContiguousStep": -1,
-  "productionReadyThroughStep": -1,
+  "checkedAt": "2026-08-21T05:27:43.795Z",
+  "currentContiguousStep": 7,
+  "productionReadyThroughStep": 7,
   "steps": [
     {
       "id": 0,
       "name": "选题闸门",
-      "status": "failed",
-      "missing": [
-        "production-docs/framework.json"
+      "status": "passed",
+      "missing": [],
+      "evidence": [
+        "production-docs/framework.json",
+        "production-docs/type-study.md"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "framework-signatures",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/framework.json"
+          ]
+        },
+        {
+          "id": "content-contract",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/framework.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/type-study.md"
+          ]
+        },
+        {
+          "id": "duration-contract",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/framework.json"
+          ]
+        },
+        {
+          "id": "comparison-contract",
+          "ok": true,
+          "evidence": []
+        }
+      ]
     },
     {
       "id": 1,
       "name": "运动主命题",
-      "status": "failed",
-      "missing": [
+      "status": "passed",
+      "missing": [],
+      "evidence": [
         "production-docs/motion-thesis.md"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/motion-thesis.md"
+          ]
+        }
+      ]
     },
     {
       "id": 2,
       "name": "钩子三选一",
-      "status": "failed",
-      "missing": [
+      "status": "passed",
+      "missing": [],
+      "evidence": [
         "production-docs/script-review.md",
-        "production-docs/cover.json"
+        "production-docs/cover.json",
+        "assets/liangwenfeng-blue-podium-ifeng-source.png",
+        "assets/deepseek-official-blue-whale-crop.png",
+        "assets/cover-single-subject-v6-1920x1080.png"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "hook-review",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/script-review.md"
+          ]
+        },
+        {
+          "id": "cover-contract",
+          "ok": true,
+          "message": "",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/cover.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/liangwenfeng-blue-podium-ifeng-source.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/deepseek-official-blue-whale-crop.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-single-subject-v6-1920x1080.png"
+          ],
+          "contract": {
+            "schemaVersion": "1.3",
+            "channel": "video",
+            "topicClass": "serious_fact",
+            "headline": "梁文锋与DeepSeek",
+            "subtitle": "从量化到「深度求索」",
+            "layout": {
+              "kind": "founder_story",
+              "theme": "photo_editorial",
+              "brandMark": false,
+              "brandLabel": "纯纯AI",
+              "headlineLines": [
+                "梁文锋与",
+                "DeepSeek"
+              ],
+              "eyebrow": "纯纯AI · 人物故事",
+              "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识",
+              "safeAreas": {
+                "titleSafeArea": {
+                  "x": 0.06,
+                  "y": 0.3,
+                  "width": 0.5,
+                  "height": 0.44
+                },
+                "factSafeArea": {
+                  "x": 0.61,
+                  "y": 0.08,
+                  "width": 0.35,
+                  "height": 0.86
+                }
+              }
+            },
+            "visualMetaphor": "真实公开照片在右侧，左侧标题把量化积累与独立研究这次转向连成一条路径；官方蓝鲸只做事实锚点，不承担人物或能力替身。",
+            "verifiedClaims": [
+              {
+                "claim": "幻方官网记录，2015 年梁文锋与浙大校友共同创立幻方量化。",
+                "source": "https://www.high-flyer.cn/history/",
+                "sourceType": "official"
+              },
+              {
+                "claim": "梁文锋在 2023 年访谈中称新公司的名字叫深度求索。",
+                "source": "http://czifi.org/newsinfo/8048360.html",
+                "sourceType": "primary"
+              },
+              {
+                "claim": "Reuters 报道，2025 年 1 月 R1 发布后的市场与下载变化让 DeepSeek 进入全球讨论。",
+                "source": "https://www.reuters.com/technology/chinas-deepseek-sets-off-ai-market-rout-2025-01-27/",
+                "sourceType": "named_reliable_media"
+              }
+            ],
+            "characterMode": "none",
+            "officialAssets": [
+              {
+                "file": "assets/liangwenfeng-blue-podium-ifeng-source.png",
+                "source": "https://i.ifeng.com/c/8gsXDDgPZ8I",
+                "role": "梁文锋公开讲话形象",
+                "evidenceRole": "factual_subject",
+                "subjectId": "liangwenfeng-blue-podium-public-photo",
+                "subject": "具名媒体公开报道中的梁文锋讲台照片",
+                "sourceAuthenticity": "reliable_media",
+                "depictsClaimedObject": true,
+                "placeholder": false,
+                "fileSha256": "fbdd94bf2d97547fd0ebf2df391f022ee16e6a9fd0a59d68535f76e7eedab1a1"
+              },
+              {
+                "file": "assets/deepseek-official-blue-whale-crop.png",
+                "source": "https://www.deepseek.com/",
+                "role": "DeepSeek 官方蓝鲸标识",
+                "evidenceRole": "factual_subject",
+                "subjectId": "deepseek-official-blue-whale-logo",
+                "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+                "sourceAuthenticity": "official_public",
+                "depictsClaimedObject": true,
+                "placeholder": false,
+                "fileSha256": "136b69c22dd9180f2b67cb76001932aeb19c753699dcd3ecc9565fb5f5fba51a"
+              }
+            ],
+            "conceptAssets": [],
+            "evidenceBoundary": "标题、色调、路线和留白是编辑排版；封面不证明履历、模型能力、估值、投资或公司背书。",
+            "output": {
+              "file": "assets/cover-single-subject-v6-1920x1080.png",
+              "width": 1920,
+              "height": 1080
+            },
+            "qa": {
+              "sha256": "d782931eb3b873cbdde3092fffe86655d56bc49b49f0239c7a44c54793a79c72",
+              "status": "passed",
+              "reviewer": "项目用户",
+              "reviewedAt": "2026-08-20T22:15:00+08:00",
+              "reviewScope": "16:9 cover-single-subject-v6-1920x1080.png 的构图、主角辨识、标题预留与故事感；不代表任何平台专用封面已签收。"
+            },
+            "platformVariants": {
+              "youtube_thumbnail_16_9": {
+                "placement": "YouTube 自定义缩略图候选",
+                "layout": {
+                  "kind": "founder_story",
+                  "theme": "photo_editorial",
+                  "brandMark": false,
+                  "brandLabel": "纯纯AI",
+                  "headlineLines": [
+                    "梁文锋与",
+                    "DeepSeek"
+                  ],
+                  "eyebrow": "纯纯AI · 人物故事",
+                  "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "titleSafeArea": {
+                    "x": 0.06,
+                    "y": 0.3,
+                    "width": 0.5,
+                    "height": 0.44
+                  },
+                  "factSafeArea": {
+                    "x": 0.61,
+                    "y": 0.08,
+                    "width": 0.35,
+                    "height": 0.86
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-youtube-thumbnail-v1-1280x720.png",
+                  "width": 1280,
+                  "height": 720
+                },
+                "qa": {
+                  "sha256": "d4e227aabc9325114ba24b95adc637ed6aea97dd3f2bb5ce8a351fec7b934f94",
+                  "status": "passed",
+                  "reviewer": "项目用户",
+                  "reviewedAt": "2026-08-21T11:39:54+08:00",
+                  "reviewScope": "YouTube 16:9 专用缩略图的蓝色风格、人物、标题、副题和边缘安全区。"
+                }
+              },
+              "x_video_first_frame_16_9": {
+                "placement": "X 视频首帧预览候选",
+                "layout": {
+                  "kind": "founder_story",
+                  "theme": "photo_editorial",
+                  "brandMark": false,
+                  "brandLabel": "纯纯AI",
+                  "headlineLines": [
+                    "梁文锋与",
+                    "DeepSeek"
+                  ],
+                  "eyebrow": "纯纯AI · 人物故事",
+                  "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "titleSafeArea": {
+                    "x": 0.06,
+                    "y": 0.3,
+                    "width": 0.5,
+                    "height": 0.44
+                  },
+                  "factSafeArea": {
+                    "x": 0.61,
+                    "y": 0.08,
+                    "width": 0.35,
+                    "height": 0.86
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-x-video-first-frame-v1-1920x1080.png",
+                  "width": 1920,
+                  "height": 1080
+                },
+                "qa": {
+                  "sha256": "d782931eb3b873cbdde3092fffe86655d56bc49b49f0239c7a44c54793a79c72",
+                  "status": "pending_human_review"
+                }
+              },
+              "bilibili_home_4_3": {
+                "placement": "B站首页推荐封面候选",
+                "layout": {
+                  "kind": "founder_story",
+                  "theme": "photo_editorial",
+                  "brandMark": false,
+                  "brandLabel": "纯纯AI",
+                  "headlineLines": [
+                    "梁文锋与",
+                    "DeepSeek"
+                  ],
+                  "eyebrow": "纯纯AI · 人物故事",
+                  "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "titleSafeArea": {
+                    "x": 0.05,
+                    "y": 0.28,
+                    "width": 0.5,
+                    "height": 0.48
+                  },
+                  "factSafeArea": {
+                    "x": 0.6,
+                    "y": 0.07,
+                    "width": 0.36,
+                    "height": 0.88
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-bilibili-home-v1-1440x1080.png",
+                  "width": 1440,
+                  "height": 1080
+                },
+                "qa": {
+                  "sha256": "e8fa68b5696d96d959c0de2008775bed766be67937cdd9d01bb56fa4dd5ee220",
+                  "status": "passed",
+                  "reviewer": "项目用户",
+                  "reviewedAt": "2026-08-21T11:39:54+08:00",
+                  "reviewScope": "B站首页 4:3 专用封面的蓝色风格、人物、标题、副题和边缘安全区。"
+                }
+              },
+              "bilibili_profile_16_9": {
+                "placement": "B站个人空间封面候选",
+                "layout": {
+                  "kind": "founder_story",
+                  "theme": "photo_editorial",
+                  "brandMark": false,
+                  "brandLabel": "纯纯AI",
+                  "headlineLines": [
+                    "梁文锋与",
+                    "DeepSeek"
+                  ],
+                  "eyebrow": "纯纯AI · 人物故事",
+                  "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "titleSafeArea": {
+                    "x": 0.06,
+                    "y": 0.3,
+                    "width": 0.5,
+                    "height": 0.44
+                  },
+                  "factSafeArea": {
+                    "x": 0.61,
+                    "y": 0.08,
+                    "width": 0.35,
+                    "height": 0.86
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-bilibili-profile-v1-1920x1080.png",
+                  "width": 1920,
+                  "height": 1080
+                },
+                "qa": {
+                  "sha256": "d782931eb3b873cbdde3092fffe86655d56bc49b49f0239c7a44c54793a79c72",
+                  "status": "passed",
+                  "reviewer": "项目用户",
+                  "reviewedAt": "2026-08-21T11:39:54+08:00",
+                  "reviewScope": "B站个人空间 16:9 专用封面的蓝色风格、人物、标题、副题和边缘安全区。"
+                }
+              },
+              "douyin_horizontal_4_3": {
+                "placement": "抖音横封面候选",
+                "layout": {
+                  "kind": "founder_story",
+                  "theme": "photo_editorial",
+                  "brandMark": false,
+                  "brandLabel": "纯纯AI",
+                  "headlineLines": [
+                    "梁文锋与",
+                    "DeepSeek"
+                  ],
+                  "eyebrow": "纯纯AI · 人物故事",
+                  "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "titleSafeArea": {
+                    "x": 0.05,
+                    "y": 0.28,
+                    "width": 0.5,
+                    "height": 0.48
+                  },
+                  "factSafeArea": {
+                    "x": 0.6,
+                    "y": 0.07,
+                    "width": 0.36,
+                    "height": 0.88
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-douyin-horizontal-v1-1440x1080.png",
+                  "width": 1440,
+                  "height": 1080
+                },
+                "qa": {
+                  "sha256": "e8fa68b5696d96d959c0de2008775bed766be67937cdd9d01bb56fa4dd5ee220",
+                  "status": "passed",
+                  "reviewer": "项目用户",
+                  "reviewedAt": "2026-08-21T11:39:54+08:00",
+                  "reviewScope": "抖音 4:3 横版封面的蓝色风格、人物、标题、副题和边缘安全区。"
+                }
+              },
+              "douyin_vertical_3_4": {
+                "placement": "抖音竖封面候选",
+                "layout": {
+                  "kind": "founder_story",
+                  "theme": "photo_editorial",
+                  "brandMark": false,
+                  "brandLabel": "纯纯AI",
+                  "headlineLines": [
+                    "梁文锋与",
+                    "DeepSeek"
+                  ],
+                  "eyebrow": "纯纯AI · 人物故事",
+                  "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "titleSafeArea": {
+                    "x": 0.06,
+                    "y": 0.43,
+                    "width": 0.46,
+                    "height": 0.26
+                  },
+                  "factSafeArea": {
+                    "x": 0.55,
+                    "y": 0.06,
+                    "width": 0.4,
+                    "height": 0.88
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-douyin-vertical-v1-1080x1440.png",
+                  "width": 1080,
+                  "height": 1440
+                },
+                "qa": {
+                  "sha256": "c78bc53395052189fe7f9be00a08309f4dbba8fe52f3ab0eb9750298461f6e2d",
+                  "status": "passed",
+                  "reviewer": "项目用户",
+                  "reviewedAt": "2026-08-21T11:39:54+08:00",
+                  "reviewScope": "抖音 3:4 竖版封面的左中大字、人物避让、蓝色风格和边缘安全区。"
+                }
+              },
+              "wechat_channels_profile_3_4": {
+                "placement": "视频号个人主页卡片候选",
+                "layout": {
+                  "kind": "founder_story",
+                  "theme": "photo_editorial",
+                  "brandMark": false,
+                  "brandLabel": "纯纯AI",
+                  "headlineLines": [
+                    "梁文锋与",
+                    "DeepSeek"
+                  ],
+                  "eyebrow": "纯纯AI · 人物故事",
+                  "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "titleSafeArea": {
+                    "x": 0.06,
+                    "y": 0.43,
+                    "width": 0.46,
+                    "height": 0.26
+                  },
+                  "factSafeArea": {
+                    "x": 0.55,
+                    "y": 0.06,
+                    "width": 0.4,
+                    "height": 0.88
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-wechat-channels-profile-v1-1080x1440.png",
+                  "width": 1080,
+                  "height": 1440
+                },
+                "qa": {
+                  "sha256": "c78bc53395052189fe7f9be00a08309f4dbba8fe52f3ab0eb9750298461f6e2d",
+                  "status": "pending_human_review"
+                }
+              },
+              "wechat_channels_share_4_3": {
+                "placement": "视频号分享卡片候选",
+                "layout": {
+                  "kind": "founder_story",
+                  "theme": "photo_editorial",
+                  "brandMark": false,
+                  "brandLabel": "纯纯AI",
+                  "headlineLines": [
+                    "梁文锋与",
+                    "DeepSeek"
+                  ],
+                  "eyebrow": "纯纯AI · 人物故事",
+                  "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "titleSafeArea": {
+                    "x": 0.05,
+                    "y": 0.28,
+                    "width": 0.5,
+                    "height": 0.48
+                  },
+                  "factSafeArea": {
+                    "x": 0.6,
+                    "y": 0.07,
+                    "width": 0.36,
+                    "height": 0.88
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-wechat-channels-share-v1-1440x1080.png",
+                  "width": 1440,
+                  "height": 1080
+                },
+                "qa": {
+                  "sha256": "e8fa68b5696d96d959c0de2008775bed766be67937cdd9d01bb56fa4dd5ee220",
+                  "status": "pending_human_review"
+                }
+              },
+              "wechat_channels_vertical_preview_9_16": {
+                "placement": "视频号竖版正片首帧预览候选",
+                "layout": {
+                  "kind": "founder_story",
+                  "theme": "photo_editorial",
+                  "brandMark": false,
+                  "brandLabel": "纯纯AI",
+                  "headlineLines": [
+                    "梁文锋与",
+                    "DeepSeek"
+                  ],
+                  "eyebrow": "纯纯AI · 人物故事",
+                  "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "titleSafeArea": {
+                    "x": 0.06,
+                    "y": 0.43,
+                    "width": 0.46,
+                    "height": 0.23
+                  },
+                  "factSafeArea": {
+                    "x": 0.55,
+                    "y": 0.06,
+                    "width": 0.4,
+                    "height": 0.88
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-wechat-channels-vertical-preview-v1-1080x1920.png",
+                  "width": 1080,
+                  "height": 1920
+                },
+                "qa": {
+                  "sha256": "807e63597ffd518019d366c3641fcfa4c4ac41950f7426d8de2eb3748e624ba9",
+                  "status": "pending_human_review"
+                }
+              },
+              "xiaohongshu_feed_preview_3_4": {
+                "placement": "小红书信息流预览候选",
+                "layout": {
+                  "kind": "founder_story",
+                  "theme": "photo_editorial",
+                  "brandMark": false,
+                  "brandLabel": "纯纯AI",
+                  "headlineLines": [
+                    "梁文锋与",
+                    "DeepSeek"
+                  ],
+                  "eyebrow": "纯纯AI · 人物故事",
+                  "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识"
+                },
+                "recomposition": {
+                  "strategy": "recompose",
+                  "titleSafeArea": {
+                    "x": 0.06,
+                    "y": 0.43,
+                    "width": 0.46,
+                    "height": 0.26
+                  },
+                  "factSafeArea": {
+                    "x": 0.55,
+                    "y": 0.06,
+                    "width": 0.4,
+                    "height": 0.88
+                  }
+                },
+                "output": {
+                  "file": "assets/cover-xiaohongshu-feed-preview-v1-1080x1440.png",
+                  "width": 1080,
+                  "height": 1440
+                },
+                "qa": {
+                  "sha256": "c78bc53395052189fe7f9be00a08309f4dbba8fe52f3ab0eb9750298461f6e2d",
+                  "status": "passed",
+                  "reviewer": "项目用户",
+                  "reviewedAt": "2026-08-21T11:39:54+08:00",
+                  "reviewScope": "小红书 3:4 预览候选的左中大字、人物避让、蓝色风格和边缘安全区；真实后台裁切仍待上传后检查。"
+                }
+              }
+            }
+          },
+          "target": {
+            "profile": "video",
+            "definition": {
+              "channel": "video",
+              "width": 1920,
+              "height": 1080,
+              "shape": "landscape",
+              "placement": "横版视频首帧",
+              "variant": false
+            },
+            "isVariant": false,
+            "variant": null,
+            "output": {
+              "file": "assets/cover-single-subject-v6-1920x1080.png",
+              "width": 1920,
+              "height": 1080
+            },
+            "layout": {
+              "kind": "founder_story",
+              "theme": "photo_editorial",
+              "brandMark": false,
+              "brandLabel": "纯纯AI",
+              "headlineLines": [
+                "梁文锋与",
+                "DeepSeek"
+              ],
+              "eyebrow": "纯纯AI · 人物故事",
+              "factLabel": "梁文锋公开讲话形象 / DeepSeek 官方蓝色鲸鱼标识",
+              "safeAreas": {
+                "titleSafeArea": {
+                  "x": 0.06,
+                  "y": 0.3,
+                  "width": 0.5,
+                  "height": 0.44
+                },
+                "factSafeArea": {
+                  "x": 0.61,
+                  "y": 0.08,
+                  "width": 0.35,
+                  "height": 0.86
+                }
+              }
+            },
+            "qa": {
+              "sha256": "d782931eb3b873cbdde3092fffe86655d56bc49b49f0239c7a44c54793a79c72",
+              "status": "passed",
+              "reviewer": "项目用户",
+              "reviewedAt": "2026-08-20T22:15:00+08:00",
+              "reviewScope": "16:9 cover-single-subject-v6-1920x1080.png 的构图、主角辨识、标题预留与故事感；不代表任何平台专用封面已签收。"
+            },
+            "recomposition": null,
+            "placement": "横版视频首帧"
+          },
+          "profile": "video"
+        }
+      ]
     },
     {
       "id": 3,
       "name": "逐字稿",
-      "status": "failed",
-      "missing": [
+      "status": "passed",
+      "missing": [],
+      "evidence": [
         "production-docs/script.md",
-        "production-docs/script-review.md"
+        "production-docs/script-review.md",
+        "production-docs/narration.json",
+        "production-docs/narration.txt"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "script-beats",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/script.md",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/narration.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/narration.txt"
+          ]
+        }
+      ]
     },
     {
       "id": 4,
       "name": "连续节拍图",
-      "status": "failed",
-      "missing": [
+      "status": "passed",
+      "missing": [],
+      "evidence": [
         "production-docs/beat-map.md"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "beat-map",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/beat-map.md"
+          ]
+        }
+      ]
     },
     {
       "id": 5,
       "name": "代表段试片",
-      "status": "failed",
-      "missing": [
+      "status": "passed",
+      "missing": [],
+      "evidence": [
         "production-docs/pilot/shot-recipes.json",
         "production-docs/pilot/timeline.json",
         "production-docs/pilot/pilot-plan.md",
         "production-docs/pilot/pilot-notes.md",
-        "production-docs/pilot/pilot-review.json"
+        "production-docs/pilot/pilot-review.json",
+        "production-docs/source-qa/r1-spread-v8-tencent-left-grid-sequenced-no-header-visual-flash-scan.json",
+        "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.mp4",
+        "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa.json",
+        "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa-visual-flash-scan.json"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "shot-recipe-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/pilot/shot-recipes.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/source-qa/r1-spread-v8-tencent-left-grid-sequenced-no-header-visual-flash-scan.json"
+          ]
+        },
+        {
+          "id": "pilot-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/pilot/pilot-review.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.mp4",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa-visual-flash-scan.json"
+          ]
+        }
+      ]
     },
     {
       "id": 6,
       "name": "全片画面与采集",
-      "status": "failed",
-      "missing": [
+      "status": "passed",
+      "missing": [],
+      "evidence": [
         "production-docs/scene-plan.md",
         "production-docs/asset-manifest.md",
         "production-docs/reference-study.json"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/scene-plan.md",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/asset-manifest.md"
+          ]
+        },
+        {
+          "id": "ui-capture-proof",
+          "ok": true,
+          "evidence": []
+        },
+        {
+          "id": "reference-study-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/reference-study.json"
+          ]
+        }
+      ]
     },
     {
       "id": 7,
       "name": "单轨TTS与对齐",
-      "status": "failed",
-      "missing": [
+      "status": "passed",
+      "missing": [],
+      "evidence": [
         "production-docs/narration.json",
         "production-docs/narration.txt",
         "production-docs/timeline.json",
         "production-docs/shot-recipes.json",
         "audio/narration.mp3",
-        "audio/tts-review.json"
+        "audio/tts-review.json",
+        "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa-visual-flash-scan.json",
+        "production-docs/captions.json",
+        "motion/full-v10-cinematic-hyperframes/assets/transcript-detailed-v10.json"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "shot-recipe-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/shot-recipes.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa-visual-flash-scan.json"
+          ]
+        },
+        {
+          "id": "narration-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/narration.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/audio/narration.mp3",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/audio/tts-review.json"
+          ]
+        },
+        {
+          "id": "caption-source-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/timeline.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/narration.txt",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/captions.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/motion/full-v10-cinematic-hyperframes/assets/transcript-detailed-v10.json"
+          ]
+        }
+      ]
     },
     {
       "id": 8,
       "name": "SFX/BGM可选",
       "status": "skipped",
-      "missing": [
+      "missing": [],
+      "evidence": [
         "production-docs/sfx-map.json"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "sfx-map",
+          "ok": true,
+          "status": "skipped",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/sfx-map.json"
+          ]
+        }
+      ]
     },
     {
       "id": 9,
       "name": "六道终审 + 平台封面预检",
       "status": "failed",
       "missing": [
+        "douyin_horizontal_4_3: 目标平台预览必须写 passed、reviewer 与 reviewedAt；douyin_horizontal_4_3: 目标平台预览截图不存在或路径越界；douyin_vertical_3_4: 目标平台预览必须写 passed、reviewer 与 reviewedAt；douyin_vertical_3_4: 目标平台预览截图不存在或路径越界；bilibili_home_4_3: 目标平台预览必须写 passed、reviewer 与 reviewedAt；bilibili_home_4_3: 目标平台预览截图不存在或路径越界；bilibili_profile_16_9: 目标平台预览必须写 passed、reviewer 与 reviewedAt；bilibili_profile_16_9: 目标平台预览截图不存在或路径越界；wechat_channels_profile_3_4: 平台封面尚未完成带姓名和时间的人工视觉审核；wechat_channels_profile_3_4: 目标平台预览必须写 passed、reviewer 与 reviewedAt；wechat_channels_profile_3_4: 目标平台预览截图不存在或路径越界；wechat_channels_share_4_3: 平台封面尚未完成带姓名和时间的人工视觉审核；wechat_channels_share_4_3: 目标平台预览必须写 passed、reviewer 与 reviewedAt；wechat_channels_share_4_3: 目标平台预览截图不存在或路径越界；wechat_channels_vertical_preview_9_16: 平台封面尚未完成带姓名和时间的人工视觉审核；wechat_channels_vertical_preview_9_16: 目标平台预览必须写 passed、reviewer 与 reviewedAt；wechat_channels_vertical_preview_9_16: 目标平台预览截图不存在或路径越界；xiaohongshu_feed_preview_3_4: 目标平台预览必须写 passed、reviewer 与 reviewedAt；xiaohongshu_feed_preview_3_4: 目标平台预览截图不存在或路径越界；youtube_thumbnail_16_9: 目标平台预览必须写 passed、reviewer 与 reviewedAt；youtube_thumbnail_16_9: 目标平台预览截图不存在或路径越界；x_video_first_frame_16_9: 平台封面尚未完成带姓名和时间的人工视觉审核；x_video_first_frame_16_9: 目标平台预览必须写 passed、reviewer 与 reviewedAt；x_video_first_frame_16_9: 目标平台预览截图不存在或路径越界"
+      ],
+      "evidence": [
         "production-docs/frame-review.md",
         "production-docs/final-review.json",
         "final/video.mp4",
-        "final/qa.json"
+        "final/qa.json",
+        "motion/full-v10-cinematic-hyperframes/renders/liang-deepseek-full-v10-cinematic-cover-draft.mp4",
+        "motion/full-v10-cinematic-hyperframes/renders/liang-deepseek-full-v10-cinematic-cover-draft.qa.json",
+        "motion/full-v10-cinematic-hyperframes/renders/liang-deepseek-full-v10-cinematic-cover-draft.visual-flash-scan.json",
+        "production-docs/distribution.json",
+        "production-docs/cover.json",
+        "assets/liangwenfeng-blue-podium-ifeng-source.png",
+        "assets/deepseek-official-blue-whale-crop.png",
+        "assets/cover-douyin-horizontal-v1-1440x1080.png",
+        "assets/cover-douyin-vertical-v1-1080x1440.png",
+        "assets/cover-bilibili-home-v1-1440x1080.png",
+        "assets/cover-bilibili-profile-v1-1920x1080.png",
+        "assets/cover-wechat-channels-profile-v1-1080x1440.png",
+        "assets/cover-wechat-channels-share-v1-1440x1080.png",
+        "assets/cover-wechat-channels-vertical-preview-v1-1080x1920.png",
+        "assets/cover-xiaohongshu-feed-preview-v1-1080x1440.png",
+        "assets/cover-youtube-thumbnail-v1-1280x720.png",
+        "assets/cover-x-video-first-frame-v1-1920x1080.png"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "final-review-proof",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/final-review.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/frame-review.md",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/motion/full-v10-cinematic-hyperframes/renders/liang-deepseek-full-v10-cinematic-cover-draft.mp4",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/motion/full-v10-cinematic-hyperframes/renders/liang-deepseek-full-v10-cinematic-cover-draft.qa.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/motion/full-v10-cinematic-hyperframes/renders/liang-deepseek-full-v10-cinematic-cover-draft.visual-flash-scan.json"
+          ]
+        },
+        {
+          "id": "release-cover-proof",
+          "ok": false,
+          "message": "douyin_horizontal_4_3: 目标平台预览必须写 passed、reviewer 与 reviewedAt；douyin_horizontal_4_3: 目标平台预览截图不存在或路径越界；douyin_vertical_3_4: 目标平台预览必须写 passed、reviewer 与 reviewedAt；douyin_vertical_3_4: 目标平台预览截图不存在或路径越界；bilibili_home_4_3: 目标平台预览必须写 passed、reviewer 与 reviewedAt；bilibili_home_4_3: 目标平台预览截图不存在或路径越界；bilibili_profile_16_9: 目标平台预览必须写 passed、reviewer 与 reviewedAt；bilibili_profile_16_9: 目标平台预览截图不存在或路径越界；wechat_channels_profile_3_4: 平台封面尚未完成带姓名和时间的人工视觉审核；wechat_channels_profile_3_4: 目标平台预览必须写 passed、reviewer 与 reviewedAt；wechat_channels_profile_3_4: 目标平台预览截图不存在或路径越界；wechat_channels_share_4_3: 平台封面尚未完成带姓名和时间的人工视觉审核；wechat_channels_share_4_3: 目标平台预览必须写 passed、reviewer 与 reviewedAt；wechat_channels_share_4_3: 目标平台预览截图不存在或路径越界；wechat_channels_vertical_preview_9_16: 平台封面尚未完成带姓名和时间的人工视觉审核；wechat_channels_vertical_preview_9_16: 目标平台预览必须写 passed、reviewer 与 reviewedAt；wechat_channels_vertical_preview_9_16: 目标平台预览截图不存在或路径越界；xiaohongshu_feed_preview_3_4: 目标平台预览必须写 passed、reviewer 与 reviewedAt；xiaohongshu_feed_preview_3_4: 目标平台预览截图不存在或路径越界；youtube_thumbnail_16_9: 目标平台预览必须写 passed、reviewer 与 reviewedAt；youtube_thumbnail_16_9: 目标平台预览截图不存在或路径越界；x_video_first_frame_16_9: 平台封面尚未完成带姓名和时间的人工视觉审核；x_video_first_frame_16_9: 目标平台预览必须写 passed、reviewer 与 reviewedAt；x_video_first_frame_16_9: 目标平台预览截图不存在或路径越界",
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/distribution.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/cover.json",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/liangwenfeng-blue-podium-ifeng-source.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/deepseek-official-blue-whale-crop.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-douyin-horizontal-v1-1440x1080.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-douyin-vertical-v1-1080x1440.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-bilibili-home-v1-1440x1080.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-bilibili-profile-v1-1920x1080.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-wechat-channels-profile-v1-1080x1440.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-wechat-channels-share-v1-1440x1080.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-wechat-channels-vertical-preview-v1-1080x1920.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-xiaohongshu-feed-preview-v1-1080x1440.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-youtube-thumbnail-v1-1280x720.png",
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/assets/cover-x-video-first-frame-v1-1920x1080.png"
+          ]
+        }
+      ]
     },
     {
       "id": 10,
       "name": "发布后复盘",
-      "status": "failed",
-      "missing": [
+      "status": "passed",
+      "missing": [],
+      "evidence": [
         "production-docs/failure-entry.md"
       ],
-      "evidence": []
+      "validation": [
+        {
+          "id": "meaningful-text",
+          "ok": true,
+          "evidence": [
+            "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/production-docs/failure-entry.md"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>梁文锋与 DeepSeek / R1 cinematic pilot</title>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <script src="pilot.generated.js"></script>
+  <style>
+    @font-face {
+      font-family: "Noto Sans SC";
+      src: url("assets/NotoSansSC-Regular.ttf") format("truetype");
+      font-style: normal;
+      font-weight: 100 900;
+      font-display: block;
+    }
+
+    :root {
+      --ink: #08131f;
+      --panel: #0d1c2a;
+      --paper: #f1f7f6;
+      --blue: #69c8ff;
+      --gold: #e6b75e;
+      --muted: #9aafb6;
+      --line: #31546a;
+      --caption: #06101a;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: var(--ink); }
+    body { font-family: "Noto Sans SC", sans-serif; letter-spacing: 0; }
+
+    #root {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      color: var(--ink);
+    }
+
+    .root-bg { position: absolute; inset: 0; background: var(--ink); }
+    .topline {
+      position: absolute;
+      z-index: 45;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 92px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 92px;
+      border-bottom: 2px solid rgba(105, 200, 255, .34);
+      color: #b9cbd1;
+      background: #091722;
+      font: 700 22px/1 Menlo, monospace;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .topline b { color: var(--blue); }
+    .progress {
+      position: absolute;
+      z-index: 58;
+      left: 92px;
+      bottom: 166px;
+      width: 356px;
+      height: 5px;
+      background: rgba(241, 247, 246, .16);
+    }
+    .progress i { display: block; width: 100%; height: 100%; background: var(--blue); transform-origin: left center; }
+    .scene { position: absolute; inset: 0; overflow: hidden; }
+    .scene-fill { position: absolute; inset: 0; }
+    .meta {
+      position: absolute;
+      z-index: 12;
+      top: 116px;
+      left: 92px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: var(--blue);
+      font: 800 21px/1 Menlo, monospace;
+      text-transform: uppercase;
+    }
+    .meta::before { content: ""; width: 56px; height: 5px; background: var(--blue); }
+    .source-note { color: var(--muted); font: 700 18px/1.2 Menlo, monospace; }
+    .hidden-state { opacity: 0; visibility: hidden; }
+
+    /* Evidence world: official release metadata becomes the comparison space. */
+    #scene-evidence .scene-fill { background: var(--ink); }
+    .evidence-state { position: absolute; inset: 0; }
+    #release-record {
+      position: absolute;
+      left: 92px;
+      top: 184px;
+      width: 1030px;
+      height: 612px;
+      overflow: visible;
+      color: var(--paper);
+      opacity: 0;
+      visibility: hidden;
+    }
+    .report-kicker { display: block; color: var(--blue); font: 850 23px/1 Menlo, monospace; }
+    .report-model { display: block; margin-top: 52px; color: var(--gold); font: 950 248px/.72 Menlo, monospace; }
+    .report-title { position: absolute; left: 356px; top: 92px; width: 650px; font-size: 42px; line-height: 1.12; font-weight: 850; }
+    .report-source { position: absolute; left: 356px; top: 282px; color: var(--muted); font: 700 21px/1.3 Menlo, monospace; }
+    .report-rail { position: absolute; left: 0; right: 0; bottom: 70px; height: 8px; background: var(--blue); }
+    .report-rail::after { content: ""; position: absolute; left: 332px; top: -17px; width: 42px; height: 42px; border: 8px solid var(--ink); border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 7px rgba(230, 183, 94, .18); }
+    #source-highlight {
+      position: absolute;
+      left: 356px;
+      right: 24px;
+      top: 336px;
+      height: 5px;
+      background: var(--gold);
+      opacity: 0;
+      visibility: hidden;
+    }
+    #source-highlight span {
+      position: absolute;
+      left: 0;
+      top: 22px;
+      padding: 0;
+      color: var(--gold);
+      background: transparent;
+      font: 800 19px/1 Menlo, monospace;
+    }
+    #release-copy {
+      position: absolute;
+      right: 76px;
+      top: 246px;
+      width: 630px;
+      color: var(--paper);
+      opacity: 0;
+      visibility: hidden;
+    }
+    #release-copy small { display: block; color: var(--blue); font: 850 23px/1 Menlo, monospace; }
+    #release-copy .date { display: block; margin-top: 34px; font: 900 78px/.9 Menlo, monospace; }
+    #release-copy h1 { margin: 30px 0 0; font-size: 142px; line-height: 1; font-weight: 950; }
+    #release-copy p { margin: 28px 0 0; max-width: 500px; font-size: 34px; line-height: 1.25; font-weight: 800; }
+    #r1-token {
+      position: absolute;
+      z-index: 12;
+      left: 1430px;
+      top: 620px;
+      display: grid;
+      place-items: center;
+      width: 142px;
+      height: 142px;
+      border: 7px solid var(--ink);
+      border-radius: 50%;
+      color: var(--ink);
+      background: var(--gold);
+      font: 950 48px/1 Menlo, monospace;
+      box-shadow: 0 0 0 11px rgba(230, 183, 94, .18);
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    #same-table {
+      position: absolute;
+      left: 985px;
+      right: 86px;
+      top: 138px;
+      height: 690px;
+      color: var(--paper);
+      opacity: 0;
+      visibility: hidden;
+    }
+    #same-table .eyebrow { color: var(--blue); font: 900 25px/1 Menlo, monospace; }
+    #same-table h2 { margin: 28px 0 0; max-width: 760px; font-size: 76px; line-height: 1.02; font-weight: 950; }
+    .comparison-axis {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 330px;
+      height: 10px;
+      background: var(--blue);
+      transform-origin: left center;
+    }
+    .comparison-axis::before,
+    .comparison-axis::after {
+      content: "";
+      position: absolute;
+      top: -13px;
+      width: 36px;
+      height: 36px;
+      border: 7px solid var(--ink);
+      border-radius: 50%;
+      background: var(--blue);
+    }
+    .comparison-axis::before { left: 44px; }
+    .comparison-axis::after { right: 44px; background: var(--paper); }
+    .model-label {
+      position: absolute;
+      top: 374px;
+      font: 950 48px/1 Menlo, monospace;
+    }
+    .model-label.r1 { left: 0; color: var(--blue); }
+    .model-label.o1 { right: 0; }
+    .outcome {
+      position: absolute;
+      top: 475px;
+      display: flex;
+      align-items: baseline;
+      gap: 18px;
+      font-weight: 950;
+    }
+    .outcome b { font-size: 106px; line-height: .9; }
+    .outcome span { font-size: 29px; }
+    .outcome.win { left: 0; color: var(--gold); }
+    .outcome.loss { right: 0; color: var(--paper); }
+    .same-table-source { position: absolute; left: 0; bottom: 2px; }
+
+    #evidence-horizon {
+      position: absolute;
+      inset: 0;
+      color: var(--paper);
+      opacity: 0;
+      visibility: hidden;
+    }
+    #horizon-title {
+      position: absolute;
+      left: 88px;
+      top: 132px;
+      width: 1280px;
+      font-size: 92px;
+      line-height: 1.02;
+      font-weight: 950;
+    }
+    #horizon-title em { color: var(--blue); font-style: normal; }
+    #horizon-line {
+      position: absolute;
+      left: 88px;
+      right: 88px;
+      top: 566px;
+      height: 12px;
+      background: var(--blue);
+      transform-origin: left center;
+    }
+    #horizon-line::after { content: "前沿水平线"; position: absolute; right: 0; top: -48px; color: var(--blue); font: 850 23px/1 Menlo, monospace; }
+    #domestic-access {
+      position: absolute;
+      left: 1170px;
+      top: 644px;
+      width: 560px;
+      color: var(--blue);
+      opacity: 0;
+      visibility: hidden;
+    }
+    #domestic-access b { display: block; font-size: 70px; line-height: 1; }
+    #domestic-access span { display: block; margin-top: 18px; color: var(--paper); font-size: 30px; font-weight: 800; }
+    .access-rays { position: absolute; left: 772px; top: 674px; width: 350px; height: 124px; }
+    .access-rays i { position: absolute; left: 0; width: 100%; height: 5px; background: var(--blue); transform-origin: left center; }
+    .access-rays i:nth-child(1) { top: 8px; }
+    .access-rays i:nth-child(2) { top: 56px; }
+    .access-rays i:nth-child(3) { top: 104px; }
+    .access-dots { position: absolute; left: 1060px; top: 660px; width: 110px; height: 150px; }
+    .access-dots i { position: absolute; width: 18px; height: 18px; border-radius: 50%; background: var(--blue); }
+    .access-dots i:nth-child(1) { left: 0; top: 0; }
+    .access-dots i:nth-child(2) { left: 48px; top: 22px; }
+    .access-dots i:nth-child(3) { left: 82px; top: 60px; }
+    .access-dots i:nth-child(4) { left: 24px; top: 88px; }
+    .access-dots i:nth-child(5) { left: 72px; top: 128px; }
+    /* Ranking world: no panel, only the rank landing at full-frame scale. */
+    #scene-ranking .scene-fill { background: var(--ink); }
+    #scene-ranking .meta { left: 980px; color: var(--blue); }
+    .rank-rule { position: absolute; left: 92px; top: 196px; width: 12px; height: 620px; background: var(--gold); }
+    #rank-number {
+      position: absolute;
+      left: 148px;
+      top: 222px;
+      display: flex;
+      align-items: baseline;
+      color: var(--blue);
+      font: 950 430px/.76 Menlo, monospace;
+      opacity: 0;
+      visibility: hidden;
+    }
+    #rank-number span { display: block; }
+    #rank-copy {
+      position: absolute;
+      left: 980px;
+      top: 250px;
+      color: var(--paper);
+      opacity: 0;
+      visibility: hidden;
+    }
+    #rank-copy small { display: block; color: #aeb3bc; font: 800 24px/1 Menlo, monospace; }
+    #rank-copy b { display: block; margin-top: 40px; font-size: 130px; line-height: .95; }
+    #rank-copy span { display: block; margin-top: 36px; color: var(--gold); font-size: 38px; font-weight: 850; }
+    .rank-index { position: absolute; right: 92px; bottom: 198px; color: var(--muted); font: 700 19px/1 Menlo, monospace; }
+
+    /* The quote is typographic evidence, not a literal spacecraft illustration. */
+    #scene-sputnik .scene-fill { background: var(--ink); }
+    #scene-sputnik .meta { color: var(--blue); }
+    #sputnik-ring {
+      position: absolute;
+      right: 110px;
+      top: 160px;
+      width: 590px;
+      height: 590px;
+      border: 10px solid var(--blue);
+      border-radius: 50%;
+      opacity: 0;
+      visibility: hidden;
+    }
+    #sputnik-ring::before,
+    #sputnik-ring::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 760px;
+      height: 3px;
+      background: var(--gold);
+      transform-origin: center;
+    }
+    #sputnik-ring::before { transform: translate(-50%, -50%) rotate(24deg); }
+    #sputnik-ring::after { transform: translate(-50%, -50%) rotate(-24deg); }
+    #sputnik-phrase {
+      position: absolute;
+      z-index: 3;
+      left: 92px;
+      top: 206px;
+      width: 1160px;
+      color: var(--paper);
+      opacity: 0;
+      visibility: hidden;
+    }
+    #sputnik-phrase small { display: block; color: var(--blue); font: 900 25px/1 Menlo, monospace; }
+    #sputnik-phrase b { display: block; margin-top: 42px; font-size: 104px; line-height: 1.02; }
+    #sputnik-phrase b em { color: var(--gold); font-style: normal; }
+    #sputnik-phrase span { display: block; margin-top: 44px; font-size: 30px; font-weight: 800; }
+
+    /* Emotional peak: the official mark becomes the handoff into the spread map. */
+    #scene-moment { z-index: 9; }
+    #scene-moment .scene-fill { background: var(--ink); }
+    #scene-moment .meta { color: var(--blue); }
+    #moment-logo {
+      position: absolute;
+      z-index: 3;
+      left: 142px;
+      top: 214px;
+      width: 430px;
+      height: 360px;
+      object-fit: contain;
+      opacity: 0;
+      visibility: hidden;
+    }
+    #moment-title {
+      position: absolute;
+      left: 650px;
+      top: 258px;
+      width: 1130px;
+      color: var(--paper);
+      opacity: 0;
+      visibility: hidden;
+    }
+    #moment-title small { display: block; color: var(--blue); font: 900 25px/1 Menlo, monospace; }
+    #moment-title b { display: block; margin-top: 38px; font-size: 126px; line-height: .92; }
+    #moment-title b em { display: inline-block; margin-left: 24px; color: var(--gold); font-style: normal; }
+    .moment-rule { position: absolute; left: 650px; right: 110px; top: 636px; height: 12px; background: var(--blue); transform-origin: left center; opacity: 0; visibility: hidden; }
+    #moment-orbit {
+      position: absolute;
+      z-index: 2;
+      left: 126px;
+      top: 176px;
+      width: 470px;
+      height: 470px;
+      border: 3px solid rgba(105, 200, 255, .52);
+      border-radius: 50%;
+      opacity: 0;
+      visibility: hidden;
+    }
+    #moment-orbit::after { content: ""; position: absolute; inset: 48px; border: 2px solid rgba(230, 183, 94, .45); border-radius: 50%; }
+
+    .spread-matte { position: absolute; z-index: 6; inset: 0; background: var(--ink); }
+    #spread-video {
+      position: absolute;
+      z-index: 7;
+      left: 0;
+      top: 46px;
+      width: 1920px;
+      height: 988px;
+      object-fit: contain;
+      background: var(--ink);
+    }
+
+    .caption-layer {
+      position: absolute;
+      z-index: 60;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 166px;
+      border-top: 4px solid var(--blue);
+      background: var(--caption);
+      pointer-events: none;
+    }
+    .caption-item {
+      position: absolute;
+      left: 170px;
+      right: 170px;
+      bottom: 0;
+      min-height: 166px;
+      padding: 18px 30px;
+      color: #fff;
+      background: transparent;
+      font-size: 46px;
+      line-height: 1.2;
+      font-weight: 850;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .caption-item p { margin: 0 auto; max-width: 1510px; }
+  </style>
+</head>
+<body>
+  <main id="root" data-composition-id="liang-deepseek-pilot-r1-v10-cinematic" data-start="0" data-duration="33.104" data-width="1920" data-height="1080" data-fps="30">
+    <div class="root-bg"></div>
+    <header id="topline" class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>梁文锋与 DEEPSEEK</span></header>
+    <div class="progress" aria-hidden="true"><i id="progress-fill"></i></div>
+
+    <section id="scene-evidence" class="scene clip" data-start="0" data-duration="14.32" data-track-index="1" data-layout-allow-occlusion>
+      <div class="scene-fill"></div>
+      <div class="meta">04 / R1 · official release</div>
+      <div class="evidence-state">
+        <div id="release-record" data-layout-allow-overflow>
+          <span class="report-kicker">DEEPSEEK-AI / OFFICIAL RELEASE</span>
+          <strong class="report-model">R1</strong>
+          <div class="report-title">Incentivizing Reasoning Capability in LLMs via Reinforcement Learning</div>
+          <div class="report-source">TECHNICAL REPORT<br>2025.01.20</div>
+          <div class="report-rail"></div>
+          <div id="source-highlight"><span>REPORT TITLE / EDITORIAL LAYOUT</span></div>
+        </div>
+        <div id="release-copy">
+          <small>RELEASE / DEEPSEEK-AI</small>
+          <span class="date">2025.01.20</span>
+          <h1>发布</h1>
+          <p>官方技术报告同步公开</p>
+        </div>
+        <div id="same-table">
+          <div class="eyebrow">TECHNICAL REPORT / SAME TABLE</div>
+          <h2>和 OpenAI o1<br>放进同一张表</h2>
+          <div id="comparison-axis" class="comparison-axis"></div>
+          <div class="model-label r1">R1</div>
+          <div class="model-label o1">o1</div>
+          <div id="outcome-win" class="outcome win hidden-state"><b>胜</b><span>部分项目</span></div>
+          <div id="outcome-loss" class="outcome loss hidden-state"><span>部分项目</span><b>负</b></div>
+          <div class="same-table-source source-note">DeepSeek-R1 官方技术报告｜编辑关系图</div>
+        </div>
+      </div>
+
+      <div id="evidence-horizon">
+        <div id="horizon-title">国产模型第一次<br>站上<em>这条水平线</em></div>
+        <div id="horizon-line"></div>
+        <div class="access-rays"><i></i><i></i><i></i></div>
+        <div class="access-dots"><i></i><i></i><i></i><i></i><i></i></div>
+        <div id="domestic-access"><b>国内可用</b><span>同档次国产模型进入用户侧</span></div>
+      </div>
+      <div id="r1-token">R1</div>
+    </section>
+
+    <section id="scene-ranking" class="scene clip" data-start="14.32" data-duration="4.24" data-track-index="3" data-layout-allow-occlusion>
+      <div class="scene-fill"></div>
+      <div class="meta">LMArena / release snapshot</div>
+      <div class="rank-rule"></div>
+      <div id="rank-number"><span>0</span><span>3</span></div>
+      <div id="rank-copy"><small>ALL CATEGORIES</small><b>全球第三</b><span>发布期榜单快照</span></div>
+      <div class="rank-index">RANKING SNAPSHOT / NOT A LONG-TERM CLAIM</div>
+    </section>
+
+    <section id="scene-sputnik" class="scene clip" data-start="18.56" data-duration="4.605" data-track-index="4" data-layout-allow-occlusion>
+      <div class="scene-fill"></div>
+      <div class="meta">external reaction / named quote</div>
+      <div id="sputnik-ring"></div>
+      <div id="sputnik-phrase"><small>“AI 的”</small><b><em>Sputnik</em> moment</b><span>Marc Andreessen｜公开评价</span></div>
+    </section>
+
+    <section id="scene-moment" class="scene clip" data-start="23.165" data-duration="2.118" data-track-index="5" data-layout-allow-occlusion>
+      <div class="scene-fill"></div>
+      <div class="meta">the week the world noticed</div>
+      <div id="moment-orbit"></div>
+      <img id="moment-logo" src="assets/deepseek-official-blue-whale-transparent-v1.png" alt="DeepSeek 官方蓝鲸标识">
+      <div id="moment-title"><small>MEDIA LABEL / 2025.01</small><b>DEEPSEEK<em>时刻</em></b></div>
+      <div class="moment-rule"></div>
+    </section>
+
+    <div id="spread-matte" class="spread-matte clip" data-start="24.8" data-duration="8.304" data-track-index="6"></div>
+    <video id="spread-video" class="clip" src="assets/r1-spread-v8-tencent-left-grid-sequenced-no-header.mp4" muted playsinline data-start="24.8" data-duration="8.304" data-media-start="1.10931" data-playback-rate="1.43" data-track-index="7"></video>
+
+    <div id="caption-layer" class="caption-layer" data-layout-allow-caption-zone data-layout-allow-overlap></div>
+    <audio id="narration-track" class="clip" src="assets/narration.wav" data-start="0" data-duration="33.104" data-track-index="0"></audio>
+  </main>
+
+  <script>
+    const root = document.getElementById("root");
+    const cues = window.__PILOT_CAPTION_CUES;
+    const captionLayer = document.getElementById("caption-layer");
+    const displayCaptionText = (text) => text.replace(/([。！？；])([”’」』）》】]*)$/u, "$2");
+    const captionItems = cues.map((cue, index) => {
+      const item = document.createElement("section");
+      item.id = `caption-${String(index + 1).padStart(2, "0")}`;
+      item.className = "caption-item";
+      item.dataset.layoutAllowCaptionZone = "";
+      const paragraph = document.createElement("p");
+      paragraph.textContent = displayCaptionText(cue[2]);
+      item.appendChild(paragraph);
+      captionLayer.appendChild(item);
+      return item;
+    });
+
+    const tl = gsap.timeline({ paused: true });
+    const show = (selector, at, duration = 0.42) => tl.to(selector, { autoAlpha: 1, duration, ease: "power3.out" }, at);
+    const hide = (selector, at, duration = 0.24) => tl.to(selector, { autoAlpha: 0, duration, ease: "power2.in" }, at);
+    cues.forEach(([start, end], index) => {
+      tl.set(captionItems[index], { autoAlpha: 1 }, start);
+      tl.set(captionItems[index], { autoAlpha: 0 }, end);
+    });
+
+    show("#topline", 0.04, 0.34);
+    tl.set("#progress-fill", { scaleX: 0 }, 0);
+    tl.fromTo("#progress-fill", { scaleX: 0 }, { scaleX: 1, duration: 32.95, ease: "none", immediateRender: false }, 0.08);
+
+    tl.fromTo("#release-record", { x: -86, scale: 1.055, autoAlpha: 0 }, { x: 0, scale: 1, autoAlpha: 1, duration: 0.75, ease: "expo.out", immediateRender: false }, 0.04);
+    tl.fromTo("#release-copy", { x: 90, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: 0.62, ease: "power3.out", immediateRender: false }, 0.34);
+    tl.fromTo("#r1-token", { scale: 0.58, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.48, ease: "back.out(1.5)", immediateRender: false }, 0.72);
+    show("#source-highlight", 1.38, 0.32);
+
+    tl.to("#release-record", { x: -190, y: 46, scale: 0.71, duration: 0.88, ease: "power3.inOut" }, 2.62);
+    hide("#release-copy", 2.58, 0.25);
+    tl.fromTo("#same-table", { x: 76, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: 0.64, ease: "power3.out", immediateRender: false }, 2.86);
+    tl.fromTo("#comparison-axis", { scaleX: 0 }, { scaleX: 1, duration: 0.82, ease: "power3.out", immediateRender: false }, 3.38);
+    tl.to("#r1-token", { x: -368, y: -223, scale: 0.58, duration: 0.9, ease: "power3.inOut" }, 3.26);
+    show("#outcome-win", 4.22, 0.34);
+    show("#outcome-loss", 5.24, 0.34);
+    hide("#scene-evidence > .meta", 7.84, 0.14);
+
+    hide(".evidence-state", 8.00, 0.16);
+    tl.to("#r1-token", { x: -870, y: -116, scale: 0.72, duration: 0.48, ease: "power3.inOut" }, 8.04);
+    tl.set("#horizon-line", { scaleX: 0 }, 8.16);
+    tl.set("#horizon-title", { x: -70, autoAlpha: 0 }, 8.16);
+    tl.set(".access-rays i", { scaleX: 0 }, 8.16);
+    tl.set(".access-dots i", { scale: 0.3, autoAlpha: 0 }, 8.16);
+    tl.set("#evidence-horizon", { autoAlpha: 1 }, 8.16);
+    tl.to("#horizon-line", { scaleX: 1, duration: 0.72, ease: "power3.out" }, 8.22);
+    tl.to("#horizon-title", { x: 0, autoAlpha: 1, duration: 0.64, ease: "power3.out" }, 8.26);
+    tl.to("#r1-token", { x: -252, duration: 1.26, ease: "power2.inOut" }, 9.08);
+    show("#domestic-access", 11.08, 0.46);
+    tl.to(".access-rays i", { scaleX: 1, duration: 0.58, stagger: 0.1, ease: "power3.out" }, 10.82);
+    tl.to(".access-dots i", { scale: 1, autoAlpha: 1, duration: 0.34, stagger: 0.08, ease: "back.out(1.4)" }, 11.1);
+
+    tl.set("#rank-number", { autoAlpha: 1 }, 14.14);
+    tl.fromTo("#rank-number span", { y: 170, scale: 0.76, autoAlpha: 0 }, { y: 0, scale: 1, autoAlpha: 1, duration: 0.48, stagger: 0.07, ease: "back.out(1.65)", immediateRender: false }, 14.14);
+    tl.fromTo("#rank-copy", { x: 110, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: 0.58, ease: "power3.out", immediateRender: false }, 14.28);
+
+    tl.fromTo("#sputnik-ring", { scale: 1.12, rotation: -16, autoAlpha: 0 }, { scale: 1, rotation: 0, autoAlpha: 1, duration: 0.72, ease: "power3.out", immediateRender: false }, 18.36);
+    tl.fromTo("#sputnik-phrase", { x: -90, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: 0.64, ease: "power3.out", immediateRender: false }, 18.46);
+    tl.to("#sputnik-ring", { rotation: 18, duration: 3.75, ease: "none" }, 19.36);
+
+    tl.fromTo("#moment-orbit", { scale: 0.34, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: 0.72, ease: "power3.out", immediateRender: false }, 22.95);
+    tl.fromTo("#moment-logo", { x: -90, scale: 0.82, autoAlpha: 0 }, { x: 0, scale: 1, autoAlpha: 1, duration: 0.58, ease: "power3.out", immediateRender: false }, 22.99);
+    tl.fromTo("#moment-title", { x: 110, autoAlpha: 0 }, { x: 0, autoAlpha: 1, duration: 0.56, ease: "expo.out", immediateRender: false }, 23.08);
+    tl.fromTo(".moment-rule", { scaleX: 0, autoAlpha: 0 }, { scaleX: 1, autoAlpha: 1, duration: 0.62, ease: "power3.out", immediateRender: false }, 23.16);
+    tl.to("#moment-logo", { x: 780, y: 330, scale: 0.18, duration: 0.5, ease: "power3.in" }, 24.68);
+    hide("#moment-orbit", 24.64, 0.24);
+    hide("#topline", 25.08, 0.18);
+
+    tl.seek(0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines[root.dataset.compositionId] = tl;
+  </script>
+</body>
+</html>

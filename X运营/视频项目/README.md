@@ -13,6 +13,7 @@
 | [motion-primitives.md](motion-primitives.md) | 自建薄镜头原语库 |
 | [failure-log.md](failure-log.md) | 项目级失败模式汇总 |
 | [视频能力基线-v1.md](视频能力基线-v1.md) | 已跑通工程、试运行创作能力与尚未验证项的真实分级 |
+| [人物科技史视频能力-v1.md](人物科技史视频能力-v1.md) | 人物、团队、组织与技术路线共同推进时的脚本分层、视觉继承、结尾与平台封面能力 |
 | [视频能力扩展路线-v1.md](视频能力扩展路线-v1.md) | 工具 Harness、安装决策、代表段试验与人工编辑器交接边界 |
 | [check-project.mjs](check-project.mjs) | 兼容的 runbook 文档门入口 |
 | [video-gate.mjs](video-gate.mjs) | runbook 驱动的媒体/人工证据门禁 |
@@ -79,7 +80,7 @@ X运营/视频项目/YYYY-MM-DD-<主题短名>/
 | 内容类型 | 开场必须让人看见 | 中段证据推进 | 收束必须回答 |
 | --- | --- | --- | --- |
 | `product_intro` | 实物、真实 UI 或具体任务 | 操作/状态与结果 | 何时值得用，何时不够 |
-| `person_intro` | 已核验决定、作品或行动 | 原始材料与有日期的时间线 | 这个选择实际改变了什么 |
+| `person_intro` | 已核验决定、作品或行动 | 原始材料与有日期的时间线；人物与技术组织史交织时另读[人物科技史视频能力-v1.md](人物科技史视频能力-v1.md) | 这个选择实际改变了什么 |
 | `technology_explainer` | 输入、输出或失效现象 | 一条机制与文档/实验/标注编辑图 | 如何工作，边界在哪里 |
 | `tech_hotspot_explainer` | 带时间戳的新变化 | 前后差异、官方更新或具名媒体 | 这次具体变了什么，什么仍未知 |
 | `company_deep_dive` | 真实产品或业务对象 + 可核验经营反差 | 产品、人物、经营、同行与估值都服务一个公司问题 | 公司凭什么创造和兑现价值，哪些仍是预测 |
@@ -122,7 +123,8 @@ node X运营/视频项目/normalize-narration-loudness.mjs <视频目录>/audio/
 node X运营/视频项目/preflight-voice-auditions.mjs <视频目录>
 
 # 将已授权女声候选生成成同稿盲听资产；每个候选可携带表演意图，
-# 但不会覆盖正式 narration.mp3。先由人选中，后才能合成正式单轨。
+# 但不会覆盖正式 narration.mp3。generationGate 可要求具名、带时间、
+# scope=voice_audition_generation_only 的试听授权；先由人选中，后才能合成正式单轨。
 node X运营/视频项目/generate-voice-auditions.mjs <视频目录>
 
 # 只采公开、无认证页面。capture-spec 中可声明 click/focus/scrollIntoView/scrollBy；

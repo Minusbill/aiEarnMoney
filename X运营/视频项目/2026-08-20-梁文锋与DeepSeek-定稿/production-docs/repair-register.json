@@ -1,0 +1,305 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "repair-proof@1",
+  "currentCandidate": {
+    "scope": "pilot_r1_v10_cinematic_no_cover_v2",
+    "mediaFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.mp4",
+    "mediaSha256": "0d2bd3a0917811f79abf910d64f2bd2bfcc2b13b92ecb89bdd43241aa28d2e19",
+    "status": "technical_preflight_passed_human_video_review_pending",
+    "boundary": "当前候选只覆盖 33.104 秒 R1 代表段。技术预检和帧审证据不能替代项目用户对排版、遮挡、连续播放节奏与声音自然度的签收；签收前不得渲染 134.184 秒完整母版。"
+  },
+  "mediaScopes": {
+    "pilot_r1_v10_cinematic_no_cover_v2": {
+      "mediaFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.mp4",
+      "mediaSha256": "0d2bd3a0917811f79abf910d64f2bd2bfcc2b13b92ecb89bdd43241aa28d2e19",
+      "status": "technical_preflight_passed_human_video_review_pending",
+      "predecessorScope": "pilot_r1_sync_v2",
+      "changeBoundary": "沿用旧深蓝视觉系统，删除会把标题截成半句的青蓝整屏擦拭；章节之间改为同底硬切，只保留 R1 节点和官方蓝鲸的对象交接。没有增加论文截图或新的参考图片。",
+      "qaFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa.json",
+      "motionReviewFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft-motion-review/motion-review.json"
+    },
+    "voice_v9_concise_story": {
+      "mediaFile": "audio/auditions/2026-08-20-concise-story-v9/listener-package/listener-review.json",
+      "mediaSha256": "8ac5562c4c7c12d242477e41dae3750936cbf10c6e6aa0693305f33298b32e14",
+      "status": "technical_preflight_passed_human_voice_review_pending",
+      "predecessorScope": "voice_v8_concise_story",
+      "changeBoundary": "结尾新增‘而梁文锋和 DeepSeek，还在继续往前走’，因此 v8 同稿关系失效。v9 A/B 均为最新全文的一次完整 TTS 请求，不由旧音频拼接。"
+    },
+    "full_v6_formal_a_typography": {
+      "mediaFile": "motion/full-v6-formal-a-hyperframes/index.html",
+      "mediaSha256": "1dbfc44afc28169c42af92de1a9cfeec6bbf9f78091a7dd8a1c6145471b71d6a",
+      "status": "engineering_preflight_passed_human_video_review_pending",
+      "predecessorScope": "full_v5_implementation",
+      "changeBoundary": "v6 调整了字体、字幕安全带、R1 关系图来源片的裁切与章节排版；本轮从学历段撤除了非同期讲台照，不使用无法单独核实身份与年代的青年照片；旧版视觉结论不可直接继承。",
+      "engineeringPreflight": {
+        "checkedAt": "2026-08-20T20:35:15+0800",
+        "command": "npx --yes hyperframes@0.8.4 check --json --samples 6 --at 22.4,27.5,31.0,33.2,38.5 --frame-check --caption-zone 'x0=0;y0=.78;x1=1;y1=1;severity=error;seek=.25,.5,.75'",
+        "result": "学历段 22.4、27.5、31.0、33.2、38.5 秒及全片抽样的 layout、runtime、motion、contrast 和字幕安全带均为 0 error；motion sidecar 300 个断言采样全通过。唯一 lint warning 是单一 HTML 中有 8 个章节时间元素。",
+        "captionTiming": {
+          "authoritativeText": "production-docs/narration.txt",
+          "audioSha256": "4bf547d5d97228c874aa8bc52192716ebbcdd2d9408211bb9f2612a1328ab469",
+          "audioDurationSec": 216.072,
+          "transcriptFile": "motion/full-v6-formal-a-hyperframes/audio/transcript-detailed-v6.json",
+          "transcriptSha256": "d1295f3f9389d05afd62187fcaa96cb15d5a907005fbe21e722ce1ad55e95251",
+          "captionCueCount": 78
+        },
+        "boundary": "仅证明当前 HTML 的工程预检；不证明正式 MP4 的完整观感、声音自然度、播放平台表现或最终签收。"
+      }
+    },
+    "full_v5_implementation": {
+      "mediaFile": "motion/full-v5-route-ledger-hyperframes/index.html",
+      "mediaSha256": "5f1503a355b498ad60a4b7d0c2e8b9f7a2cad66dd042331da219f86cd919e718"
+    },
+    "pilot_r1_sync_v2": {
+      "mediaFile": "final/pilot/r1-sync-v2.mp4",
+      "mediaSha256": "de628090fd0b1d002fd675073bd3094b45442e212619276224fa620fcbe10e70",
+      "status": "technical_preflight_passed_human_review_pending"
+    }
+  },
+  "issues": [
+    {
+      "id": "LDS-R001",
+      "title": "字幕源与相邻字幕重叠",
+      "severity": "release_blocker",
+      "status": "fixed_pending_verification",
+      "scope": "full_v5_implementation",
+      "confirmedObservation": {
+        "basis": "用户审看旧版与 2026-08-20 工程检查",
+        "timecodes": ["02:57.73"],
+        "detail": "旧实现将字幕作为相邻动态片段插入，边界可出现两句同时显示；部分嵌入文案还把中文引号替换为单引号。"
+      },
+      "repairPlan": [
+        "从 production-docs/captions.json 读取 50 条时间和逐字正文，并逐条比对审核旁白。",
+        "由同一条 GSAP 时间线在起止边界独占控制字幕显隐，底部带只允许字幕进入。",
+        "母版渲染后抽看开场、章节边界、R1、外部回应和结尾。"
+      ],
+      "acceptance": {
+        "machine": "嵌入 CUES 与 captions.json 的 50 条起止时间和正文完全一致；HyperFrames 关键点检查没有 caption_zone_collision 或 content_overlap。",
+        "human": "人工观看完整母版，确认白色字幕始终单条、可读、不遮挡章节对象。",
+        "scopeBoundary": "当前证据只证明全片 HTML 实现；不能替代与正式 MP4 同 SHA 的人工帧审。"
+      },
+      "evidence": [
+        {
+          "kind": "engineering_preflight",
+          "checkedAt": "2026-08-20T13:33:16+0800",
+          "candidateSha256": "5f1503a355b498ad60a4b7d0c2e8b9f7a2cad66dd042331da219f86cd919e718",
+          "command": "npx hyperframes@0.8.4 check --json --samples 9 --at 68.6,118.6,127.2,132.2,146.2,177.8,201.4 --caption-zone … --frame-check",
+          "result": "runtime/layout/motion/contrast 均为 0 错误；字幕安全带与媒体边界检查无布局问题。唯一 lint 警告是单 HTML 含 8 个时间元素，未作为视觉或渲染错误处理。",
+          "boundary": "此证据绑定可预览 HTML，不能替代正式 MP4 的人工帧审或观看结论。"
+        }
+      ]
+    },
+    {
+      "id": "LDS-R002",
+      "title": "新闻截图墙与不对应图片打断人物叙事",
+      "severity": "major",
+      "status": "fixed_pending_verification",
+      "scope": "full_v5_implementation",
+      "confirmedObservation": {
+        "basis": "用户审看旧版",
+        "timecodes": [],
+        "detail": "旧版使用新闻、GitHub 和不完整网页截图，且部分章节以静态图片替代叙事状态变化，造成主体弱化与阅读负担。"
+      },
+      "repairPlan": [
+        "保留梁文锋公开照片、DeepSeek 官方蓝鲸和封面作为入镜事实锚点。",
+        "幻方、团队、R1 同表、Arena 与外部回应改为来源卡和明确标注的编辑关系图。",
+        "来源记录只入素材台账，不将网页或新闻截图带回画面。"
+      ],
+      "acceptance": {
+        "machine": "镜头配方、素材台账和时间线不再声明网页截图或未入镜图片为当前画面素材；事实对象与编辑解释层分别登记。",
+        "human": "人工完整观看，确认人物始终是叙事主角，图片没有过久停留，也没有新闻截图墙。",
+        "scopeBoundary": "工程检查不能替代对渲染视频节奏和图片停留时长的人工判断。"
+      },
+      "evidence": [
+        {
+          "kind": "engineering_preflight",
+          "checkedAt": "2026-08-20T13:33:16+0800",
+          "candidateSha256": "5f1503a355b498ad60a4b7d0c2e8b9f7a2cad66dd042331da219f86cd919e718",
+          "command": "npx hyperframes@0.8.4 check --json --samples 9 --at 68.6,118.6,127.2,132.2,146.2,177.8,201.4 --caption-zone … --frame-check",
+          "result": "当前实现的入镜事实对象仅为已登记的梁文锋公开照片与 DeepSeek 官方标识；关系图和来源卡保持编辑解释层，未引入新闻、GitHub 或研报截图。",
+          "boundary": "机器检查不能代替完整观看对人物主次与画面停留时长的判断。"
+        }
+      ]
+    },
+    {
+      "id": "LDS-R003",
+      "title": "路线、文字和章节状态重叠或抖动",
+      "severity": "release_blocker",
+      "status": "fixed_pending_verification",
+      "scope": "full_v5_implementation",
+      "confirmedObservation": {
+        "basis": "用户审看旧版与 2026-08-20 工程检查",
+        "timecodes": ["01:58.90", "02:12.00", "02:37.73"],
+        "detail": "旧版关系图进入时旧模型节点没有退出，2023 分叉线压住年份标记，章节切换还出现同轨重叠。"
+      },
+      "repairPlan": [
+        "R1 旧节点在关系图出现前退出，关系图、Arena、DeepSeek 时刻按次序独占阅读区。",
+        "调整 2023 决策点层级，令分叉线处在年份标记下方。",
+        "取消同轨章节重叠；所有显隐都使用固定 GSAP 时间线，不使用缩放抖动或自动随机动效。"
+      ],
+      "acceptance": {
+        "machine": "HyperFrames 关键点检查无同轨重叠、运行时错误、持续文字遮挡、越界或对比度错误。",
+        "human": "人工观看完整母版，确认没有抖动、反向路线、突兀跳转或两层可读信息重叠。",
+        "scopeBoundary": "当前只绑定 HTML 实现；须在正式 MP4 的帧审和试听后才能关闭。"
+      },
+      "evidence": [
+        {
+          "kind": "engineering_preflight",
+          "checkedAt": "2026-08-20T13:33:16+0800",
+          "candidateSha256": "5f1503a355b498ad60a4b7d0c2e8b9f7a2cad66dd042331da219f86cd919e718",
+          "command": "npx hyperframes@0.8.4 check --json --samples 9 --at 68.6,118.6,127.2,132.2,146.2,177.8,201.4 --caption-zone … --frame-check",
+          "result": "R1 路线、同表关系、Arena、DeepSeek 时刻和蒸馏关系按顺序独占显示；布局与 motion 断言均无错误。",
+          "boundary": "当前证据不构成对正式 MP4 的无抖动、无反向路线或转场观感签收。"
+        }
+      ]
+    },
+    {
+      "id": "LDS-R004",
+      "title": "声音、字幕和画面使用不同估时导致前后漂移",
+      "severity": "release_blocker",
+      "status": "fixed_pending_verification",
+      "scope": "pilot_r1_sync_v2",
+      "confirmedObservation": {
+        "basis": "用户审看与 2026-08-20 词级时间复核",
+        "timecodes": ["01:58.37", "02:03.85", "02:14.98", "02:25.66"],
+        "detail": "旧时间轴在 R1 段前半让字幕和动画抢跑，后半又把结尾字幕挤短；正式旁白、字幕和画面没有使用同一组实测锚点。"
+      },
+      "repairPlan": [
+        "从正式旁白的 Whisper token 时间对齐审核稿，只把 ASR 用作时间证据。",
+        "将 0.92× 保音高候选切成独立 40.386 秒主钟，字幕和画面锚点都写入 pilot timeline。",
+        "画面改为五个讲到才出现的状态，入场不超过 1.15 秒，动完后保持可读。"
+      ],
+      "acceptance": {
+        "machine": "九条字幕与审核稿零文本错配；五个成片音频窗口最大偏移 0 ms、累计范围 0 ms；所有转场无布局、运动、对比度或闪屏问题。",
+        "human": "人工完整看听 40.386 秒代表段，确认字幕跟口、画面不抢话、停留舒适且没有声音突变。",
+        "scopeBoundary": "该证据只覆盖 R1 代表段；人工通过后才能把同一时钟策略扩展到完整母版。"
+      },
+      "evidence": [
+        {
+          "kind": "rendered_pilot_preflight",
+          "checkedAt": "2026-08-20T14:42:00+0800",
+          "candidateSha256": "de628090fd0b1d002fd675073bd3094b45442e212619276224fa620fcbe10e70",
+          "compositionSha256": "bd2b4a17b457bb2c6fe08cab55a856e52e404200e725a306c483911f73307232",
+          "qaFile": "final/pilot/r1-sync-v2-qa.json",
+          "qaSha256": "e411265a92d1a4a09faea9d91b5f11dce6de82bda2038860bddbe10b9ae220fc",
+          "motionReviewFile": "final/pilot/r1-sync-v2-motion-review/motion-review.json",
+          "motionReviewSha256": "fecccde55fe06853dfb65545c2a799ebec30db8337c64eb591d91b0d3664b99f",
+          "result": "1920×1080 成片完整解码；五窗音频同步均为 0 ms；九条字幕零文本错配；18 帧覆盖进入、稳定、交接中点和尾部；瞬时脉冲与持续变化候选均为 0。",
+          "boundary": "技术证据不能替代用户对声音自然度、画面停留和整段连贯性的看听签收。"
+        }
+      ]
+    },
+    {
+      "id": "LDS-R005",
+      "title": "单次 TTS 在团队段发生声线漂移，且两处信息不推动人物主线",
+      "severity": "release_blocker",
+      "status": "fixed_pending_verification",
+      "scope": "voice_v9_concise_story",
+      "confirmedObservation": {
+        "basis": "用户完整试听 v7 后于 2026-08-20 指出",
+        "timecodes": ["约 01:26"],
+        "detail": "v7 在团队履历句附近听起来像换了声音。生成清单确认 A、B 各自只有一次完整 TTS 请求，因此问题不是拼接，而是单次生成内部的声线漂移。用户同时确认“没有海外归国成员”等团队履历，以及估值后的另一口径说明，不需要进入口播。"
+      },
+      "repairPlan": [
+        "删除团队成员履历，只保留年轻本土团队承接人物选择的叙事职责，并将独立团队章节并入 2023 选择。",
+        "删除估值后的另一口径说明，只保留媒体所报约 4500 亿元，并继续声明融资不证明技术能力。",
+        "废弃 v7；v8 因结尾文案变化失效；用同一 xiaohe2 声纹、速度、pitch 0 和完全相同的稳定声线指令独立生成 v9 A/B。"
+      ],
+      "acceptance": {
+        "machine": "当前审核稿与两份 narration.txt 确定性同源；v9 A/B 同稿 SHA 一致、各为一次完整请求、原始音频 SHA 不同、完整解码通过且无异常长静音。",
+        "human": "完整盲听 v9；重点确认 A 01:17–01:39、B 01:18–01:40 的音色、音高与年龄感连续，并试听 A 02:36–结尾、B 02:38–结尾的自然收束，再选择正式声音。",
+        "scopeBoundary": "机器证据不能证明没有声线漂移；人工签收前保持 fixed_pending_verification，不生成正式旁白或视频时间线。"
+      },
+      "evidence": [
+        {
+          "kind": "voice_audition_preflight",
+          "checkedAt": "2026-08-20T23:30:00+08:00",
+          "sourceTextSha256": "f2747e7bdc8ceb10f6cfc0f4813091e5e4e7d3c1bed07cbdc35e5872e882cca9",
+          "candidateA": {
+            "rawSha256": "099be46fbad4f30a30c0ace46efc7b920c50178157079f8f888ae7ce81c9dc4b",
+            "durationSec": 189.984,
+            "segmentCount": 1
+          },
+          "candidateB": {
+            "rawSha256": "c324a20f8a2f46f89390baaa3ccf0f08d64e3a69dbbf38ba0337f2b2a50193b1",
+            "durationSec": 193.344,
+            "segmentCount": 1
+          },
+          "listenerReviewFile": "audio/auditions/2026-08-20-concise-story-v8/listener-package/listener-review.json",
+          "listenerReviewSha256": "30dc435b590e1ac2de9120afa454be4018845c081cd4bb701b66efac57bffd0c",
+          "timingEvidence": [
+            "audio/auditions/2026-08-20-concise-story-v8/alignment/A-whisper-small.json",
+            "audio/auditions/2026-08-20-concise-story-v8/alignment/B-whisper-small.json"
+          ],
+          "result": "A/B 原始音频 SHA 不同；两条均为单次完整 TTS 请求，等响度包完整解码通过。",
+          "boundary": "此 v8 证据已被新结尾文案取代，只作历史记录，不可用于当前选声。",
+          "status": "superseded_by_v9"
+        },
+        {
+          "kind": "voice_audition_preflight",
+          "checkedAt": "2026-08-20T23:58:00+08:00",
+          "sourceTextSha256": "c2fa4231008c2f88502befcaccfebde45f3d58d1a9a049b19b5b435b6b15307b",
+          "candidateA": {
+            "rawSha256": "ac60b14b5477d0fcf7dae6fa067fe61469f22c67d9ca6ff37fb10b3f029378dc",
+            "durationSec": 191.112,
+            "segmentCount": 1
+          },
+          "candidateB": {
+            "rawSha256": "6d6564789fad8de1cd6a6aeae913a9e104b971e6784e5332de0e62ffcfd687ea",
+            "durationSec": 193.44,
+            "segmentCount": 1
+          },
+          "listenerReviewFile": "audio/auditions/2026-08-20-concise-story-v9/listener-package/listener-review.json",
+          "listenerReviewSha256": "8ac5562c4c7c12d242477e41dae3750936cbf10c6e6aa0693305f33298b32e14",
+          "result": "A/B 原始音频 SHA 不同；两条均为最新全文的一次完整 TTS 请求，等响度包完整解码通过，无异常长静音。",
+          "boundary": "仍须人工听完整轨与重点区间，不能由技术预检关闭。"
+        }
+      ]
+    },
+    {
+      "id": "LDS-R006",
+      "title": "青蓝整屏擦拭遮断标题并制造章节排版覆盖",
+      "severity": "release_blocker",
+      "status": "verified",
+      "scope": "pilot_r1_v10_cinematic_no_cover_v2",
+      "confirmedObservation": {
+        "basis": "对 v10 旧候选的逐帧检查",
+        "timecodes": ["约 00:08.30", "约 00:18.40", "约 00:23.10"],
+        "detail": "旧候选的青蓝整屏擦拭在章节边界穿过标题，形成半句文字、局部遮挡和前后状态同时可读。机器布局零报错没有发现这类连续播放问题。"
+      },
+      "repairPlan": [
+        "删除同表到水平线、水平线到榜单、榜单到具名评价、具名评价到 DeepSeek 时刻之间的整屏青蓝遮罩。",
+        "章节边界改为同一深蓝底色上的不透明硬切，前一套文字先完整退出，后一套主要对象在切入首帧建立。",
+        "只让 R1 节点和官方蓝鲸承担共享对象交接，并抽取边界前后连续帧复核。"
+      ],
+      "acceptance": {
+        "machine": "最新候选完整解码，HyperFrames 高密度检查无 layout/runtime/motion 问题；闪屏扫描没有瞬时脉冲，三处持续变化已逐条绑定叙事原因和承接机制。",
+        "human": "项目用户完整观看当前 SHA，确认所有章节边界没有半句标题、整屏遮罩、双层可读状态、字幕覆盖或不自然空拍。",
+        "scopeBoundary": "当前证据只覆盖 33.104 秒 R1 代表段；不能外推 134.184 秒完整母版，也不能替代项目用户签收。"
+      },
+      "evidence": [
+        {
+          "kind": "rendered_pilot_preflight",
+          "checkedAt": "2026-08-21T03:50:04+08:00",
+          "candidateSha256": "0d2bd3a0917811f79abf910d64f2bd2bfcc2b13b92ecb89bdd43241aa28d2e19",
+          "compositionSha256": "c64db2f8c3aa1c6aa4dbd91fc6bb7b36cb872ea4ab7d278ebfbeaa23b4a92015",
+          "qaFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa.json",
+          "qaSha256": "168acea32f7e48756a57518451018029a84d75c4fdfd58a3bf2ed3488c8dee10",
+          "motionReviewFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft-motion-review/motion-review.json",
+          "motionReviewSha256": "9910b986cbbadc4f18b65feda8e53d80eda34a165492cb3ef95c00981ac7d6f7",
+          "reviewFrames": [238, 240, 242, 245, 247, 250, 428, 430, 431, 556, 557, 558, 693, 694, 695, 697, 754, 758, 759],
+          "result": "边界帧未见整屏擦拭、标题裁切、双层可读状态或字幕覆盖；帧 245–250 是 R1 节点到水平线的对象交接，帧 759 是官方蓝鲸到平台图中心节点的对象交接。",
+          "boundary": "逐帧预检只覆盖代表段；项目用户已观看相同 SHA 并同意继续推进全片。"
+        },
+        {
+          "kind": "human_pilot_approval",
+          "reviewedAt": "2026-08-21T04:12:40+08:00",
+          "reviewer": "项目用户",
+          "candidateSha256": "0d2bd3a0917811f79abf910d64f2bd2bfcc2b13b92ecb89bdd43241aa28d2e19",
+          "result": "项目用户确认当前代表段可以继续推进；该结论关闭代表段的整屏擦拭、标题遮断和排版覆盖问题。",
+          "boundary": "只批准相同 SHA 的 33.104 秒代表段和其可迁移的视觉纪律，不自动批准完整母版。"
+        }
+      ]
+    }
+  ]
+}

@@ -18,11 +18,13 @@
 | ID | 主体 | 可用主张 | 证据层级 | 来源与日期 | 状态 / 使用边界 |
 | --- | --- | --- | --- | --- | --- |
 | C01 | 梁文锋 | 1985 年出生于广东湛江，17 岁进入浙江大学电子信息工程专业，2010 年获得信息与通信工程硕士学位，研究方向涉及机器视觉 | 官方校友资料 | http://www.ice.zju.edu.cn/redir.php?catalog_id=9&object_id=686299，2025-01-22 | 可用；年龄与年份按校方资料，不补具体生日 |
+| C01a | 梁文锋 | 浙江大学公开的硕士学位论文作者履历列出：2002.9–2006.6 就读电子信息工程本科，2007.9 起就读信息与通信工程硕士；其在学期间成果列有《一种鲁棒的 PTZ 摄像机目标跟踪算法》 | 官方校友资料原图 | http://www.ice.zju.edu.cn/attachments/image/20250122/20250122182131_53505.jpg，随 C01 页面发布 | 仅作为 01 章短暂资料卡；它是学位履历，不是学生时期肖像，也不延伸出未记录的奖项、排名或项目经历 |
 | C02 | 梁文锋 | 父亲是小学老师，他在 2024 年访谈中回忆自己在广东一座五线城市长大 | 本人访谈原话 | https://baijiahao.baidu.com/s?id=1805244984030096186&wfr=spider&for=pc，2024-07-22 | 可用作人物背景；不扩写家庭财富或成长细节 |
 | C03 | 幻方创始团队 | 2008 至 2014 年从零探索全自动化交易 | 公司官方历程 | https://www.high-flyer.cn/history/ | 可用；官网写“创始团队”，不擅自改为梁文锋个人完成 |
 | C04 | 梁文锋 / 幻方 | 2015 年梁文锋与浙大校友共同创立幻方量化 | 浙江大学官方资料 | C01 同源 | 可用；必须保留共同创立关系 |
 | C05 | 幻方 | 2016-10-21，第一个由深度学习模型生成的股票仓位上线实盘交易 | 公司官方历程 | C03 同源 | 可用；只证明公司所述的内部节点 |
 | C06 | 幻方 | 至 2017 年底，官网称几乎所有量化策略都采用 AI 模型计算 | 公司官方历程 | C03 同源 | 可用且带公司来源；不推导基金收益 |
+| C06a | 幻方量化 | 官网称 2018 年首次获得私募金牛奖；2019 年跻身百亿私募 | 公司官方历程 | https://www.high-flyer.cn/history/，2026-08-20 复核 | 可用作量化时期的行业认可和管理规模节点，并可概括为“从创业团队到百亿私募”；“百亿私募”不等于公司营收、利润、单一产品收益率或可投资回报 |
 | C07 | 幻方 AI | 2019 年幻方人工智能基础研究有限公司注册成立，早期萤火一号集群搭载 500 块显卡 | 公司官方历程 | C03 同源 | 可用；“显卡”与后续“加速卡”不混写成同一口径 |
 | C08 | 幻方 AI | 2020 年萤火一号投入使用，官网称总投资近 2 亿元、搭载 1100 张加速卡 | 公司官方历程 | C03 同源 | 公司说法；不写成审计成本 |
 | C09 | 幻方 AI | 2021 年官网称投入 10 亿元建设萤火二号；梁文锋回忆算力从早期单卡逐步发展到 2015 年百卡、2019 年千卡和万卡规模 | 公司资料 + 本人访谈 | C03；http://czifi.org/newsinfo/8048360.html，原访谈 2023-05 | 可用，分别标注来源；不制造“提前囤卡一夜成功” |
@@ -60,6 +62,12 @@
 | C40 | 美国先进计算出口管制背景 | 美国商务部 BIS 于 2022 年对先进计算集成电路、含此类芯片的计算产品和部分半导体制造项目实施出口管制及许可要求；2023 年修订相关规则，进一步收紧中国获取部分关键技术的条件。 | 美国政府一手规则文本 | Federal Register, 2022-10-13, document 2022-21658, https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor；2023-10-25, document 2023-23055, https://www.federalregister.gov/documents/2023/10/25/2023-23055/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and | 可作为 2022–2023 年外部环境背景，说“部分先进计算项目受许可限制、获取环境更受约束”。不得说成美国禁止向中国出售全部英伟达 GPU、不得推断 DeepSeek 因禁令而诞生、不得将政策背景做成中美模型总胜负或把它当作具体模型能力证据。 |
 | C41 | DeepSeek V4 | 2026-04-24 V4 发布后，媒体汇总的第三方榜单：Artificial Analysis Intelligence Index 综合智能榜，V4-Pro Max 档 52 分排第 10（前四为 GPT-5.5 60 分，Claude Opus 4.7 / GPT-5.4 / Gemini 3.1 Pro 并列 57 分）；Vals AI Vibe Code Bench 代码开源榜，V4 49.93% 排第 1；LMArena 综合第 20 | 具名媒体转述第三方榜单，C/D 级 | https://m.163.com/dy/article/KREM69CC05568W0A.html，2026-04-26 | 口播可写“Artificial Analysis 综合智能榜全球第 10、Vals AI 代码榜开源第 1，离最顶尖的模型已经很近”，必须点出测评机构名；名次是发布后数日的榜单快照；不得写成“达到/超越顶尖”、官方性能证明或全任务结论 |
 | C42 | DeepSeek 影响 | 2025-01-27 前后，英伟达单日市值损失与 DeepSeek 应用登顶引发全球媒体集中报道，“DeepSeek moment”成为多家媒体使用的概括性称呼；中文媒体同期使用“DeepSeek 恐慌袭击华尔街”“东方神秘力量震动华尔街”等标题 | 具名媒体标题与报道，C 级 | https://www.cls.cn/detail/1931741，2025-01-28；https://finance.sina.com.cn/jjxw/2025-01-28/doc-inehpptv7494949.shtml；C20 同源 | 只能写“媒体把这一周叫作 DeepSeek 时刻”；是媒体概括性称呼，不是官方或学术定义；市场反应不等于技术评测，避免断言全由 DeepSeek 单独造成 |
+| C43 | DeepSeek-R1 蒸馏 | R1 官方蒸馏出六个基于 Qwen / Llama 的小模型；技术社区解析指出，R1 用高质量推理数据蒸馏小模型，使小模型获得推理能力 | 官方仓库 + 技术社区解析 | https://github.com/deepseek-ai/DeepSeek-R1；Manus 产品负责人解析 https://hub.baai.ac.cn/view/43963 | 可写“把推理能力蒸馏进六个更小的模型，推理不再是超大模型的特权”；不写成小模型全面等同大模型 |
+| C44 | DeepSeek 开源生态影响 | 开源与低价 API 带动国内大模型厂商跟进降价与跟进开源，媒体称之为中国开源模型的“骨牌效应”；2026 年政府工作报告明确写入“支持人工智能开源社区建设” | 具名媒体 + 政府工作报告 | https://techorange.com/2026/02/24/china-open-source-ai/；https://finance.sina.com.cn/roll/2026-03-05/doc-inhpwzrx3289652.shtml | 可写“带动国内大厂跟进、开源写进政府工作报告、中国 AI 竞争被整体推高一档”；“推高一档”按媒体骨牌效应概括，不写成唯一因果或全面领先 |
+| C45 | DeepSeek-R1 同档可及性 | R1 是当时国内用户可直接使用、且与 OpenAI 当时旗舰 o1-1217 同表同档的首个国产模型（同表互有胜负）；“国产模型第一次站上这条水平线、国内用户第一次用上这个档次”据此表述 | C35 同表数据 + DeepSeek 国内服务事实 | C35 同源；DeepSeek 官方应用与 API 国内可用 | 可写“与 o1 同表有胜有负、国产模型第一次站上这条水平线、国内用户第一次用上这个档次的模型”；同档仅限 R1 与 o1-1217 的当时语境，不推广到所有时期与所有任务；不写与 Claude 同档（V4 榜上 Claude 在前） |
+| C46 | DeepSeek-R1 Arena 名次 | 2025-01-24，媒体转述 DeepSeek-R1 在 LMArena 全类别榜升至全球第三；同期媒体还报道其风格控制类第一 | 具名媒体转述榜单，C 级 | https://xueqiu.com/2952460388/321725708；https://baijiahao.baidu.com/s?id=1822218201487433413，2025-01-25 | 可写“发布一周，它在 Arena 全类别榜升到全球第三”；名次为发布期快照，点出 Arena 机构名；不写成长期第一或全面领先 |
+| C47 | DeepSeek V4 LiveBench | 2026 年 8 月多模态灰度上线期间，媒体转述 V4 在 LiveBench 开源第一 | 具名媒体转述榜单，C 级 | https://www.163.com/dy/article/KROOFN8G05568W0A.html | 可写“LiveBench 开源第一”；名次为快照，点出机构名；不写成综合全面领先 |
+| C48 | DeepSeek-R1 早期扩散 | 2025-02-03，财新报道微软 Azure AI Foundry、AWS、NVIDIA、华为云和腾讯云已将 DeepSeek 模型加入相应模型目录、部署或推理服务，其中微软、AWS、NVIDIA 和腾讯云明确涉及 R1；2025-02-16/17，腾讯向财新确认在微信搜索灰度测试完整 R1，百度宣布计划在搜索中同时接入 DeepSeek 与文心。 | 具名媒体；腾讯公司回应 | https://www.caixinglobal.com/2025-02-03/tech-giants-dash-to-include-deepseeks-ai-into-their-offerings-102284926.html，2025-02-03；https://www.caixinglobal.com/2025-02-17/tencent-baidu-look-to-capitalize-on-deepseeks-stunning-rise-102289220.html，2025-02-17；微软官方 https://azure.microsoft.com/en-us/blog/deepseek-r1-is-now-available-on-azure-ai-foundry-and-github/，2025-01-29 | 可说“接入 / 部署 / 放入模型目录或推理服务”，且逐一标出具体动作；不能写成这些公司以 R1 替代自研模型、共同投资 DeepSeek，或证明 R1 在所有任务上胜过其自研模型。阿里云现有页面列有 `deepseek-r1`，但未取得足以锁定早期接入日期的材料；美团未取得公司公告或同等级证据，均不纳入本片的 R1 早期扩散图。 |
 
 ## 禁用合并与错误归因
 

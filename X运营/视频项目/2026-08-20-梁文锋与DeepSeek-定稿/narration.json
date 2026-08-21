@@ -2,67 +2,75 @@
   "schemaVersion": "1.0",
   "language": "zh-CN",
   "trackCount": 1,
-  "sourceText": "production-docs/narration.txt",
-  "sourceScript": "production-docs/script.md",
+  "sourceText": "narration.txt",
+  "sourceScript": "script.md",
   "sourceDerivation": "narration-from-script@1",
   "audioFile": "audio/narration.mp3",
-  "supersededAudio": {
-    "file": "audio/narration.mp3",
-    "sha256": "add2a040853bfcec4714ce2e62b1916d76933126e561574974dc3791b9845f3f",
-    "durationSec": 321.192,
-    "overwrittenInPlace": true,
-    "reason": "The script and narration text changed after this audio was generated; it was overwritten in place by the current track on 2026-08-19. This hash is retained for audit only."
-  },
   "provider": "volcengine_seed",
   "voice": {
     "id": "xiaohe2",
     "label": "小何 2.0"
   },
-  "speedRatio": -3,
+  "speedRatio": 4,
   "performance": {
-    "delivery": "自然、有力量的成年女性中文讲解。开场从结果切入，干脆利落；人物经历平稳清晰；2023 年的决定处放慢；V2、V3、R1 逐步抬起；讲到 DeepSeek 时刻是全片最高点，语速稍快、力度最强；结尾三句逐步抬高，最后一句“只是开始”收在余劲里。不喊口号，不播音腔。",
+    "delivery": "整条使用同一成年女性中文讲解声纹，保持稳定的音色、音高和年龄感，清楚、有推进感，像连续讲完一个人物故事。开场直接进入市场冲击；求学、自动化交易和幻方阶段平稳向前；“做研究，做探索”稍微收住。V2、V3 到 R1 逐步抬高，但不切换播报腔；Nature、开源、V4 与融资回到克制说明。结尾的“二十多年”说稳，原话清楚落下，最后“交出的答案”平静而笃定，不拉长、不喊口号。不要添加原稿没有的口头填充词。",
     "emphasisPhrases": [
-      "DeepSeek 时刻",
+      "5930 亿美元",
+      "创下华尔街纪录",
+      "登顶",
+      "百亿私募",
       "做研究，做探索",
-      "首先是敢",
+      "V2",
+      "V3",
       "R1",
+      "国产模型第一次站上这条水平线",
       "AI 的 Sputnik moment",
-      "不可能永远处在跟随的位置",
-      "中国 AI 的崛起",
-      "只是开始"
+      "DeepSeek 时刻",
+      "中国 AI 不可能永远处在跟随的位置",
+      "交出的答案"
     ],
-    "pausePolicy": "每个时间节点后稍作停顿；DeepSeek 时刻前后留白半拍；句号后自然停顿；“只是开始”前留一拍。",
+    "pausePolicy": "整体保持偏快而稳定的口播速度；逗号只留短气口，句号自然短停；章节边界不重新起势，不因年份或引语改变音色。“做研究，做探索”和“DeepSeek 时刻”前后各留半拍；结尾“二十多年”后自然短停，引语后留半拍，最后一句自然收住。",
     "pitchRatio": 0,
+    "sectionId": "voice-audition-candidate-a-locked-script-v10-8157ba031031b980",
     "contextTexts": [
-      "自然、有力量的成年女性中文讲解。开场从结果切入，干脆利落；人物经历平稳清晰；2023 年的决定处放慢；V2、V3、R1 逐步抬起；讲到 DeepSeek 时刻是全片最高点，语速稍快、力度最强；结尾三句逐步抬高，最后一句“只是开始”收在余劲里。不喊口号，不播音腔。",
-      "需要自然强调的词语：DeepSeek 时刻、做研究，做探索、首先是敢、R1、AI 的 Sputnik moment、不可能永远处在跟随的位置、中国 AI 的崛起、只是开始。",
-      "停顿策略：每个时间节点后稍作停顿；DeepSeek 时刻前后留白半拍；句号后自然停顿；“只是开始”前留一拍。"
-    ],
-    "sectionId": ""
+      "整条使用同一成年女性中文讲解声纹，保持稳定的音色、音高和年龄感，清楚、有推进感，像连续讲完一个人物故事。开场直接进入市场冲击；求学、自动化交易和幻方阶段平稳向前；“做研究，做探索”稍微收住。V2、V3 到 R1 逐步抬高，但不切换播报腔；Nature、开源、V4 与融资回到克制说明。结尾的“二十多年”说稳，原话清楚落下，最后“交出的答案”平静而笃定，不拉长、不喊口号。不要添加原稿没有的口头填充词。",
+      "需要自然强调的词语：5930 亿美元、创下华尔街纪录、登顶、百亿私募、做研究，做探索、V2、V3、R1、国产模型第一次站上这条水平线、AI 的 Sputnik moment、DeepSeek 时刻、中国 AI 不可能永远处在跟随的位置、交出的答案。",
+      "停顿策略：整体保持偏快而稳定的口播速度；逗号只留短气口，句号自然短停；章节边界不重新起势，不因年份或引语改变音色。“做研究，做探索”和“DeepSeek 时刻”前后各留半拍；结尾“二十多年”后自然短停，引语后留半拍，最后一句自然收住。"
+    ]
   },
-  "measured": {
-    "durationSec": 187.008,
-    "sha256": "9f79ec22b8ca7fc9414c076b2d2578d5361a74709d255edd4679a816aca3b755",
-    "codec": "mp3"
-  },
-  "beats": [],
-  "sourceTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
-  "sourceTextHashScope": "normalized_text",
-  "sourceFileSha256": "a8310e007c98ca9ef4921253cc7fca3bfd2624414bea8477bc8b760bf0761be0",
-  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
   "requestPolicy": {
     "providerTextCache": false,
-    "performanceRequestFingerprint": "c5b860d980bb4dd0f8acd2f71b34275ac9d940e1ad19044e116354fabf1afc08"
+    "performanceRequestFingerprint": "57e927a13d72a90655d9f38eba72181f46b635eb23f5595a1d47e7714fca69c5"
   },
-  "status": "generated_unreviewed",
-  "invalidatedAt": "2026-08-19T00:00:00+08:00",
-  "invalidatedReason": "Historical audio was generated from a superseded script. The current script is approved for one complete xiaohe2 audition request.",
-  "generatedAt": "2026-08-19T21:05:03.989Z",
-  "ttsChars": 1140,
+  "status": "selected_for_final",
+  "audition": {
+    "id": "candidate-a-locked-script-v10",
+    "label": "A",
+    "purpose": "blind-listening-comparison",
+    "status": "selected_for_final",
+    "reviewFile": "audio/auditions/2026-08-21-locked-script-v10/listener-package/listener-review.json",
+    "reviewSha256": "9446bbbbf323115f2b04f95621418f1d1d1134678b997f684b20923a76012364",
+    "request": {
+      "providerTextCache": false,
+      "sectionId": "voice-audition-candidate-a-locked-script-v10-8157ba031031b980",
+      "performanceFingerprint": "57e927a13d72a90655d9f38eba72181f46b635eb23f5595a1d47e7714fca69c5"
+    }
+  },
+  "sourceTextSha256": "25c1052a9822f86b6d934f27cf78d5f8608b37a132c8fcf8d22f72f7b90a69cf",
+  "sourceTextHashScope": "normalized_text",
+  "sourceFileSha256": "8a188b924be568dabb3b510f4458c7abccf3163de4db7c13b691af07eef5088c",
+  "sourceTextNormalization": "remove comments and --- separators; collapse 3+ newlines; trim",
+  "measured": {
+    "durationSec": 134.184,
+    "sha256": "6af95f74a13df182b11224da4485935eda76ef0c820cd917b244e9b7990c50bc",
+    "codec": "mp3"
+  },
+  "generatedAt": "2026-08-20T18:25:00.904Z",
+  "ttsChars": 903,
   "segmentation": {
     "schemaVersion": "1.0",
-    "sourceTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
-    "reconstructedTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
+    "sourceTextSha256": "25c1052a9822f86b6d934f27cf78d5f8608b37a132c8fcf8d22f72f7b90a69cf",
+    "reconstructedTextSha256": "25c1052a9822f86b6d934f27cf78d5f8608b37a132c8fcf8d22f72f7b90a69cf",
     "maxChars": 6000,
     "boundaryPolicy": "每个分段接缝保留原稿空白；句末接缝插入 0.16s，单换行 0.28s，段落空行 0.42s 审计静音。",
     "reconstructedMatchesSource": true
@@ -70,14 +78,14 @@
   "segments": [
     {
       "index": 1,
-      "sourceSegmentChars": 1140,
-      "sourceSegmentSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
-      "requestChars": 1140,
-      "requestText": "2025 年 1 月 27 日，英伟达单日市值蒸发 5930 亿美元，创下华尔街纪录。\n\n震源是一家杭州公司：它的 App 刚在美国苹果应用商店登顶，下载量超过 ChatGPT。\n\n一周前，这家公司刚发布推理模型 R1。很多人第一次听到梁文锋，就是这一周。\n\n做出 DeepSeek 的人，是谁？\n\n1985 年，梁文锋出生在广东湛江，父亲是小学老师。四十年后，这个名字上了华尔街的头条。\n\n十七岁进入浙江大学，研究机器视觉，2010 年硕士毕业。毕业后，他进入股票量化交易。没有金融履历，就从数据、模型和程序一点点试。\n\n2015 年，梁文锋和浙大校友共同创立幻方量化。此后几年，量化策略几乎全部换成 AI 模型，算力从一张卡走到万卡规模。\n\n2019 年，幻方 AI 成立，萤火集群随后投入运行。别人看它是一家量化基金。它内部却藏着一支 AI 团队、一套训练系统、一座计算集群。\n\n2023 年，梁文锋决定再往前走一步。7 月，团队独立成立深度求索，幻方是出资方之一。\n\n新公司没有先做容易变现的应用。目标很直接：“做研究，做探索。”\n\n梁文锋说，创新首先是一个信念问题：“为什么硅谷那么有创新精神？首先是敢。”\n\n量化本可以让他继续闷声赚钱。他把这张券，押在了研究上。\n\n他定方向、找人、调资源，把难题交给一支年轻的本土团队。梁文锋说，做出 V2 的团队没有海外归国成员，都是应届生、没毕业的博士，还有工作才几年的年轻人。\n\n他招人只看热爱和好奇心。一个想法出现，有人愿意做就先聚起来；显示出潜力，公司再集中算力和人员。\n\n论文、代码和模型权重，他全部公开。别人把代码当护城河。他选择拆掉护城河，把地基亮给所有人。\n\n2024 年，V2、V3 相继发布。\n\n2025 年 1 月 20 日，R1 发布。硅谷投资人 Marc Andreessen 把这一刻比作“AI 的 Sputnik moment”。\n\n人们把这一周叫作：DeepSeek 时刻。\n\n从一张卡，到万卡集群，再到这一刻。\n\n2025 年 9 月，R1 的训练方法论文登上《Nature》，进入正式同行讨论。\n\n2026 年 4 月，V4 发布。Artificial Analysis 的综合智能榜把它排进全球第 10，Vals AI 的代码榜排开源第 1。离最顶尖的模型，已经很近了。\n\n同年，DeepSeek 完成首轮外部融资，媒体称投后估值约 4500 亿元人民币；第二轮仍在推进，寻求接近 5000 亿元。\n\n梁文锋在 2024 年的采访里说：“中国 AI 不可能永远处在跟随的位置。”\n\n今天，DeepSeek 让世界看到了中国 AI 的崛起，和更多可能性。\n\n而 DeepSeek 时刻，只是开始。",
-      "requestTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223",
-      "ttsChars": 1140,
-      "sectionId": "",
-      "speedRatio": -3
+      "sourceSegmentChars": 903,
+      "sourceSegmentSha256": "25c1052a9822f86b6d934f27cf78d5f8608b37a132c8fcf8d22f72f7b90a69cf",
+      "requestChars": 903,
+      "requestText": "2025 年 1 月 27 日，DeepSeek 登上美国苹果应用商店榜首。同一天，英伟达市值单日蒸发 5930 亿美元，创下华尔街纪录。\n\n一周前，R1 刚刚发布。那一周，更多人第一次听到梁文锋。\n\n可这个故事，要从更早以前说起。\n\n1985 年，梁文锋出生在广东湛江。十七岁进入浙江大学，研究机器视觉，2010 年硕士毕业。\n\n2008 年，梁文锋和几位伙伴开始尝试用程序自动做交易。\n\n2015 年，他和浙大校友正式创立幻方量化。四年后，公司跻身百亿私募。\n\n同一年，幻方 AI 成立，开始推进 AI 基础研究。\n\n2023 年 7 月，梁文锋成立深度求索，幻方是出资方之一。\n\n他把目标说得很直接：“做研究，做探索。”\n\n2024 年，这支年轻的本土团队接连发布 V2 和 V3，并公开论文、代码和模型权重。\n\n2025 年 1 月 20 日，R1 发布。官方技术报告把它和 OpenAI o1 放在同一张表里，结果有胜有负。国产模型第一次站上这条水平线，国内用户也第一次用上了这个档次的国产模型。\n\n发布后，R1 在 LMArena 全类别榜升到全球第三。\n\n硅谷投资人 Marc Andreessen 把它称作“AI 的 Sputnik moment”。\n\n媒体把这一周称作：DeepSeek 时刻。\n\n随后几周，国内外头部科技公司接连跟进。R1 迅速进入搜索、云服务和模型部署生态。\n\n2025 年 9 月，R1 的训练方法论文登上《Nature》，进入正式同行讨论。\n\n2026 年，“支持人工智能开源社区建设”写进了政府工作报告。开源，也成了更大的行业议题。\n\nDeepSeek 也没有停在 R1。2026 年 4 月，V4 发布。随后不同口径的榜单快照里，它进入全球前十，也登上两项开源榜首。\n\n同年，DeepSeek 完成首轮融资，第二轮仍在推进。媒体所报估值约 4500 亿元。\n\nDeepSeek 一周之内进入全球视野。可从机器视觉、量化交易再走到基础模型，梁文锋用了二十多年。\n\n梁文锋曾说：“中国 AI 不可能永远处在跟随的位置。”\n\nDeepSeek，是他和团队交出的答案。",
+      "requestTextSha256": "25c1052a9822f86b6d934f27cf78d5f8608b37a132c8fcf8d22f72f7b90a69cf",
+      "ttsChars": 903,
+      "sectionId": "voice-audition-candidate-a-locked-script-v10-8157ba031031b980",
+      "speedRatio": 4
     }
   ]
 }

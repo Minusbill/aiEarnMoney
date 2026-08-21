@@ -1,0 +1,12 @@
+{
+  "name": "liang-deepseek-pilot-r1-v10-cinematic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "node scripts/generate-pilot-data.mjs",
+    "check": "npx --yes hyperframes@0.8.4 check",
+    "snapshot": "npx --yes hyperframes@0.8.4 snapshot",
+    "preview": "npx --yes hyperframes@0.8.4 preview",
+    "render": "npx --yes hyperframes@0.8.4 render"
+  }
+}

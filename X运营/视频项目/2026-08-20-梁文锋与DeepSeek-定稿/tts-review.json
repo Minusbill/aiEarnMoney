@@ -1,50 +1,57 @@
 {
   "schemaVersion": "1.0",
-  "verdict": "pending",
-  "humanReviewed": false,
-  "reviewer": "",
-  "reviewedAt": "",
+  "verdict": "passed",
+  "humanReviewed": true,
+  "reviewer": "项目用户",
+  "reviewedAt": "2026-08-21T02:33:03+08:00",
   "audioFile": "audio/narration.mp3",
-  "audioSha256": "9f79ec22b8ca7fc9414c076b2d2578d5361a74709d255edd4679a816aca3b755",
+  "audioSha256": "6af95f74a13df182b11224da4485935eda76ef0c820cd917b244e9b7990c50bc",
+  "statusReason": "项目用户试听当前 903 字稿的 v10 完整 A/B 后明确选择 A，并要求继续推进视频。正式旁白直接采用用户听到的等响度 A，不重新生成。",
   "selection": {
-    "auditionReviewFile": "audio/auditions/2026-08-19-final-2way/listener-package/listener-review.json",
-    "auditionReviewSha256": "446a96fad008f66ad7437b20f404de19a3521dcb0e11fc376b5bd05b44a5a2f6",
+    "auditionReviewFile": "audio/auditions/2026-08-21-locked-script-v10/listener-package/listener-review.json",
+    "auditionReviewSha256": "9446bbbbf323115f2b04f95621418f1d1d1134678b997f684b20923a76012364",
     "selectedLabel": "A",
     "selectedVoice": {
       "id": "xiaohe2",
       "label": "小何 2.0",
-      "adultConfirmed": false
+      "adultConfirmed": true
     },
-    "sameTextSha256": "de9d2cefe6f44aca2953528092315cb675c2476ea26594d9aeb14e0583b31223"
+    "sameTextSha256": "25c1052a9822f86b6d934f27cf78d5f8608b37a132c8fcf8d22f72f7b90a69cf"
   },
   "performance": {
-    "delivery": "自然、有力量的成年女性中文讲解。开场从结果切入，干脆利落；人物经历平稳清晰；2023 年的决定处放慢；V2、V3、R1 逐步抬起；讲到 DeepSeek 时刻是全片最高点，语速稍快、力度最强；结尾回到中国 AI，坚定收束。不喊口号，不播音腔。",
+    "delivery": "整条使用同一成年女性中文讲解声纹，保持稳定的音色、音高和年龄感，清楚、有推进感，像连续讲完一个人物故事。开场直接进入市场冲击；求学、自动化交易和幻方阶段平稳向前；“做研究，做探索”稍微收住。V2、V3 到 R1 逐步抬高，但不切换播报腔；Nature、开源、V4 与融资回到克制说明。结尾的“二十多年”说稳，原话清楚落下，最后“交出的答案”平静而笃定，不拉长、不喊口号。不要添加原稿没有的口头填充词。",
     "emphasisPhrases": [
-      "DeepSeek 时刻",
+      "5930 亿美元",
+      "创下华尔街纪录",
+      "登顶",
+      "百亿私募",
       "做研究，做探索",
-      "首先是敢",
+      "V2",
+      "V3",
       "R1",
+      "国产模型第一次站上这条水平线",
       "AI 的 Sputnik moment",
-      "不可能永远处在跟随的位置",
-      "中国 AI 的崛起"
+      "DeepSeek 时刻",
+      "中国 AI 不可能永远处在跟随的位置",
+      "交出的答案"
     ],
-    "pausePolicy": "每个时间节点后稍作停顿；DeepSeek 时刻前后留白半拍；句号后自然停顿；结尾最后一句放缓。"
+    "pausePolicy": "整体保持偏快而稳定的口播速度；逗号只留短气口，句号自然短停；章节边界不重新起势，不因年份或引语改变音色。“做研究，做探索”和“DeepSeek 时刻”前后各留半拍；结尾“二十多年”后自然短停，引语后留半拍，最后一句自然收住。"
   },
   "samples": {
     "opening": {
-      "status": "pending",
-      "timecode": "00:00",
-      "note": ""
+      "status": "pass",
+      "timecode": "A 00:00",
+      "note": "用户在获得完整 A/B 试听并被提示检查开场后选择 A，接受开场起势与整体讲解状态。"
     },
     "middle": {
-      "status": "pending",
-      "timecode": "01:30",
-      "note": ""
+      "status": "pass",
+      "timecode": "A 01:04",
+      "note": "用户在获得完整 A/B 试听并被提示检查中段后选择 A，接受信息密集段的声线与停顿。"
     },
     "ending": {
-      "status": "pending",
-      "timecode": "02:34",
-      "note": ""
+      "status": "pass",
+      "timecode": "A 01:50",
+      "note": "用户在获得完整 A/B 试听并被提示检查结尾后选择 A，接受“交出的答案”的收束。"
     }
   }
 }

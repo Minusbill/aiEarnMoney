@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "1.3",
+  "timingAuthority": "production-docs/pilot/timeline.json",
+  "methodBoundary": "本代表段只验证旧版深蓝视觉系统的加强方案和正式 A 音轨的 58.040–90.594 秒区间。首镜根据官方发布日期和报告标题制作编辑信息图，不展示或仿造论文截图；官方蓝鲸是事实对象，同表、水平线、排名和轨道是有边界的编辑解释；平台扩散使用已核验动态素材。R1 与 o1 不显示虚构分数，榜单不外推长期名次，外部评价不冒充行业共识。",
+  "shots": [
+    {
+      "id": "pilot-v10-evidence",
+      "timelineBeatId": "evidence",
+      "renderer": "hyperframes",
+      "startSec": 0,
+      "durationSec": 8.16,
+      "narrativeAction": "基于官方发布日期和报告标题的编辑信息图先建立 R1；信息图退到左侧后，同一个 R1 节点进入与 o1 的同表关系，并按旁白出现有胜有负。",
+      "mainMotion": "evidence-push-and-shared-node",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "assets/source-record-deepseek-r1-release-v1.json",
+          "kind": "source_record",
+          "evidenceRole": "evidence_context",
+          "subject": "DeepSeek R1 官方发布日期与技术报告来源记录",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "2a3df67862f9b019e3550de5f694266e35823f73479f4a216e233f182bc3a880",
+          "source": "https://api-docs.deepseek.com/news/news250120",
+          "rightsBoundary": "只支撑发布日期、官方报告标题与同表关系；首镜是编辑信息图，不是论文截图，编辑轴也不表示具体分数。"
+        }
+      ],
+      "startState": "官方发布日期、R1 和报告标题组成的编辑信息图进入画面。",
+      "endState": "编辑信息图保留为左侧来源锚点，R1 与 o1 在同一关系轴上，有胜有负分别出现。",
+      "camera": { "kind": "2d_camera", "vector": "发布日期与报告标题的信息图从近景稳定退到左侧；R1 节点向同表轴移动。" },
+      "sharedObjectIds": ["pilot-v10-r1-token"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "pilot-v10-r1-token", "reason": "同一 R1 节点继续穿过下一镜的水平线。" },
+      "hold": { "minSec": 1.1, "reviewFrames": [45, 180, 232] },
+      "audioAnchor": { "kind": "narration", "cue": "官方技术报告把它和 OpenAI o1 放在同一张表里，结果有胜有负。" }
+    },
+    {
+      "id": "pilot-v10-level-line",
+      "timelineBeatId": "level-line",
+      "renderer": "hyperframes",
+      "startSec": 8.16,
+      "durationSec": 6.16,
+      "narrativeAction": "R1 节点从同表关系穿过前沿水平线，国内可用状态随后从节点向用户侧展开。",
+      "mainMotion": "shared-node-crosses-line",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "assets/source-record-deepseek-r1-release-v1.json",
+          "kind": "source_record",
+          "evidenceRole": "evidence_context",
+          "subject": "DeepSeek R1 官方发布资料的本地来源记录",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "2a3df67862f9b019e3550de5f694266e35823f73479f4a216e233f182bc3a880",
+          "source": "https://api-docs.deepseek.com/news/news250120",
+          "rightsBoundary": "水平线和用户节点是对旁白关系的编辑解释，不表示一项额外独立测评。"
+        }
+      ],
+      "startState": "同表信息完整退出，只保留同一个 R1 节点向水平线位置连续移动。",
+      "endState": "R1 停在水平线上，国内可用文字、三条连接线和用户节点稳定。",
+      "camera": { "kind": "static", "vector": "相机不动；R1 沿水平线横移一次，关系线随后展开。" },
+      "sharedObjectIds": ["pilot-v10-r1-token"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "水平线解释完成后在相同深蓝底色上硬切到榜单快照，不让遮罩截断标题。" },
+      "hold": { "minSec": 2.7, "reviewFrames": [255, 330, 414] },
+      "audioAnchor": { "kind": "narration", "cue": "国产模型第一次站上这条水平线，国内用户也第一次用上了这个档次的国产模型。" }
+    },
+    {
+      "id": "pilot-v10-arena",
+      "timelineBeatId": "arena",
+      "renderer": "hyperframes",
+      "startSec": 14.32,
+      "durationSec": 4.24,
+      "narrativeAction": "发布期全类别榜快照以大号 03 和全球第三落位，边界说明保持可读。",
+      "mainMotion": "ranking-impact-land",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "assets/source-record-r1-response-v1.json",
+          "kind": "source_record",
+          "evidenceRole": "evidence_context",
+          "subject": "R1 发布期 LMArena 榜单快照来源记录",
+          "sourceAuthenticity": "reliable_media",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "a60d5e0003274a2c7c38a94c7de457e3566224448ab7565e118c4713ce847073",
+          "source": "https://xueqiu.com/2952460388/321725708",
+          "rightsBoundary": "只显示发布期 03 快照和边界，不展示来源网页，不外推长期排名。"
+        }
+      ],
+      "startState": "水平线状态完整退出，榜单快照在相同深蓝底色上干净建立。",
+      "endState": "03、全球第三和发布期快照边界全部停稳。",
+      "camera": { "kind": "static", "vector": "大数字从近处落位一次；不抖动、不漂移。" },
+      "sharedObjectIds": ["pilot-v10-rank-03"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "榜单信息读完后在相同深蓝底色上硬切到具名评价，避免大字被转场覆盖。" },
+      "hold": { "minSec": 3.3, "reviewFrames": [444, 510, 552] },
+      "audioAnchor": { "kind": "narration", "cue": "发布后，R1 在 LMArena 全类别榜升到全球第三。" }
+    },
+    {
+      "id": "pilot-v10-sputnik",
+      "timelineBeatId": "sputnik",
+      "renderer": "hyperframes",
+      "startSec": 18.56,
+      "durationSec": 4.605,
+      "narrativeAction": "Marc Andreessen 的公开评价以大字短引出现，抽象轨道只强化比喻的冲击。",
+      "mainMotion": "editorial-quote-and-orbit",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "assets/source-record-r1-response-v1.json",
+          "kind": "source_record",
+          "evidenceRole": "evidence_context",
+          "subject": "Marc Andreessen 对 DeepSeek-R1 的公开评价记录",
+          "sourceAuthenticity": "primary_record",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "a60d5e0003274a2c7c38a94c7de457e3566224448ab7565e118c4713ce847073",
+          "source": "https://x.com/pmarca/status/1883640142591853011",
+          "rightsBoundary": "画面只短引具名评价与署名；圆环是编辑隐喻，不是卫星或事件现场。"
+        }
+      ],
+      "startState": "榜单状态完整退出，评价文字和圆环在同一深蓝舞台上建立。",
+      "endState": "Sputnik moment 与署名完整可读，圆环保持低速单次旋转。",
+      "camera": { "kind": "static", "vector": "文字向右进入；圆环一次减速落位后保持小幅有限旋转。" },
+      "sharedObjectIds": ["pilot-v10-orbit-ring"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "具名评价完整退出后硬切到官方蓝鲸，不用遮罩切断英文短引。" },
+      "hold": { "minSec": 3.4, "reviewFrames": [576, 630, 687] },
+      "audioAnchor": { "kind": "narration", "cue": "硅谷投资人 Marc Andreessen 把它称作“AI 的 Sputnik moment”。" }
+    },
+    {
+      "id": "pilot-v10-moment",
+      "timelineBeatId": "moment",
+      "renderer": "hyperframes",
+      "startSec": 23.165,
+      "durationSec": 2.118,
+      "narrativeAction": "官方蓝鲸和 DeepSeek 时刻形成唯一标题级峰值，随后蓝鲸缩到扩散图中心位置。",
+      "mainMotion": "brand-mark-to-impact-title",
+      "factualSubjects": [
+        { "id": "deepseek-official-whale", "label": "DeepSeek 官方蓝鲸标识", "assetFile": "assets/deepseek-official-blue-whale-transparent-v1.png" }
+      ],
+      "sourceAssets": [
+        {
+          "file": "assets/deepseek-official-blue-whale-transparent-v1.png",
+          "kind": "official_mark",
+          "evidenceRole": "factual_subject",
+          "subjectId": "deepseek-official-whale",
+          "subject": "DeepSeek 官网蓝色鲸鱼图形标识",
+          "sourceAuthenticity": "official_public",
+          "depictsClaimedObject": true,
+          "placeholder": false,
+          "fileSha256": "f568df07bc8fed3daae821c87a54635761d0415c86975ecd06bc1a772beac65f",
+          "source": "https://www.deepseek.com/",
+          "rightsBoundary": "官方标识只用于 DeepSeek 身份锚点和对象交接，不暗示品牌背书。"
+        }
+      ],
+      "startState": "评价段完整退出，官方蓝鲸与 DeepSeek 时刻在同一深蓝舞台上建立。",
+      "endState": "标题先退出，蓝鲸缩到下一镜中心 R1 节点的几何位置。",
+      "camera": { "kind": "2d_camera", "vector": "蓝鲸与标题从两侧汇合；蓝鲸最后向中心缩小。" },
+      "sharedObjectIds": ["pilot-v10-deepseek-whale"],
+      "transitionOut": { "mechanism": "shared_element", "sharedObjectId": "pilot-v10-deepseek-whale", "reason": "官方蓝鲸对位到已核验平台扩散素材的中心 R1 标识。" },
+      "hold": { "minSec": 0.8, "reviewFrames": [708, 735, 753] },
+      "audioAnchor": { "kind": "narration", "cue": "媒体把这一周称作：DeepSeek 时刻。" }
+    },
+    {
+      "id": "pilot-v10-platform-spread",
+      "timelineBeatId": "platform-spread",
+      "renderer": "hyperframes",
+      "startSec": 25.283,
+      "durationSec": 7.821,
+      "narrativeAction": "R1 中心节点向搜索、云部署与模型服务入口扩散，最后完整网络保持到片尾。",
+      "mainMotion": "verified-platform-network-build",
+      "factualSubjects": [],
+      "sourceAssets": [
+        {
+          "file": "assets/derived-motion/r1-spread-v8-tencent-left-grid-sequenced-no-header.mp4",
+          "kind": "editorial_motion_graphic",
+          "evidenceRole": "editorial_explanation",
+          "subject": "R1 发布后搜索、云部署与模型服务动作的编辑关系图",
+          "sourceAuthenticity": "authorized_internal",
+          "depictsClaimedObject": false,
+          "placeholder": false,
+          "fileSha256": "817c6754389ddb69aa4d94cd8c3d76380dc477fb56a1f3771cc0594e0ed762a7",
+          "source": "https://www.caixinglobal.com/2025-02-03/tech-giants-dash-to-include-deepseeks-ai-into-their-offerings-102284926.html",
+          "rightsBoundary": "只表示灰度测试、计划接入、部署、模型服务或推理入口，不表示替代各公司自研模型或能力胜负。",
+          "visualFlashSource": {
+            "reportFile": "production-docs/source-qa/r1-spread-v8-tencent-left-grid-sequenced-no-header-visual-flash-scan.json",
+            "reportSha256": "fa4963d1e7cd2f75549580dfbb81cb26a91c2db0175fb590e542d27867e3f1d8",
+            "sourceSha256": "817c6754389ddb69aa4d94cd8c3d76380dc477fb56a1f3771cc0594e0ed762a7",
+            "usedRange": { "startSec": 1.8, "endSec": 12.984 },
+            "entryStrategy": "opaque_bridge",
+            "entryStrategyNote": "DeepSeek 时刻深蓝场作为不透明承接；源片从 24.800 秒起在其后方预解码，25.283 秒按同一中心蓝鲸位置显露源片 1.8 秒后的稳定范围。",
+            "exitStrategy": "continuous_same_source",
+            "exitStrategyNote": "源片继续播放至 12.984 秒，片尾已建立完整网络；旁白结束后保留 0.55 秒稳定终态。",
+            "sustainedChanges": [],
+            "humanReview": "passed_by_project_user_2026-08-20_for_layout_fact_labels_and_timing_only"
+          }
+        }
+      ],
+      "startState": "DeepSeek 时刻的中心蓝鲸按同一位置交给源片中心 R1，第一组搜索入口已经建立。",
+      "endState": "搜索、云部署与模型服务网络完整可读，片尾不切黑。",
+      "camera": { "kind": "static", "vector": "沿用源片内部节点建立，播放速率 1.43；不叠加额外相机漂移。" },
+      "sharedObjectIds": ["pilot-v10-deepseek-whale", "pilot-v10-r1-network"],
+      "transitionOut": { "mechanism": "section_boundary", "reason": "代表段在完整网络稳定终态结束。" },
+      "hold": { "minSec": 0.55, "reviewFrames": [780, 900, 978, 992] },
+      "audioAnchor": { "kind": "narration", "cue": "随后几周，国内外头部科技公司接连跟进。R1 迅速进入搜索、云服务和模型部署生态。" }
+    }
+  ]
+}

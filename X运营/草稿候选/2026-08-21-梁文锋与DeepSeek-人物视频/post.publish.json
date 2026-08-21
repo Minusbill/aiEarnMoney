@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-21T00:00:00+08:00",
+  "source": {
+    "markdown": "/Users/bill/Documents/AI赚钱/X运营/草稿候选/2026-08-21-梁文锋与DeepSeek-人物视频/post.md",
+    "sha256": "a7e92f5e3eadf0e77bd403837f19576dc51269428fb5f14b6a2657e50d698363"
+  },
+  "content": {
+    "kind": "x-post",
+    "title": "梁文锋与 DeepSeek：从量化到深度求索",
+    "summary": "",
+    "body_heading": "X正文",
+    "body_sha256": "bde81018694e0deb4d477f6f4e74ae8bcfe183b14e97d672278eacf859039eda",
+    "body_start_sentinel": "DeepSeek 的故事，常被从 R1 开始讲。",
+    "body_end_sentinel": "这支视频，梳理这条路。",
+    "sections": [],
+    "expected_image_count": 0,
+    "images": [],
+    "native_video": {
+      "absolute_path": "/Users/bill/Documents/AI赚钱/X运营/视频项目/2026-08-20-梁文锋与DeepSeek-定稿/motion/full-v10-cinematic-hyperframes/renders/liang-deepseek-full-v10-cinematic-cover-draft.mp4",
+      "sha256": "f34ec1985c735553c256e88545c8c9acc3fa6c0a57d5b11e4d79f5f88462720c",
+      "duration_seconds": 134.2,
+      "first_frame_profile": "x_video_first_frame_16_9"
+    },
+    "cover": null
+  },
+  "targets": [
+    {
+      "platform": "x",
+      "mode": "publish",
+      "account": "@memegoai"
+    }
+  ],
+  "required_gates": [
+    "source_hash_exact",
+    "body_sha256",
+    "body_start_present",
+    "body_end_present",
+    "post_text_exact",
+    "image_hashes_exact",
+    "image_count_exact",
+    "zero_placeholders",
+    "zero_local_or_base64_references",
+    "section_order_preserved",
+    "account_exact",
+    "authorized_mode_exact"
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "validatedAt": "2026-08-21T04:55:40.655Z",
+    "validatedBy": "publish_gate.mjs@1"
+  }
+}

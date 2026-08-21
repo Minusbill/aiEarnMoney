@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1.3",
+  "verdict": "passed",
+  "humanReviewed": true,
+  "reviewer": "项目用户",
+  "reviewedAt": "2026-08-21T04:12:40+08:00",
+  "video": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.mp4",
+  "qaFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa.json",
+  "videoSha256": "0d2bd3a0917811f79abf910d64f2bd2bfcc2b13b92ecb89bdd43241aa28d2e19",
+  "audioClock": {
+    "file": "audio/pilot/r1-v10-cinematic.wav",
+    "sha256": "d1caeff933ae5e7e75297b8ac0f78841c8f088c745418de1c14d65b5244708e5",
+    "durationSec": 33.104,
+    "role": "formal_narration_excerpt_with_tail_hold",
+    "source": "audio/narration.mp3 / 58.040–90.594 seconds + 0.550 second silence"
+  },
+  "syncEvidence": {
+    "status": "passed_awaiting_human_listening",
+    "captionTextAuthority": "production-docs/narration.txt",
+    "captionTimingAuthority": "production-docs/captions.json",
+    "pilotTimingAuthority": "production-docs/pilot/timeline.json",
+    "captionCount": 7,
+    "audioWindows": 5,
+    "maxAbsoluteOffsetMs": 0,
+    "offsetRangeMs": 0,
+    "visualBeatCount": 6,
+    "visualRule": "每个章节在对应旁白锚点切入；章节间保持同一深蓝底色。只有 R1 节点和官方蓝鲸承担跨镜对象交接。"
+  },
+  "visualFlashReview": {
+    "reportFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa-visual-flash-scan.json",
+    "reportSha256": "90703a94dfc572328bf5d4dbf5a411e7a663944f7fb377b31761e20194c3cc20",
+    "videoSha256": "0d2bd3a0917811f79abf910d64f2bd2bfcc2b13b92ecb89bdd43241aa28d2e19",
+    "transientCount": 0,
+    "sustainedChanges": [
+      {
+        "startFrame": 430,
+        "endFrame": 430,
+        "midpointFrame": 430,
+        "status": "pass",
+        "narrativeReason": "从国产模型站上水平线切到 LMArena 发布期榜单快照，叙事由能力水平进入外部评测结果。",
+        "handoffMechanism": "同一深蓝底上的不透明硬切；前镜标题和关系线已退出，新镜首帧直接建立 03，不叠加两套可读状态。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-21T04:12:40+08:00"
+      },
+      {
+        "startFrame": 557,
+        "endFrame": 557,
+        "midpointFrame": 557,
+        "status": "pass",
+        "narrativeReason": "榜单结果读完后切到 Marc Andreessen 的具名公开评价，把结果推进为当时的外部反应。",
+        "handoffMechanism": "同一深蓝底上的不透明硬切；榜单完整退出后，Sputnik moment 和圆环在首帧共同建立，没有擦拭遮字。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-21T04:12:40+08:00"
+      },
+      {
+        "startFrame": 759,
+        "endFrame": 759,
+        "midpointFrame": 759,
+        "status": "pass",
+        "narrativeReason": "DeepSeek 时刻的标题峰值收束后进入平台扩散关系图，叙事由社会关注推进到实际接入动作。",
+        "handoffMechanism": "官方蓝鲸先缩到中心，再由同位置的 R1 核心节点承接；标题已退出，平台首组节点已建立，无空白或双层覆盖。",
+        "reviewer": "项目用户",
+        "reviewedAt": "2026-08-21T04:12:40+08:00"
+      }
+    ]
+  },
+  "technicalPreflight": {
+    "status": "passed_awaiting_human_review",
+    "checkedAt": "2026-08-21T04:02:41+08:00",
+    "command": "npx --yes hyperframes@0.8.4 check --json --samples 24 --at 7.933,8.000,8.067,8.167,8.233,8.333,14.267,14.333,14.367,18.533,18.567,18.600,23.100,23.133,23.167,23.233,25.133,25.267,25.300,25.800,32.900,33.100 --frame-check --caption-zone 'x0=0;y0=.84;x1=1;y1=1;severity=error;seek=.25,.5,.75'",
+    "compositionFile": "motion/pilot-r1-v10-cinematic-hyperframes/index.html",
+    "compositionSha256": "c64db2f8c3aa1c6aa4dbd91fc6bb7b36cb872ea4ab7d278ebfbeaa23b4a92015",
+    "qaFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft.qa.json",
+    "qaSha256": "168acea32f7e48756a57518451018029a84d75c4fdfd58a3bf2ed3488c8dee10",
+    "motionReviewFile": "motion/pilot-r1-v10-cinematic-hyperframes/renders/r1-v10-cinematic-no-cover-v2-draft-motion-review/motion-review.json",
+    "motionReviewSha256": "9910b986cbbadc4f18b65feda8e53d80eda34a165492cb3ef95c00981ac7d6f7",
+    "evidence": "1920×1080、30 fps 的 33.133 秒候选完整解码；五个音频窗口偏移均为 0 ms。此前高密度检查覆盖 210 个时间状态和所有动画边界；本轮再以 25 个状态逐点复核五处章节边界，layout/runtime/motion 均为 0 问题，contrast 44/44 通过。38 张全分辨率帧覆盖所有稳定态、章节边界和对象交接；闪屏扫描没有瞬时脉冲，三处持续变化已逐条登记，仍待项目用户完整观看。"
+  },
+  "checks": {
+    "hook_question_plus_visible_object": { "status": "pass", "timecode": "00:00–00:02.61", "note": "项目用户观看匹配 SHA 的代表段后明确同意继续推进；开头以发布日期、技术报告标题和 R1 发布对象建立事实锚点。" },
+    "at_least_two_non_entrance_state_changes": { "status": "pass", "timecode": "00:02.61 / 00:08.16 / 00:14.32 / 00:18.56 / 00:23.17 / 00:25.28", "note": "项目用户签收当前连续播放版本；六个语义状态均已建立。" },
+    "one_main_motion_per_shot": { "status": "pass", "timecode": "00:00–00:33.10", "note": "项目用户签收当前代表段；每镜保留一个主运动，没有额外整屏遮罩抢戏。" },
+    "readable_type_and_no_english_midword_break": { "status": "pass", "timecode": "00:02.61 / 00:18.56 / 00:23.17", "note": "项目用户签收当前代表段；OpenAI o1、Marc Andreessen、Sputnik moment 和 DeepSeek 标题完整可读。" },
+    "human_voice_not_obvious_reading": { "status": "pass", "timecode": "00:00–00:32.55", "note": "项目用户签收包含正式 A 音轨片段的当前代表段；正式全轨试听证据另见 tts-review.json。" },
+    "audio_caption_visual_single_clock": { "status": "pass", "timecode": "00:00–00:33.10", "note": "项目用户签收当前看听版本；五个成片音频窗口偏移均为 0 ms，七条字幕和六个画面状态使用同一组锚点。" },
+    "no_readable_state_overlap": { "status": "pass", "timecode": "00:08.16 / 00:14.32 / 00:18.56 / 00:23.17 / 00:25.28", "note": "项目用户签收无整屏擦拭版本；边界帧没有半句标题、双层可读状态或字幕覆盖。" },
+    "motion_pacing_and_holds": { "status": "pass", "timecode": "00:00–00:33.10", "note": "项目用户观看当前 SHA 后同意继续推进全片。" },
+    "evidence_sourced_in_pilot": { "status": "pass", "timecode": "00:00–00:33.10", "note": "镜头配方已绑定官方发布日期与报告标题记录、LMArena 发布期来源、具名公开评价、DeepSeek 官方蓝鲸和已核验平台扩散素材；画面没有论文截图或新闻截图墙。" }
+  }
+}

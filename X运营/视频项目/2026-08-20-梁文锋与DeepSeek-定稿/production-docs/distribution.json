@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0",
+  "releaseScope": "项目用户已授权本片跨平台发布；平台后台预览须在实际上传后逐项保存并签收。",
+  "targets": [
+    {
+      "platform": "douyin",
+      "profile": "douyin_horizontal_4_3",
+      "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "" }
+    },
+    {
+      "platform": "douyin",
+      "profile": "douyin_vertical_3_4",
+      "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "" }
+    },
+    {
+      "platform": "bilibili",
+      "profile": "bilibili_home_4_3",
+      "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "" }
+    },
+    {
+      "platform": "bilibili",
+      "profile": "bilibili_profile_16_9",
+      "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "" }
+    },
+    {
+      "platform": "wechat_channels",
+      "profile": "wechat_channels_profile_3_4",
+      "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "" }
+    },
+    {
+      "platform": "wechat_channels",
+      "profile": "wechat_channels_share_4_3",
+      "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "" }
+    },
+    {
+      "platform": "wechat_channels",
+      "profile": "wechat_channels_vertical_preview_9_16",
+      "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "" }
+    },
+    {
+      "platform": "xiaohongshu",
+      "profile": "xiaohongshu_feed_preview_3_4",
+      "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "" }
+    },
+    {
+      "platform": "youtube",
+      "profile": "youtube_thumbnail_16_9",
+      "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "" }
+    },
+    {
+      "platform": "x",
+      "profile": "x_video_first_frame_16_9",
+      "preview": { "status": "pending", "reviewer": "", "reviewedAt": "", "evidenceFile": "" }
+    }
+  ]
+}

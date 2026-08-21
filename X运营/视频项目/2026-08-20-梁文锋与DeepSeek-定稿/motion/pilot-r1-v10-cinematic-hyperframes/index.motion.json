@@ -1,0 +1,15 @@
+{
+  "duration": 33.104,
+  "assertions": [
+    { "kind": "appearsBy", "selector": "#release-record", "bySec": 0.25 },
+    { "kind": "appearsBy", "selector": "#same-table", "bySec": 3.2 },
+    { "kind": "appearsBy", "selector": "#horizon-title", "bySec": 8.75 },
+    { "kind": "appearsBy", "selector": "#rank-number", "bySec": 14.85 },
+    { "kind": "appearsBy", "selector": "#sputnik-phrase", "bySec": 19.1 },
+    { "kind": "appearsBy", "selector": "#moment-title", "bySec": 23.7 },
+    { "kind": "appearsBy", "selector": "#spread-video", "bySec": 25.6 },
+    { "kind": "staysInFrame", "selector": "#r1-token" },
+    { "kind": "staysInFrame", "selector": "#caption-01" },
+    { "kind": "keepsMoving", "withinSelector": "#root", "maxStaticSec": 3.5 }
+  ]
+}

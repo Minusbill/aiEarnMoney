@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>梁文锋与 DeepSeek：从量化到深度求索</title>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <script src="captions.generated.js"></script>
+  <style>
+    @font-face { font-family:"Noto Sans SC"; src:url("assets/NotoSansSC-Regular.ttf") format("truetype"); font-style:normal; font-weight:400; font-display:block; }
+    :root { --ink:#08131f; --deep:#06101a; --panel:#0d1c2a; --panel2:#102737; --paper:#f1f7f6; --blue:#69c8ff; --gold:#e6b75e; --muted:#9aafb6; --line:#31546a; --caption:#06111b; }
+    * { box-sizing:border-box; }
+    html, body { width:100%; height:100%; margin:0; overflow:hidden; background:var(--ink); }
+    body { font-family:"Noto Sans SC",sans-serif; }
+    #root { position:relative; width:1920px; height:1080px; overflow:hidden; color:var(--paper); background:transparent; }
+    .root-bg { position:absolute; inset:0; background:var(--ink); }
+    .root-grid { position:absolute; inset:92px 0 166px; opacity:.15; background-image:linear-gradient(rgba(105,200,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(105,200,255,.08) 1px,transparent 1px); background-size:96px 96px; }
+    .scene { position:absolute; inset:0; overflow:hidden; }
+    .scene-fill { position:absolute; inset:0; background:var(--ink); }
+    .cover-frame { position:absolute; inset:0; display:block; width:1920px; height:1080px; object-fit:cover; }
+    .stage { position:absolute; left:88px; right:88px; top:116px; bottom:190px; overflow:hidden; }
+    .topline { position:absolute; z-index:20; left:0; right:0; top:0; height:92px; display:flex; align-items:center; justify-content:space-between; padding:0 88px; border-bottom:2px solid rgba(105,200,255,.34); background:#091722; color:#b9cbd1; font:800 20px/1 Menlo,monospace; }
+    .topline b { color:var(--blue); }
+    .progress { position:absolute; z-index:22; left:88px; bottom:166px; width:420px; height:5px; background:rgba(241,247,246,.16); }
+    .progress i { display:block; width:100%; height:100%; background:var(--blue); transform-origin:left center; }
+    .meta { position:absolute; left:0; top:0; display:flex; align-items:center; gap:18px; color:var(--blue); font:900 22px/1 Menlo,monospace; text-transform:uppercase; }
+    .meta::before { content:""; display:block; width:54px; height:5px; background:var(--blue); }
+    .source { color:var(--muted); font:700 18px/1.35 Menlo,monospace; }
+    .reveal { opacity:0; visibility:hidden; }
+    .mono { font-family:Menlo,monospace; }
+    .route-line { display:block; height:9px; background:var(--blue); transform-origin:left center; }
+    .route-line.muted { background:rgba(154,175,182,.56); }
+    .node { position:absolute; width:34px; height:34px; border:8px solid var(--ink); border-radius:50%; background:var(--blue); box-shadow:0 0 0 5px rgba(105,200,255,.2); }
+    .node.gold { background:var(--gold); box-shadow:0 0 0 5px rgba(230,183,94,.2); }
+
+    /* Opening: outside impact, then the person behind it. */
+    #opening-impact { position:absolute; inset:0; }
+    .app-lockup { position:absolute; left:104px; top:112px; width:830px; }
+    .app-lockup img { width:220px; height:184px; object-fit:contain; }
+    .app-copy { position:absolute; left:270px; top:20px; width:560px; height:340px; }
+    .app-copy small { position:absolute; left:0; top:0; color:var(--blue); font:900 24px/1 Menlo,monospace; }
+    .app-copy b { position:absolute; left:0; top:72px; color:var(--gold); font:950 188px/.9 Menlo,monospace; }
+    .app-copy span { position:absolute; left:0; top:282px; font-size:45px; line-height:1; font-weight:900; }
+    .opening-date { position:absolute; right:84px; top:126px; color:#c8d7da; font:800 25px/1 Menlo,monospace; }
+    .opening-rule { position:absolute; left:104px; right:84px; top:540px; height:10px; background:var(--blue); transform-origin:left center; }
+    .opening-foot { position:absolute; left:104px; top:590px; color:#c2d2d5; font-size:31px; font-weight:800; }
+    #market-state { position:absolute; inset:0; }
+    .market-label { position:absolute; left:104px; top:110px; color:var(--blue); font:900 25px/1 Menlo,monospace; }
+    .market-number-wrap { position:absolute; left:94px; top:190px; display:flex; align-items:flex-end; width:1160px; height:250px; }
+    #market-number { display:inline-block; width:650px; color:var(--paper); font:950 230px/.88 Menlo,monospace; font-variant-numeric:tabular-nums; transform-origin:left bottom; }
+    .market-unit { margin:0 0 24px 20px; color:var(--gold); font-size:58px; font-weight:900; }
+    .market-record { position:absolute; left:104px; top:558px; font-size:68px; line-height:1; font-weight:950; }
+    .market-record em { color:var(--blue); font-style:normal; }
+    .market-axis { position:absolute; right:98px; top:180px; width:390px; height:420px; border-left:9px solid var(--gold); border-bottom:9px solid var(--blue); }
+    .market-axis i { position:absolute; left:42px; bottom:48px; display:block; width:286px; height:12px; background:var(--paper); transform-origin:left center; }
+    .market-axis i:nth-child(2) { bottom:126px; width:226px; background:var(--blue); }
+    .market-axis i:nth-child(3) { bottom:204px; width:154px; background:var(--gold); }
+    #opening-person { position:absolute; inset:0; }
+    .opening-person-copy { position:absolute; left:84px; top:94px; width:920px; }
+    .opening-person-copy small { display:block; color:var(--blue); font:900 24px/1 Menlo,monospace; }
+    .opening-person-copy h1 { margin:34px 0 0; font-size:122px; line-height:.94; font-weight:950; }
+    .opening-person-copy h1 em { color:var(--gold); font-style:normal; }
+    .opening-person-copy p { margin:34px 0 0; max-width:760px; color:#c8d7da; font-size:34px; line-height:1.35; font-weight:800; }
+    .opening-person-photo { position:absolute; right:82px; top:48px; width:650px; height:646px; overflow:hidden; border:2px solid rgba(105,200,255,.55); background:#102536; }
+    .opening-person-photo img { display:block; width:100%; height:100%; object-fit:contain; object-position:center center; }
+    .photo-credit { position:absolute; left:0; right:0; bottom:0; min-height:52px; padding:14px 18px; background:rgba(6,16,26,.95); color:#bacbd0; font:700 18px/1.25 Menlo,monospace; }
+    #opening-rewind { position:absolute; inset:0; }
+    .rewind-copy { position:absolute; left:88px; top:176px; font-size:96px; line-height:1.04; font-weight:950; }
+    .rewind-copy em { color:var(--blue); font-style:normal; }
+    .rewind-rail { position:absolute; left:92px; right:92px; top:512px; height:10px; background:var(--blue); transform-origin:right center; }
+    .rewind-years { position:absolute; left:92px; right:92px; top:548px; display:flex; justify-content:space-between; color:#b8c9ce; font:800 25px/1 Menlo,monospace; }
+
+    /* Origin: verified dates without a thesis or resume screenshot. */
+    .origin-photo { position:absolute; left:0; top:56px; width:414px; height:592px; border:2px solid rgba(105,200,255,.55); background:#102536; overflow:hidden; }
+    .origin-photo img { display:block; width:100%; height:100%; object-fit:contain; }
+    .origin-photo-note { position:absolute; left:0; right:0; bottom:0; padding:13px 15px; background:rgba(6,16,26,.96); color:#b9cbd0; font:700 17px/1.3 Menlo,monospace; }
+    #origin-education { position:absolute; left:500px; right:18px; top:122px; height:390px; }
+    .origin-rail { position:absolute; left:0; right:0; top:204px; height:9px; background:var(--blue); transform-origin:left center; }
+    .origin-point { position:absolute; top:90px; width:270px; }
+    .origin-point.one { left:0; }
+    .origin-point.two { left:345px; }
+    .origin-point.three { right:0; }
+    .origin-point b { display:block; color:var(--blue); font:950 57px/1 Menlo,monospace; }
+    .origin-point span { display:block; margin-top:135px; color:var(--paper); font-size:31px; line-height:1.22; font-weight:850; }
+    .origin-point i { position:absolute; left:0; top:99px; width:34px; height:34px; border:8px solid var(--ink); border-radius:50%; background:var(--gold); box-shadow:0 0 0 5px rgba(230,183,94,.2); }
+    #origin-trading { position:absolute; left:500px; right:18px; bottom:0; height:220px; }
+    .trading-year { position:absolute; left:0; top:34px; color:var(--gold); font:950 74px/1 Menlo,monospace; }
+    .trading-copy { position:absolute; left:310px; top:42px; font-size:48px; line-height:1.05; font-weight:950; }
+    .data-lanes { position:absolute; left:310px; right:0; bottom:26px; height:58px; }
+    .data-lanes i { position:absolute; left:0; height:7px; background:var(--blue); transform-origin:left center; }
+    .data-lanes i:nth-child(1) { top:0; width:100%; }
+    .data-lanes i:nth-child(2) { top:25px; width:79%; }
+    .data-lanes i:nth-child(3) { top:50px; width:58%; }
+    .partner-dots { position:absolute; right:0; top:22px; display:flex; gap:18px; }
+    .partner-dots i { width:28px; height:28px; border:5px solid var(--ink); border-radius:50%; background:var(--blue); box-shadow:0 0 0 3px rgba(105,200,255,.22); }
+
+    /* High-Flyer: one route stays alive while the research branch opens. */
+    .hf-head { position:absolute; left:0; top:82px; font-size:78px; line-height:1; font-weight:950; }
+    .hf-head em { color:var(--blue); font-style:normal; }
+    #hf-quant-route { position:absolute; left:0; right:0; top:250px; height:250px; }
+    .hf-rail { position:absolute; left:0; right:0; top:100px; height:9px; background:rgba(154,175,182,.6); transform-origin:left center; }
+    .hf-stop { position:absolute; top:10px; width:340px; }
+    .hf-stop.one { left:0; }
+    .hf-stop.two { left:calc(50% - 170px); }
+    .hf-stop.three { right:0; text-align:right; }
+    .hf-stop b { color:var(--blue); font:950 62px/1 Menlo,monospace; }
+    .hf-stop span { display:block; margin-top:88px; font-size:33px; line-height:1.15; font-weight:900; }
+    .hf-stop i { position:absolute; top:76px; width:34px; height:34px; border:8px solid var(--ink); border-radius:50%; background:var(--gold); box-shadow:0 0 0 5px rgba(230,183,94,.2); }
+    .hf-stop.one i, .hf-stop.two i { left:0; }
+    .hf-stop.three i { right:0; }
+    #hf-ai-branch { position:absolute; left:0; right:0; top:518px; height:188px; }
+    .hf-branch-line { position:absolute; left:330px; right:0; top:20px; height:8px; background:var(--blue); transform-origin:left center; }
+    .hf-ai-label { position:absolute; left:0; top:0; color:var(--paper); font-size:38px; line-height:1; font-weight:950; }
+    .hf-ai-label b { color:var(--blue); }
+    .hf-ai-assets { position:absolute; left:0; right:0; top:64px; display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .hf-ai-assets span { min-height:94px; padding:18px 20px; border-top:5px solid var(--blue); background:rgba(13,28,42,.96); font-size:25px; line-height:1.2; font-weight:850; }
+    .hf-ai-assets small { display:block; margin-bottom:9px; color:var(--gold); font:800 17px/1 Menlo,monospace; }
+
+    /* DeepSeek choice and the deliberately compact team handoff. */
+    #choice-route { position:absolute; inset:0; }
+    .choice-title { position:absolute; left:0; top:80px; font-size:72px; line-height:1; font-weight:950; }
+    .choice-main { position:absolute; left:0; right:0; top:360px; height:9px; background:rgba(154,175,182,.56); transform-origin:left center; }
+    .choice-main-label { position:absolute; left:0; top:405px; color:#bdcdd1; font-size:28px; font-weight:800; }
+    #choice-branch { position:absolute; left:724px; top:364px; width:750px; height:9px; background:var(--blue); transform-origin:left center; }
+    .choice-node { position:absolute; left:700px; top:318px; display:grid; place-items:center; width:100px; height:100px; border:9px solid var(--ink); border-radius:50%; background:var(--gold); color:var(--ink); font:950 22px/1 Menlo,monospace; box-shadow:0 0 0 7px rgba(230,183,94,.22); }
+    .choice-logo { position:absolute; right:96px; top:210px; width:290px; height:230px; object-fit:contain; }
+    .choice-label { position:absolute; right:0; top:460px; width:560px; }
+    .choice-label b { display:block; color:var(--blue); font-size:58px; line-height:1; }
+    .choice-label span { display:block; margin-top:20px; color:#c8d7da; font-size:29px; font-weight:800; }
+    #choice-quote { position:absolute; inset:0; }
+    .choice-quote-copy { position:absolute; left:160px; top:145px; font-size:104px; line-height:1.13; font-weight:950; }
+    .choice-quote-copy em { color:var(--gold); font-style:normal; }
+    .choice-quote-source { position:absolute; left:168px; top:450px; color:var(--blue); font:850 23px/1 Menlo,monospace; }
+    #team-state { position:absolute; inset:0; }
+    .team-core { position:absolute; left:650px; top:248px; display:grid; place-items:center; width:430px; height:150px; border:4px solid var(--blue); background:var(--panel); color:var(--paper); font-size:50px; font-weight:950; }
+    .team-output { position:absolute; left:628px; top:456px; width:474px; color:var(--blue); text-align:center; font-size:30px; font-weight:850; }
+    .team-logo { position:absolute; left:100px; top:196px; width:330px; height:268px; object-fit:contain; }
+    .model-tokens { position:absolute; right:72px; top:230px; display:flex; gap:34px; }
+    .model-token { display:grid; place-items:center; width:212px; height:168px; border:3px solid rgba(105,200,255,.72); background:var(--panel); }
+    .model-token b { color:var(--blue); font:950 70px/1 Menlo,monospace; }
+    .model-token span { color:#beced2; font:800 19px/1 Menlo,monospace; }
+    .team-connector { position:absolute; left:420px; top:319px; width:970px; height:8px; background:var(--blue); transform-origin:left center; }
+
+    /* Response scenes use hard cuts: one readable state at a time. */
+    .response-stage { position:absolute; left:88px; right:88px; top:118px; bottom:190px; overflow:hidden; }
+    .nature-word { position:absolute; left:64px; top:116px; color:var(--paper); font:950 205px/.8 Georgia,serif; }
+    .nature-rule { position:absolute; left:74px; top:350px; width:830px; height:11px; background:var(--gold); transform-origin:left center; }
+    .nature-copy { position:absolute; right:44px; top:146px; width:690px; }
+    .nature-copy small { color:var(--blue); font:900 24px/1 Menlo,monospace; }
+    .nature-copy b { display:block; margin-top:34px; font-size:78px; line-height:1.04; }
+    .nature-copy span { display:block; margin-top:28px; color:#c7d6d9; font-size:31px; line-height:1.3; font-weight:800; }
+    .policy-year { position:absolute; left:54px; top:108px; color:var(--gold); font:950 170px/.8 Menlo,monospace; }
+    .policy-kicker { position:absolute; left:66px; top:306px; color:var(--blue); font:900 23px/1 Menlo,monospace; }
+    .policy-quote { position:absolute; left:570px; top:122px; width:1040px; font-size:80px; line-height:1.17; font-weight:950; }
+    .policy-quote em { color:var(--blue); font-style:normal; }
+    .policy-foot { position:absolute; left:578px; top:494px; color:#c2d2d5; font-size:30px; font-weight:800; }
+    #v4-release { position:absolute; inset:0; }
+    .v4-mark { position:absolute; left:52px; top:132px; color:var(--gold); font:950 300px/.75 Menlo,monospace; }
+    .v4-release-copy { position:absolute; left:650px; top:176px; }
+    .v4-release-copy small { color:var(--blue); font:900 25px/1 Menlo,monospace; }
+    .v4-release-copy b { display:block; margin-top:34px; font-size:96px; line-height:.95; }
+    .v4-release-copy span { display:block; margin-top:28px; color:#c6d5d8; font-size:31px; font-weight:800; }
+    #v4-ranks { position:absolute; left:640px; right:48px; top:86px; bottom:72px; display:grid; grid-template-columns:1fr 1fr; gap:26px 34px; }
+    .rank-stat { min-height:220px; padding:30px 34px; border-top:7px solid var(--blue); background:var(--panel); }
+    .rank-stat.wide { grid-column:1 / span 2; min-height:152px; display:grid; grid-template-columns:280px 1fr; align-items:center; }
+    .rank-stat small { display:block; color:var(--muted); font:800 18px/1.2 Menlo,monospace; }
+    .rank-stat b { display:block; margin-top:18px; color:var(--paper); font:950 88px/.85 Menlo,monospace; }
+    .rank-stat b em { color:var(--gold); font-style:normal; }
+    .rank-stat span { display:block; margin-top:22px; color:#c7d6d9; font-size:27px; font-weight:850; }
+    .rank-stat.wide b { margin:0; font-size:80px; }
+    .rank-stat.wide div { border-left:3px solid rgba(105,200,255,.35); padding-left:34px; }
+    .capital-kicker { position:absolute; left:54px; top:88px; color:var(--blue); font:900 24px/1 Menlo,monospace; }
+    .capital-number { position:absolute; left:42px; top:210px; color:var(--gold); font:950 190px/.78 Menlo,monospace; }
+    .capital-number span { font-size:58px; }
+    .capital-status { position:absolute; right:70px; top:158px; width:670px; }
+    .capital-status b { display:block; padding:24px 0; border-top:4px solid var(--blue); font-size:54px; line-height:1; }
+    .capital-status b + b { margin-top:28px; border-color:rgba(154,175,182,.55); color:#c3d1d4; }
+    .capital-boundary { position:absolute; left:54px; right:70px; bottom:66px; padding-top:26px; border-top:2px solid rgba(105,200,255,.35); color:#b9cbd0; font-size:28px; font-weight:800; }
+    .capital-boundary em { color:var(--blue); font-style:normal; }
+
+    /* Closing: one route, one quote, one final answer. */
+    #route-recap { position:absolute; inset:0; }
+    .recap-week { position:absolute; left:52px; top:92px; width:720px; height:310px; }
+    .recap-week small { position:absolute; left:0; top:0; color:var(--blue); font:900 22px/1 Menlo,monospace; }
+    .recap-week b { position:absolute; left:0; top:54px; color:var(--gold); font:950 122px/1 Menlo,monospace; }
+    .recap-week span { position:absolute; left:0; top:214px; font-size:38px; line-height:1; font-weight:900; }
+    .recap-years { position:absolute; right:58px; top:92px; width:850px; height:310px; text-align:right; }
+    .recap-years small { position:absolute; right:0; top:0; color:var(--blue); font:900 22px/1 Menlo,monospace; }
+    .recap-years b { position:absolute; right:0; top:54px; font:950 122px/1 Menlo,monospace; }
+    .recap-years span { position:absolute; right:0; top:214px; font-size:38px; line-height:1; font-weight:900; }
+    .recap-route { position:absolute; left:64px; right:64px; top:482px; height:12px; background:var(--blue); transform-origin:left center; }
+    .recap-nodes { position:absolute; left:64px; right:64px; top:524px; display:flex; justify-content:space-between; }
+    .recap-nodes span { width:260px; color:#c9d8da; font-size:27px; font-weight:850; }
+    .recap-nodes span:last-child { text-align:right; color:var(--gold); }
+    #closing-quote { position:absolute; inset:0; }
+    .closing-photo { position:absolute; right:52px; top:32px; width:560px; height:634px; border:2px solid rgba(105,200,255,.56); background:#102536; overflow:hidden; }
+    .closing-photo img { display:block; width:100%; height:100%; object-fit:contain; }
+    .closing-quote-copy { position:absolute; left:62px; top:112px; width:1030px; font-size:78px; line-height:1.16; font-weight:950; }
+    .closing-quote-copy em { color:var(--blue); font-style:normal; }
+    .closing-quote-source { position:absolute; left:70px; top:510px; color:var(--gold); font:850 22px/1 Menlo,monospace; }
+    #answer-lockup { position:absolute; inset:0; }
+    .answer-photo { position:absolute; left:60px; top:88px; width:330px; height:476px; border:2px solid rgba(105,200,255,.55); background:#102536; overflow:hidden; }
+    .answer-photo img { display:block; width:100%; height:100%; object-fit:contain; }
+    .answer-photo span { position:absolute; left:0; right:0; bottom:0; padding:12px 14px; background:rgba(6,16,26,.96); color:#c4d3d6; text-align:center; font-size:22px; font-weight:850; }
+    .answer-team { position:absolute; left:500px; top:312px; display:flex; gap:24px; }
+    .answer-team i { width:46px; height:46px; border:7px solid var(--ink); border-radius:50%; background:var(--blue); box-shadow:0 0 0 4px rgba(105,200,255,.2); }
+    .answer-line { position:absolute; left:372px; right:430px; top:331px; height:10px; background:var(--blue); transform-origin:left center; }
+    .answer-logo { position:absolute; right:72px; top:150px; width:330px; height:290px; object-fit:contain; }
+    .answer-copy { position:absolute; left:500px; right:390px; top:78px; }
+    .answer-copy b { display:block; color:var(--paper); font-size:102px; line-height:.95; font-weight:950; }
+    .answer-copy b em { color:var(--gold); font-style:normal; }
+    .answer-copy span { display:block; margin-top:210px; color:var(--blue); font-size:42px; line-height:1; font-weight:900; }
+
+    .caption-shell { position:absolute; z-index:60; left:0; right:0; bottom:0; height:166px; border-top:4px solid var(--blue); background:var(--caption); pointer-events:none; }
+    .caption-item { position:absolute; left:170px; right:170px; bottom:0; min-height:162px; display:flex; align-items:center; justify-content:center; padding:18px 30px; color:#fff; font-size:46px; line-height:1.2; font-weight:850; text-align:center; opacity:0; visibility:hidden; }
+    .caption-item p { margin:0 auto; max-width:1510px; }
+    #r1-approved-pilot { position:absolute; inset:0; width:1920px; height:1080px; object-fit:cover; background:var(--ink); }
+  </style>
+</head>
+<body>
+  <main id="root" data-composition-id="liang-deepseek-full-v10-cinematic" data-start="0" data-duration="134.184" data-width="1920" data-height="1080" data-fps="30">
+    <div class="root-bg"></div>
+    <div class="root-grid"></div>
+
+    <section id="scene-cover" class="scene clip" data-start="0" data-duration="0.8" data-track-index="2">
+      <img id="cover-frame" class="cover-frame" src="assets/cover-single-subject-v6-1920x1080.png" alt="梁文锋与 DeepSeek 视频封面">
+    </section>
+
+    <section id="scene-opening" class="scene clip" data-start="0.8" data-duration="17.48" data-track-index="2">
+      <div class="scene-fill"></div>
+      <header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>梁文锋与 DEEPSEEK</span></header>
+      <div class="progress"><i class="global-progress"></i></div>
+      <div class="stage">
+        <div id="opening-impact">
+          <div id="app-rank" class="app-lockup"><img src="assets/deepseek-official-blue-whale-transparent-v1.png" alt="DeepSeek 官方蓝鲸标识"><div class="app-copy"><small>US APP STORE / FREE APPS</small><b>#1</b><span>登上美国区榜首</span></div></div>
+          <div class="opening-date">2025.01.27</div><div id="opening-rule" class="opening-rule"></div><div class="opening-foot">一款中国 AI 应用，突然站到全球视野中央</div>
+        </div>
+        <div id="market-state" class="reveal"><div class="market-label">NVIDIA / SINGLE-DAY MARKET VALUE CHANGE</div><div class="market-number-wrap"><span id="market-number">0</span><span class="market-unit">亿美元</span></div><div class="market-record">创下<em>华尔街纪录</em></div><div class="market-axis"><i></i><i></i><i></i></div></div>
+        <div id="opening-person" class="reveal"><div class="opening-person-copy"><small>ONE WEEK EARLIER / R1</small><h1>更多人第一次<br>听到<em>梁文锋</em></h1><p>DeepSeek 的爆发，只是这条路线第一次被全球同时看见。</p></div><figure class="opening-person-photo"><img src="assets/liangwenfeng-blue-podium-ifeng-source.png" alt="梁文锋公开讲话照片"><figcaption class="photo-credit">梁文锋公开讲话照片｜凤凰网公开报道｜仅作身份锚点</figcaption></figure></div>
+        <div id="opening-rewind" class="reveal"><div class="rewind-copy">故事要从<em>更早以前</em>说起</div><div id="rewind-rail" class="rewind-rail"></div><div class="rewind-years"><span>2025</span><span>2023</span><span>2015</span><span>2008</span><span>1985</span></div></div>
+      </div>
+    </section>
+
+    <section id="scene-origin" class="scene clip" data-start="18.28" data-duration="13.04" data-track-index="2">
+      <div class="scene-fill"></div><header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>01 / ORIGIN</span></header><div class="progress"><i class="global-progress"></i></div>
+      <div class="stage"><div class="meta">01 / 湛江 · 浙江大学 · 机器视觉</div><figure id="origin-photo" class="origin-photo"><img src="assets/liangwenfeng-blue-podium-ifeng-source.png" alt="梁文锋公开讲话照片"><figcaption class="origin-photo-note">公开讲话照片｜仅确认人物身份<br>不作为求学时期肖像</figcaption></figure>
+        <div id="origin-education" class="reveal"><div id="origin-rail" class="origin-rail"></div><div class="origin-point one"><b>1985</b><i></i><span>广东湛江</span></div><div class="origin-point two"><b>17 岁</b><i></i><span>进入浙江大学<br>研究机器视觉</span></div><div class="origin-point three"><b>2010</b><i></i><span>硕士毕业</span></div></div>
+        <div id="origin-trading" class="reveal"><div class="trading-year">2008</div><div class="trading-copy">和几位伙伴<br>用程序自动做交易</div><div class="data-lanes"><i></i><i></i><i></i></div><div class="partner-dots"><i></i><i></i><i></i></div></div>
+      </div>
+    </section>
+
+    <section id="scene-highflyer" class="scene clip" data-start="31.32" data-duration="10.72" data-track-index="2">
+      <div class="scene-fill"></div><header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>02 / HIGH-FLYER</span></header><div class="progress"><i class="global-progress"></i></div>
+      <div class="stage"><div class="meta">02 / 从量化团队到 AI 基础研究</div><div class="hf-head">量化路线继续，<em>研究分支打开</em></div>
+        <div id="hf-quant-route" class="reveal"><div id="hf-rail" class="hf-rail"></div><div class="hf-stop one"><b>2015</b><i></i><span>共同创立<br>幻方量化</span></div><div class="hf-stop two"><b>2018</b><i></i><span>私募金牛奖</span></div><div class="hf-stop three"><b>2019</b><i></i><span>跻身百亿私募</span></div></div>
+        <div id="hf-ai-branch" class="reveal"><div id="hf-branch-line" class="hf-branch-line"></div><div class="hf-ai-label"><b>幻方 AI</b> / 基础研究</div><div class="hf-ai-assets"><span><small>MODEL</small>量化策略<br>几乎全部 AI 化</span><span><small>COMPUTE</small>从一张卡<br>走到万卡规模</span><span><small>CLUSTER</small>萤火集群<br>持续建设</span></div></div>
+      </div>
+    </section>
+
+    <section id="scene-choice" class="scene clip" data-start="42.04" data-duration="16" data-track-index="2">
+      <div class="scene-fill"></div><header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>03 / THE CHOICE</span></header><div class="progress"><i class="global-progress"></i></div>
+      <div class="stage"><div class="meta">03 / DEEPSEEK · 2023—2024</div>
+        <div id="choice-route" class="reveal"><div class="choice-title">量化业务没有停，<br>基础模型研究从这里分出</div><div id="choice-main" class="choice-main"></div><div class="choice-main-label">幻方量化继续运行</div><div id="choice-branch" class="choice-branch"></div><div class="choice-node">2023</div><img class="choice-logo" src="assets/deepseek-official-blue-whale-transparent-v1.png" alt="DeepSeek 官方蓝鲸标识"><div class="choice-label"><b>深度求索</b><span>2023.07 成立｜幻方是出资方之一</span></div></div>
+        <div id="choice-quote" class="reveal"><div class="choice-quote-copy">做研究，<br><em>做探索。</em></div><div class="choice-quote-source">梁文锋｜公开访谈短引</div></div>
+        <div id="team-state" class="reveal"><img class="team-logo" src="assets/deepseek-official-blue-whale-transparent-v1.png" alt="DeepSeek 官方蓝鲸标识"><div id="team-connector" class="team-connector"></div><div class="team-core">年轻本土团队</div><div class="team-output">论文 · 代码 · 模型权重</div><div class="model-tokens"><div class="model-token"><b>V2</b><span>2024</span></div><div class="model-token"><b>V3</b><span>2024</span></div></div></div>
+      </div>
+    </section>
+
+    <video id="r1-approved-pilot" class="clip" src="assets/r1-approved-pilot.mp4" muted playsinline data-start="58.04" data-duration="32.64" data-media-start="0" data-track-index="15"></video>
+
+    <section id="scene-nature" class="scene clip" data-start="90.68" data-duration="5.36" data-track-index="2"><div class="scene-fill"></div><header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>05 / AFTER R1</span></header><div class="progress"><i class="global-progress"></i></div><div class="response-stage"><div class="meta">05 / PEER DISCUSSION</div><div class="nature-word">Nature</div><div id="nature-rule" class="nature-rule"></div><div id="nature-copy" class="nature-copy reveal"><small>2025.09 / R1 TRAINING METHOD</small><b>进入正式<br>同行讨论</b><span>论文发表是讨论入口，不等同于所有结论都已完成验证。</span></div></div></section>
+
+    <section id="scene-policy" class="scene clip" data-start="96.04" data-duration="7.44" data-track-index="2"><div class="scene-fill"></div><header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>05 / OPEN SOURCE</span></header><div class="progress"><i class="global-progress"></i></div><div class="response-stage"><div class="meta">GOVERNMENT WORK REPORT / 2026</div><div class="policy-year">2026</div><div class="policy-kicker">政府工作报告</div><div id="policy-quote" class="policy-quote reveal">“支持人工智能<br><em>开源社区建设</em>”</div><div id="policy-foot" class="policy-foot reveal">开源，从一个团队的选择变成更大的行业议题</div></div></section>
+
+    <section id="scene-v4" class="scene clip" data-start="103.48" data-duration="9.84" data-track-index="2"><div class="scene-fill"></div><header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>05 / V4</span></header><div class="progress"><i class="global-progress"></i></div><div class="response-stage"><div class="meta">MODEL PROGRESS / 2026.04</div><div id="v4-release" class="reveal"><div class="v4-mark">V4</div><div class="v4-release-copy"><small>DEEPSEEK / 2026.04</small><b>继续向前</b><span>榜单名次均为发布后的不同口径快照</span></div></div><div id="v4-ranks" class="reveal"><div class="rank-stat"><small>ARTIFICIAL ANALYSIS</small><b>TOP <em>10</em></b><span>综合智能榜</span></div><div class="rank-stat"><small>VALS AI</small><b>#<em>1</em></b><span>代码开源榜</span></div><div class="rank-stat wide"><b>#<em>1</em></b><div><small>LIVEBENCH</small><span>开源模型榜</span></div></div></div></div></section>
+
+    <section id="scene-capital" class="scene clip" data-start="113.32" data-duration="6.56" data-track-index="2"><div class="scene-fill"></div><header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>05 / CAPITAL</span></header><div class="progress"><i class="global-progress"></i></div><div class="response-stage"><div class="capital-kicker">COMPANY FINANCING / MEDIA-REPORTED FIGURES</div><div id="capital-number" class="capital-number reveal">4500<span> 亿元</span></div><div id="capital-status" class="capital-status reveal"><b>首轮融资完成</b><b>第二轮仍在推进</b></div><div id="capital-boundary" class="capital-boundary reveal">媒体所报估值约 4500 亿元｜<em>公司融资单独呈现，不并入技术榜单</em></div></div></section>
+
+    <section id="scene-recap" class="scene clip" data-start="119.88" data-duration="7.68" data-track-index="2"><div class="scene-fill"></div><header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>06 / THE LONG ROUTE</span></header><div class="progress"><i class="global-progress"></i></div><div class="response-stage"><div id="route-recap" class="reveal"><div class="recap-week"><small>GLOBAL VISIBILITY</small><b>1 WEEK</b><span>进入全球视野</span></div><div class="recap-years"><small>THE ROUTE BEHIND IT</small><b>20+ YEARS</b><span>一条路线走到这里</span></div><div id="recap-route" class="recap-route"></div><div class="recap-nodes"><span>机器视觉</span><span>量化交易</span><span>基础模型</span><span>R1</span></div></div></div></section>
+
+    <section id="scene-quote" class="scene clip" data-start="127.56" data-duration="4" data-track-index="2"><div class="scene-fill"></div><header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>06 / HIS WORDS</span></header><div class="progress"><i class="global-progress"></i></div><div class="response-stage"><div id="closing-quote" class="reveal"><div class="closing-quote-copy">“中国 AI 不可能永远处在<br><em>跟随的位置。</em>”</div><div class="closing-quote-source">梁文锋｜公开访谈原话</div><figure class="closing-photo"><img src="assets/liangwenfeng-blue-podium-ifeng-source.png" alt="梁文锋公开讲话照片"><figcaption class="photo-credit">公开讲话照片｜凤凰网公开报道</figcaption></figure></div></div></section>
+
+    <section id="scene-answer" class="scene clip" data-start="131.56" data-duration="2.624" data-track-index="2"><div class="scene-fill"></div><header class="topline"><span><b>纯纯 AI</b> / 人物故事</span><span>06 / ANSWER</span></header><div class="progress"><i class="global-progress"></i></div><div class="response-stage"><div id="answer-lockup" class="reveal"><figure class="answer-photo"><img src="assets/liangwenfeng-blue-podium-ifeng-source.png" alt="梁文锋公开讲话照片"><span>梁文锋</span></figure><div id="answer-line" class="answer-line"></div><div class="answer-team"><i></i><i></i><i></i><i></i></div><img class="answer-logo" src="assets/deepseek-official-blue-whale-transparent-v1.png" alt="DeepSeek 官方蓝鲸标识"><div class="answer-copy"><b><em>DeepSeek</em></b><span>是他和团队交出的答案</span></div></div></div></section>
+
+    <div id="caption-shell-pre" class="caption-shell clip" data-start="0.8" data-duration="57.24" data-track-index="60" data-layout-allow-caption-zone></div>
+    <div id="caption-shell-post" class="caption-shell clip" data-start="90.68" data-duration="43.504" data-track-index="60" data-layout-allow-caption-zone></div>
+    <audio id="narration-track" class="clip" src="assets/narration.mp3" data-start="0" data-duration="134.184" data-track-index="0"></audio>
+  </main>
+
+  <script>
+    const root = document.getElementById("root");
+    const cues = window.__CAPTION_CUES;
+    const preCaptionShell = document.getElementById("caption-shell-pre");
+    const postCaptionShell = document.getElementById("caption-shell-post");
+    const displayCaptionText = (text) => text.replace(/([。！？；])([”’」』）》】]*)$/u, "$2");
+    const captionItems = new Map();
+    cues.forEach((cue, index) => {
+      if (index >= 11 && index <= 17) return;
+      const item = document.createElement("section");
+      item.id = `caption-${String(index + 1).padStart(2, "0")}`;
+      item.className = "caption-item";
+      item.dataset.layoutAllowCaptionZone = "";
+      const paragraph = document.createElement("p");
+      paragraph.textContent = displayCaptionText(cue[2]);
+      item.appendChild(paragraph);
+      (index <= 10 ? preCaptionShell : postCaptionShell).appendChild(item);
+      captionItems.set(index, item);
+    });
+
+    const tl = gsap.timeline({ paused:true, defaults:{ duration:.48, ease:"power3.out" } });
+    const show = (selector, at, duration=.48) => tl.to(selector, { autoAlpha:1, duration, ease:"power3.out" }, at);
+    const hide = (selector, at, duration=.18) => tl.to(selector, { autoAlpha:0, duration, ease:"power2.in" }, at);
+    const drawX = (selector, at, duration=.72) => tl.fromTo(selector, { scaleX:0 }, { scaleX:1, duration, ease:"power3.out", immediateRender:false }, at);
+
+    cues.forEach(([start,end], index) => {
+      const item = captionItems.get(index);
+      if (!item) return;
+      tl.set(item, { autoAlpha:1 }, start);
+      tl.set(item, { autoAlpha:0 }, end);
+    });
+    tl.fromTo(".global-progress", { scaleX:0 }, { scaleX:1, duration:134.184, ease:"none", immediateRender:false }, 0);
+
+    drawX("#opening-rule", .8, .8);
+    hide("#opening-impact", 6.18, .14); show("#market-state", 6.334, .26);
+    const marketCounter = { value:0 };
+    tl.to(marketCounter, { value:5930, duration:1.7, ease:"power3.out", onUpdate:()=>{ document.getElementById("market-number").textContent = String(Math.round(marketCounter.value)); } }, 6.42);
+    tl.fromTo("#market-number", { scale:.52 }, { scale:1, duration:1.7, ease:"power3.out", immediateRender:false }, 6.42);
+    tl.fromTo(".market-axis i", { scaleX:0 }, { scaleX:1, duration:.72, stagger:.1, ease:"power3.out", immediateRender:false }, 6.72);
+    hide("#market-state", 10.6, .14); show("#opening-person", 10.76, .36);
+    hide("#opening-person", 15.48, .16); show("#opening-rewind", 15.648, .32); tl.fromTo("#rewind-rail", { scaleX:0 }, { scaleX:1, duration:.82, ease:"power3.out", transformOrigin:"right center", immediateRender:false }, 15.72);
+
+    show("#origin-education", 18.36, .36); drawX("#origin-rail", 18.48, .84);
+    hide("#origin-education", 26.34, .14); show("#origin-trading", 26.52, .36); tl.fromTo(".data-lanes i", { scaleX:0 }, { scaleX:1, duration:.72, stagger:.1, ease:"power3.out", immediateRender:false }, 26.78); tl.fromTo(".partner-dots i", { scale:.3, autoAlpha:0 }, { scale:1, autoAlpha:1, duration:.36, stagger:.08, ease:"power3.out", immediateRender:false }, 27.18);
+
+    show("#hf-quant-route", 31.4, .34); drawX("#hf-rail", 31.54, .86); show("#hf-ai-branch", 37.829, .28); drawX("#hf-branch-line", 37.94, .68); tl.fromTo(".hf-ai-assets span", { y:34, autoAlpha:0 }, { y:0, autoAlpha:1, duration:.46, stagger:.1, ease:"power3.out", immediateRender:false }, 38.24);
+
+    show("#choice-route", 42.12, .32); drawX("#choice-main", 42.24, .78); drawX("#choice-branch", 43.02, .82);
+    hide("#choice-route", 47.12, .16); show("#choice-quote", 47.32, .38);
+    hide("#choice-quote", 50.66, .16); show("#team-state", 50.84, .3); drawX("#team-connector", 50.96, .72); tl.fromTo(".model-token", { x:-90, autoAlpha:0 }, { x:0, autoAlpha:1, duration:.56, stagger:.1, ease:"power3.out", immediateRender:false }, 51.3);
+
+    drawX("#nature-rule", 90.78, .72); show("#nature-copy", 90.9, .42);
+    show("#policy-quote", 96.18, .42); show("#policy-foot", 97.0, .42);
+    show("#v4-release", 103.58, .36); hide("#v4-release", 110.02, .14); tl.set("#v4-ranks", { autoAlpha:1 }, 110.204); tl.fromTo(".rank-stat", { y:28 }, { y:0, duration:.44, stagger:.08, ease:"power3.out", immediateRender:false }, 110.204);
+    show("#capital-number", 113.42, .32); show("#capital-status", 113.66, .38); show("#capital-boundary", 114.2, .38);
+    show("#route-recap", 119.98, .34); drawX("#recap-route", 120.22, 1.28);
+    show("#closing-quote", 127.66, .42);
+    show("#answer-lockup", 131.6, .24); drawX("#answer-line", 131.68, .5); tl.fromTo(".answer-team i", { scale:.3, autoAlpha:0 }, { scale:1, autoAlpha:1, duration:.28, stagger:.06, ease:"power3.out", immediateRender:false }, 131.9);
+
+    tl.seek(0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines[root.dataset.compositionId] = tl;
+  </script>
+</body>
+</html>

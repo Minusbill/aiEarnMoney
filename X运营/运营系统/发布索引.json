@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-08-17T13:37:51.972Z",
+  "generatedAt": "2026-08-21T05:29:12.764Z",
   "workspace": "/Users/bill/Documents/AI赚钱",
   "roots": [
     "."
   ],
   "stats": {
-    "scannedArtifactFiles": 604,
-    "indexedPublicUrls": 151,
-    "recordsWithBodyText": 139,
-    "unmergedStructuredRecords": 30,
+    "scannedArtifactFiles": 616,
+    "indexedPublicUrls": 152,
+    "recordsWithBodyText": 140,
+    "unmergedStructuredRecords": 32,
     "withdrawnUrls": 1,
     "duplicateFingerprintGroups": 0,
     "readErrors": 0
@@ -17,6 +17,24 @@
   "duplicateFingerprints": [],
   "readErrors": [],
   "entries": [
+    {
+      "platform": "x",
+      "account": null,
+      "statusId": "2090666228218286129",
+      "publicUrl": "https://x.com/memegoai/status/2090666228218286129",
+      "publishedAt": "2026-08-21T05:04:06.164Z",
+      "topicKey": "2026-08-21-梁文锋与DeepSeek-人物视频",
+      "artifactDirectory": "X运营/草稿候选/2026-08-21-梁文锋与DeepSeek-人物视频",
+      "contentKind": null,
+      "bodyText": "DeepSeek 的故事，常被从 R1 开始讲。\n\n但梁文锋和团队走到这里，已经用了二十多年。机器视觉、程序化交易和幻方量化，是这条路的前半段；后来，他们把团队带进 AI 基础研究，走到 DeepSeek。\n\n这支视频，梳理这条路。",
+      "quotedPostUrl": null,
+      "imageCount": null,
+      "sourceFiles": [
+        "X运营/草稿候选/2026-08-21-梁文锋与DeepSeek-人物视频/post.published.json",
+        "X运营/草稿候选/2026-08-21-梁文锋与DeepSeek-人物视频/发布记录.md"
+      ],
+      "fingerprint": "05515dbd060707b9"
+    },
     {
       "platform": "x",
       "account": "@memegoai",

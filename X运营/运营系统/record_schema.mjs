@@ -18,7 +18,7 @@ const enumValues = {
   hookType: ["反差", "数字", "否定转折", "场景", "直述", "提问", "对照"],
   structure: ["三段式", "倒装", "边界前置", "单句", "对照", "提问"],
   sourceTier: ["primary_company", "primary_regulator", "primary_research", "primary_actor", "reliable_media", "community"],
-  mediaType: ["none", "quoted_native", "official_image", "original_chart"]
+  mediaType: ["none", "quoted_native", "official_image", "original_chart", "native_video"]
 };
 const metricBuckets = ["h1", "h24", "d7"];
 const metricFields = ["views", "likes", "replies", "reposts", "bookmarks", "follows"];

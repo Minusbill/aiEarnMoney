@@ -1,0 +1,21 @@
+{
+  "duration": 134.184,
+  "assertions": [
+    { "kind": "appearsBy", "selector": "#cover-frame", "bySec": 0.1 },
+    { "kind": "appearsBy", "selector": "#app-rank", "bySec": 1.0 },
+    { "kind": "before", "a": "#market-number", "b": "#opening-person" },
+    { "kind": "before", "a": "#origin-education", "b": "#origin-trading" },
+    { "kind": "before", "a": "#hf-quant-route", "b": "#hf-ai-branch" },
+    { "kind": "before", "a": "#choice-branch", "b": "#team-state" },
+    { "kind": "appearsBy", "selector": "#r1-approved-pilot", "bySec": 58.4 },
+    { "kind": "before", "a": "#v4-release", "b": "#v4-ranks" },
+    { "kind": "before", "a": "#route-recap", "b": "#closing-quote" },
+    { "kind": "appearsBy", "selector": "#answer-lockup", "bySec": 132.3 },
+    { "kind": "staysInFrame", "selector": "#cover-frame" },
+    { "kind": "staysInFrame", "selector": "#opening-person" },
+    { "kind": "staysInFrame", "selector": "#origin-photo" },
+    { "kind": "staysInFrame", "selector": "#v4-ranks" },
+    { "kind": "staysInFrame", "selector": "#closing-quote" },
+    { "kind": "staysInFrame", "selector": "#answer-lockup" }
+  ]
+}

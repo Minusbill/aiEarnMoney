@@ -1,0 +1,406 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "caption-source-proof@1",
+  "generatedBy": "build-captions-from-asr.mjs",
+  "timingMethod": "ASR timing_only: 只以 Whisper token 时间定位审核旁白；所有显示文字逐字来自审核旁白。",
+  "authoritativeText": "production-docs/narration.txt",
+  "authoritativeTextSha256": "8a188b924be568dabb3b510f4458c7abccf3163de4db7c13b691af07eef5088c",
+  "asrTimingFile": "motion/full-v10-cinematic-hyperframes/assets/transcript-detailed-v10.json",
+  "asrTimingSha256": "378438abd538a1ec3a00ee5329fd9484949b5cf45f3e014ee070f964b47c5ef9",
+  "maxChars": 48,
+  "segments": [
+    {
+      "startSec": 0,
+      "endSec": 6.256,
+      "text": "2025 年 1 月 27 日，DeepSeek 登上美国苹果应用商店榜首。同一天，",
+      "sourceTextStart": 0,
+      "sourceTextEnd": 42,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 33,
+        "exactUnits": 31,
+        "authoritativeUnits": 33,
+        "confidence": 0.939
+      }
+    },
+    {
+      "startSec": 6.334,
+      "endSec": 10.682,
+      "text": "英伟达市值单日蒸发 5930 亿美元，创下华尔街纪录。",
+      "sourceTextStart": 42,
+      "sourceTextEnd": 69,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 31,
+        "exactUnits": 31,
+        "authoritativeUnits": 31,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 10.76,
+      "endSec": 15.563,
+      "text": "一周前，R1 刚刚发布。那一周，更多人第一次听到梁文锋。",
+      "sourceTextStart": 71,
+      "sourceTextEnd": 99,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 23,
+        "exactUnits": 23,
+        "authoritativeUnits": 23,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 15.648,
+      "endSec": 18.195,
+      "text": "可这个故事，要从更早以前说起。",
+      "sourceTextStart": 101,
+      "sourceTextEnd": 116,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 13,
+        "exactUnits": 13,
+        "authoritativeUnits": 13,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 18.28,
+      "endSec": 26.435,
+      "text": "1985 年，梁文锋出生在广东湛江。十七岁进入浙江大学，研究机器视觉，2010 年硕士毕业。",
+      "sourceTextStart": 123,
+      "sourceTextEnd": 169,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 39,
+        "exactUnits": 39,
+        "authoritativeUnits": 39,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 26.52,
+      "endSec": 31.241,
+      "text": "2008 年，梁文锋和几位伙伴开始尝试用程序自动做交易。",
+      "sourceTextStart": 171,
+      "sourceTextEnd": 199,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 25,
+        "exactUnits": 25,
+        "authoritativeUnits": 25,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 31.32,
+      "endSec": 37.741,
+      "text": "2015 年，他和浙大校友正式创立幻方量化。四年后，公司跻身百亿私募。",
+      "sourceTextStart": 206,
+      "sourceTextEnd": 241,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 39,
+        "exactUnits": 39,
+        "authoritativeUnits": 39,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 37.829,
+      "endSec": 41.953,
+      "text": "同一年，幻方 AI 成立，开始推进 AI 基础研究。",
+      "sourceTextStart": 243,
+      "sourceTextEnd": 269,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 19,
+        "exactUnits": 19,
+        "authoritativeUnits": 19,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 42.04,
+      "endSec": 47.229,
+      "text": "2023 年 7 月，梁文锋成立深度求索，幻方是出资方之一。",
+      "sourceTextStart": 276,
+      "sourceTextEnd": 306,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 24,
+        "exactUnits": 24,
+        "authoritativeUnits": 24,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 47.32,
+      "endSec": 50.749,
+      "text": "他把目标说得很直接：“做研究，做探索。”",
+      "sourceTextStart": 308,
+      "sourceTextEnd": 328,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 15,
+        "exactUnits": 15,
+        "authoritativeUnits": 15,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 50.84,
+      "endSec": 57.957,
+      "text": "2024 年，这支年轻的本土团队接连发布 V2 和 V3，并公开论文、代码和模型权重。",
+      "sourceTextStart": 335,
+      "sourceTextEnd": 378,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 35,
+        "exactUnits": 35,
+        "authoritativeUnits": 35,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 58.04,
+      "endSec": 60.582,
+      "text": "2025 年 1 月 20 日，R1 发布。",
+      "sourceTextStart": 380,
+      "sourceTextEnd": 402,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 14,
+        "exactUnits": 14,
+        "authoritativeUnits": 14,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 60.651,
+      "endSec": 66.131,
+      "text": "官方技术报告把它和 OpenAI o1 放在同一张表里，结果有胜有负。",
+      "sourceTextStart": 402,
+      "sourceTextEnd": 437,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 30,
+        "exactUnits": 29,
+        "authoritativeUnits": 30,
+        "confidence": 0.967
+      }
+    },
+    {
+      "startSec": 66.2,
+      "endSec": 72.286,
+      "text": "国产模型第一次站上这条水平线，国内用户也第一次用上了这个档次的国产模型。",
+      "sourceTextStart": 437,
+      "sourceTextEnd": 473,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 34,
+        "exactUnits": 34,
+        "authoritativeUnits": 34,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 72.36,
+      "endSec": 76.531,
+      "text": "发布后，R1 在 LMArena 全类别榜升到全球第三。",
+      "sourceTextStart": 475,
+      "sourceTextEnd": 503,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 23,
+        "exactUnits": 23,
+        "authoritativeUnits": 23,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 76.6,
+      "endSec": 81.167,
+      "text": "硅谷投资人 Marc Andreessen 把它称作“AI 的 Sputnik moment”。",
+      "sourceTextStart": 505,
+      "sourceTextEnd": 553,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 39,
+        "exactUnits": 37,
+        "authoritativeUnits": 39,
+        "confidence": 0.949
+      }
+    },
+    {
+      "startSec": 81.205,
+      "endSec": 83.286,
+      "text": "媒体把这一周称作：DeepSeek 时刻。",
+      "sourceTextStart": 555,
+      "sourceTextEnd": 576,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 18,
+        "exactUnits": 18,
+        "authoritativeUnits": 18,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 83.323,
+      "endSec": 90.594,
+      "text": "随后几周，国内外头部科技公司接连跟进。R1 迅速进入搜索、云服务和模型部署生态。",
+      "sourceTextStart": 578,
+      "sourceTextEnd": 618,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 35,
+        "exactUnits": 35,
+        "authoritativeUnits": 35,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 90.68,
+      "endSec": 95.975,
+      "text": "2025 年 9 月，R1 的训练方法论文登上《Nature》，进入正式同行讨论。",
+      "sourceTextStart": 625,
+      "sourceTextEnd": 666,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 32,
+        "exactUnits": 32,
+        "authoritativeUnits": 32,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 96.04,
+      "endSec": 103.402,
+      "text": "2026 年，“支持人工智能开源社区建设”写进了政府工作报告。开源，也成了更大的行业议题。",
+      "sourceTextStart": 668,
+      "sourceTextEnd": 713,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 38,
+        "exactUnits": 38,
+        "authoritativeUnits": 38,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 103.48,
+      "endSec": 110.135,
+      "text": "DeepSeek 也没有停在 R1。2026 年 4 月，V4 发布。随后不同口径的榜单快照里，",
+      "sourceTextStart": 715,
+      "sourceTextEnd": 763,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 38,
+        "exactUnits": 38,
+        "authoritativeUnits": 38,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 110.204,
+      "endSec": 113.251,
+      "text": "它进入全球前十，也登上两项开源榜首。",
+      "sourceTextStart": 763,
+      "sourceTextEnd": 781,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 17,
+        "exactUnits": 17,
+        "authoritativeUnits": 17,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 113.32,
+      "endSec": 119.808,
+      "text": "同年，DeepSeek 完成首轮融资，第二轮仍在推进。媒体所报估值约 4500 亿元。",
+      "sourceTextStart": 783,
+      "sourceTextEnd": 826,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 44,
+        "exactUnits": 44,
+        "authoritativeUnits": 44,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 119.88,
+      "endSec": 125.893,
+      "text": "DeepSeek 一周之内进入全球视野。可从机器视觉、量化交易再走到基础模型，",
+      "sourceTextStart": 828,
+      "sourceTextEnd": 867,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 35,
+        "exactUnits": 35,
+        "authoritativeUnits": 35,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 125.96,
+      "endSec": 127.493,
+      "text": "梁文锋用了二十多年。",
+      "sourceTextStart": 867,
+      "sourceTextEnd": 877,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 9,
+        "exactUnits": 9,
+        "authoritativeUnits": 9,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 127.56,
+      "endSec": 131.484,
+      "text": "梁文锋曾说：“中国 AI 不可能永远处在跟随的位置。”",
+      "sourceTextStart": 879,
+      "sourceTextEnd": 906,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 21,
+        "exactUnits": 21,
+        "authoritativeUnits": 21,
+        "confidence": 1
+      }
+    },
+    {
+      "startSec": 131.56,
+      "endSec": 134.088,
+      "text": "DeepSeek，是他和团队交出的答案。",
+      "sourceTextStart": 908,
+      "sourceTextEnd": 928,
+      "alignment": {
+        "method": "authoritative_text_to_whisper_token_time",
+        "mappedUnits": 18,
+        "exactUnits": 16,
+        "authoritativeUnits": 18,
+        "confidence": 0.889
+      }
+    }
+  ],
+  "timingEvidence": {
+    "role": "timing_only",
+    "recognizedTextUsedAsCaption": false,
+    "audioFile": "audio/narration.mp3",
+    "audioSha256": "6af95f74a13df182b11224da4485935eda76ef0c820cd917b244e9b7990c50bc",
+    "audioDurationSec": 134.184,
+    "transcriptFile": "motion/full-v10-cinematic-hyperframes/assets/transcript-detailed-v10.json",
+    "transcriptSha256": "378438abd538a1ec3a00ee5329fd9484949b5cf45f3e014ee070f964b47c5ef9",
+    "engine": "whisper.cpp",
+    "model": "small",
+    "language": "zh",
+    "alignmentMethod": "global_character_alignment_with_token_timestamps",
+    "globalEditCost": 8,
+    "minimumCueConfidence": 0.889
+  }
+}

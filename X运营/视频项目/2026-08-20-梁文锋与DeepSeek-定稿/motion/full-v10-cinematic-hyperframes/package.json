@@ -1,0 +1,11 @@
+{
+  "name": "liang-deepseek-full-v10-cinematic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "npx --yes hyperframes@0.8.5 check",
+    "snapshot": "npx --yes hyperframes@0.8.5 snapshot",
+    "preview": "npx --yes hyperframes@0.8.5 preview",
+    "render": "npx --yes hyperframes@0.8.5 render"
+  }
+}
