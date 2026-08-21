@@ -7,9 +7,10 @@
   "sourceDerivation": "narration-from-script@1",
   "audioFile": "audio/narration.mp3",
   "provider": "volcengine_seed",
-  "voice": { "id": "", "label": "" },
+  "voice": { "id": "xiaohe2", "label": "小何 2.0" },
   "speedRatio": 0.92,
   "performance": {
+    "pitchRatio": 0,
     "delivery": "自然、专业的成年女性科技讲解者；句群之间自然换气，不用播音腔或逐句重启。",
     "emphasisPhrases": [],
     "pausePolicy": "结论后保留自然停顿，不拖字、不吞字。",

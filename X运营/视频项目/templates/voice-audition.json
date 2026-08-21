@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.1",
-  "purpose": "同稿盲听选择已授权成年女声；仅用于选声，不替换正式旁白。",
+  "purpose": "同稿盲听比较频道默认成年女声的两种表演；仅用于试听，不替换正式旁白。",
   "input": "production-docs/narration.txt",
   "baseManifest": "production-docs/narration.json",
   "speedRatio": -3,
@@ -9,8 +9,9 @@
     {
       "id": "female-a",
       "label": "A",
-      "voice": "",
+      "voice": "xiaohe2",
       "performance": {
+        "pitchRatio": 0,
         "delivery": "自然、专业的成年女性科技讲解者，像在向朋友解释。问句轻微上扬，转折轻微强调，句群之间自然换气。",
         "emphasisPhrases": [],
         "pausePolicy": "结论后可留 0.3–0.6 秒；不得拖字或吞字。"
@@ -19,9 +20,10 @@
     {
       "id": "female-b",
       "label": "B",
-      "voice": "",
+      "voice": "xiaohe2",
       "performance": {
-        "delivery": "自然、专业的成年女性科技讲解者，像在向朋友解释。问句轻微上扬，转折轻微强调，句群之间自然换气。",
+        "pitchRatio": 0,
+        "delivery": "自然、克制的成年女性科技讲解者。减少播音感，重要结论稍微落稳，时间线推进保持连贯，句群之间自然换气。",
         "emphasisPhrases": [],
         "pausePolicy": "结论后可留 0.3–0.6 秒；不得拖字或吞字。"
       }

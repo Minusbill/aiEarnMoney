@@ -15,6 +15,7 @@
 | [视频能力基线-v1.md](视频能力基线-v1.md) | 已跑通工程、试运行创作能力与尚未验证项的真实分级 |
 | [人物科技史视频能力-v1.md](人物科技史视频能力-v1.md) | 人物、团队、组织与技术路线共同推进时的脚本分层、视觉继承、结尾与平台封面能力 |
 | [视频能力扩展路线-v1.md](视频能力扩展路线-v1.md) | 工具 Harness、安装决策、代表段试验与人工编辑器交接边界 |
+| [../../CREDENTIALS_SETUP.md](../../CREDENTIALS_SETUP.md) | TTS 等私有凭证的变量名、注入方式与当前配置状态；不含实际秘密值 |
 | [check-project.mjs](check-project.mjs) | 兼容的 runbook 文档门入口 |
 | [video-gate.mjs](video-gate.mjs) | runbook 驱动的媒体/人工证据门禁 |
 | [video-project.mjs](video-project.mjs) | 新建项目、状态与交接摘要 |
@@ -112,6 +113,10 @@ node X运营/视频项目/cover-release-check.mjs <视频目录>
 # 再仅在自然句群边界无损拆段、保留跨段原稿气口为可审计静音、合回单条音轨；试听候选显式关闭上游文本缓存、使用独立请求身份并拒绝相同原始音频 SHA。正式单轨须复用选中候选的配置。凭证只由私有运行时读取，
 # 不写入项目文件或日志。
 node X运营/视频项目/generate-narration.mjs <视频目录>
+
+# 新项目默认把 volcengine_seed 的 xiaohe2（小何 2.0，pitch 0）作为频道首选候选。
+# 这是起始配置，不是免试听的最终结论；仍须同稿盲听，并对最终单轨复核开头、中段和结尾。
+# 实际 VOLCENGINE_TTS_API_KEY 只由私有运行时或 Secret Manager 注入，配置方法见仓库根目录 CREDENTIALS_SETUP.md。
 
 # 旁白偏轻时，先产生独立的线性增益候选，不覆盖正式 TTS 或母版。
 node X运营/视频项目/normalize-narration-loudness.mjs <视频目录>/audio/narration.mp3 \

@@ -1,6 +1,9 @@
 # Local and generated metadata
 .DS_Store
 .playwright-cli/
+.env
+.env.*
+!.env.example
 
 # Dependencies and build caches
 node_modules/
